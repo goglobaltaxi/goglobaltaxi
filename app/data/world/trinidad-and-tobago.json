@@ -1,0 +1,791 @@
+{
+  "country": "Trinidad and Tobago",
+  "iso2": "TT",
+  "iso3": "TTO",
+  "cities": {
+    "Arima": {
+      "airports": [
+        "Arima International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Arima Branch)",
+        "Arima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arima",
+        "Arima National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Arima",
+        "Panoramic City Viewpoint - Arima"
+      ]
+    },
+    "Arouca": {
+      "airports": [
+        "Arouca International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Arouca Branch)",
+        "Arouca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arouca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arouca",
+        "Arouca National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Arouca",
+        "Panoramic City Viewpoint - Arouca"
+      ]
+    },
+    "Barataria": {
+      "airports": [
+        "Barataria International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Barataria Branch)",
+        "Barataria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barataria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barataria",
+        "Barataria National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Barataria",
+        "Panoramic City Viewpoint - Barataria"
+      ]
+    },
+    "California": {
+      "airports": [
+        "California International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (California Branch)",
+        "California Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from California"
+      ],
+      "touristSpots": [
+        "Historic Downtown California",
+        "California National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in California",
+        "Panoramic City Viewpoint - California"
+      ]
+    },
+    "Carapichaima": {
+      "airports": [
+        "Carapichaima International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Carapichaima Branch)",
+        "Carapichaima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carapichaima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carapichaima",
+        "Carapichaima National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Carapichaima",
+        "Panoramic City Viewpoint - Carapichaima"
+      ]
+    },
+    "Carenage": {
+      "airports": [
+        "Carenage International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Carenage Branch)",
+        "Carenage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carenage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carenage",
+        "Carenage National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Carenage",
+        "Panoramic City Viewpoint - Carenage"
+      ]
+    },
+    "Caroni": {
+      "airports": [
+        "Caroni International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Caroni Branch)",
+        "Caroni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caroni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caroni",
+        "Caroni National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Caroni",
+        "Panoramic City Viewpoint - Caroni"
+      ]
+    },
+    "Chaguanas": {
+      "airports": [
+        "Chaguanas International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Chaguanas Branch)",
+        "Chaguanas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chaguanas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chaguanas",
+        "Chaguanas National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Chaguanas",
+        "Panoramic City Viewpoint - Chaguanas"
+      ]
+    },
+    "Claxton Bay": {
+      "airports": [
+        "Claxton Bay International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Claxton Bay Branch)",
+        "Claxton Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Claxton Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Claxton Bay",
+        "Claxton Bay National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Claxton Bay",
+        "Panoramic City Viewpoint - Claxton Bay"
+      ]
+    },
+    "Couva": {
+      "airports": [
+        "Couva International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Couva Branch)",
+        "Couva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Couva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Couva",
+        "Couva National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Couva",
+        "Panoramic City Viewpoint - Couva"
+      ]
+    },
+    "Cumuto": {
+      "airports": [
+        "Cumuto International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Cumuto Branch)",
+        "Cumuto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cumuto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cumuto",
+        "Cumuto National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Cumuto",
+        "Panoramic City Viewpoint - Cumuto"
+      ]
+    },
+    "Cunupia": {
+      "airports": [
+        "Cunupia International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Cunupia Branch)",
+        "Cunupia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cunupia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cunupia",
+        "Cunupia National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Cunupia",
+        "Panoramic City Viewpoint - Cunupia"
+      ]
+    },
+    "Curepe": {
+      "airports": [
+        "Curepe International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Curepe Branch)",
+        "Curepe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Curepe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Curepe",
+        "Curepe National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Curepe",
+        "Panoramic City Viewpoint - Curepe"
+      ]
+    },
+    "Debe": {
+      "airports": [
+        "Debe International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Debe Branch)",
+        "Debe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debe",
+        "Debe National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Debe",
+        "Panoramic City Viewpoint - Debe"
+      ]
+    },
+    "Diego Martin": {
+      "airports": [
+        "Diego Martin International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Diego Martin Branch)",
+        "Diego Martin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diego Martin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diego Martin",
+        "Diego Martin National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Diego Martin",
+        "Panoramic City Viewpoint - Diego Martin"
+      ]
+    },
+    "El Dorado": {
+      "airports": [
+        "El Dorado International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (El Dorado Branch)",
+        "El Dorado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Dorado"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Dorado",
+        "El Dorado National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in El Dorado",
+        "Panoramic City Viewpoint - El Dorado"
+      ]
+    },
+    "Freeport": {
+      "airports": [
+        "Freeport International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Freeport Branch)",
+        "Freeport Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Freeport"
+      ],
+      "touristSpots": [
+        "Historic Downtown Freeport",
+        "Freeport National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Freeport",
+        "Panoramic City Viewpoint - Freeport"
+      ]
+    },
+    "Fyzabad": {
+      "airports": [
+        "Fyzabad International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Fyzabad Branch)",
+        "Fyzabad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fyzabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fyzabad",
+        "Fyzabad National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Fyzabad",
+        "Panoramic City Viewpoint - Fyzabad"
+      ]
+    },
+    "Gasparillo": {
+      "airports": [
+        "Gasparillo International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Gasparillo Branch)",
+        "Gasparillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gasparillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gasparillo",
+        "Gasparillo National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Gasparillo",
+        "Panoramic City Viewpoint - Gasparillo"
+      ]
+    },
+    "Golden Lane": {
+      "airports": [
+        "Golden Lane International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Golden Lane Branch)",
+        "Golden Lane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Golden Lane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Golden Lane",
+        "Golden Lane National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Golden Lane",
+        "Panoramic City Viewpoint - Golden Lane"
+      ]
+    },
+    "Laventille": {
+      "airports": [
+        "Laventille International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Laventille Branch)",
+        "Laventille Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laventille"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laventille",
+        "Laventille National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Laventille",
+        "Panoramic City Viewpoint - Laventille"
+      ]
+    },
+    "Lopinot": {
+      "airports": [
+        "Lopinot International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Lopinot Branch)",
+        "Lopinot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lopinot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lopinot",
+        "Lopinot National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Lopinot",
+        "Panoramic City Viewpoint - Lopinot"
+      ]
+    },
+    "Marabella": {
+      "airports": [
+        "Marabella International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Marabella Branch)",
+        "Marabella Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marabella"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marabella",
+        "Marabella National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Marabella",
+        "Panoramic City Viewpoint - Marabella"
+      ]
+    },
+    "Maraval": {
+      "airports": [
+        "Maraval International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Maraval Branch)",
+        "Maraval Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maraval"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maraval",
+        "Maraval National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Maraval",
+        "Panoramic City Viewpoint - Maraval"
+      ]
+    },
+    "Moriah": {
+      "airports": [
+        "Moriah International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Moriah Branch)",
+        "Moriah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moriah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moriah",
+        "Moriah National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Moriah",
+        "Panoramic City Viewpoint - Moriah"
+      ]
+    },
+    "Morvant": {
+      "airports": [
+        "Morvant International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Morvant Branch)",
+        "Morvant Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morvant"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morvant",
+        "Morvant National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Morvant",
+        "Panoramic City Viewpoint - Morvant"
+      ]
+    },
+    "Penal": {
+      "airports": [
+        "Penal International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Penal Branch)",
+        "Penal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penal",
+        "Penal National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Penal",
+        "Panoramic City Viewpoint - Penal"
+      ]
+    },
+    "Petit Valley": {
+      "airports": [
+        "Petit Valley International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Petit Valley Branch)",
+        "Petit Valley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petit Valley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petit Valley",
+        "Petit Valley National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Petit Valley",
+        "Panoramic City Viewpoint - Petit Valley"
+      ]
+    },
+    "Phoenix Park": {
+      "airports": [
+        "Phoenix Park International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Phoenix Park Branch)",
+        "Phoenix Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phoenix Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phoenix Park",
+        "Phoenix Park National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Phoenix Park",
+        "Panoramic City Viewpoint - Phoenix Park"
+      ]
+    },
+    "Piarco": {
+      "airports": [
+        "Piarco International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Piarco Branch)",
+        "Piarco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piarco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piarco",
+        "Piarco National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Piarco",
+        "Panoramic City Viewpoint - Piarco"
+      ]
+    },
+    "Port of Spain": {
+      "airports": [
+        "Piarco International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Port of Spain Branch)",
+        "Port of Spain Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port of Spain"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port of Spain",
+        "Port of Spain National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Port of Spain",
+        "Panoramic City Viewpoint - Port of Spain"
+      ]
+    },
+    "Princes Town": {
+      "airports": [
+        "Princes Town International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Princes Town Branch)",
+        "Princes Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Princes Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Princes Town",
+        "Princes Town National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Princes Town",
+        "Panoramic City Viewpoint - Princes Town"
+      ]
+    },
+    "Rio Claro": {
+      "airports": [
+        "Rio Claro International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Rio Claro Branch)",
+        "Rio Claro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rio Claro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rio Claro",
+        "Rio Claro National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Rio Claro",
+        "Panoramic City Viewpoint - Rio Claro"
+      ]
+    },
+    "Roxborough": {
+      "airports": [
+        "Roxborough International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Roxborough Branch)",
+        "Roxborough Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roxborough"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roxborough",
+        "Roxborough National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Roxborough",
+        "Panoramic City Viewpoint - Roxborough"
+      ]
+    },
+    "Saint Augustine": {
+      "airports": [
+        "Saint Augustine International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Saint Augustine Branch)",
+        "Saint Augustine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Augustine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Augustine",
+        "Saint Augustine National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Saint Augustine",
+        "Panoramic City Viewpoint - Saint Augustine"
+      ]
+    },
+    "Saint Clair": {
+      "airports": [
+        "Saint Clair International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Saint Clair Branch)",
+        "Saint Clair Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Clair"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Clair",
+        "Saint Clair National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Saint Clair",
+        "Panoramic City Viewpoint - Saint Clair"
+      ]
+    },
+    "Saint James": {
+      "airports": [
+        "Saint James International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Saint James Branch)",
+        "Saint James Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint James"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint James",
+        "Saint James National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Saint James",
+        "Panoramic City Viewpoint - Saint James"
+      ]
+    },
+    "Saint Joseph": {
+      "airports": [
+        "Saint Joseph International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Saint Joseph Branch)",
+        "Saint Joseph Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Joseph"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Joseph",
+        "Saint Joseph National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Saint Joseph",
+        "Panoramic City Viewpoint - Saint Joseph"
+      ]
+    },
+    "San Fernando": {
+      "airports": [
+        "San Fernando International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (San Fernando Branch)",
+        "San Fernando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Fernando"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Fernando",
+        "San Fernando National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in San Fernando",
+        "Panoramic City Viewpoint - San Fernando"
+      ]
+    },
+    "San Juan": {
+      "airports": [
+        "San Juan International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (San Juan Branch)",
+        "San Juan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan",
+        "San Juan National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in San Juan",
+        "Panoramic City Viewpoint - San Juan"
+      ]
+    },
+    "Sangre Grande": {
+      "airports": [
+        "Sangre Grande International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Sangre Grande Branch)",
+        "Sangre Grande Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sangre Grande"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sangre Grande",
+        "Sangre Grande National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Sangre Grande",
+        "Panoramic City Viewpoint - Sangre Grande"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Scarborough": {
+      "airports": [
+        "A.N.R. Robinson International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Scarborough Branch)",
+        "Scarborough Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Scarborough"
+      ],
+      "touristSpots": [
+        "Historic Downtown Scarborough",
+        "Scarborough National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Scarborough",
+        "Panoramic City Viewpoint - Scarborough"
+      ]
+    },
+    "Siparia": {
+      "airports": [
+        "Siparia International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Siparia Branch)",
+        "Siparia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siparia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siparia",
+        "Siparia National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Siparia",
+        "Panoramic City Viewpoint - Siparia"
+      ]
+    },
+    "Tunapuna": {
+      "airports": [
+        "Tunapuna International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Tunapuna Branch)",
+        "Tunapuna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tunapuna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tunapuna",
+        "Tunapuna National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Tunapuna",
+        "Panoramic City Viewpoint - Tunapuna"
+      ]
+    },
+    "Valsayn": {
+      "airports": [
+        "Valsayn International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Valsayn Branch)",
+        "Valsayn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valsayn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valsayn",
+        "Valsayn National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Valsayn",
+        "Panoramic City Viewpoint - Valsayn"
+      ]
+    },
+    "Victoria": {
+      "airports": [
+        "Victoria International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Victoria Branch)",
+        "Victoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victoria",
+        "Victoria National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Victoria",
+        "Panoramic City Viewpoint - Victoria"
+      ]
+    },
+    "Ward of Tacarigua": {
+      "airports": [
+        "Ward of Tacarigua International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Ward of Tacarigua Branch)",
+        "Ward of Tacarigua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ward of Tacarigua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ward of Tacarigua",
+        "Ward of Tacarigua National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Ward of Tacarigua",
+        "Panoramic City Viewpoint - Ward of Tacarigua"
+      ]
+    },
+    "Woodbrook": {
+      "airports": [
+        "Woodbrook International Airport"
+      ],
+      "borders": [
+        "Trinidad and Tobago Outbound Terminal (Woodbrook Branch)",
+        "Woodbrook Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woodbrook"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woodbrook",
+        "Woodbrook National Museum & Arts",
+        "Trinidad and Tobago Cultural Heritage Center in Woodbrook",
+        "Panoramic City Viewpoint - Woodbrook"
+      ]
+    }
+  }
+}

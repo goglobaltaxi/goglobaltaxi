@@ -1,0 +1,199 @@
+{
+  "country": "Mayotte",
+  "iso2": "YT",
+  "iso3": "MYT",
+  "cities": {
+    "Bandaboa": {
+      "airports": [
+        "Bandaboa International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Bandaboa Branch)",
+        "Bandaboa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandaboa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandaboa",
+        "Bandaboa National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Bandaboa",
+        "Panoramic City Viewpoint - Bandaboa"
+      ]
+    },
+    "Chiconi": {
+      "airports": [
+        "Chiconi International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Chiconi Branch)",
+        "Chiconi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiconi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiconi",
+        "Chiconi National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Chiconi",
+        "Panoramic City Viewpoint - Chiconi"
+      ]
+    },
+    "Combani": {
+      "airports": [
+        "Combani International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Combani Branch)",
+        "Combani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Combani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Combani",
+        "Combani National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Combani",
+        "Panoramic City Viewpoint - Combani"
+      ]
+    },
+    "Dzaoudzi": {
+      "airports": [
+        "Dzaoudzi Pamandzi International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Dzaoudzi Branch)",
+        "Dzaoudzi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dzaoudzi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dzaoudzi",
+        "Dzaoudzi National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Dzaoudzi",
+        "Panoramic City Viewpoint - Dzaoudzi"
+      ]
+    },
+    "Dzoumonye": {
+      "airports": [
+        "Dzoumonye International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Dzoumonye Branch)",
+        "Dzoumonye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dzoumonye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dzoumonye",
+        "Dzoumonye National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Dzoumonye",
+        "Panoramic City Viewpoint - Dzoumonye"
+      ]
+    },
+    "Koungou": {
+      "airports": [
+        "Koungou International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Koungou Branch)",
+        "Koungou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koungou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koungou",
+        "Koungou National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Koungou",
+        "Panoramic City Viewpoint - Koungou"
+      ]
+    },
+    "Mamoudzou": {
+      "airports": [
+        "Mamoudzou International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Mamoudzou Branch)",
+        "Mamoudzou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamoudzou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamoudzou",
+        "Mamoudzou National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Mamoudzou",
+        "Panoramic City Viewpoint - Mamoudzou"
+      ]
+    },
+    "Ouangani": {
+      "airports": [
+        "Ouangani International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Ouangani Branch)",
+        "Ouangani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouangani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouangani",
+        "Ouangani National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Ouangani",
+        "Panoramic City Viewpoint - Ouangani"
+      ]
+    },
+    "Pamandzi": {
+      "airports": [
+        "Dzaoudzi Pamandzi International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Pamandzi Branch)",
+        "Pamandzi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pamandzi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pamandzi",
+        "Pamandzi National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Pamandzi",
+        "Panoramic City Viewpoint - Pamandzi"
+      ]
+    },
+    "Sada": {
+      "airports": [
+        "Sada International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Sada Branch)",
+        "Sada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sada",
+        "Sada National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Sada",
+        "Panoramic City Viewpoint - Sada"
+      ]
+    },
+    "Tsingoni": {
+      "airports": [
+        "Tsingoni International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Tsingoni Branch)",
+        "Tsingoni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsingoni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsingoni",
+        "Tsingoni National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Tsingoni",
+        "Panoramic City Viewpoint - Tsingoni"
+      ]
+    },
+    "Tsoundzou 1": {
+      "airports": [
+        "Tsoundzou 1 International Airport"
+      ],
+      "borders": [
+        "Mayotte Outbound Terminal (Tsoundzou 1 Branch)",
+        "Tsoundzou 1 Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsoundzou 1"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsoundzou 1",
+        "Tsoundzou 1 National Museum & Arts",
+        "Mayotte Cultural Heritage Center in Tsoundzou 1",
+        "Panoramic City Viewpoint - Tsoundzou 1"
+      ]
+    }
+  }
+}

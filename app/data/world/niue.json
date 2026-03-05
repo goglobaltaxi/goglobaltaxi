@@ -1,0 +1,231 @@
+{
+  "country": "Niue",
+  "iso2": "NU",
+  "iso3": "NIU",
+  "cities": {
+    "Makefu": {
+      "airports": [
+        "Makefu International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Makefu Branch)",
+        "Makefu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makefu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makefu",
+        "Makefu National Museum & Arts",
+        "Niue Cultural Heritage Center in Makefu",
+        "Panoramic City Viewpoint - Makefu"
+      ]
+    },
+    "Tuapa": {
+      "airports": [
+        "Tuapa International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Tuapa Branch)",
+        "Tuapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuapa",
+        "Tuapa National Museum & Arts",
+        "Niue Cultural Heritage Center in Tuapa",
+        "Panoramic City Viewpoint - Tuapa"
+      ]
+    },
+    "Namukulu": {
+      "airports": [
+        "Namukulu International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Namukulu Branch)",
+        "Namukulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namukulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namukulu",
+        "Namukulu National Museum & Arts",
+        "Niue Cultural Heritage Center in Namukulu",
+        "Panoramic City Viewpoint - Namukulu"
+      ]
+    },
+    "Hikutavake": {
+      "airports": [
+        "Hikutavake International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Hikutavake Branch)",
+        "Hikutavake Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hikutavake"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hikutavake",
+        "Hikutavake National Museum & Arts",
+        "Niue Cultural Heritage Center in Hikutavake",
+        "Panoramic City Viewpoint - Hikutavake"
+      ]
+    },
+    "Toi": {
+      "airports": [
+        "Toi International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Toi Branch)",
+        "Toi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toi",
+        "Toi National Museum & Arts",
+        "Niue Cultural Heritage Center in Toi",
+        "Panoramic City Viewpoint - Toi"
+      ]
+    },
+    "Mutalau": {
+      "airports": [
+        "Mutalau International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Mutalau Branch)",
+        "Mutalau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mutalau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mutalau",
+        "Mutalau National Museum & Arts",
+        "Niue Cultural Heritage Center in Mutalau",
+        "Panoramic City Viewpoint - Mutalau"
+      ]
+    },
+    "Lakepa": {
+      "airports": [
+        "Lakepa International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Lakepa Branch)",
+        "Lakepa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lakepa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lakepa",
+        "Lakepa National Museum & Arts",
+        "Niue Cultural Heritage Center in Lakepa",
+        "Panoramic City Viewpoint - Lakepa"
+      ]
+    },
+    "Liku": {
+      "airports": [
+        "Liku International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Liku Branch)",
+        "Liku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liku",
+        "Liku National Museum & Arts",
+        "Niue Cultural Heritage Center in Liku",
+        "Panoramic City Viewpoint - Liku"
+      ]
+    },
+    "Hakupu": {
+      "airports": [
+        "Hakupu International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Hakupu Branch)",
+        "Hakupu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hakupu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hakupu",
+        "Hakupu National Museum & Arts",
+        "Niue Cultural Heritage Center in Hakupu",
+        "Panoramic City Viewpoint - Hakupu"
+      ]
+    },
+    "Vaiea": {
+      "airports": [
+        "Vaiea International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Vaiea Branch)",
+        "Vaiea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaiea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaiea",
+        "Vaiea National Museum & Arts",
+        "Niue Cultural Heritage Center in Vaiea",
+        "Panoramic City Viewpoint - Vaiea"
+      ]
+    },
+    "Avatele": {
+      "airports": [
+        "Avatele International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Avatele Branch)",
+        "Avatele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avatele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avatele",
+        "Avatele National Museum & Arts",
+        "Niue Cultural Heritage Center in Avatele",
+        "Panoramic City Viewpoint - Avatele"
+      ]
+    },
+    "Tamakautoga": {
+      "airports": [
+        "Tamakautoga International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Tamakautoga Branch)",
+        "Tamakautoga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamakautoga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamakautoga",
+        "Tamakautoga National Museum & Arts",
+        "Niue Cultural Heritage Center in Tamakautoga",
+        "Panoramic City Viewpoint - Tamakautoga"
+      ]
+    },
+    "Alofi South": {
+      "airports": [
+        "Alofi South International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Alofi South Branch)",
+        "Alofi South Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alofi South"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alofi South",
+        "Alofi South National Museum & Arts",
+        "Niue Cultural Heritage Center in Alofi South",
+        "Panoramic City Viewpoint - Alofi South"
+      ]
+    },
+    "Alofi North": {
+      "airports": [
+        "Alofi North International Airport"
+      ],
+      "borders": [
+        "Niue Outbound Terminal (Alofi North Branch)",
+        "Alofi North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alofi North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alofi North",
+        "Alofi North National Museum & Arts",
+        "Niue Cultural Heritage Center in Alofi North",
+        "Panoramic City Viewpoint - Alofi North"
+      ]
+    }
+  }
+}

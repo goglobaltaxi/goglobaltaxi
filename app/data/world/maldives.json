@@ -1,0 +1,327 @@
+{
+  "country": "Maldives",
+  "iso2": "MV",
+  "iso3": "MDV",
+  "cities": {
+    "Alifu": {
+      "airports": [
+        "Alifu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Alifu Branch)",
+        "Alifu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alifu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alifu",
+        "Alifu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Alifu",
+        "Panoramic City Viewpoint - Alifu"
+      ]
+    },
+    "Baa": {
+      "airports": [
+        "Baa International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Baa Branch)",
+        "Baa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baa",
+        "Baa National Museum & Arts",
+        "Maldives Cultural Heritage Center in Baa",
+        "Panoramic City Viewpoint - Baa"
+      ]
+    },
+    "Dhaalu": {
+      "airports": [
+        "Dhaalu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Dhaalu Branch)",
+        "Dhaalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dhaalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dhaalu",
+        "Dhaalu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Dhaalu",
+        "Panoramic City Viewpoint - Dhaalu"
+      ]
+    },
+    "Faafu": {
+      "airports": [
+        "Faafu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Faafu Branch)",
+        "Faafu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Faafu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faafu",
+        "Faafu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Faafu",
+        "Panoramic City Viewpoint - Faafu"
+      ]
+    },
+    "Gaafu Alifu": {
+      "airports": [
+        "Gaafu Alifu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Gaafu Alifu Branch)",
+        "Gaafu Alifu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaafu Alifu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaafu Alifu",
+        "Gaafu Alifu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Gaafu Alifu",
+        "Panoramic City Viewpoint - Gaafu Alifu"
+      ]
+    },
+    "Gaafu Dhaalu": {
+      "airports": [
+        "Gaafu Dhaalu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Gaafu Dhaalu Branch)",
+        "Gaafu Dhaalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaafu Dhaalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaafu Dhaalu",
+        "Gaafu Dhaalu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Gaafu Dhaalu",
+        "Panoramic City Viewpoint - Gaafu Dhaalu"
+      ]
+    },
+    "Gnaviyani": {
+      "airports": [
+        "Gnaviyani International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Gnaviyani Branch)",
+        "Gnaviyani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gnaviyani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gnaviyani",
+        "Gnaviyani National Museum & Arts",
+        "Maldives Cultural Heritage Center in Gnaviyani",
+        "Panoramic City Viewpoint - Gnaviyani"
+      ]
+    },
+    "Haa Alifu": {
+      "airports": [
+        "Haa Alifu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Haa Alifu Branch)",
+        "Haa Alifu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haa Alifu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haa Alifu",
+        "Haa Alifu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Haa Alifu",
+        "Panoramic City Viewpoint - Haa Alifu"
+      ]
+    },
+    "Haa Dhaalu": {
+      "airports": [
+        "Haa Dhaalu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Haa Dhaalu Branch)",
+        "Haa Dhaalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haa Dhaalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haa Dhaalu",
+        "Haa Dhaalu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Haa Dhaalu",
+        "Panoramic City Viewpoint - Haa Dhaalu"
+      ]
+    },
+    "Kaafu": {
+      "airports": [
+        "Kaafu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Kaafu Branch)",
+        "Kaafu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaafu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaafu",
+        "Kaafu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Kaafu",
+        "Panoramic City Viewpoint - Kaafu"
+      ]
+    },
+    "Laamu": {
+      "airports": [
+        "Laamu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Laamu Branch)",
+        "Laamu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laamu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laamu",
+        "Laamu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Laamu",
+        "Panoramic City Viewpoint - Laamu"
+      ]
+    },
+    "Lhaviyani": {
+      "airports": [
+        "Lhaviyani International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Lhaviyani Branch)",
+        "Lhaviyani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lhaviyani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lhaviyani",
+        "Lhaviyani National Museum & Arts",
+        "Maldives Cultural Heritage Center in Lhaviyani",
+        "Panoramic City Viewpoint - Lhaviyani"
+      ]
+    },
+    "Maale": {
+      "airports": [
+        "Maale International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Maale Branch)",
+        "Maale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maale",
+        "Maale National Museum & Arts",
+        "Maldives Cultural Heritage Center in Maale",
+        "Panoramic City Viewpoint - Maale"
+      ]
+    },
+    "Meemu": {
+      "airports": [
+        "Meemu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Meemu Branch)",
+        "Meemu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meemu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meemu",
+        "Meemu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Meemu",
+        "Panoramic City Viewpoint - Meemu"
+      ]
+    },
+    "Noonu": {
+      "airports": [
+        "Noonu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Noonu Branch)",
+        "Noonu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noonu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noonu",
+        "Noonu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Noonu",
+        "Panoramic City Viewpoint - Noonu"
+      ]
+    },
+    "Raa": {
+      "airports": [
+        "Raa International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Raa Branch)",
+        "Raa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Raa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Raa",
+        "Raa National Museum & Arts",
+        "Maldives Cultural Heritage Center in Raa",
+        "Panoramic City Viewpoint - Raa"
+      ]
+    },
+    "Seenu": {
+      "airports": [
+        "Seenu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Seenu Branch)",
+        "Seenu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seenu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seenu",
+        "Seenu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Seenu",
+        "Panoramic City Viewpoint - Seenu"
+      ]
+    },
+    "Shaviyani": {
+      "airports": [
+        "Shaviyani International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Shaviyani Branch)",
+        "Shaviyani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shaviyani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shaviyani",
+        "Shaviyani National Museum & Arts",
+        "Maldives Cultural Heritage Center in Shaviyani",
+        "Panoramic City Viewpoint - Shaviyani"
+      ]
+    },
+    "Thaa": {
+      "airports": [
+        "Thaa International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Thaa Branch)",
+        "Thaa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thaa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thaa",
+        "Thaa National Museum & Arts",
+        "Maldives Cultural Heritage Center in Thaa",
+        "Panoramic City Viewpoint - Thaa"
+      ]
+    },
+    "Vaavu": {
+      "airports": [
+        "Vaavu International Airport"
+      ],
+      "borders": [
+        "Maldives Outbound Terminal (Vaavu Branch)",
+        "Vaavu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaavu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaavu",
+        "Vaavu National Museum & Arts",
+        "Maldives Cultural Heritage Center in Vaavu",
+        "Panoramic City Viewpoint - Vaavu"
+      ]
+    }
+  }
+}

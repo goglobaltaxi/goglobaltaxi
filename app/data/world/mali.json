@@ -1,0 +1,151 @@
+{
+  "country": "Mali",
+  "iso2": "ML",
+  "iso3": "MLI",
+  "cities": {
+    "Bamako (Capital)": {
+      "airports": [
+        "Bamako (Capital) International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Bamako (Capital) Branch)",
+        "Bamako (Capital) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bamako (Capital)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bamako (Capital)",
+        "Bamako (Capital) National Museum & Arts",
+        "Mali Cultural Heritage Center in Bamako (Capital)",
+        "Panoramic City Viewpoint - Bamako (Capital)"
+      ]
+    },
+    "Gao": {
+      "airports": [
+        "Gao International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Gao Branch)",
+        "Gao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gao",
+        "Gao National Museum & Arts",
+        "Mali Cultural Heritage Center in Gao",
+        "Panoramic City Viewpoint - Gao"
+      ]
+    },
+    "Kayes": {
+      "airports": [
+        "Kayes Dag Dag Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Kayes Branch)",
+        "Kayes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayes",
+        "Kayes National Museum & Arts",
+        "Mali Cultural Heritage Center in Kayes",
+        "Panoramic City Viewpoint - Kayes"
+      ]
+    },
+    "Kidal": {
+      "airports": [
+        "Kidal International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Kidal Branch)",
+        "Kidal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kidal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kidal",
+        "Kidal National Museum & Arts",
+        "Mali Cultural Heritage Center in Kidal",
+        "Panoramic City Viewpoint - Kidal"
+      ]
+    },
+    "Koulikoro": {
+      "airports": [
+        "Koulikoro International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Koulikoro Branch)",
+        "Koulikoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koulikoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koulikoro",
+        "Koulikoro National Museum & Arts",
+        "Mali Cultural Heritage Center in Koulikoro",
+        "Panoramic City Viewpoint - Koulikoro"
+      ]
+    },
+    "Mopti": {
+      "airports": [
+        "Mopti Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Mopti Branch)",
+        "Mopti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mopti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mopti",
+        "Mopti National Museum & Arts",
+        "Mali Cultural Heritage Center in Mopti",
+        "Panoramic City Viewpoint - Mopti"
+      ]
+    },
+    "Segou": {
+      "airports": [
+        "Segou International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Segou Branch)",
+        "Segou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Segou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Segou",
+        "Segou National Museum & Arts",
+        "Mali Cultural Heritage Center in Segou",
+        "Panoramic City Viewpoint - Segou"
+      ]
+    },
+    "Sikasso": {
+      "airports": [
+        "Sikasso International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Sikasso Branch)",
+        "Sikasso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sikasso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sikasso",
+        "Sikasso National Museum & Arts",
+        "Mali Cultural Heritage Center in Sikasso",
+        "Panoramic City Viewpoint - Sikasso"
+      ]
+    },
+    "Tombouctou": {
+      "airports": [
+        "Tombouctou International Airport"
+      ],
+      "borders": [
+        "Mali Outbound Terminal (Tombouctou Branch)",
+        "Tombouctou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tombouctou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tombouctou",
+        "Tombouctou National Museum & Arts",
+        "Mali Cultural Heritage Center in Tombouctou",
+        "Panoramic City Viewpoint - Tombouctou"
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "country": "Azerbaijan",
+  "iso2": "AZ",
+  "iso3": "AZE",
+  "cities": {
+    "Baku": {
+      "airports": [
+        "Baku Kala Air Base",
+        "Heydar Aliyev International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Baku Branch)",
+        "Baku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baku",
+        "Baku National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Baku",
+        "Panoramic City Viewpoint - Baku"
+      ]
+    },
+    "Nakhchivan": {
+      "airports": [
+        "Nakhchivan International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Nakhchivan Branch)",
+        "Nakhchivan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakhchivan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakhchivan",
+        "Nakhchivan National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Nakhchivan",
+        "Panoramic City Viewpoint - Nakhchivan"
+      ]
+    },
+    "Quba": {
+      "airports": [
+        "Quba International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Quba Branch)",
+        "Quba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quba",
+        "Quba National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Quba",
+        "Panoramic City Viewpoint - Quba"
+      ]
+    },
+    "Qusar": {
+      "airports": [
+        "Qusar International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Qusar Branch)",
+        "Qusar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qusar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qusar",
+        "Qusar National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Qusar",
+        "Panoramic City Viewpoint - Qusar"
+      ]
+    },
+    "Sulutapa": {
+      "airports": [
+        "Sulutapa International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Sulutapa Branch)",
+        "Sulutapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sulutapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sulutapa",
+        "Sulutapa National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Sulutapa",
+        "Panoramic City Viewpoint - Sulutapa"
+      ]
+    },
+    "Sumqayit": {
+      "airports": [
+        "Nasosnaya Air Base"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Sumqayit Branch)",
+        "Sumqayit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sumqayit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sumqayit",
+        "Sumqayit National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Sumqayit",
+        "Panoramic City Viewpoint - Sumqayit"
+      ]
+    },
+    "Xirdalan": {
+      "airports": [
+        "Xirdalan International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Xirdalan Branch)",
+        "Xirdalan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xirdalan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xirdalan",
+        "Xirdalan National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Xirdalan",
+        "Panoramic City Viewpoint - Xirdalan"
+      ]
+    },
+    "Zurges": {
+      "airports": [
+        "Zurges International Airport"
+      ],
+      "borders": [
+        "Azerbaijan Outbound Terminal (Zurges Branch)",
+        "Zurges Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zurges"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zurges",
+        "Zurges National Museum & Arts",
+        "Azerbaijan Cultural Heritage Center in Zurges",
+        "Panoramic City Viewpoint - Zurges"
+      ]
+    }
+  }
+}

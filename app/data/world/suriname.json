@@ -1,0 +1,151 @@
+{
+  "country": "Suriname",
+  "iso2": "SR",
+  "iso3": "SUR",
+  "cities": {
+    "Botopasi": {
+      "airports": [
+        "Botopasi International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Botopasi Branch)",
+        "Botopasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Botopasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Botopasi",
+        "Botopasi National Museum & Arts",
+        "Suriname Cultural Heritage Center in Botopasi",
+        "Panoramic City Viewpoint - Botopasi"
+      ]
+    },
+    "Brownsweg": {
+      "airports": [
+        "Brownsweg International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Brownsweg Branch)",
+        "Brownsweg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brownsweg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brownsweg",
+        "Brownsweg National Museum & Arts",
+        "Suriname Cultural Heritage Center in Brownsweg",
+        "Panoramic City Viewpoint - Brownsweg"
+      ]
+    },
+    "Friendship": {
+      "airports": [
+        "Friendship International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Friendship Branch)",
+        "Friendship Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Friendship"
+      ],
+      "touristSpots": [
+        "Historic Downtown Friendship",
+        "Friendship National Museum & Arts",
+        "Suriname Cultural Heritage Center in Friendship",
+        "Panoramic City Viewpoint - Friendship"
+      ]
+    },
+    "Groningen": {
+      "airports": [
+        "Groningen International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Groningen Branch)",
+        "Groningen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Groningen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Groningen",
+        "Groningen National Museum & Arts",
+        "Suriname Cultural Heritage Center in Groningen",
+        "Panoramic City Viewpoint - Groningen"
+      ]
+    },
+    "Moengo": {
+      "airports": [
+        "Moengo International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Moengo Branch)",
+        "Moengo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moengo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moengo",
+        "Moengo National Museum & Arts",
+        "Suriname Cultural Heritage Center in Moengo",
+        "Panoramic City Viewpoint - Moengo"
+      ]
+    },
+    "Nieuw Amsterdam": {
+      "airports": [
+        "Nieuw Amsterdam International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Nieuw Amsterdam Branch)",
+        "Nieuw Amsterdam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nieuw Amsterdam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nieuw Amsterdam",
+        "Nieuw Amsterdam National Museum & Arts",
+        "Suriname Cultural Heritage Center in Nieuw Amsterdam",
+        "Panoramic City Viewpoint - Nieuw Amsterdam"
+      ]
+    },
+    "Onverwacht": {
+      "airports": [
+        "Onverwacht International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Onverwacht Branch)",
+        "Onverwacht Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Onverwacht"
+      ],
+      "touristSpots": [
+        "Historic Downtown Onverwacht",
+        "Onverwacht National Museum & Arts",
+        "Suriname Cultural Heritage Center in Onverwacht",
+        "Panoramic City Viewpoint - Onverwacht"
+      ]
+    },
+    "Paramaribo": {
+      "airports": [
+        "Johan Adolf Pengel International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Paramaribo Branch)",
+        "Paramaribo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paramaribo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paramaribo",
+        "Paramaribo National Museum & Arts",
+        "Suriname Cultural Heritage Center in Paramaribo",
+        "Panoramic City Viewpoint - Paramaribo"
+      ]
+    },
+    "Totness": {
+      "airports": [
+        "Totness International Airport"
+      ],
+      "borders": [
+        "Suriname Outbound Terminal (Totness Branch)",
+        "Totness Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Totness"
+      ],
+      "touristSpots": [
+        "Historic Downtown Totness",
+        "Totness National Museum & Arts",
+        "Suriname Cultural Heritage Center in Totness",
+        "Panoramic City Viewpoint - Totness"
+      ]
+    }
+  }
+}

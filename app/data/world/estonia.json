@@ -1,0 +1,1079 @@
+{
+  "country": "Estonia",
+  "iso2": "EE",
+  "iso3": "EST",
+  "cities": {
+    "Aasmae": {
+      "airports": [
+        "Aasmae International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Aasmae Branch)",
+        "Aasmae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aasmae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aasmae",
+        "Aasmae National Museum & Arts",
+        "Estonia Cultural Heritage Center in Aasmae",
+        "Panoramic City Viewpoint - Aasmae"
+      ]
+    },
+    "Aaviku": {
+      "airports": [
+        "Aaviku International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Aaviku Branch)",
+        "Aaviku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aaviku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aaviku",
+        "Aaviku National Museum & Arts",
+        "Estonia Cultural Heritage Center in Aaviku",
+        "Panoramic City Viewpoint - Aaviku"
+      ]
+    },
+    "Aespa": {
+      "airports": [
+        "Aespa International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Aespa Branch)",
+        "Aespa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aespa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aespa",
+        "Aespa National Museum & Arts",
+        "Estonia Cultural Heritage Center in Aespa",
+        "Panoramic City Viewpoint - Aespa"
+      ]
+    },
+    "Ahtma": {
+      "airports": [
+        "Ahtma International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Ahtma Branch)",
+        "Ahtma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahtma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahtma",
+        "Ahtma National Museum & Arts",
+        "Estonia Cultural Heritage Center in Ahtma",
+        "Panoramic City Viewpoint - Ahtma"
+      ]
+    },
+    "Alliku": {
+      "airports": [
+        "Alliku International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Alliku Branch)",
+        "Alliku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alliku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alliku",
+        "Alliku National Museum & Arts",
+        "Estonia Cultural Heritage Center in Alliku",
+        "Panoramic City Viewpoint - Alliku"
+      ]
+    },
+    "Ambla": {
+      "airports": [
+        "Ambla International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Ambla Branch)",
+        "Ambla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambla",
+        "Ambla National Museum & Arts",
+        "Estonia Cultural Heritage Center in Ambla",
+        "Panoramic City Viewpoint - Ambla"
+      ]
+    },
+    "Antsla": {
+      "airports": [
+        "Antsla International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Antsla Branch)",
+        "Antsla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antsla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antsla",
+        "Antsla National Museum & Arts",
+        "Estonia Cultural Heritage Center in Antsla",
+        "Panoramic City Viewpoint - Antsla"
+      ]
+    },
+    "Ardu": {
+      "airports": [
+        "Ardu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Ardu Branch)",
+        "Ardu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ardu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ardu",
+        "Ardu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Ardu",
+        "Panoramic City Viewpoint - Ardu"
+      ]
+    },
+    "Avinurme": {
+      "airports": [
+        "Avinurme International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Avinurme Branch)",
+        "Avinurme Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avinurme"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avinurme",
+        "Avinurme National Museum & Arts",
+        "Estonia Cultural Heritage Center in Avinurme",
+        "Panoramic City Viewpoint - Avinurme"
+      ]
+    },
+    "Elva": {
+      "airports": [
+        "Elva International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Elva Branch)",
+        "Elva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elva",
+        "Elva National Museum & Arts",
+        "Estonia Cultural Heritage Center in Elva",
+        "Panoramic City Viewpoint - Elva"
+      ]
+    },
+    "Emmaste": {
+      "airports": [
+        "Emmaste International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Emmaste Branch)",
+        "Emmaste Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Emmaste"
+      ],
+      "touristSpots": [
+        "Historic Downtown Emmaste",
+        "Emmaste National Museum & Arts",
+        "Estonia Cultural Heritage Center in Emmaste",
+        "Panoramic City Viewpoint - Emmaste"
+      ]
+    },
+    "Haabneeme": {
+      "airports": [
+        "Haabneeme International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Haabneeme Branch)",
+        "Haabneeme Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haabneeme"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haabneeme",
+        "Haabneeme National Museum & Arts",
+        "Estonia Cultural Heritage Center in Haabneeme",
+        "Panoramic City Viewpoint - Haabneeme"
+      ]
+    },
+    "Haage": {
+      "airports": [
+        "Haage International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Haage Branch)",
+        "Haage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haage",
+        "Haage National Museum & Arts",
+        "Estonia Cultural Heritage Center in Haage",
+        "Panoramic City Viewpoint - Haage"
+      ]
+    },
+    "Haapsalu": {
+      "airports": [
+        "Haapsalu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Haapsalu Branch)",
+        "Haapsalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haapsalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haapsalu",
+        "Haapsalu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Haapsalu",
+        "Panoramic City Viewpoint - Haapsalu"
+      ]
+    },
+    "Halinga": {
+      "airports": [
+        "Halinga International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Halinga Branch)",
+        "Halinga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Halinga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Halinga",
+        "Halinga National Museum & Arts",
+        "Estonia Cultural Heritage Center in Halinga",
+        "Panoramic City Viewpoint - Halinga"
+      ]
+    },
+    "Harju": {
+      "airports": [
+        "Harju International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Harju Branch)",
+        "Harju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Harju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Harju",
+        "Harju National Museum & Arts",
+        "Estonia Cultural Heritage Center in Harju",
+        "Panoramic City Viewpoint - Harju"
+      ]
+    },
+    "Harku": {
+      "airports": [
+        "Harku International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Harku Branch)",
+        "Harku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Harku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Harku",
+        "Harku National Museum & Arts",
+        "Estonia Cultural Heritage Center in Harku",
+        "Panoramic City Viewpoint - Harku"
+      ]
+    },
+    "Kaarma": {
+      "airports": [
+        "Kaarma International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kaarma Branch)",
+        "Kaarma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaarma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaarma",
+        "Kaarma National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kaarma",
+        "Panoramic City Viewpoint - Kaarma"
+      ]
+    },
+    "Kadrina": {
+      "airports": [
+        "Kadrina International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kadrina Branch)",
+        "Kadrina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kadrina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kadrina",
+        "Kadrina National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kadrina",
+        "Panoramic City Viewpoint - Kadrina"
+      ]
+    },
+    "Kehra": {
+      "airports": [
+        "Kehra International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kehra Branch)",
+        "Kehra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kehra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kehra",
+        "Kehra National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kehra",
+        "Panoramic City Viewpoint - Kehra"
+      ]
+    },
+    "Keila": {
+      "airports": [
+        "Ämari Air Base"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Keila Branch)",
+        "Keila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keila",
+        "Keila National Museum & Arts",
+        "Estonia Cultural Heritage Center in Keila",
+        "Panoramic City Viewpoint - Keila"
+      ]
+    },
+    "Kiili": {
+      "airports": [
+        "Kiili International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kiili Branch)",
+        "Kiili Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiili"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiili",
+        "Kiili National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kiili",
+        "Panoramic City Viewpoint - Kiili"
+      ]
+    },
+    "Kohila": {
+      "airports": [
+        "Kohila International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kohila Branch)",
+        "Kohila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kohila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kohila",
+        "Kohila National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kohila",
+        "Panoramic City Viewpoint - Kohila"
+      ]
+    },
+    "Kohtla": {
+      "airports": [
+        "Kohtla International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kohtla Branch)",
+        "Kohtla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kohtla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kohtla",
+        "Kohtla National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kohtla",
+        "Panoramic City Viewpoint - Kohtla"
+      ]
+    },
+    "Kose": {
+      "airports": [
+        "Kose International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kose Branch)",
+        "Kose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kose",
+        "Kose National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kose",
+        "Panoramic City Viewpoint - Kose"
+      ]
+    },
+    "Kulna": {
+      "airports": [
+        "Kulna International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kulna Branch)",
+        "Kulna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kulna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kulna",
+        "Kulna National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kulna",
+        "Panoramic City Viewpoint - Kulna"
+      ]
+    },
+    "Kuressaare": {
+      "airports": [
+        "Kuressaare Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kuressaare Branch)",
+        "Kuressaare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuressaare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuressaare",
+        "Kuressaare National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kuressaare",
+        "Panoramic City Viewpoint - Kuressaare"
+      ]
+    },
+    "Kuusalu": {
+      "airports": [
+        "Kuusalu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Kuusalu Branch)",
+        "Kuusalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuusalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuusalu",
+        "Kuusalu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Kuusalu",
+        "Panoramic City Viewpoint - Kuusalu"
+      ]
+    },
+    "Laagri": {
+      "airports": [
+        "Laagri International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Laagri Branch)",
+        "Laagri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laagri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laagri",
+        "Laagri National Museum & Arts",
+        "Estonia Cultural Heritage Center in Laagri",
+        "Panoramic City Viewpoint - Laagri"
+      ]
+    },
+    "Lagedi": {
+      "airports": [
+        "Lagedi International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Lagedi Branch)",
+        "Lagedi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lagedi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lagedi",
+        "Lagedi National Museum & Arts",
+        "Estonia Cultural Heritage Center in Lagedi",
+        "Panoramic City Viewpoint - Lagedi"
+      ]
+    },
+    "Lahtse": {
+      "airports": [
+        "Lahtse International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Lahtse Branch)",
+        "Lahtse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahtse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahtse",
+        "Lahtse National Museum & Arts",
+        "Estonia Cultural Heritage Center in Lahtse",
+        "Panoramic City Viewpoint - Lahtse"
+      ]
+    },
+    "Lepna": {
+      "airports": [
+        "Lepna International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Lepna Branch)",
+        "Lepna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lepna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lepna",
+        "Lepna National Museum & Arts",
+        "Estonia Cultural Heritage Center in Lepna",
+        "Panoramic City Viewpoint - Lepna"
+      ]
+    },
+    "Loksa": {
+      "airports": [
+        "Loksa International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Loksa Branch)",
+        "Loksa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loksa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loksa",
+        "Loksa National Museum & Arts",
+        "Estonia Cultural Heritage Center in Loksa",
+        "Panoramic City Viewpoint - Loksa"
+      ]
+    },
+    "Loo": {
+      "airports": [
+        "Loo International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Loo Branch)",
+        "Loo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loo",
+        "Loo National Museum & Arts",
+        "Estonia Cultural Heritage Center in Loo",
+        "Panoramic City Viewpoint - Loo"
+      ]
+    },
+    "Lubja": {
+      "airports": [
+        "Lubja International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Lubja Branch)",
+        "Lubja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubja",
+        "Lubja National Museum & Arts",
+        "Estonia Cultural Heritage Center in Lubja",
+        "Panoramic City Viewpoint - Lubja"
+      ]
+    },
+    "Maardu": {
+      "airports": [
+        "Maardu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Maardu Branch)",
+        "Maardu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maardu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maardu",
+        "Maardu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Maardu",
+        "Panoramic City Viewpoint - Maardu"
+      ]
+    },
+    "Muraste": {
+      "airports": [
+        "Muraste International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Muraste Branch)",
+        "Muraste Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muraste"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muraste",
+        "Muraste National Museum & Arts",
+        "Estonia Cultural Heritage Center in Muraste",
+        "Panoramic City Viewpoint - Muraste"
+      ]
+    },
+    "Narva": {
+      "airports": [
+        "Narva International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Narva Branch)",
+        "Narva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narva",
+        "Narva National Museum & Arts",
+        "Estonia Cultural Heritage Center in Narva",
+        "Panoramic City Viewpoint - Narva"
+      ]
+    },
+    "Otepaeae": {
+      "airports": [
+        "Otepaeae International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Otepaeae Branch)",
+        "Otepaeae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otepaeae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otepaeae",
+        "Otepaeae National Museum & Arts",
+        "Estonia Cultural Heritage Center in Otepaeae",
+        "Panoramic City Viewpoint - Otepaeae"
+      ]
+    },
+    "Paide": {
+      "airports": [
+        "Paide International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Paide Branch)",
+        "Paide Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paide"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paide",
+        "Paide National Museum & Arts",
+        "Estonia Cultural Heritage Center in Paide",
+        "Panoramic City Viewpoint - Paide"
+      ]
+    },
+    "Paikuse": {
+      "airports": [
+        "Paikuse International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Paikuse Branch)",
+        "Paikuse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paikuse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paikuse",
+        "Paikuse National Museum & Arts",
+        "Estonia Cultural Heritage Center in Paikuse",
+        "Panoramic City Viewpoint - Paikuse"
+      ]
+    },
+    "Paldiski": {
+      "airports": [
+        "Paldiski International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Paldiski Branch)",
+        "Paldiski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paldiski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paldiski",
+        "Paldiski National Museum & Arts",
+        "Estonia Cultural Heritage Center in Paldiski",
+        "Panoramic City Viewpoint - Paldiski"
+      ]
+    },
+    "Palivere": {
+      "airports": [
+        "Palivere International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Palivere Branch)",
+        "Palivere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palivere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palivere",
+        "Palivere National Museum & Arts",
+        "Estonia Cultural Heritage Center in Palivere",
+        "Panoramic City Viewpoint - Palivere"
+      ]
+    },
+    "Peetri": {
+      "airports": [
+        "Peetri International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Peetri Branch)",
+        "Peetri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peetri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peetri",
+        "Peetri National Museum & Arts",
+        "Estonia Cultural Heritage Center in Peetri",
+        "Panoramic City Viewpoint - Peetri"
+      ]
+    },
+    "Puhja": {
+      "airports": [
+        "Puhja International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Puhja Branch)",
+        "Puhja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puhja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puhja",
+        "Puhja National Museum & Arts",
+        "Estonia Cultural Heritage Center in Puhja",
+        "Panoramic City Viewpoint - Puhja"
+      ]
+    },
+    "Rakke": {
+      "airports": [
+        "Rakke International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Rakke Branch)",
+        "Rakke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakke",
+        "Rakke National Museum & Arts",
+        "Estonia Cultural Heritage Center in Rakke",
+        "Panoramic City Viewpoint - Rakke"
+      ]
+    },
+    "Rakvere": {
+      "airports": [
+        "Rakvere International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Rakvere Branch)",
+        "Rakvere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakvere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakvere",
+        "Rakvere National Museum & Arts",
+        "Estonia Cultural Heritage Center in Rakvere",
+        "Panoramic City Viewpoint - Rakvere"
+      ]
+    },
+    "Rapla": {
+      "airports": [
+        "Rapla International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Rapla Branch)",
+        "Rapla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rapla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rapla",
+        "Rapla National Museum & Arts",
+        "Estonia Cultural Heritage Center in Rapla",
+        "Panoramic City Viewpoint - Rapla"
+      ]
+    },
+    "Saku": {
+      "airports": [
+        "Saku International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Saku Branch)",
+        "Saku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saku",
+        "Saku National Museum & Arts",
+        "Estonia Cultural Heritage Center in Saku",
+        "Panoramic City Viewpoint - Saku"
+      ]
+    },
+    "Saue": {
+      "airports": [
+        "Saue International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Saue Branch)",
+        "Saue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saue",
+        "Saue National Museum & Arts",
+        "Estonia Cultural Heritage Center in Saue",
+        "Panoramic City Viewpoint - Saue"
+      ]
+    },
+    "Sindi": {
+      "airports": [
+        "Sindi International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Sindi Branch)",
+        "Sindi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sindi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sindi",
+        "Sindi National Museum & Arts",
+        "Estonia Cultural Heritage Center in Sindi",
+        "Panoramic City Viewpoint - Sindi"
+      ]
+    },
+    "Somerpalu": {
+      "airports": [
+        "Somerpalu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Somerpalu Branch)",
+        "Somerpalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Somerpalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Somerpalu",
+        "Somerpalu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Somerpalu",
+        "Panoramic City Viewpoint - Somerpalu"
+      ]
+    },
+    "Syare": {
+      "airports": [
+        "Syare International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Syare Branch)",
+        "Syare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Syare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Syare",
+        "Syare National Museum & Arts",
+        "Estonia Cultural Heritage Center in Syare",
+        "Panoramic City Viewpoint - Syare"
+      ]
+    },
+    "Tabasalu": {
+      "airports": [
+        "Tabasalu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tabasalu Branch)",
+        "Tabasalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tabasalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tabasalu",
+        "Tabasalu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tabasalu",
+        "Panoramic City Viewpoint - Tabasalu"
+      ]
+    },
+    "Tabivere": {
+      "airports": [
+        "Tabivere International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tabivere Branch)",
+        "Tabivere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tabivere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tabivere",
+        "Tabivere National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tabivere",
+        "Panoramic City Viewpoint - Tabivere"
+      ]
+    },
+    "Tallinn": {
+      "airports": [
+        "Lennart Meri Tallinn Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tallinn Branch)",
+        "Tallinn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tallinn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tallinn",
+        "Tallinn National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tallinn",
+        "Panoramic City Viewpoint - Tallinn"
+      ]
+    },
+    "Tamsalu": {
+      "airports": [
+        "Tamsalu International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tamsalu Branch)",
+        "Tamsalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamsalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamsalu",
+        "Tamsalu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tamsalu",
+        "Panoramic City Viewpoint - Tamsalu"
+      ]
+    },
+    "Tapa": {
+      "airports": [
+        "Tapa International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tapa Branch)",
+        "Tapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tapa",
+        "Tapa National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tapa",
+        "Panoramic City Viewpoint - Tapa"
+      ]
+    },
+    "Tartu": {
+      "airports": [
+        "Tartu Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Tartu Branch)",
+        "Tartu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tartu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tartu",
+        "Tartu National Museum & Arts",
+        "Estonia Cultural Heritage Center in Tartu",
+        "Panoramic City Viewpoint - Tartu"
+      ]
+    },
+    "Toila": {
+      "airports": [
+        "Toila International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Toila Branch)",
+        "Toila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toila",
+        "Toila National Museum & Arts",
+        "Estonia Cultural Heritage Center in Toila",
+        "Panoramic City Viewpoint - Toila"
+      ]
+    },
+    "Vaida": {
+      "airports": [
+        "Vaida International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Vaida Branch)",
+        "Vaida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaida",
+        "Vaida National Museum & Arts",
+        "Estonia Cultural Heritage Center in Vaida",
+        "Panoramic City Viewpoint - Vaida"
+      ]
+    },
+    "Valga": {
+      "airports": [
+        "Valga International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Valga Branch)",
+        "Valga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valga",
+        "Valga National Museum & Arts",
+        "Estonia Cultural Heritage Center in Valga",
+        "Panoramic City Viewpoint - Valga"
+      ]
+    },
+    "Vara": {
+      "airports": [
+        "Vara International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Vara Branch)",
+        "Vara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vara",
+        "Vara National Museum & Arts",
+        "Estonia Cultural Heritage Center in Vara",
+        "Panoramic City Viewpoint - Vara"
+      ]
+    },
+    "Venevere": {
+      "airports": [
+        "Venevere International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Venevere Branch)",
+        "Venevere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Venevere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Venevere",
+        "Venevere National Museum & Arts",
+        "Estonia Cultural Heritage Center in Venevere",
+        "Panoramic City Viewpoint - Venevere"
+      ]
+    },
+    "Viimsi": {
+      "airports": [
+        "Viimsi International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Viimsi Branch)",
+        "Viimsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Viimsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Viimsi",
+        "Viimsi National Museum & Arts",
+        "Estonia Cultural Heritage Center in Viimsi",
+        "Panoramic City Viewpoint - Viimsi"
+      ]
+    },
+    "Viljandi": {
+      "airports": [
+        "Viljandi International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Viljandi Branch)",
+        "Viljandi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Viljandi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Viljandi",
+        "Viljandi National Museum & Arts",
+        "Estonia Cultural Heritage Center in Viljandi",
+        "Panoramic City Viewpoint - Viljandi"
+      ]
+    },
+    "Voka": {
+      "airports": [
+        "Voka International Airport"
+      ],
+      "borders": [
+        "Estonia Outbound Terminal (Voka Branch)",
+        "Voka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Voka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Voka",
+        "Voka National Museum & Arts",
+        "Estonia Cultural Heritage Center in Voka",
+        "Panoramic City Viewpoint - Voka"
+      ]
+    }
+  }
+}

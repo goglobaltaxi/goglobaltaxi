@@ -1,0 +1,23 @@
+{
+  "country": "Pitcairn",
+  "iso2": "PN",
+  "iso3": "PCN",
+  "cities": {
+    "Adamstown": {
+      "airports": [
+        "Adamstown International Airport"
+      ],
+      "borders": [
+        "Pitcairn Outbound Terminal (Adamstown Branch)",
+        "Adamstown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adamstown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adamstown",
+        "Adamstown National Museum & Arts",
+        "Pitcairn Cultural Heritage Center in Adamstown",
+        "Panoramic City Viewpoint - Adamstown"
+      ]
+    }
+  }
+}

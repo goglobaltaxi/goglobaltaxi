@@ -1,0 +1,487 @@
+{
+  "country": "Macedonia",
+  "iso2": "MK",
+  "iso3": "MKD",
+  "cities": {
+    "Berovo": {
+      "airports": [
+        "Berovo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Berovo Branch)",
+        "Berovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berovo",
+        "Berovo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Berovo",
+        "Panoramic City Viewpoint - Berovo"
+      ]
+    },
+    "Bitola": {
+      "airports": [
+        "Bitola International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Bitola Branch)",
+        "Bitola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bitola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bitola",
+        "Bitola National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Bitola",
+        "Panoramic City Viewpoint - Bitola"
+      ]
+    },
+    "Bogdanci": {
+      "airports": [
+        "Bogdanci International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Bogdanci Branch)",
+        "Bogdanci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bogdanci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bogdanci",
+        "Bogdanci National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Bogdanci",
+        "Panoramic City Viewpoint - Bogdanci"
+      ]
+    },
+    "Cair": {
+      "airports": [
+        "Cair International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Cair Branch)",
+        "Cair Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cair"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cair",
+        "Cair National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Cair",
+        "Panoramic City Viewpoint - Cair"
+      ]
+    },
+    "Debar": {
+      "airports": [
+        "Debar International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Debar Branch)",
+        "Debar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debar",
+        "Debar National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Debar",
+        "Panoramic City Viewpoint - Debar"
+      ]
+    },
+    "Delcevo": {
+      "airports": [
+        "Delcevo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Delcevo Branch)",
+        "Delcevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delcevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delcevo",
+        "Delcevo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Delcevo",
+        "Panoramic City Viewpoint - Delcevo"
+      ]
+    },
+    "Demir Hisar": {
+      "airports": [
+        "Demir Hisar International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Demir Hisar Branch)",
+        "Demir Hisar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Demir Hisar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Demir Hisar",
+        "Demir Hisar National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Demir Hisar",
+        "Panoramic City Viewpoint - Demir Hisar"
+      ]
+    },
+    "Gevgelija": {
+      "airports": [
+        "Gevgelija International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Gevgelija Branch)",
+        "Gevgelija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gevgelija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gevgelija",
+        "Gevgelija National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Gevgelija",
+        "Panoramic City Viewpoint - Gevgelija"
+      ]
+    },
+    "Gostivar": {
+      "airports": [
+        "Gostivar International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Gostivar Branch)",
+        "Gostivar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gostivar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gostivar",
+        "Gostivar National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Gostivar",
+        "Panoramic City Viewpoint - Gostivar"
+      ]
+    },
+    "Ilinden": {
+      "airports": [
+        "Skopje International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Ilinden Branch)",
+        "Ilinden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilinden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilinden",
+        "Ilinden National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Ilinden",
+        "Panoramic City Viewpoint - Ilinden"
+      ]
+    },
+    "Kadino": {
+      "airports": [
+        "Kadino International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Kadino Branch)",
+        "Kadino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kadino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kadino",
+        "Kadino National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Kadino",
+        "Panoramic City Viewpoint - Kadino"
+      ]
+    },
+    "Kavadarci": {
+      "airports": [
+        "Kavadarci International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Kavadarci Branch)",
+        "Kavadarci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kavadarci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kavadarci",
+        "Kavadarci National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Kavadarci",
+        "Panoramic City Viewpoint - Kavadarci"
+      ]
+    },
+    "Kicevo": {
+      "airports": [
+        "Kicevo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Kicevo Branch)",
+        "Kicevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kicevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kicevo",
+        "Kicevo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Kicevo",
+        "Panoramic City Viewpoint - Kicevo"
+      ]
+    },
+    "Kumanovo": {
+      "airports": [
+        "Kumanovo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Kumanovo Branch)",
+        "Kumanovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumanovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumanovo",
+        "Kumanovo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Kumanovo",
+        "Panoramic City Viewpoint - Kumanovo"
+      ]
+    },
+    "Labunista": {
+      "airports": [
+        "Labunista International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Labunista Branch)",
+        "Labunista Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Labunista"
+      ],
+      "touristSpots": [
+        "Historic Downtown Labunista",
+        "Labunista National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Labunista",
+        "Panoramic City Viewpoint - Labunista"
+      ]
+    },
+    "Lisice": {
+      "airports": [
+        "Lisice International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Lisice Branch)",
+        "Lisice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lisice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lisice",
+        "Lisice National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Lisice",
+        "Panoramic City Viewpoint - Lisice"
+      ]
+    },
+    "Makedonska Kamenica": {
+      "airports": [
+        "Makedonska Kamenica International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Makedonska Kamenica Branch)",
+        "Makedonska Kamenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makedonska Kamenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makedonska Kamenica",
+        "Makedonska Kamenica National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Makedonska Kamenica",
+        "Panoramic City Viewpoint - Makedonska Kamenica"
+      ]
+    },
+    "Negotino": {
+      "airports": [
+        "Negotino International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Negotino Branch)",
+        "Negotino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Negotino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Negotino",
+        "Negotino National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Negotino",
+        "Panoramic City Viewpoint - Negotino"
+      ]
+    },
+    "Novo Selo": {
+      "airports": [
+        "Novo Selo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Novo Selo Branch)",
+        "Novo Selo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novo Selo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novo Selo",
+        "Novo Selo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Novo Selo",
+        "Panoramic City Viewpoint - Novo Selo"
+      ]
+    },
+    "Ohrid": {
+      "airports": [
+        "Ohrid St. Paul the Apostle Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Ohrid Branch)",
+        "Ohrid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ohrid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ohrid",
+        "Ohrid National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Ohrid",
+        "Panoramic City Viewpoint - Ohrid"
+      ]
+    },
+    "Prilep": {
+      "airports": [
+        "Prilep International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Prilep Branch)",
+        "Prilep Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prilep"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prilep",
+        "Prilep National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Prilep",
+        "Panoramic City Viewpoint - Prilep"
+      ]
+    },
+    "Pripor": {
+      "airports": [
+        "Pripor International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Pripor Branch)",
+        "Pripor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pripor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pripor",
+        "Pripor National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Pripor",
+        "Panoramic City Viewpoint - Pripor"
+      ]
+    },
+    "Probistip": {
+      "airports": [
+        "Probistip International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Probistip Branch)",
+        "Probistip Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Probistip"
+      ],
+      "touristSpots": [
+        "Historic Downtown Probistip",
+        "Probistip National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Probistip",
+        "Panoramic City Viewpoint - Probistip"
+      ]
+    },
+    "Radovis": {
+      "airports": [
+        "Radovis International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Radovis Branch)",
+        "Radovis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radovis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radovis",
+        "Radovis National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Radovis",
+        "Panoramic City Viewpoint - Radovis"
+      ]
+    },
+    "Shtip": {
+      "airports": [
+        "Shtip International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Shtip Branch)",
+        "Shtip Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shtip"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shtip",
+        "Shtip National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Shtip",
+        "Panoramic City Viewpoint - Shtip"
+      ]
+    },
+    "Skopje": {
+      "airports": [
+        "Skopje International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Skopje Branch)",
+        "Skopje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skopje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skopje",
+        "Skopje National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Skopje",
+        "Panoramic City Viewpoint - Skopje"
+      ]
+    },
+    "Struga": {
+      "airports": [
+        "Struga International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Struga Branch)",
+        "Struga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Struga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Struga",
+        "Struga National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Struga",
+        "Panoramic City Viewpoint - Struga"
+      ]
+    },
+    "Strumica": {
+      "airports": [
+        "Strumica International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Strumica Branch)",
+        "Strumica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strumica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strumica",
+        "Strumica National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Strumica",
+        "Panoramic City Viewpoint - Strumica"
+      ]
+    },
+    "Tetovo": {
+      "airports": [
+        "Tetovo International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Tetovo Branch)",
+        "Tetovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tetovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tetovo",
+        "Tetovo National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Tetovo",
+        "Panoramic City Viewpoint - Tetovo"
+      ]
+    },
+    "Veles": {
+      "airports": [
+        "Veles International Airport"
+      ],
+      "borders": [
+        "Macedonia Outbound Terminal (Veles Branch)",
+        "Veles Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veles"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veles",
+        "Veles National Museum & Arts",
+        "Macedonia Cultural Heritage Center in Veles",
+        "Panoramic City Viewpoint - Veles"
+      ]
+    }
+  }
+}

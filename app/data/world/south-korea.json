@@ -1,0 +1,1721 @@
+{
+  "country": "South Korea",
+  "iso2": "KR",
+  "iso3": "KOR",
+  "cities": {
+    "Andong": {
+      "airports": [
+        "Andong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Andong Branch)",
+        "Andong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Andong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Andong",
+        "Andong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Andong",
+        "Panoramic City Viewpoint - Andong"
+      ]
+    },
+    "Ansan-si": {
+      "airports": [
+        "Ansan-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Ansan-si Branch)",
+        "Ansan-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ansan-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ansan-si",
+        "Ansan-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Ansan-si",
+        "Panoramic City Viewpoint - Ansan-si"
+      ]
+    },
+    "Anseong": {
+      "airports": [
+        "Anseong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Anseong Branch)",
+        "Anseong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anseong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anseong",
+        "Anseong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Anseong",
+        "Panoramic City Viewpoint - Anseong"
+      ]
+    },
+    "Anyang-si": {
+      "airports": [
+        "Anyang-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Anyang-si Branch)",
+        "Anyang-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anyang-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anyang-si",
+        "Anyang-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Anyang-si",
+        "Panoramic City Viewpoint - Anyang-si"
+      ]
+    },
+    "Asan": {
+      "airports": [
+        "Asan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Asan Branch)",
+        "Asan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Asan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Asan",
+        "Asan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Asan",
+        "Panoramic City Viewpoint - Asan"
+      ]
+    },
+    "Bucheon-si": {
+      "airports": [
+        "Bucheon-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Bucheon-si Branch)",
+        "Bucheon-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bucheon-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bucheon-si",
+        "Bucheon-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Bucheon-si",
+        "Panoramic City Viewpoint - Bucheon-si"
+      ]
+    },
+    "Busan": {
+      "airports": [
+        "Gimhae International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Busan Branch)",
+        "Busan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Busan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Busan",
+        "Busan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Busan",
+        "Panoramic City Viewpoint - Busan"
+      ]
+    },
+    "Changwon": {
+      "airports": [
+        "Changwon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Changwon Branch)",
+        "Changwon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Changwon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Changwon",
+        "Changwon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Changwon",
+        "Panoramic City Viewpoint - Changwon"
+      ]
+    },
+    "Cheonan": {
+      "airports": [
+        "Cheonan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Cheonan Branch)",
+        "Cheonan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheonan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheonan",
+        "Cheonan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Cheonan",
+        "Panoramic City Viewpoint - Cheonan"
+      ]
+    },
+    "Cheongju-si": {
+      "airports": [
+        "Cheongju-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Cheongju-si Branch)",
+        "Cheongju-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheongju-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheongju-si",
+        "Cheongju-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Cheongju-si",
+        "Panoramic City Viewpoint - Cheongju-si"
+      ]
+    },
+    "Chilgok": {
+      "airports": [
+        "Chilgok International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Chilgok Branch)",
+        "Chilgok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chilgok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chilgok",
+        "Chilgok National Museum & Arts",
+        "South Korea Cultural Heritage Center in Chilgok",
+        "Panoramic City Viewpoint - Chilgok"
+      ]
+    },
+    "Chuncheon": {
+      "airports": [
+        "Chuncheon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Chuncheon Branch)",
+        "Chuncheon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuncheon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuncheon",
+        "Chuncheon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Chuncheon",
+        "Panoramic City Viewpoint - Chuncheon"
+      ]
+    },
+    "Chungju": {
+      "airports": [
+        "Jungwon Air Base/Chungju Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Chungju Branch)",
+        "Chungju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chungju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chungju",
+        "Chungju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Chungju",
+        "Panoramic City Viewpoint - Chungju"
+      ]
+    },
+    "Chungnim": {
+      "airports": [
+        "Chungnim International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Chungnim Branch)",
+        "Chungnim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chungnim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chungnim",
+        "Chungnim National Museum & Arts",
+        "South Korea Cultural Heritage Center in Chungnim",
+        "Panoramic City Viewpoint - Chungnim"
+      ]
+    },
+    "Daegu": {
+      "airports": [
+        "Daegu International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Daegu Branch)",
+        "Daegu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daegu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daegu",
+        "Daegu National Museum & Arts",
+        "South Korea Cultural Heritage Center in Daegu",
+        "Panoramic City Viewpoint - Daegu"
+      ]
+    },
+    "Daejeon": {
+      "airports": [
+        "Daejeon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Daejeon Branch)",
+        "Daejeon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daejeon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daejeon",
+        "Daejeon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Daejeon",
+        "Panoramic City Viewpoint - Daejeon"
+      ]
+    },
+    "Deokjin": {
+      "airports": [
+        "Deokjin International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Deokjin Branch)",
+        "Deokjin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Deokjin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Deokjin",
+        "Deokjin National Museum & Arts",
+        "South Korea Cultural Heritage Center in Deokjin",
+        "Panoramic City Viewpoint - Deokjin"
+      ]
+    },
+    "Duchon": {
+      "airports": [
+        "Duchon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Duchon Branch)",
+        "Duchon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duchon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duchon",
+        "Duchon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Duchon",
+        "Panoramic City Viewpoint - Duchon"
+      ]
+    },
+    "Gangneung": {
+      "airports": [
+        "Gangneung Airport (K-18)"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gangneung Branch)",
+        "Gangneung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gangneung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gangneung",
+        "Gangneung National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gangneung",
+        "Panoramic City Viewpoint - Gangneung"
+      ]
+    },
+    "Gimhae": {
+      "airports": [
+        "Gimhae International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gimhae Branch)",
+        "Gimhae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gimhae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gimhae",
+        "Gimhae National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gimhae",
+        "Panoramic City Viewpoint - Gimhae"
+      ]
+    },
+    "Gongju": {
+      "airports": [
+        "Gongju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gongju Branch)",
+        "Gongju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gongju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gongju",
+        "Gongju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gongju",
+        "Panoramic City Viewpoint - Gongju"
+      ]
+    },
+    "Gumi": {
+      "airports": [
+        "Gumi International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gumi Branch)",
+        "Gumi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gumi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gumi",
+        "Gumi National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gumi",
+        "Panoramic City Viewpoint - Gumi"
+      ]
+    },
+    "Gunnae": {
+      "airports": [
+        "Gunnae International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gunnae Branch)",
+        "Gunnae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gunnae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gunnae",
+        "Gunnae National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gunnae",
+        "Panoramic City Viewpoint - Gunnae"
+      ]
+    },
+    "Gwangju": {
+      "airports": [
+        "Gwangju Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gwangju Branch)",
+        "Gwangju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gwangju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gwangju",
+        "Gwangju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gwangju",
+        "Panoramic City Viewpoint - Gwangju"
+      ]
+    },
+    "Gwangmyeong": {
+      "airports": [
+        "Gwangmyeong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gwangmyeong Branch)",
+        "Gwangmyeong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gwangmyeong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gwangmyeong",
+        "Gwangmyeong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gwangmyeong",
+        "Panoramic City Viewpoint - Gwangmyeong"
+      ]
+    },
+    "Gyeongju": {
+      "airports": [
+        "Gyeongju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gyeongju Branch)",
+        "Gyeongju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gyeongju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gyeongju",
+        "Gyeongju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gyeongju",
+        "Panoramic City Viewpoint - Gyeongju"
+      ]
+    },
+    "Gyeongsan-si": {
+      "airports": [
+        "Gyeongsan-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gyeongsan-si Branch)",
+        "Gyeongsan-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gyeongsan-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gyeongsan-si",
+        "Gyeongsan-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gyeongsan-si",
+        "Panoramic City Viewpoint - Gyeongsan-si"
+      ]
+    },
+    "Hadong": {
+      "airports": [
+        "Hadong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Hadong Branch)",
+        "Hadong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hadong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hadong",
+        "Hadong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Hadong",
+        "Panoramic City Viewpoint - Hadong"
+      ]
+    },
+    "Haesan": {
+      "airports": [
+        "Haesan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Haesan Branch)",
+        "Haesan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haesan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haesan",
+        "Haesan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Haesan",
+        "Panoramic City Viewpoint - Haesan"
+      ]
+    },
+    "Haeundae": {
+      "airports": [
+        "Haeundae International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Haeundae Branch)",
+        "Haeundae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haeundae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haeundae",
+        "Haeundae National Museum & Arts",
+        "South Korea Cultural Heritage Center in Haeundae",
+        "Panoramic City Viewpoint - Haeundae"
+      ]
+    },
+    "Hanam": {
+      "airports": [
+        "Hanam International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Hanam Branch)",
+        "Hanam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hanam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hanam",
+        "Hanam National Museum & Arts",
+        "South Korea Cultural Heritage Center in Hanam",
+        "Panoramic City Viewpoint - Hanam"
+      ]
+    },
+    "Hansol": {
+      "airports": [
+        "Hansol International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Hansol Branch)",
+        "Hansol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hansol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hansol",
+        "Hansol National Museum & Arts",
+        "South Korea Cultural Heritage Center in Hansol",
+        "Panoramic City Viewpoint - Hansol"
+      ]
+    },
+    "Hyangyang": {
+      "airports": [
+        "Hyangyang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Hyangyang Branch)",
+        "Hyangyang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hyangyang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hyangyang",
+        "Hyangyang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Hyangyang",
+        "Panoramic City Viewpoint - Hyangyang"
+      ]
+    },
+    "Hyoja-dong": {
+      "airports": [
+        "Hyoja-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Hyoja-dong Branch)",
+        "Hyoja-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hyoja-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hyoja-dong",
+        "Hyoja-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Hyoja-dong",
+        "Panoramic City Viewpoint - Hyoja-dong"
+      ]
+    },
+    "Icheon-si": {
+      "airports": [
+        "Icheon-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Icheon-si Branch)",
+        "Icheon-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Icheon-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Icheon-si",
+        "Icheon-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Icheon-si",
+        "Panoramic City Viewpoint - Icheon-si"
+      ]
+    },
+    "Iksan": {
+      "airports": [
+        "Iksan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Iksan Branch)",
+        "Iksan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iksan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iksan",
+        "Iksan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Iksan",
+        "Panoramic City Viewpoint - Iksan"
+      ]
+    },
+    "Ilsan-dong": {
+      "airports": [
+        "Ilsan-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Ilsan-dong Branch)",
+        "Ilsan-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilsan-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilsan-dong",
+        "Ilsan-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Ilsan-dong",
+        "Panoramic City Viewpoint - Ilsan-dong"
+      ]
+    },
+    "Incheon": {
+      "airports": [
+        "Incheon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Incheon Branch)",
+        "Incheon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Incheon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Incheon",
+        "Incheon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Incheon",
+        "Panoramic City Viewpoint - Incheon"
+      ]
+    },
+    "Janghowon": {
+      "airports": [
+        "Janghowon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Janghowon Branch)",
+        "Janghowon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Janghowon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Janghowon",
+        "Janghowon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Janghowon",
+        "Panoramic City Viewpoint - Janghowon"
+      ]
+    },
+    "Jecheon": {
+      "airports": [
+        "Jecheon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Jecheon Branch)",
+        "Jecheon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jecheon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jecheon",
+        "Jecheon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Jecheon",
+        "Panoramic City Viewpoint - Jecheon"
+      ]
+    },
+    "Jeju-si": {
+      "airports": [
+        "Jeju-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Jeju-si Branch)",
+        "Jeju-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jeju-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jeju-si",
+        "Jeju-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Jeju-si",
+        "Panoramic City Viewpoint - Jeju-si"
+      ]
+    },
+    "Jeonju": {
+      "airports": [
+        "Jeonju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Jeonju Branch)",
+        "Jeonju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jeonju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jeonju",
+        "Jeonju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Jeonju",
+        "Panoramic City Viewpoint - Jeonju"
+      ]
+    },
+    "Jinju": {
+      "airports": [
+        "Jinju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Jinju Branch)",
+        "Jinju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jinju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jinju",
+        "Jinju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Jinju",
+        "Panoramic City Viewpoint - Jinju"
+      ]
+    },
+    "Ka-ri": {
+      "airports": [
+        "Ka-ri International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Ka-ri Branch)",
+        "Ka-ri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ka-ri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ka-ri",
+        "Ka-ri National Museum & Arts",
+        "South Korea Cultural Heritage Center in Ka-ri",
+        "Panoramic City Viewpoint - Ka-ri"
+      ]
+    },
+    "Kimso": {
+      "airports": [
+        "Kimso International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Kimso Branch)",
+        "Kimso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kimso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kimso",
+        "Kimso National Museum & Arts",
+        "South Korea Cultural Heritage Center in Kimso",
+        "Panoramic City Viewpoint - Kimso"
+      ]
+    },
+    "Kisa": {
+      "airports": [
+        "Kisa International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Kisa Branch)",
+        "Kisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kisa",
+        "Kisa National Museum & Arts",
+        "South Korea Cultural Heritage Center in Kisa",
+        "Panoramic City Viewpoint - Kisa"
+      ]
+    },
+    "Koyang-dong": {
+      "airports": [
+        "Koyang-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Koyang-dong Branch)",
+        "Koyang-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koyang-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koyang-dong",
+        "Koyang-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Koyang-dong",
+        "Panoramic City Viewpoint - Koyang-dong"
+      ]
+    },
+    "Kwanghui-dong": {
+      "airports": [
+        "Kwanghui-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Kwanghui-dong Branch)",
+        "Kwanghui-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kwanghui-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kwanghui-dong",
+        "Kwanghui-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Kwanghui-dong",
+        "Panoramic City Viewpoint - Kwanghui-dong"
+      ]
+    },
+    "Mapo-dong": {
+      "airports": [
+        "Mapo-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Mapo-dong Branch)",
+        "Mapo-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mapo-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mapo-dong",
+        "Mapo-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Mapo-dong",
+        "Panoramic City Viewpoint - Mapo-dong"
+      ]
+    },
+    "Miryang": {
+      "airports": [
+        "Miryang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Miryang Branch)",
+        "Miryang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miryang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miryang",
+        "Miryang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Miryang",
+        "Panoramic City Viewpoint - Miryang"
+      ]
+    },
+    "Moppo": {
+      "airports": [
+        "Moppo International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Moppo Branch)",
+        "Moppo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moppo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moppo",
+        "Moppo National Museum & Arts",
+        "South Korea Cultural Heritage Center in Moppo",
+        "Panoramic City Viewpoint - Moppo"
+      ]
+    },
+    "Nae-ri": {
+      "airports": [
+        "Nae-ri International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Nae-ri Branch)",
+        "Nae-ri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nae-ri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nae-ri",
+        "Nae-ri National Museum & Arts",
+        "South Korea Cultural Heritage Center in Nae-ri",
+        "Panoramic City Viewpoint - Nae-ri"
+      ]
+    },
+    "Naju": {
+      "airports": [
+        "Naju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Naju Branch)",
+        "Naju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naju",
+        "Naju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Naju",
+        "Panoramic City Viewpoint - Naju"
+      ]
+    },
+    "Namhyang-dong": {
+      "airports": [
+        "Namhyang-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Namhyang-dong Branch)",
+        "Namhyang-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namhyang-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namhyang-dong",
+        "Namhyang-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Namhyang-dong",
+        "Panoramic City Viewpoint - Namhyang-dong"
+      ]
+    },
+    "Namyang": {
+      "airports": [
+        "Namyang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Namyang Branch)",
+        "Namyang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namyang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namyang",
+        "Namyang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Namyang",
+        "Panoramic City Viewpoint - Namyang"
+      ]
+    },
+    "Namyangju": {
+      "airports": [
+        "Namyangju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Namyangju Branch)",
+        "Namyangju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namyangju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namyangju",
+        "Namyangju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Namyangju",
+        "Panoramic City Viewpoint - Namyangju"
+      ]
+    },
+    "Nonsan": {
+      "airports": [
+        "Nonsan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Nonsan Branch)",
+        "Nonsan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nonsan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nonsan",
+        "Nonsan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Nonsan",
+        "Panoramic City Viewpoint - Nonsan"
+      ]
+    },
+    "Okpo-dong": {
+      "airports": [
+        "Okpo-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Okpo-dong Branch)",
+        "Okpo-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okpo-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okpo-dong",
+        "Okpo-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Okpo-dong",
+        "Panoramic City Viewpoint - Okpo-dong"
+      ]
+    },
+    "Osan": {
+      "airports": [
+        "Osan Air Base"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Osan Branch)",
+        "Osan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osan",
+        "Osan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Osan",
+        "Panoramic City Viewpoint - Osan"
+      ]
+    },
+    "Paju": {
+      "airports": [
+        "Paju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Paju Branch)",
+        "Paju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paju",
+        "Paju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Paju",
+        "Panoramic City Viewpoint - Paju"
+      ]
+    },
+    "Pohang": {
+      "airports": [
+        "Pohang Airport (G-815/K-3)"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Pohang Branch)",
+        "Pohang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pohang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pohang",
+        "Pohang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Pohang",
+        "Panoramic City Viewpoint - Pohang"
+      ]
+    },
+    "Pon-dong": {
+      "airports": [
+        "Pon-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Pon-dong Branch)",
+        "Pon-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pon-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pon-dong",
+        "Pon-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Pon-dong",
+        "Panoramic City Viewpoint - Pon-dong"
+      ]
+    },
+    "Pyong-gol": {
+      "airports": [
+        "Pyong-gol International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Pyong-gol Branch)",
+        "Pyong-gol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pyong-gol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pyong-gol",
+        "Pyong-gol National Museum & Arts",
+        "South Korea Cultural Heritage Center in Pyong-gol",
+        "Panoramic City Viewpoint - Pyong-gol"
+      ]
+    },
+    "Samjung-ni": {
+      "airports": [
+        "Samjung-ni International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Samjung-ni Branch)",
+        "Samjung-ni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samjung-ni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samjung-ni",
+        "Samjung-ni National Museum & Arts",
+        "South Korea Cultural Heritage Center in Samjung-ni",
+        "Panoramic City Viewpoint - Samjung-ni"
+      ]
+    },
+    "Samsung": {
+      "airports": [
+        "Samsung International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Samsung Branch)",
+        "Samsung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samsung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samsung",
+        "Samsung National Museum & Arts",
+        "South Korea Cultural Heritage Center in Samsung",
+        "Panoramic City Viewpoint - Samsung"
+      ]
+    },
+    "Sangdo-dong": {
+      "airports": [
+        "Sangdo-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Sangdo-dong Branch)",
+        "Sangdo-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sangdo-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sangdo-dong",
+        "Sangdo-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Sangdo-dong",
+        "Panoramic City Viewpoint - Sangdo-dong"
+      ]
+    },
+    "Sasang": {
+      "airports": [
+        "Sasang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Sasang Branch)",
+        "Sasang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sasang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sasang",
+        "Sasang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Sasang",
+        "Panoramic City Viewpoint - Sasang"
+      ]
+    },
+    "Se-ri": {
+      "airports": [
+        "Se-ri International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Se-ri Branch)",
+        "Se-ri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Se-ri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Se-ri",
+        "Se-ri National Museum & Arts",
+        "South Korea Cultural Heritage Center in Se-ri",
+        "Panoramic City Viewpoint - Se-ri"
+      ]
+    },
+    "Seocho": {
+      "airports": [
+        "Seocho International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Seocho Branch)",
+        "Seocho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seocho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seocho",
+        "Seocho National Museum & Arts",
+        "South Korea Cultural Heritage Center in Seocho",
+        "Panoramic City Viewpoint - Seocho"
+      ]
+    },
+    "Seong-dong": {
+      "airports": [
+        "Seong-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Seong-dong Branch)",
+        "Seong-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seong-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seong-dong",
+        "Seong-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Seong-dong",
+        "Panoramic City Viewpoint - Seong-dong"
+      ]
+    },
+    "Seongnam-si": {
+      "airports": [
+        "Seongnam-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Seongnam-si Branch)",
+        "Seongnam-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seongnam-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seongnam-si",
+        "Seongnam-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Seongnam-si",
+        "Panoramic City Viewpoint - Seongnam-si"
+      ]
+    },
+    "Seosan City": {
+      "airports": [
+        "Seosan City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Seosan City Branch)",
+        "Seosan City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seosan City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seosan City",
+        "Seosan City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Seosan City",
+        "Panoramic City Viewpoint - Seosan City"
+      ]
+    },
+    "Seoul": {
+      "airports": [
+        "Incheon International Airport",
+        "Seoul Air Base (K-16)",
+        "Gimpo International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Seoul Branch)",
+        "Seoul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seoul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seoul",
+        "Seoul National Museum & Arts",
+        "South Korea Cultural Heritage Center in Seoul",
+        "Panoramic City Viewpoint - Seoul"
+      ]
+    },
+    "Songam": {
+      "airports": [
+        "Songam International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Songam Branch)",
+        "Songam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Songam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Songam",
+        "Songam National Museum & Arts",
+        "South Korea Cultural Heritage Center in Songam",
+        "Panoramic City Viewpoint - Songam"
+      ]
+    },
+    "Songang": {
+      "airports": [
+        "Songang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Songang Branch)",
+        "Songang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Songang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Songang",
+        "Songang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Songang",
+        "Panoramic City Viewpoint - Songang"
+      ]
+    },
+    "Songjeong": {
+      "airports": [
+        "Songjeong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Songjeong Branch)",
+        "Songjeong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Songjeong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Songjeong",
+        "Songjeong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Songjeong",
+        "Panoramic City Viewpoint - Songjeong"
+      ]
+    },
+    "Songnim": {
+      "airports": [
+        "Songnim International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Songnim Branch)",
+        "Songnim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Songnim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Songnim",
+        "Songnim National Museum & Arts",
+        "South Korea Cultural Heritage Center in Songnim",
+        "Panoramic City Viewpoint - Songnim"
+      ]
+    },
+    "Suncheon": {
+      "airports": [
+        "Suncheon International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Suncheon Branch)",
+        "Suncheon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suncheon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suncheon",
+        "Suncheon National Museum & Arts",
+        "South Korea Cultural Heritage Center in Suncheon",
+        "Panoramic City Viewpoint - Suncheon"
+      ]
+    },
+    "Suwon-si": {
+      "airports": [
+        "Suwon-si International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Suwon-si Branch)",
+        "Suwon-si Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suwon-si"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suwon-si",
+        "Suwon-si National Museum & Arts",
+        "South Korea Cultural Heritage Center in Suwon-si",
+        "Panoramic City Viewpoint - Suwon-si"
+      ]
+    },
+    "Taebuk": {
+      "airports": [
+        "Taebuk International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Taebuk Branch)",
+        "Taebuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taebuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taebuk",
+        "Taebuk National Museum & Arts",
+        "South Korea Cultural Heritage Center in Taebuk",
+        "Panoramic City Viewpoint - Taebuk"
+      ]
+    },
+    "Tang-ni": {
+      "airports": [
+        "Tang-ni International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Tang-ni Branch)",
+        "Tang-ni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tang-ni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tang-ni",
+        "Tang-ni National Museum & Arts",
+        "South Korea Cultural Heritage Center in Tang-ni",
+        "Panoramic City Viewpoint - Tang-ni"
+      ]
+    },
+    "Tongan": {
+      "airports": [
+        "Tongan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Tongan Branch)",
+        "Tongan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tongan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tongan",
+        "Tongan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Tongan",
+        "Panoramic City Viewpoint - Tongan"
+      ]
+    },
+    "Uiwang": {
+      "airports": [
+        "Uiwang International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Uiwang Branch)",
+        "Uiwang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uiwang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uiwang",
+        "Uiwang National Museum & Arts",
+        "South Korea Cultural Heritage Center in Uiwang",
+        "Panoramic City Viewpoint - Uiwang"
+      ]
+    },
+    "Ulchin": {
+      "airports": [
+        "Ulchin International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Ulchin Branch)",
+        "Ulchin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulchin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulchin",
+        "Ulchin National Museum & Arts",
+        "South Korea Cultural Heritage Center in Ulchin",
+        "Panoramic City Viewpoint - Ulchin"
+      ]
+    },
+    "Ulsan": {
+      "airports": [
+        "Ulsan Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Ulsan Branch)",
+        "Ulsan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulsan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulsan",
+        "Ulsan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Ulsan",
+        "Panoramic City Viewpoint - Ulsan"
+      ]
+    },
+    "Unpo": {
+      "airports": [
+        "Unpo International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Unpo Branch)",
+        "Unpo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Unpo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Unpo",
+        "Unpo National Museum & Arts",
+        "South Korea Cultural Heritage Center in Unpo",
+        "Panoramic City Viewpoint - Unpo"
+      ]
+    },
+    "Wonju": {
+      "airports": [
+        "Wonju Airport / Hoengseong Air Base (K-38/K-46)"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Wonju Branch)",
+        "Wonju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonju",
+        "Wonju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Wonju",
+        "Panoramic City Viewpoint - Wonju"
+      ]
+    },
+    "Wonmi-gu": {
+      "airports": [
+        "Wonmi-gu International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Wonmi-gu Branch)",
+        "Wonmi-gu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonmi-gu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonmi-gu",
+        "Wonmi-gu National Museum & Arts",
+        "South Korea Cultural Heritage Center in Wonmi-gu",
+        "Panoramic City Viewpoint - Wonmi-gu"
+      ]
+    },
+    "Yangsan": {
+      "airports": [
+        "Yangsan International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Yangsan Branch)",
+        "Yangsan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yangsan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yangsan",
+        "Yangsan National Museum & Arts",
+        "South Korea Cultural Heritage Center in Yangsan",
+        "Panoramic City Viewpoint - Yangsan"
+      ]
+    },
+    "Yeoju": {
+      "airports": [
+        "Yeoju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Yeoju Branch)",
+        "Yeoju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yeoju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yeoju",
+        "Yeoju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Yeoju",
+        "Panoramic City Viewpoint - Yeoju"
+      ]
+    },
+    "Yeosu": {
+      "airports": [
+        "Yeosu Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Yeosu Branch)",
+        "Yeosu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yeosu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yeosu",
+        "Yeosu National Museum & Arts",
+        "South Korea Cultural Heritage Center in Yeosu",
+        "Panoramic City Viewpoint - Yeosu"
+      ]
+    },
+    "Yongin": {
+      "airports": [
+        "Yongin International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Yongin Branch)",
+        "Yongin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yongin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yongin",
+        "Yongin National Museum & Arts",
+        "South Korea Cultural Heritage Center in Yongin",
+        "Panoramic City Viewpoint - Yongin"
+      ]
+    },
+    "Yongsan-dong": {
+      "airports": [
+        "Yongsan-dong International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Yongsan-dong Branch)",
+        "Yongsan-dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yongsan-dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yongsan-dong",
+        "Yongsan-dong National Museum & Arts",
+        "South Korea Cultural Heritage Center in Yongsan-dong",
+        "Panoramic City Viewpoint - Yongsan-dong"
+      ]
+    },
+    "Busan City": {
+      "airports": [
+        "Busan City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Busan City Branch)",
+        "Busan City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Busan City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Busan City",
+        "Busan City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Busan City",
+        "Panoramic City Viewpoint - Busan City"
+      ]
+    },
+    "Daegu City": {
+      "airports": [
+        "Daegu City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Daegu City Branch)",
+        "Daegu City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daegu City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daegu City",
+        "Daegu City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Daegu City",
+        "Panoramic City Viewpoint - Daegu City"
+      ]
+    },
+    "Incheon City": {
+      "airports": [
+        "Incheon City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Incheon City Branch)",
+        "Incheon City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Incheon City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Incheon City",
+        "Incheon City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Incheon City",
+        "Panoramic City Viewpoint - Incheon City"
+      ]
+    },
+    "Gwangju City": {
+      "airports": [
+        "Gwangju City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gwangju City Branch)",
+        "Gwangju City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gwangju City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gwangju City",
+        "Gwangju City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gwangju City",
+        "Panoramic City Viewpoint - Gwangju City"
+      ]
+    },
+    "Daejeon City": {
+      "airports": [
+        "Daejeon City International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Daejeon City Branch)",
+        "Daejeon City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daejeon City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daejeon City",
+        "Daejeon City National Museum & Arts",
+        "South Korea Cultural Heritage Center in Daejeon City",
+        "Panoramic City Viewpoint - Daejeon City"
+      ]
+    },
+    "Gyeonggi Province": {
+      "airports": [
+        "Gyeonggi Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gyeonggi Province Branch)",
+        "Gyeonggi Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gyeonggi Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gyeonggi Province",
+        "Gyeonggi Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gyeonggi Province",
+        "Panoramic City Viewpoint - Gyeonggi Province"
+      ]
+    },
+    "Gangwon Province": {
+      "airports": [
+        "Gangwon Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Gangwon Province Branch)",
+        "Gangwon Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gangwon Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gangwon Province",
+        "Gangwon Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in Gangwon Province",
+        "Panoramic City Viewpoint - Gangwon Province"
+      ]
+    },
+    "North Chungcheong Province": {
+      "airports": [
+        "North Chungcheong Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (North Chungcheong Province Branch)",
+        "North Chungcheong Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Chungcheong Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Chungcheong Province",
+        "North Chungcheong Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in North Chungcheong Province",
+        "Panoramic City Viewpoint - North Chungcheong Province"
+      ]
+    },
+    "South Chungcheong Province": {
+      "airports": [
+        "South Chungcheong Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (South Chungcheong Province Branch)",
+        "South Chungcheong Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South Chungcheong Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown South Chungcheong Province",
+        "South Chungcheong Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in South Chungcheong Province",
+        "Panoramic City Viewpoint - South Chungcheong Province"
+      ]
+    },
+    "North Jeolla Province": {
+      "airports": [
+        "North Jeolla Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (North Jeolla Province Branch)",
+        "North Jeolla Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Jeolla Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Jeolla Province",
+        "North Jeolla Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in North Jeolla Province",
+        "Panoramic City Viewpoint - North Jeolla Province"
+      ]
+    },
+    "South Jeolla Province": {
+      "airports": [
+        "South Jeolla Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (South Jeolla Province Branch)",
+        "South Jeolla Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South Jeolla Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown South Jeolla Province",
+        "South Jeolla Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in South Jeolla Province",
+        "Panoramic City Viewpoint - South Jeolla Province"
+      ]
+    },
+    "North Gyeongsang Province": {
+      "airports": [
+        "North Gyeongsang Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (North Gyeongsang Province Branch)",
+        "North Gyeongsang Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Gyeongsang Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Gyeongsang Province",
+        "North Gyeongsang Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in North Gyeongsang Province",
+        "Panoramic City Viewpoint - North Gyeongsang Province"
+      ]
+    },
+    "South Gyeongsang Province": {
+      "airports": [
+        "South Gyeongsang Province International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (South Gyeongsang Province Branch)",
+        "South Gyeongsang Province Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South Gyeongsang Province"
+      ],
+      "touristSpots": [
+        "Historic Downtown South Gyeongsang Province",
+        "South Gyeongsang Province National Museum & Arts",
+        "South Korea Cultural Heritage Center in South Gyeongsang Province",
+        "Panoramic City Viewpoint - South Gyeongsang Province"
+      ]
+    },
+    "Jeju": {
+      "airports": [
+        "Jeju International Airport"
+      ],
+      "borders": [
+        "South Korea Outbound Terminal (Jeju Branch)",
+        "Jeju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jeju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jeju",
+        "Jeju National Museum & Arts",
+        "South Korea Cultural Heritage Center in Jeju",
+        "Panoramic City Viewpoint - Jeju"
+      ]
+    }
+  }
+}

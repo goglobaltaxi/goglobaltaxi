@@ -1,0 +1,87 @@
+{
+  "country": "Swaziland",
+  "iso2": "SZ",
+  "iso3": "SWZ",
+  "cities": {
+    "Kwaluseni": {
+      "airports": [
+        "Kwaluseni International Airport"
+      ],
+      "borders": [
+        "Swaziland Outbound Terminal (Kwaluseni Branch)",
+        "Kwaluseni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kwaluseni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kwaluseni",
+        "Kwaluseni National Museum & Arts",
+        "Swaziland Cultural Heritage Center in Kwaluseni",
+        "Panoramic City Viewpoint - Kwaluseni"
+      ]
+    },
+    "Lobamba": {
+      "airports": [
+        "Lobamba International Airport"
+      ],
+      "borders": [
+        "Swaziland Outbound Terminal (Lobamba Branch)",
+        "Lobamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lobamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lobamba",
+        "Lobamba National Museum & Arts",
+        "Swaziland Cultural Heritage Center in Lobamba",
+        "Panoramic City Viewpoint - Lobamba"
+      ]
+    },
+    "Manzini": {
+      "airports": [
+        "Matsapha International Airport"
+      ],
+      "borders": [
+        "Swaziland Outbound Terminal (Manzini Branch)",
+        "Manzini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manzini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manzini",
+        "Manzini National Museum & Arts",
+        "Swaziland Cultural Heritage Center in Manzini",
+        "Panoramic City Viewpoint - Manzini"
+      ]
+    },
+    "Mbabane": {
+      "airports": [
+        "Mbabane International Airport"
+      ],
+      "borders": [
+        "Swaziland Outbound Terminal (Mbabane Branch)",
+        "Mbabane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mbabane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mbabane",
+        "Mbabane National Museum & Arts",
+        "Swaziland Cultural Heritage Center in Mbabane",
+        "Panoramic City Viewpoint - Mbabane"
+      ]
+    },
+    "Piggs Peak": {
+      "airports": [
+        "Piggs Peak International Airport"
+      ],
+      "borders": [
+        "Swaziland Outbound Terminal (Piggs Peak Branch)",
+        "Piggs Peak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piggs Peak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piggs Peak",
+        "Piggs Peak National Museum & Arts",
+        "Swaziland Cultural Heritage Center in Piggs Peak",
+        "Panoramic City Viewpoint - Piggs Peak"
+      ]
+    }
+  }
+}

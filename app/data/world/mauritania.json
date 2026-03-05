@@ -1,0 +1,215 @@
+{
+  "country": "Mauritania",
+  "iso2": "MR",
+  "iso3": "MRT",
+  "cities": {
+    "Adrar": {
+      "airports": [
+        "Adrar International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Adrar Branch)",
+        "Adrar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adrar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adrar",
+        "Adrar National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Adrar",
+        "Panoramic City Viewpoint - Adrar"
+      ]
+    },
+    "Assaba": {
+      "airports": [
+        "Assaba International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Assaba Branch)",
+        "Assaba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Assaba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Assaba",
+        "Assaba National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Assaba",
+        "Panoramic City Viewpoint - Assaba"
+      ]
+    },
+    "Brakna": {
+      "airports": [
+        "Brakna International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Brakna Branch)",
+        "Brakna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brakna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brakna",
+        "Brakna National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Brakna",
+        "Panoramic City Viewpoint - Brakna"
+      ]
+    },
+    "Dakhlet Nouadhibou": {
+      "airports": [
+        "Dakhlet Nouadhibou International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Dakhlet Nouadhibou Branch)",
+        "Dakhlet Nouadhibou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dakhlet Nouadhibou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dakhlet Nouadhibou",
+        "Dakhlet Nouadhibou National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Dakhlet Nouadhibou",
+        "Panoramic City Viewpoint - Dakhlet Nouadhibou"
+      ]
+    },
+    "Gorgol": {
+      "airports": [
+        "Gorgol International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Gorgol Branch)",
+        "Gorgol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorgol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorgol",
+        "Gorgol National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Gorgol",
+        "Panoramic City Viewpoint - Gorgol"
+      ]
+    },
+    "Guidimaka": {
+      "airports": [
+        "Guidimaka International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Guidimaka Branch)",
+        "Guidimaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guidimaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guidimaka",
+        "Guidimaka National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Guidimaka",
+        "Panoramic City Viewpoint - Guidimaka"
+      ]
+    },
+    "Hodh Ech Chargui": {
+      "airports": [
+        "Hodh Ech Chargui International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Hodh Ech Chargui Branch)",
+        "Hodh Ech Chargui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hodh Ech Chargui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hodh Ech Chargui",
+        "Hodh Ech Chargui National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Hodh Ech Chargui",
+        "Panoramic City Viewpoint - Hodh Ech Chargui"
+      ]
+    },
+    "Hodh El Gharbi": {
+      "airports": [
+        "Hodh El Gharbi International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Hodh El Gharbi Branch)",
+        "Hodh El Gharbi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hodh El Gharbi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hodh El Gharbi",
+        "Hodh El Gharbi National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Hodh El Gharbi",
+        "Panoramic City Viewpoint - Hodh El Gharbi"
+      ]
+    },
+    "Inchiri": {
+      "airports": [
+        "Inchiri International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Inchiri Branch)",
+        "Inchiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Inchiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Inchiri",
+        "Inchiri National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Inchiri",
+        "Panoramic City Viewpoint - Inchiri"
+      ]
+    },
+    "Nouakchott": {
+      "airports": [
+        "Nouakchott–Oumtounsy International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Nouakchott Branch)",
+        "Nouakchott Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nouakchott"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nouakchott",
+        "Nouakchott National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Nouakchott",
+        "Panoramic City Viewpoint - Nouakchott"
+      ]
+    },
+    "Tagant": {
+      "airports": [
+        "Tagant International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Tagant Branch)",
+        "Tagant Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tagant"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tagant",
+        "Tagant National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Tagant",
+        "Panoramic City Viewpoint - Tagant"
+      ]
+    },
+    "Tiris Zemmour": {
+      "airports": [
+        "Tiris Zemmour International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Tiris Zemmour Branch)",
+        "Tiris Zemmour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiris Zemmour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiris Zemmour",
+        "Tiris Zemmour National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Tiris Zemmour",
+        "Panoramic City Viewpoint - Tiris Zemmour"
+      ]
+    },
+    "Trarza": {
+      "airports": [
+        "Trarza International Airport"
+      ],
+      "borders": [
+        "Mauritania Outbound Terminal (Trarza Branch)",
+        "Trarza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trarza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trarza",
+        "Trarza National Museum & Arts",
+        "Mauritania Cultural Heritage Center in Trarza",
+        "Panoramic City Viewpoint - Trarza"
+      ]
+    }
+  }
+}

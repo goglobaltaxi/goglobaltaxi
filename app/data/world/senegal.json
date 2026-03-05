@@ -1,0 +1,200 @@
+{
+  "country": "Senegal",
+  "iso2": "SN",
+  "iso3": "SEN",
+  "cities": {
+    "Boussinki": {
+      "airports": [
+        "Boussinki International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Boussinki Branch)",
+        "Boussinki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boussinki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boussinki",
+        "Boussinki National Museum & Arts",
+        "Senegal Cultural Heritage Center in Boussinki",
+        "Panoramic City Viewpoint - Boussinki"
+      ]
+    },
+    "Camberene": {
+      "airports": [
+        "Camberene International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Camberene Branch)",
+        "Camberene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Camberene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Camberene",
+        "Camberene National Museum & Arts",
+        "Senegal Cultural Heritage Center in Camberene",
+        "Panoramic City Viewpoint - Camberene"
+      ]
+    },
+    "Dakar": {
+      "airports": [
+        "Blaise Diagne International Airport",
+        "Léopold Sédar Senghor International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Dakar Branch)",
+        "Dakar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dakar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dakar",
+        "Dakar National Museum & Arts",
+        "Senegal Cultural Heritage Center in Dakar",
+        "Panoramic City Viewpoint - Dakar"
+      ]
+    },
+    "Dodji": {
+      "airports": [
+        "Dodji International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Dodji Branch)",
+        "Dodji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dodji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dodji",
+        "Dodji National Museum & Arts",
+        "Senegal Cultural Heritage Center in Dodji",
+        "Panoramic City Viewpoint - Dodji"
+      ]
+    },
+    "Guediawaye": {
+      "airports": [
+        "Guediawaye International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Guediawaye Branch)",
+        "Guediawaye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guediawaye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guediawaye",
+        "Guediawaye National Museum & Arts",
+        "Senegal Cultural Heritage Center in Guediawaye",
+        "Panoramic City Viewpoint - Guediawaye"
+      ]
+    },
+    "Kaolack": {
+      "airports": [
+        "Kaolack Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Kaolack Branch)",
+        "Kaolack Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaolack"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaolack",
+        "Kaolack National Museum & Arts",
+        "Senegal Cultural Heritage Center in Kaolack",
+        "Panoramic City Viewpoint - Kaolack"
+      ]
+    },
+    "Kedougou": {
+      "airports": [
+        "Kedougou International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Kedougou Branch)",
+        "Kedougou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kedougou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kedougou",
+        "Kedougou National Museum & Arts",
+        "Senegal Cultural Heritage Center in Kedougou",
+        "Panoramic City Viewpoint - Kedougou"
+      ]
+    },
+    "Louga": {
+      "airports": [
+        "Louga International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Louga Branch)",
+        "Louga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Louga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Louga",
+        "Louga National Museum & Arts",
+        "Senegal Cultural Heritage Center in Louga",
+        "Panoramic City Viewpoint - Louga"
+      ]
+    },
+    "Madina Kokoun": {
+      "airports": [
+        "Madina Kokoun International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Madina Kokoun Branch)",
+        "Madina Kokoun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madina Kokoun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madina Kokoun",
+        "Madina Kokoun National Museum & Arts",
+        "Senegal Cultural Heritage Center in Madina Kokoun",
+        "Panoramic City Viewpoint - Madina Kokoun"
+      ]
+    },
+    "Saint-Louis": {
+      "airports": [
+        "Saint-Louis International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Saint-Louis Branch)",
+        "Saint-Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Louis",
+        "Saint-Louis National Museum & Arts",
+        "Senegal Cultural Heritage Center in Saint-Louis",
+        "Panoramic City Viewpoint - Saint-Louis"
+      ]
+    },
+    "Sama": {
+      "airports": [
+        "Sama International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Sama Branch)",
+        "Sama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sama",
+        "Sama National Museum & Arts",
+        "Senegal Cultural Heritage Center in Sama",
+        "Panoramic City Viewpoint - Sama"
+      ]
+    },
+    "Tanaf": {
+      "airports": [
+        "Tanaf International Airport"
+      ],
+      "borders": [
+        "Senegal Outbound Terminal (Tanaf Branch)",
+        "Tanaf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanaf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanaf",
+        "Tanaf National Museum & Arts",
+        "Senegal Cultural Heritage Center in Tanaf",
+        "Panoramic City Viewpoint - Tanaf"
+      ]
+    }
+  }
+}

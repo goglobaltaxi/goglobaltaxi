@@ -1,0 +1,359 @@
+{
+  "country": "Belarus",
+  "iso2": "BY",
+  "iso3": "BLR",
+  "cities": {
+    "Baranovichi": {
+      "airports": [
+        "Baranovichi International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Baranovichi Branch)",
+        "Baranovichi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baranovichi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baranovichi",
+        "Baranovichi National Museum & Arts",
+        "Belarus Cultural Heritage Center in Baranovichi",
+        "Panoramic City Viewpoint - Baranovichi"
+      ]
+    },
+    "Borisov": {
+      "airports": [
+        "Borisov International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Borisov Branch)",
+        "Borisov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borisov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borisov",
+        "Borisov National Museum & Arts",
+        "Belarus Cultural Heritage Center in Borisov",
+        "Panoramic City Viewpoint - Borisov"
+      ]
+    },
+    "Brest": {
+      "airports": [
+        "Brest International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Brest Branch)",
+        "Brest Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brest"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brest",
+        "Brest National Museum & Arts",
+        "Belarus Cultural Heritage Center in Brest",
+        "Panoramic City Viewpoint - Brest"
+      ]
+    },
+    "Dzyarzhynsk": {
+      "airports": [
+        "Dzyarzhynsk International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Dzyarzhynsk Branch)",
+        "Dzyarzhynsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dzyarzhynsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dzyarzhynsk",
+        "Dzyarzhynsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Dzyarzhynsk",
+        "Panoramic City Viewpoint - Dzyarzhynsk"
+      ]
+    },
+    "Horki": {
+      "airports": [
+        "Horki International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Horki Branch)",
+        "Horki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horki",
+        "Horki National Museum & Arts",
+        "Belarus Cultural Heritage Center in Horki",
+        "Panoramic City Viewpoint - Horki"
+      ]
+    },
+    "Hrodna": {
+      "airports": [
+        "Hrodna Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Hrodna Branch)",
+        "Hrodna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrodna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrodna",
+        "Hrodna National Museum & Arts",
+        "Belarus Cultural Heritage Center in Hrodna",
+        "Panoramic City Viewpoint - Hrodna"
+      ]
+    },
+    "Lahoysk": {
+      "airports": [
+        "Lahoysk International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Lahoysk Branch)",
+        "Lahoysk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahoysk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahoysk",
+        "Lahoysk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Lahoysk",
+        "Panoramic City Viewpoint - Lahoysk"
+      ]
+    },
+    "Lida": {
+      "airports": [
+        "Lida International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Lida Branch)",
+        "Lida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lida",
+        "Lida National Museum & Arts",
+        "Belarus Cultural Heritage Center in Lida",
+        "Panoramic City Viewpoint - Lida"
+      ]
+    },
+    "Lyakhovichi": {
+      "airports": [
+        "Lyakhovichi International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Lyakhovichi Branch)",
+        "Lyakhovichi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyakhovichi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyakhovichi",
+        "Lyakhovichi National Museum & Arts",
+        "Belarus Cultural Heritage Center in Lyakhovichi",
+        "Panoramic City Viewpoint - Lyakhovichi"
+      ]
+    },
+    "Lyaskavichy": {
+      "airports": [
+        "Lyaskavichy International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Lyaskavichy Branch)",
+        "Lyaskavichy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyaskavichy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyaskavichy",
+        "Lyaskavichy National Museum & Arts",
+        "Belarus Cultural Heritage Center in Lyaskavichy",
+        "Panoramic City Viewpoint - Lyaskavichy"
+      ]
+    },
+    "Mazyr": {
+      "airports": [
+        "Mazyr International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Mazyr Branch)",
+        "Mazyr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mazyr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mazyr",
+        "Mazyr National Museum & Arts",
+        "Belarus Cultural Heritage Center in Mazyr",
+        "Panoramic City Viewpoint - Mazyr"
+      ]
+    },
+    "Minsk": {
+      "airports": [
+        "Minsk National Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Minsk Branch)",
+        "Minsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minsk",
+        "Minsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Minsk",
+        "Panoramic City Viewpoint - Minsk"
+      ]
+    },
+    "Mogilev": {
+      "airports": [
+        "Mogilev Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Mogilev Branch)",
+        "Mogilev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mogilev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mogilev",
+        "Mogilev National Museum & Arts",
+        "Belarus Cultural Heritage Center in Mogilev",
+        "Panoramic City Viewpoint - Mogilev"
+      ]
+    },
+    "Navapolatsk": {
+      "airports": [
+        "Navapolatsk International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Navapolatsk Branch)",
+        "Navapolatsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Navapolatsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Navapolatsk",
+        "Navapolatsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Navapolatsk",
+        "Panoramic City Viewpoint - Navapolatsk"
+      ]
+    },
+    "Orsha": {
+      "airports": [
+        "Orsha Airport - Balbasovo Air Base"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Orsha Branch)",
+        "Orsha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orsha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orsha",
+        "Orsha National Museum & Arts",
+        "Belarus Cultural Heritage Center in Orsha",
+        "Panoramic City Viewpoint - Orsha"
+      ]
+    },
+    "Pinsk": {
+      "airports": [
+        "Pinsk International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Pinsk Branch)",
+        "Pinsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pinsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pinsk",
+        "Pinsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Pinsk",
+        "Panoramic City Viewpoint - Pinsk"
+      ]
+    },
+    "Polatsk": {
+      "airports": [
+        "Polatsk International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Polatsk Branch)",
+        "Polatsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polatsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polatsk",
+        "Polatsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Polatsk",
+        "Panoramic City Viewpoint - Polatsk"
+      ]
+    },
+    "Radoshkovichi": {
+      "airports": [
+        "Radoshkovichi International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Radoshkovichi Branch)",
+        "Radoshkovichi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radoshkovichi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radoshkovichi",
+        "Radoshkovichi National Museum & Arts",
+        "Belarus Cultural Heritage Center in Radoshkovichi",
+        "Panoramic City Viewpoint - Radoshkovichi"
+      ]
+    },
+    "Shklow": {
+      "airports": [
+        "Shklow International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Shklow Branch)",
+        "Shklow Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shklow"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shklow",
+        "Shklow National Museum & Arts",
+        "Belarus Cultural Heritage Center in Shklow",
+        "Panoramic City Viewpoint - Shklow"
+      ]
+    },
+    "Vitebsk": {
+      "airports": [
+        "Vitebsk Vostochny Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Vitebsk Branch)",
+        "Vitebsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vitebsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vitebsk",
+        "Vitebsk National Museum & Arts",
+        "Belarus Cultural Heritage Center in Vitebsk",
+        "Panoramic City Viewpoint - Vitebsk"
+      ]
+    },
+    "Zaslawye": {
+      "airports": [
+        "Zaslawye International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Zaslawye Branch)",
+        "Zaslawye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zaslawye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zaslawye",
+        "Zaslawye National Museum & Arts",
+        "Belarus Cultural Heritage Center in Zaslawye",
+        "Panoramic City Viewpoint - Zaslawye"
+      ]
+    },
+    "Zhodzina": {
+      "airports": [
+        "Zhodzina International Airport"
+      ],
+      "borders": [
+        "Belarus Outbound Terminal (Zhodzina Branch)",
+        "Zhodzina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhodzina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhodzina",
+        "Zhodzina National Museum & Arts",
+        "Belarus Cultural Heritage Center in Zhodzina",
+        "Panoramic City Viewpoint - Zhodzina"
+      ]
+    }
+  }
+}

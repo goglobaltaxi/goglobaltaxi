@@ -1,0 +1,87 @@
+{
+  "country": "San Marino",
+  "iso2": "SM",
+  "iso3": "SMR",
+  "cities": {
+    "Acquaviva": {
+      "airports": [
+        "Acquaviva International Airport"
+      ],
+      "borders": [
+        "San Marino Outbound Terminal (Acquaviva Branch)",
+        "Acquaviva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Acquaviva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Acquaviva",
+        "Acquaviva National Museum & Arts",
+        "San Marino Cultural Heritage Center in Acquaviva",
+        "Panoramic City Viewpoint - Acquaviva"
+      ]
+    },
+    "Falciano": {
+      "airports": [
+        "Falciano International Airport"
+      ],
+      "borders": [
+        "San Marino Outbound Terminal (Falciano Branch)",
+        "Falciano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Falciano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Falciano",
+        "Falciano National Museum & Arts",
+        "San Marino Cultural Heritage Center in Falciano",
+        "Panoramic City Viewpoint - Falciano"
+      ]
+    },
+    "Fiorentino": {
+      "airports": [
+        "Fiorentino International Airport"
+      ],
+      "borders": [
+        "San Marino Outbound Terminal (Fiorentino Branch)",
+        "Fiorentino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fiorentino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fiorentino",
+        "Fiorentino National Museum & Arts",
+        "San Marino Cultural Heritage Center in Fiorentino",
+        "Panoramic City Viewpoint - Fiorentino"
+      ]
+    },
+    "San Marino": {
+      "airports": [
+        "San Marino International Airport"
+      ],
+      "borders": [
+        "San Marino Outbound Terminal (San Marino Branch)",
+        "San Marino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Marino"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Marino",
+        "San Marino National Museum & Arts",
+        "San Marino Cultural Heritage Center in San Marino",
+        "Panoramic City Viewpoint - San Marino"
+      ]
+    },
+    "Serravalle": {
+      "airports": [
+        "Serravalle International Airport"
+      ],
+      "borders": [
+        "San Marino Outbound Terminal (Serravalle Branch)",
+        "Serravalle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serravalle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serravalle",
+        "Serravalle National Museum & Arts",
+        "San Marino Cultural Heritage Center in Serravalle",
+        "Panoramic City Viewpoint - Serravalle"
+      ]
+    }
+  }
+}

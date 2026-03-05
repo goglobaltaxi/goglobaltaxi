@@ -1,0 +1,263 @@
+{
+  "country": "Uruguay",
+  "iso2": "UY",
+  "iso3": "URY",
+  "cities": {
+    "Barra de Carrasco": {
+      "airports": [
+        "Barra de Carrasco International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Barra de Carrasco Branch)",
+        "Barra de Carrasco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barra de Carrasco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barra de Carrasco",
+        "Barra de Carrasco National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Barra de Carrasco",
+        "Panoramic City Viewpoint - Barra de Carrasco"
+      ]
+    },
+    "Canelones": {
+      "airports": [
+        "Canelones International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Canelones Branch)",
+        "Canelones Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canelones"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canelones",
+        "Canelones National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Canelones",
+        "Panoramic City Viewpoint - Canelones"
+      ]
+    },
+    "Colonia del Sacramento": {
+      "airports": [
+        "Colonia del Sacramento International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Colonia del Sacramento Branch)",
+        "Colonia del Sacramento Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colonia del Sacramento"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colonia del Sacramento",
+        "Colonia del Sacramento National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Colonia del Sacramento",
+        "Panoramic City Viewpoint - Colonia del Sacramento"
+      ]
+    },
+    "Durazno": {
+      "airports": [
+        "Santa Bernardina International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Durazno Branch)",
+        "Durazno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durazno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durazno",
+        "Durazno National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Durazno",
+        "Panoramic City Viewpoint - Durazno"
+      ]
+    },
+    "Florida": {
+      "airports": [
+        "Florida International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Florida Branch)",
+        "Florida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florida",
+        "Florida National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Florida",
+        "Panoramic City Viewpoint - Florida"
+      ]
+    },
+    "La Floresta": {
+      "airports": [
+        "La Floresta International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (La Floresta Branch)",
+        "La Floresta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Floresta"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Floresta",
+        "La Floresta National Museum & Arts",
+        "Uruguay Cultural Heritage Center in La Floresta",
+        "Panoramic City Viewpoint - La Floresta"
+      ]
+    },
+    "La Paz": {
+      "airports": [
+        "La Paz International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (La Paz Branch)",
+        "La Paz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Paz"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Paz",
+        "La Paz National Museum & Arts",
+        "Uruguay Cultural Heritage Center in La Paz",
+        "Panoramic City Viewpoint - La Paz"
+      ]
+    },
+    "Las Piedras": {
+      "airports": [
+        "Las Piedras International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Las Piedras Branch)",
+        "Las Piedras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Piedras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Piedras",
+        "Las Piedras National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Las Piedras",
+        "Panoramic City Viewpoint - Las Piedras"
+      ]
+    },
+    "Maldonado": {
+      "airports": [
+        "Maldonado International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Maldonado Branch)",
+        "Maldonado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maldonado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maldonado",
+        "Maldonado National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Maldonado",
+        "Panoramic City Viewpoint - Maldonado"
+      ]
+    },
+    "Mercedes": {
+      "airports": [
+        "Mercedes International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Mercedes Branch)",
+        "Mercedes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mercedes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mercedes",
+        "Mercedes National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Mercedes",
+        "Panoramic City Viewpoint - Mercedes"
+      ]
+    },
+    "Montevideo": {
+      "airports": [
+        "Ángel S. Adami International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Montevideo Branch)",
+        "Montevideo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montevideo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montevideo",
+        "Montevideo National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Montevideo",
+        "Panoramic City Viewpoint - Montevideo"
+      ]
+    },
+    "Punta del Este": {
+      "airports": [
+        "Capitan Corbeta CA Curbelo International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Punta del Este Branch)",
+        "Punta del Este Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punta del Este"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punta del Este",
+        "Punta del Este National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Punta del Este",
+        "Panoramic City Viewpoint - Punta del Este"
+      ]
+    },
+    "Salto": {
+      "airports": [
+        "Nueva Hesperides International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Salto Branch)",
+        "Salto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salto",
+        "Salto National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Salto",
+        "Panoramic City Viewpoint - Salto"
+      ]
+    },
+    "San Carlos": {
+      "airports": [
+        "San Carlos International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (San Carlos Branch)",
+        "San Carlos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Carlos"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Carlos",
+        "San Carlos National Museum & Arts",
+        "Uruguay Cultural Heritage Center in San Carlos",
+        "Panoramic City Viewpoint - San Carlos"
+      ]
+    },
+    "Toledo": {
+      "airports": [
+        "Toledo International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Toledo Branch)",
+        "Toledo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toledo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toledo",
+        "Toledo National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Toledo",
+        "Panoramic City Viewpoint - Toledo"
+      ]
+    },
+    "Union": {
+      "airports": [
+        "Union International Airport"
+      ],
+      "borders": [
+        "Uruguay Outbound Terminal (Union Branch)",
+        "Union Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Union"
+      ],
+      "touristSpots": [
+        "Historic Downtown Union",
+        "Union National Museum & Arts",
+        "Uruguay Cultural Heritage Center in Union",
+        "Panoramic City Viewpoint - Union"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "country": "Sao Tome and Principe",
+  "iso2": "ST",
+  "iso3": "STP",
+  "cities": {
+    "São Tomé": {
+      "airports": [
+        "São Tomé International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (São Tomé Branch)",
+        "São Tomé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from São Tomé"
+      ],
+      "touristSpots": [
+        "Historic Downtown São Tomé",
+        "São Tomé National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in São Tomé",
+        "Panoramic City Viewpoint - São Tomé"
+      ]
+    },
+    "Santo Amaro": {
+      "airports": [
+        "Santo Amaro International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Santo Amaro Branch)",
+        "Santo Amaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Amaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Amaro",
+        "Santo Amaro National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Santo Amaro",
+        "Panoramic City Viewpoint - Santo Amaro"
+      ]
+    },
+    "Neves": {
+      "airports": [
+        "Neves International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Neves Branch)",
+        "Neves Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Neves"
+      ],
+      "touristSpots": [
+        "Historic Downtown Neves",
+        "Neves National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Neves",
+        "Panoramic City Viewpoint - Neves"
+      ]
+    },
+    "Santana": {
+      "airports": [
+        "Santana International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Santana Branch)",
+        "Santana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santana",
+        "Santana National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Santana",
+        "Panoramic City Viewpoint - Santana"
+      ]
+    },
+    "Trindade": {
+      "airports": [
+        "Trindade International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Trindade Branch)",
+        "Trindade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trindade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trindade",
+        "Trindade National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Trindade",
+        "Panoramic City Viewpoint - Trindade"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Pantufo": {
+      "airports": [
+        "Pantufo International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Pantufo Branch)",
+        "Pantufo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pantufo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pantufo",
+        "Pantufo National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Pantufo",
+        "Panoramic City Viewpoint - Pantufo"
+      ]
+    },
+    "Guadalupe": {
+      "airports": [
+        "Guadalupe International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Guadalupe Branch)",
+        "Guadalupe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guadalupe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guadalupe",
+        "Guadalupe National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Guadalupe",
+        "Panoramic City Viewpoint - Guadalupe"
+      ]
+    },
+    "Santo António": {
+      "airports": [
+        "Santo António International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Santo António Branch)",
+        "Santo António Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo António"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo António",
+        "Santo António National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Santo António",
+        "Panoramic City Viewpoint - Santo António"
+      ]
+    },
+    "Santa Catarina": {
+      "airports": [
+        "Santa Catarina International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Santa Catarina Branch)",
+        "Santa Catarina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Catarina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Catarina",
+        "Santa Catarina National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Santa Catarina",
+        "Panoramic City Viewpoint - Santa Catarina"
+      ]
+    },
+    "Porto Alegre": {
+      "airports": [
+        "Porto Alegre International Airport"
+      ],
+      "borders": [
+        "Sao Tome and Principe Outbound Terminal (Porto Alegre Branch)",
+        "Porto Alegre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porto Alegre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porto Alegre",
+        "Porto Alegre National Museum & Arts",
+        "Sao Tome and Principe Cultural Heritage Center in Porto Alegre",
+        "Panoramic City Viewpoint - Porto Alegre"
+      ]
+    }
+  }
+}

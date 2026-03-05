@@ -1,0 +1,167 @@
+{
+  "country": "Lesotho",
+  "iso2": "LS",
+  "iso3": "LSO",
+  "cities": {
+    "Berea": {
+      "airports": [
+        "Berea International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Berea Branch)",
+        "Berea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berea",
+        "Berea National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Berea",
+        "Panoramic City Viewpoint - Berea"
+      ]
+    },
+    "Butha-Buthe": {
+      "airports": [
+        "Butha-Buthe International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Butha-Buthe Branch)",
+        "Butha-Buthe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Butha-Buthe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Butha-Buthe",
+        "Butha-Buthe National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Butha-Buthe",
+        "Panoramic City Viewpoint - Butha-Buthe"
+      ]
+    },
+    "Leribe": {
+      "airports": [
+        "Leribe International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Leribe Branch)",
+        "Leribe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leribe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leribe",
+        "Leribe National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Leribe",
+        "Panoramic City Viewpoint - Leribe"
+      ]
+    },
+    "Mafeteng": {
+      "airports": [
+        "Mafeteng International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Mafeteng Branch)",
+        "Mafeteng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mafeteng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mafeteng",
+        "Mafeteng National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Mafeteng",
+        "Panoramic City Viewpoint - Mafeteng"
+      ]
+    },
+    "Maseru": {
+      "airports": [
+        "Maseru International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Maseru Branch)",
+        "Maseru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maseru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maseru",
+        "Maseru National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Maseru",
+        "Panoramic City Viewpoint - Maseru"
+      ]
+    },
+    "Mohale's Hoek": {
+      "airports": [
+        "Mohale's Hoek International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Mohale's Hoek Branch)",
+        "Mohale's Hoek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mohale's Hoek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mohale's Hoek",
+        "Mohale's Hoek National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Mohale's Hoek",
+        "Panoramic City Viewpoint - Mohale's Hoek"
+      ]
+    },
+    "Mokhotlong": {
+      "airports": [
+        "Mokhotlong International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Mokhotlong Branch)",
+        "Mokhotlong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mokhotlong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mokhotlong",
+        "Mokhotlong National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Mokhotlong",
+        "Panoramic City Viewpoint - Mokhotlong"
+      ]
+    },
+    "Qacha's Nek": {
+      "airports": [
+        "Qacha's Nek International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Qacha's Nek Branch)",
+        "Qacha's Nek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qacha's Nek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qacha's Nek",
+        "Qacha's Nek National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Qacha's Nek",
+        "Panoramic City Viewpoint - Qacha's Nek"
+      ]
+    },
+    "Quthing": {
+      "airports": [
+        "Quthing International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Quthing Branch)",
+        "Quthing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quthing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quthing",
+        "Quthing National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Quthing",
+        "Panoramic City Viewpoint - Quthing"
+      ]
+    },
+    "Thaba-Tseka": {
+      "airports": [
+        "Thaba-Tseka International Airport"
+      ],
+      "borders": [
+        "Lesotho Outbound Terminal (Thaba-Tseka Branch)",
+        "Thaba-Tseka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thaba-Tseka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thaba-Tseka",
+        "Thaba-Tseka National Museum & Arts",
+        "Lesotho Cultural Heritage Center in Thaba-Tseka",
+        "Panoramic City Viewpoint - Thaba-Tseka"
+      ]
+    }
+  }
+}

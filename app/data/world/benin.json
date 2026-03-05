@@ -1,0 +1,199 @@
+{
+  "country": "Benin",
+  "iso2": "BJ",
+  "iso3": "BEN",
+  "cities": {
+    "Alibori": {
+      "airports": [
+        "Alibori International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Alibori Branch)",
+        "Alibori Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alibori"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alibori",
+        "Alibori National Museum & Arts",
+        "Benin Cultural Heritage Center in Alibori",
+        "Panoramic City Viewpoint - Alibori"
+      ]
+    },
+    "Atakora": {
+      "airports": [
+        "Atakora International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Atakora Branch)",
+        "Atakora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atakora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atakora",
+        "Atakora National Museum & Arts",
+        "Benin Cultural Heritage Center in Atakora",
+        "Panoramic City Viewpoint - Atakora"
+      ]
+    },
+    "Atlantique": {
+      "airports": [
+        "Atlantique International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Atlantique Branch)",
+        "Atlantique Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atlantique"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atlantique",
+        "Atlantique National Museum & Arts",
+        "Benin Cultural Heritage Center in Atlantique",
+        "Panoramic City Viewpoint - Atlantique"
+      ]
+    },
+    "Borgou": {
+      "airports": [
+        "Borgou International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Borgou Branch)",
+        "Borgou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borgou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borgou",
+        "Borgou National Museum & Arts",
+        "Benin Cultural Heritage Center in Borgou",
+        "Panoramic City Viewpoint - Borgou"
+      ]
+    },
+    "Collines": {
+      "airports": [
+        "Collines International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Collines Branch)",
+        "Collines Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Collines"
+      ],
+      "touristSpots": [
+        "Historic Downtown Collines",
+        "Collines National Museum & Arts",
+        "Benin Cultural Heritage Center in Collines",
+        "Panoramic City Viewpoint - Collines"
+      ]
+    },
+    "Donga": {
+      "airports": [
+        "Donga International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Donga Branch)",
+        "Donga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donga",
+        "Donga National Museum & Arts",
+        "Benin Cultural Heritage Center in Donga",
+        "Panoramic City Viewpoint - Donga"
+      ]
+    },
+    "Kouffo": {
+      "airports": [
+        "Kouffo International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Kouffo Branch)",
+        "Kouffo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kouffo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kouffo",
+        "Kouffo National Museum & Arts",
+        "Benin Cultural Heritage Center in Kouffo",
+        "Panoramic City Viewpoint - Kouffo"
+      ]
+    },
+    "Littoral": {
+      "airports": [
+        "Littoral International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Littoral Branch)",
+        "Littoral Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Littoral"
+      ],
+      "touristSpots": [
+        "Historic Downtown Littoral",
+        "Littoral National Museum & Arts",
+        "Benin Cultural Heritage Center in Littoral",
+        "Panoramic City Viewpoint - Littoral"
+      ]
+    },
+    "Mono": {
+      "airports": [
+        "Mono International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Mono Branch)",
+        "Mono Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mono"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mono",
+        "Mono National Museum & Arts",
+        "Benin Cultural Heritage Center in Mono",
+        "Panoramic City Viewpoint - Mono"
+      ]
+    },
+    "Oueme": {
+      "airports": [
+        "Oueme International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Oueme Branch)",
+        "Oueme Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oueme"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oueme",
+        "Oueme National Museum & Arts",
+        "Benin Cultural Heritage Center in Oueme",
+        "Panoramic City Viewpoint - Oueme"
+      ]
+    },
+    "Plateau": {
+      "airports": [
+        "Plateau International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Plateau Branch)",
+        "Plateau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plateau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plateau",
+        "Plateau National Museum & Arts",
+        "Benin Cultural Heritage Center in Plateau",
+        "Panoramic City Viewpoint - Plateau"
+      ]
+    },
+    "Zou": {
+      "airports": [
+        "Zou International Airport"
+      ],
+      "borders": [
+        "Benin Outbound Terminal (Zou Branch)",
+        "Zou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zou",
+        "Zou National Museum & Arts",
+        "Benin Cultural Heritage Center in Zou",
+        "Panoramic City Viewpoint - Zou"
+      ]
+    }
+  }
+}

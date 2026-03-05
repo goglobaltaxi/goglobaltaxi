@@ -1,0 +1,199 @@
+{
+  "country": "Tunisia",
+  "iso2": "TN",
+  "iso3": "TUN",
+  "cities": {
+    "Ariana": {
+      "airports": [
+        "Ariana International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Ariana Branch)",
+        "Ariana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ariana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ariana",
+        "Ariana National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Ariana",
+        "Panoramic City Viewpoint - Ariana"
+      ]
+    },
+    "Beja": {
+      "airports": [
+        "Beja International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Beja Branch)",
+        "Beja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beja",
+        "Beja National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Beja",
+        "Panoramic City Viewpoint - Beja"
+      ]
+    },
+    "Gafsa": {
+      "airports": [
+        "Gafsa Ksar International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Gafsa Branch)",
+        "Gafsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gafsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gafsa",
+        "Gafsa National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Gafsa",
+        "Panoramic City Viewpoint - Gafsa"
+      ]
+    },
+    "Hammamet": {
+      "airports": [
+        "Enfidha - Hammamet International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Hammamet Branch)",
+        "Hammamet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hammamet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hammamet",
+        "Hammamet National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Hammamet",
+        "Panoramic City Viewpoint - Hammamet"
+      ]
+    },
+    "Le Bardo": {
+      "airports": [
+        "Le Bardo International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Le Bardo Branch)",
+        "Le Bardo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Bardo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Bardo",
+        "Le Bardo National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Le Bardo",
+        "Panoramic City Viewpoint - Le Bardo"
+      ]
+    },
+    "Manouba": {
+      "airports": [
+        "Manouba International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Manouba Branch)",
+        "Manouba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manouba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manouba",
+        "Manouba National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Manouba",
+        "Panoramic City Viewpoint - Manouba"
+      ]
+    },
+    "Monastir": {
+      "airports": [
+        "Monastir Habib Bourguiba International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Monastir Branch)",
+        "Monastir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monastir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monastir",
+        "Monastir National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Monastir",
+        "Panoramic City Viewpoint - Monastir"
+      ]
+    },
+    "Rades": {
+      "airports": [
+        "Rades International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Rades Branch)",
+        "Rades Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rades"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rades",
+        "Rades National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Rades",
+        "Panoramic City Viewpoint - Rades"
+      ]
+    },
+    "Sfax": {
+      "airports": [
+        "Sfax Thyna International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Sfax Branch)",
+        "Sfax Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sfax"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sfax",
+        "Sfax National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Sfax",
+        "Panoramic City Viewpoint - Sfax"
+      ]
+    },
+    "Sidi Bouzid": {
+      "airports": [
+        "Sidi Bouzid International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Sidi Bouzid Branch)",
+        "Sidi Bouzid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sidi Bouzid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sidi Bouzid",
+        "Sidi Bouzid National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Sidi Bouzid",
+        "Panoramic City Viewpoint - Sidi Bouzid"
+      ]
+    },
+    "Sousse": {
+      "airports": [
+        "Sousse International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Sousse Branch)",
+        "Sousse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sousse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sousse",
+        "Sousse National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Sousse",
+        "Panoramic City Viewpoint - Sousse"
+      ]
+    },
+    "Tunis": {
+      "airports": [
+        "Tunis Carthage International Airport"
+      ],
+      "borders": [
+        "Tunisia Outbound Terminal (Tunis Branch)",
+        "Tunis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tunis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tunis",
+        "Tunis National Museum & Arts",
+        "Tunisia Cultural Heritage Center in Tunis",
+        "Panoramic City Viewpoint - Tunis"
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "country": "French Polynesia",
+  "iso2": "PF",
+  "iso3": "PYF",
+  "cities": {
+    "Arue": {
+      "airports": [
+        "Arue International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Arue Branch)",
+        "Arue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arue",
+        "Arue National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Arue",
+        "Panoramic City Viewpoint - Arue"
+      ]
+    },
+    "Faaa": {
+      "airports": [
+        "Faaa International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Faaa Branch)",
+        "Faaa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Faaa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faaa",
+        "Faaa National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Faaa",
+        "Panoramic City Viewpoint - Faaa"
+      ]
+    },
+    "Mahina": {
+      "airports": [
+        "Mahina International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Mahina Branch)",
+        "Mahina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mahina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mahina",
+        "Mahina National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Mahina",
+        "Panoramic City Viewpoint - Mahina"
+      ]
+    },
+    "Paeau": {
+      "airports": [
+        "Paeau International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Paeau Branch)",
+        "Paeau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paeau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paeau",
+        "Paeau National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Paeau",
+        "Panoramic City Viewpoint - Paeau"
+      ]
+    },
+    "Papeete": {
+      "airports": [
+        "Fa'a'ā International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Papeete Branch)",
+        "Papeete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Papeete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Papeete",
+        "Papeete National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Papeete",
+        "Panoramic City Viewpoint - Papeete"
+      ]
+    },
+    "Pirae": {
+      "airports": [
+        "Pirae International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Pirae Branch)",
+        "Pirae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pirae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pirae",
+        "Pirae National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Pirae",
+        "Panoramic City Viewpoint - Pirae"
+      ]
+    },
+    "Punaauia": {
+      "airports": [
+        "Punaauia International Airport"
+      ],
+      "borders": [
+        "French Polynesia Outbound Terminal (Punaauia Branch)",
+        "Punaauia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punaauia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punaauia",
+        "Punaauia National Museum & Arts",
+        "French Polynesia Cultural Heritage Center in Punaauia",
+        "Panoramic City Viewpoint - Punaauia"
+      ]
+    }
+  }
+}

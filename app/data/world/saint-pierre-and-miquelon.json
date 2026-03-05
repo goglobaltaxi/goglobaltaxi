@@ -1,0 +1,39 @@
+{
+  "country": "Saint Pierre and Miquelon",
+  "iso2": "PM",
+  "iso3": "SPM",
+  "cities": {
+    "Miquelon-Langlade": {
+      "airports": [
+        "Miquelon-Langlade International Airport"
+      ],
+      "borders": [
+        "Saint Pierre and Miquelon Outbound Terminal (Miquelon-Langlade Branch)",
+        "Miquelon-Langlade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miquelon-Langlade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miquelon-Langlade",
+        "Miquelon-Langlade National Museum & Arts",
+        "Saint Pierre and Miquelon Cultural Heritage Center in Miquelon-Langlade",
+        "Panoramic City Viewpoint - Miquelon-Langlade"
+      ]
+    },
+    "Saint-Pierre": {
+      "airports": [
+        "Saint-Pierre Pointe-Blanche Airport"
+      ],
+      "borders": [
+        "Saint Pierre and Miquelon Outbound Terminal (Saint-Pierre Branch)",
+        "Saint-Pierre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Pierre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Pierre",
+        "Saint-Pierre National Museum & Arts",
+        "Saint Pierre and Miquelon Cultural Heritage Center in Saint-Pierre",
+        "Panoramic City Viewpoint - Saint-Pierre"
+      ]
+    }
+  }
+}

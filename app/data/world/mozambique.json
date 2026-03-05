@@ -1,0 +1,135 @@
+{
+  "country": "Mozambique",
+  "iso2": "MZ",
+  "iso3": "MOZ",
+  "cities": {
+    "Beira": {
+      "airports": [
+        "Beira International Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Beira Branch)",
+        "Beira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beira",
+        "Beira National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Beira",
+        "Panoramic City Viewpoint - Beira"
+      ]
+    },
+    "Maputo": {
+      "airports": [
+        "Maputo Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Maputo Branch)",
+        "Maputo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maputo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maputo",
+        "Maputo National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Maputo",
+        "Panoramic City Viewpoint - Maputo"
+      ]
+    },
+    "Matola": {
+      "airports": [
+        "Matola International Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Matola Branch)",
+        "Matola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matola",
+        "Matola National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Matola",
+        "Panoramic City Viewpoint - Matola"
+      ]
+    },
+    "Mozambique": {
+      "airports": [
+        "Mozambique International Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Mozambique Branch)",
+        "Mozambique Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mozambique"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mozambique",
+        "Mozambique National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Mozambique",
+        "Panoramic City Viewpoint - Mozambique"
+      ]
+    },
+    "Nampula": {
+      "airports": [
+        "Nampula Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Nampula Branch)",
+        "Nampula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nampula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nampula",
+        "Nampula National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Nampula",
+        "Panoramic City Viewpoint - Nampula"
+      ]
+    },
+    "Pemba": {
+      "airports": [
+        "Pemba Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Pemba Branch)",
+        "Pemba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pemba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pemba",
+        "Pemba National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Pemba",
+        "Panoramic City Viewpoint - Pemba"
+      ]
+    },
+    "Quelimane": {
+      "airports": [
+        "Quelimane Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Quelimane Branch)",
+        "Quelimane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quelimane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quelimane",
+        "Quelimane National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Quelimane",
+        "Panoramic City Viewpoint - Quelimane"
+      ]
+    },
+    "Tete": {
+      "airports": [
+        "Tete Airport"
+      ],
+      "borders": [
+        "Mozambique Outbound Terminal (Tete Branch)",
+        "Tete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tete",
+        "Tete National Museum & Arts",
+        "Mozambique Cultural Heritage Center in Tete",
+        "Panoramic City Viewpoint - Tete"
+      ]
+    }
+  }
+}

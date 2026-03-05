@@ -1,0 +1,87 @@
+{
+  "country": "Libya",
+  "iso2": "LY",
+  "iso3": "LBY",
+  "cities": {
+    "Benghazi": {
+      "airports": [
+        "Benghazi International Airport"
+      ],
+      "borders": [
+        "Libya Outbound Terminal (Benghazi Branch)",
+        "Benghazi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benghazi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benghazi",
+        "Benghazi National Museum & Arts",
+        "Libya Cultural Heritage Center in Benghazi",
+        "Panoramic City Viewpoint - Benghazi"
+      ]
+    },
+    "Misratah": {
+      "airports": [
+        "Misratah International Airport"
+      ],
+      "borders": [
+        "Libya Outbound Terminal (Misratah Branch)",
+        "Misratah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Misratah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Misratah",
+        "Misratah National Museum & Arts",
+        "Libya Cultural Heritage Center in Misratah",
+        "Panoramic City Viewpoint - Misratah"
+      ]
+    },
+    "Sabha": {
+      "airports": [
+        "Sabha Airport"
+      ],
+      "borders": [
+        "Libya Outbound Terminal (Sabha Branch)",
+        "Sabha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabha",
+        "Sabha National Museum & Arts",
+        "Libya Cultural Heritage Center in Sabha",
+        "Panoramic City Viewpoint - Sabha"
+      ]
+    },
+    "Tripoli": {
+      "airports": [
+        "Mitiga International Airport"
+      ],
+      "borders": [
+        "Libya Outbound Terminal (Tripoli Branch)",
+        "Tripoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tripoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tripoli",
+        "Tripoli National Museum & Arts",
+        "Libya Cultural Heritage Center in Tripoli",
+        "Panoramic City Viewpoint - Tripoli"
+      ]
+    },
+    "Zliten": {
+      "airports": [
+        "Zliten International Airport"
+      ],
+      "borders": [
+        "Libya Outbound Terminal (Zliten Branch)",
+        "Zliten Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zliten"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zliten",
+        "Zliten National Museum & Arts",
+        "Libya Cultural Heritage Center in Zliten",
+        "Panoramic City Viewpoint - Zliten"
+      ]
+    }
+  }
+}

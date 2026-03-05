@@ -1,0 +1,119 @@
+{
+  "country": "Oman",
+  "iso2": "OM",
+  "iso3": "OMN",
+  "cities": {
+    "Al Sohar": {
+      "airports": [
+        "Al Sohar International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Al Sohar Branch)",
+        "Al Sohar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Sohar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Sohar",
+        "Al Sohar National Museum & Arts",
+        "Oman Cultural Heritage Center in Al Sohar",
+        "Panoramic City Viewpoint - Al Sohar"
+      ]
+    },
+    "Muscat": {
+      "airports": [
+        "Muscat International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Muscat Branch)",
+        "Muscat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muscat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muscat",
+        "Muscat National Museum & Arts",
+        "Oman Cultural Heritage Center in Muscat",
+        "Panoramic City Viewpoint - Muscat"
+      ]
+    },
+    "Nizwa": {
+      "airports": [
+        "Nizwa International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Nizwa Branch)",
+        "Nizwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nizwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nizwa",
+        "Nizwa National Museum & Arts",
+        "Oman Cultural Heritage Center in Nizwa",
+        "Panoramic City Viewpoint - Nizwa"
+      ]
+    },
+    "Ruwi": {
+      "airports": [
+        "Ruwi International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Ruwi Branch)",
+        "Ruwi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruwi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruwi",
+        "Ruwi National Museum & Arts",
+        "Oman Cultural Heritage Center in Ruwi",
+        "Panoramic City Viewpoint - Ruwi"
+      ]
+    },
+    "Saham": {
+      "airports": [
+        "Saham International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Saham Branch)",
+        "Saham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saham",
+        "Saham National Museum & Arts",
+        "Oman Cultural Heritage Center in Saham",
+        "Panoramic City Viewpoint - Saham"
+      ]
+    },
+    "Salalah": {
+      "airports": [
+        "Salalah International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Salalah Branch)",
+        "Salalah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salalah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salalah",
+        "Salalah National Museum & Arts",
+        "Oman Cultural Heritage Center in Salalah",
+        "Panoramic City Viewpoint - Salalah"
+      ]
+    },
+    "Samad": {
+      "airports": [
+        "Samad International Airport"
+      ],
+      "borders": [
+        "Oman Outbound Terminal (Samad Branch)",
+        "Samad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samad",
+        "Samad National Museum & Arts",
+        "Oman Cultural Heritage Center in Samad",
+        "Panoramic City Viewpoint - Samad"
+      ]
+    }
+  }
+}

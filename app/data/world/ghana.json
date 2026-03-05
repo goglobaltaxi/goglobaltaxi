@@ -1,0 +1,263 @@
+{
+  "country": "Ghana",
+  "iso2": "GH",
+  "iso3": "GHA",
+  "cities": {
+    "Accra": {
+      "airports": [
+        "Kotoka International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Accra Branch)",
+        "Accra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Accra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Accra",
+        "Accra National Museum & Arts",
+        "Ghana Cultural Heritage Center in Accra",
+        "Panoramic City Viewpoint - Accra"
+      ]
+    },
+    "Bawku": {
+      "airports": [
+        "Bawku International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Bawku Branch)",
+        "Bawku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bawku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bawku",
+        "Bawku National Museum & Arts",
+        "Ghana Cultural Heritage Center in Bawku",
+        "Panoramic City Viewpoint - Bawku"
+      ]
+    },
+    "Berekum": {
+      "airports": [
+        "Berekum International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Berekum Branch)",
+        "Berekum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berekum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berekum",
+        "Berekum National Museum & Arts",
+        "Ghana Cultural Heritage Center in Berekum",
+        "Panoramic City Viewpoint - Berekum"
+      ]
+    },
+    "Bolgatanga": {
+      "airports": [
+        "Bolgatanga International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Bolgatanga Branch)",
+        "Bolgatanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolgatanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolgatanga",
+        "Bolgatanga National Museum & Arts",
+        "Ghana Cultural Heritage Center in Bolgatanga",
+        "Panoramic City Viewpoint - Bolgatanga"
+      ]
+    },
+    "Cape Coast": {
+      "airports": [
+        "Cape Coast International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Cape Coast Branch)",
+        "Cape Coast Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cape Coast"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cape Coast",
+        "Cape Coast National Museum & Arts",
+        "Ghana Cultural Heritage Center in Cape Coast",
+        "Panoramic City Viewpoint - Cape Coast"
+      ]
+    },
+    "Home": {
+      "airports": [
+        "Home International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Home Branch)",
+        "Home Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Home"
+      ],
+      "touristSpots": [
+        "Historic Downtown Home",
+        "Home National Museum & Arts",
+        "Ghana Cultural Heritage Center in Home",
+        "Panoramic City Viewpoint - Home"
+      ]
+    },
+    "Koforidua": {
+      "airports": [
+        "Koforidua International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Koforidua Branch)",
+        "Koforidua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koforidua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koforidua",
+        "Koforidua National Museum & Arts",
+        "Ghana Cultural Heritage Center in Koforidua",
+        "Panoramic City Viewpoint - Koforidua"
+      ]
+    },
+    "Kumasi": {
+      "airports": [
+        "Prempeh I International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Kumasi Branch)",
+        "Kumasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumasi",
+        "Kumasi National Museum & Arts",
+        "Ghana Cultural Heritage Center in Kumasi",
+        "Panoramic City Viewpoint - Kumasi"
+      ]
+    },
+    "Legon": {
+      "airports": [
+        "Legon International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Legon Branch)",
+        "Legon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Legon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Legon",
+        "Legon National Museum & Arts",
+        "Ghana Cultural Heritage Center in Legon",
+        "Panoramic City Viewpoint - Legon"
+      ]
+    },
+    "Mampong": {
+      "airports": [
+        "Mampong International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Mampong Branch)",
+        "Mampong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mampong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mampong",
+        "Mampong National Museum & Arts",
+        "Ghana Cultural Heritage Center in Mampong",
+        "Panoramic City Viewpoint - Mampong"
+      ]
+    },
+    "Navrongo": {
+      "airports": [
+        "Navrongo International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Navrongo Branch)",
+        "Navrongo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Navrongo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Navrongo",
+        "Navrongo National Museum & Arts",
+        "Ghana Cultural Heritage Center in Navrongo",
+        "Panoramic City Viewpoint - Navrongo"
+      ]
+    },
+    "Sunyani": {
+      "airports": [
+        "Sunyani Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Sunyani Branch)",
+        "Sunyani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sunyani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sunyani",
+        "Sunyani National Museum & Arts",
+        "Ghana Cultural Heritage Center in Sunyani",
+        "Panoramic City Viewpoint - Sunyani"
+      ]
+    },
+    "Takoradi": {
+      "airports": [
+        "Takoradi Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Takoradi Branch)",
+        "Takoradi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takoradi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takoradi",
+        "Takoradi National Museum & Arts",
+        "Ghana Cultural Heritage Center in Takoradi",
+        "Panoramic City Viewpoint - Takoradi"
+      ]
+    },
+    "Tema": {
+      "airports": [
+        "Tema International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Tema Branch)",
+        "Tema Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tema"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tema",
+        "Tema National Museum & Arts",
+        "Ghana Cultural Heritage Center in Tema",
+        "Panoramic City Viewpoint - Tema"
+      ]
+    },
+    "Wa": {
+      "airports": [
+        "Wa International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Wa Branch)",
+        "Wa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wa",
+        "Wa National Museum & Arts",
+        "Ghana Cultural Heritage Center in Wa",
+        "Panoramic City Viewpoint - Wa"
+      ]
+    },
+    "Winneba": {
+      "airports": [
+        "Winneba International Airport"
+      ],
+      "borders": [
+        "Ghana Outbound Terminal (Winneba Branch)",
+        "Winneba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Winneba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Winneba",
+        "Winneba National Museum & Arts",
+        "Ghana Cultural Heritage Center in Winneba",
+        "Panoramic City Viewpoint - Winneba"
+      ]
+    }
+  }
+}

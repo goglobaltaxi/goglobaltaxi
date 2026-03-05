@@ -1,0 +1,103 @@
+{
+  "country": "Vanuatu",
+  "iso2": "VU",
+  "iso3": "VUT",
+  "cities": {
+    "Malampa": {
+      "airports": [
+        "Malampa International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Malampa Branch)",
+        "Malampa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malampa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malampa",
+        "Malampa National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Malampa",
+        "Panoramic City Viewpoint - Malampa"
+      ]
+    },
+    "Penama": {
+      "airports": [
+        "Penama International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Penama Branch)",
+        "Penama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penama",
+        "Penama National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Penama",
+        "Panoramic City Viewpoint - Penama"
+      ]
+    },
+    "Sanma": {
+      "airports": [
+        "Sanma International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Sanma Branch)",
+        "Sanma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanma",
+        "Sanma National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Sanma",
+        "Panoramic City Viewpoint - Sanma"
+      ]
+    },
+    "Shefa": {
+      "airports": [
+        "Shefa International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Shefa Branch)",
+        "Shefa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shefa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shefa",
+        "Shefa National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Shefa",
+        "Panoramic City Viewpoint - Shefa"
+      ]
+    },
+    "Tafea": {
+      "airports": [
+        "Tafea International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Tafea Branch)",
+        "Tafea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tafea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tafea",
+        "Tafea National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Tafea",
+        "Panoramic City Viewpoint - Tafea"
+      ]
+    },
+    "Torba": {
+      "airports": [
+        "Torba International Airport"
+      ],
+      "borders": [
+        "Vanuatu Outbound Terminal (Torba Branch)",
+        "Torba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torba",
+        "Torba National Museum & Arts",
+        "Vanuatu Cultural Heritage Center in Torba",
+        "Panoramic City Viewpoint - Torba"
+      ]
+    }
+  }
+}

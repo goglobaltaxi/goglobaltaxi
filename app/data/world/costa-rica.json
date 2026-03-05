@@ -1,0 +1,1031 @@
+{
+  "country": "Costa Rica",
+  "iso2": "CR",
+  "iso3": "CRI",
+  "cities": {
+    "Alajuela": {
+      "airports": [
+        "Alajuela International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Alajuela Branch)",
+        "Alajuela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alajuela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alajuela",
+        "Alajuela National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Alajuela",
+        "Panoramic City Viewpoint - Alajuela"
+      ]
+    },
+    "Alajuelita": {
+      "airports": [
+        "Alajuelita International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Alajuelita Branch)",
+        "Alajuelita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alajuelita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alajuelita",
+        "Alajuelita National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Alajuelita",
+        "Panoramic City Viewpoint - Alajuelita"
+      ]
+    },
+    "Alfaro": {
+      "airports": [
+        "Alfaro International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Alfaro Branch)",
+        "Alfaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alfaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alfaro",
+        "Alfaro National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Alfaro",
+        "Panoramic City Viewpoint - Alfaro"
+      ]
+    },
+    "Aserri": {
+      "airports": [
+        "Aserri International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Aserri Branch)",
+        "Aserri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aserri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aserri",
+        "Aserri National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Aserri",
+        "Panoramic City Viewpoint - Aserri"
+      ]
+    },
+    "Atenas": {
+      "airports": [
+        "Atenas International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Atenas Branch)",
+        "Atenas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atenas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atenas",
+        "Atenas National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Atenas",
+        "Panoramic City Viewpoint - Atenas"
+      ]
+    },
+    "Barva": {
+      "airports": [
+        "Barva International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Barva Branch)",
+        "Barva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barva",
+        "Barva National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Barva",
+        "Panoramic City Viewpoint - Barva"
+      ]
+    },
+    "Cartago": {
+      "airports": [
+        "Cartago International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Cartago Branch)",
+        "Cartago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cartago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cartago",
+        "Cartago National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Cartago",
+        "Panoramic City Viewpoint - Cartago"
+      ]
+    },
+    "Colon": {
+      "airports": [
+        "Colon International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Colon Branch)",
+        "Colon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colon",
+        "Colon National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Colon",
+        "Panoramic City Viewpoint - Colon"
+      ]
+    },
+    "Corazon de Jesus": {
+      "airports": [
+        "Corazon de Jesus International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Corazon de Jesus Branch)",
+        "Corazon de Jesus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corazon de Jesus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corazon de Jesus",
+        "Corazon de Jesus National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Corazon de Jesus",
+        "Panoramic City Viewpoint - Corazon de Jesus"
+      ]
+    },
+    "Coronado": {
+      "airports": [
+        "Coronado International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Coronado Branch)",
+        "Coronado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coronado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coronado",
+        "Coronado National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Coronado",
+        "Panoramic City Viewpoint - Coronado"
+      ]
+    },
+    "Coyol": {
+      "airports": [
+        "Coyol International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Coyol Branch)",
+        "Coyol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coyol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coyol",
+        "Coyol National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Coyol",
+        "Panoramic City Viewpoint - Coyol"
+      ]
+    },
+    "Curridabat": {
+      "airports": [
+        "Curridabat International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Curridabat Branch)",
+        "Curridabat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Curridabat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Curridabat",
+        "Curridabat National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Curridabat",
+        "Panoramic City Viewpoint - Curridabat"
+      ]
+    },
+    "Desamparados": {
+      "airports": [
+        "Desamparados International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Desamparados Branch)",
+        "Desamparados Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Desamparados"
+      ],
+      "touristSpots": [
+        "Historic Downtown Desamparados",
+        "Desamparados National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Desamparados",
+        "Panoramic City Viewpoint - Desamparados"
+      ]
+    },
+    "Escazu": {
+      "airports": [
+        "Escazu International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Escazu Branch)",
+        "Escazu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Escazu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Escazu",
+        "Escazu National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Escazu",
+        "Panoramic City Viewpoint - Escazu"
+      ]
+    },
+    "Esparza": {
+      "airports": [
+        "Esparza International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Esparza Branch)",
+        "Esparza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esparza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esparza",
+        "Esparza National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Esparza",
+        "Panoramic City Viewpoint - Esparza"
+      ]
+    },
+    "Filadelfia": {
+      "airports": [
+        "Filadelfia International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Filadelfia Branch)",
+        "Filadelfia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Filadelfia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Filadelfia",
+        "Filadelfia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Filadelfia",
+        "Panoramic City Viewpoint - Filadelfia"
+      ]
+    },
+    "Grecia": {
+      "airports": [
+        "Grecia International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Grecia Branch)",
+        "Grecia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grecia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grecia",
+        "Grecia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Grecia",
+        "Panoramic City Viewpoint - Grecia"
+      ]
+    },
+    "Guachipelin": {
+      "airports": [
+        "Guachipelin International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Guachipelin Branch)",
+        "Guachipelin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guachipelin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guachipelin",
+        "Guachipelin National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Guachipelin",
+        "Panoramic City Viewpoint - Guachipelin"
+      ]
+    },
+    "Guacima": {
+      "airports": [
+        "Guacima International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Guacima Branch)",
+        "Guacima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guacima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guacima",
+        "Guacima National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Guacima",
+        "Panoramic City Viewpoint - Guacima"
+      ]
+    },
+    "Guadalupe": {
+      "airports": [
+        "Guadalupe International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Guadalupe Branch)",
+        "Guadalupe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guadalupe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guadalupe",
+        "Guadalupe National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Guadalupe",
+        "Panoramic City Viewpoint - Guadalupe"
+      ]
+    },
+    "Guapiles": {
+      "airports": [
+        "Guapiles Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Guapiles Branch)",
+        "Guapiles Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guapiles"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guapiles",
+        "Guapiles National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Guapiles",
+        "Panoramic City Viewpoint - Guapiles"
+      ]
+    },
+    "Heredia": {
+      "airports": [
+        "Heredia International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Heredia Branch)",
+        "Heredia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heredia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heredia",
+        "Heredia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Heredia",
+        "Panoramic City Viewpoint - Heredia"
+      ]
+    },
+    "Isla de Tibas": {
+      "airports": [
+        "Isla de Tibas International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Isla de Tibas Branch)",
+        "Isla de Tibas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isla de Tibas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isla de Tibas",
+        "Isla de Tibas National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Isla de Tibas",
+        "Panoramic City Viewpoint - Isla de Tibas"
+      ]
+    },
+    "Jaco": {
+      "airports": [
+        "Jaco International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Jaco Branch)",
+        "Jaco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jaco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jaco",
+        "Jaco National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Jaco",
+        "Panoramic City Viewpoint - Jaco"
+      ]
+    },
+    "La Garita": {
+      "airports": [
+        "La Garita International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (La Garita Branch)",
+        "La Garita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Garita"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Garita",
+        "La Garita National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in La Garita",
+        "Panoramic City Viewpoint - La Garita"
+      ]
+    },
+    "Liberia": {
+      "airports": [
+        "Daniel Oduber Quirós International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Liberia Branch)",
+        "Liberia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liberia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liberia",
+        "Liberia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Liberia",
+        "Panoramic City Viewpoint - Liberia"
+      ]
+    },
+    "Llorente": {
+      "airports": [
+        "Llorente International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Llorente Branch)",
+        "Llorente Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Llorente"
+      ],
+      "touristSpots": [
+        "Historic Downtown Llorente",
+        "Llorente National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Llorente",
+        "Panoramic City Viewpoint - Llorente"
+      ]
+    },
+    "Mercedes": {
+      "airports": [
+        "Mercedes International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Mercedes Branch)",
+        "Mercedes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mercedes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mercedes",
+        "Mercedes National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Mercedes",
+        "Panoramic City Viewpoint - Mercedes"
+      ]
+    },
+    "Mexico": {
+      "airports": [
+        "Mexico International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Mexico Branch)",
+        "Mexico Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mexico"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mexico",
+        "Mexico National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Mexico",
+        "Panoramic City Viewpoint - Mexico"
+      ]
+    },
+    "Miramar": {
+      "airports": [
+        "Miramar International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Miramar Branch)",
+        "Miramar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miramar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miramar",
+        "Miramar National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Miramar",
+        "Panoramic City Viewpoint - Miramar"
+      ]
+    },
+    "Moravia": {
+      "airports": [
+        "Moravia International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Moravia Branch)",
+        "Moravia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moravia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moravia",
+        "Moravia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Moravia",
+        "Panoramic City Viewpoint - Moravia"
+      ]
+    },
+    "Palmares": {
+      "airports": [
+        "Palmares International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Palmares Branch)",
+        "Palmares Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palmares"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palmares",
+        "Palmares National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Palmares",
+        "Panoramic City Viewpoint - Palmares"
+      ]
+    },
+    "Paraiso": {
+      "airports": [
+        "Paraiso International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Paraiso Branch)",
+        "Paraiso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paraiso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paraiso",
+        "Paraiso National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Paraiso",
+        "Panoramic City Viewpoint - Paraiso"
+      ]
+    },
+    "Pavas": {
+      "airports": [
+        "Pavas International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Pavas Branch)",
+        "Pavas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavas",
+        "Pavas National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Pavas",
+        "Panoramic City Viewpoint - Pavas"
+      ]
+    },
+    "Perez": {
+      "airports": [
+        "Perez International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Perez Branch)",
+        "Perez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Perez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Perez",
+        "Perez National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Perez",
+        "Panoramic City Viewpoint - Perez"
+      ]
+    },
+    "Poas": {
+      "airports": [
+        "Poas International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Poas Branch)",
+        "Poas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poas",
+        "Poas National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Poas",
+        "Panoramic City Viewpoint - Poas"
+      ]
+    },
+    "Puerto Jimenez": {
+      "airports": [
+        "Puerto Jimenez Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Puerto Jimenez Branch)",
+        "Puerto Jimenez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Jimenez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Jimenez",
+        "Puerto Jimenez National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Puerto Jimenez",
+        "Panoramic City Viewpoint - Puerto Jimenez"
+      ]
+    },
+    "Puntarenas": {
+      "airports": [
+        "Puntarenas International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Puntarenas Branch)",
+        "Puntarenas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puntarenas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puntarenas",
+        "Puntarenas National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Puntarenas",
+        "Panoramic City Viewpoint - Puntarenas"
+      ]
+    },
+    "Quepos": {
+      "airports": [
+        "Quepos Managua Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Quepos Branch)",
+        "Quepos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quepos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quepos",
+        "Quepos National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Quepos",
+        "Panoramic City Viewpoint - Quepos"
+      ]
+    },
+    "Quesada": {
+      "airports": [
+        "Quesada International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Quesada Branch)",
+        "Quesada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quesada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quesada",
+        "Quesada National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Quesada",
+        "Panoramic City Viewpoint - Quesada"
+      ]
+    },
+    "Sabanilla": {
+      "airports": [
+        "Sabanilla International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Sabanilla Branch)",
+        "Sabanilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabanilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabanilla",
+        "Sabanilla National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Sabanilla",
+        "Panoramic City Viewpoint - Sabanilla"
+      ]
+    },
+    "San Diego": {
+      "airports": [
+        "San Diego International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Diego Branch)",
+        "San Diego Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Diego"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Diego",
+        "San Diego National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Diego",
+        "Panoramic City Viewpoint - San Diego"
+      ]
+    },
+    "San Francisco": {
+      "airports": [
+        "San Francisco International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Francisco Branch)",
+        "San Francisco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Francisco"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Francisco",
+        "San Francisco National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Francisco",
+        "Panoramic City Viewpoint - San Francisco"
+      ]
+    },
+    "San Isidro": {
+      "airports": [
+        "San Isidro International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Isidro Branch)",
+        "San Isidro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Isidro"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Isidro",
+        "San Isidro National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Isidro",
+        "Panoramic City Viewpoint - San Isidro"
+      ]
+    },
+    "San Joaquin": {
+      "airports": [
+        "San Joaquin International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Joaquin Branch)",
+        "San Joaquin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Joaquin"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Joaquin",
+        "San Joaquin National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Joaquin",
+        "Panoramic City Viewpoint - San Joaquin"
+      ]
+    },
+    "San Jose de la Montana": {
+      "airports": [
+        "San Jose de la Montana International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Jose de la Montana Branch)",
+        "San Jose de la Montana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose de la Montana"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose de la Montana",
+        "San Jose de la Montana National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Jose de la Montana",
+        "Panoramic City Viewpoint - San Jose de la Montana"
+      ]
+    },
+    "San Josecito": {
+      "airports": [
+        "San Josecito International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Josecito Branch)",
+        "San Josecito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Josecito"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Josecito",
+        "San Josecito National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Josecito",
+        "Panoramic City Viewpoint - San Josecito"
+      ]
+    },
+    "San Juan": {
+      "airports": [
+        "San Juan International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Juan Branch)",
+        "San Juan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan",
+        "San Juan National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Juan",
+        "Panoramic City Viewpoint - San Juan"
+      ]
+    },
+    "San Marcos": {
+      "airports": [
+        "San Marcos International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Marcos Branch)",
+        "San Marcos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Marcos"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Marcos",
+        "San Marcos National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Marcos",
+        "Panoramic City Viewpoint - San Marcos"
+      ]
+    },
+    "San Pablo": {
+      "airports": [
+        "San Pablo International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Pablo Branch)",
+        "San Pablo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pablo"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pablo",
+        "San Pablo National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Pablo",
+        "Panoramic City Viewpoint - San Pablo"
+      ]
+    },
+    "San Pedro": {
+      "airports": [
+        "San Pedro International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Pedro Branch)",
+        "San Pedro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pedro"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pedro",
+        "San Pedro National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Pedro",
+        "Panoramic City Viewpoint - San Pedro"
+      ]
+    },
+    "San Rafael": {
+      "airports": [
+        "San Rafael International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Rafael Branch)",
+        "San Rafael Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Rafael"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Rafael",
+        "San Rafael National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Rafael",
+        "Panoramic City Viewpoint - San Rafael"
+      ]
+    },
+    "San Ramon": {
+      "airports": [
+        "San Ramon International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (San Ramon Branch)",
+        "San Ramon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Ramon"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Ramon",
+        "San Ramon National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in San Ramon",
+        "Panoramic City Viewpoint - San Ramon"
+      ]
+    },
+    "Santa Ana": {
+      "airports": [
+        "Santa Ana International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Santa Ana Branch)",
+        "Santa Ana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Ana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Ana",
+        "Santa Ana National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Santa Ana",
+        "Panoramic City Viewpoint - Santa Ana"
+      ]
+    },
+    "Santa Cecilia": {
+      "airports": [
+        "Santa Cecilia International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Santa Cecilia Branch)",
+        "Santa Cecilia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cecilia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cecilia",
+        "Santa Cecilia National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Santa Cecilia",
+        "Panoramic City Viewpoint - Santa Cecilia"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Santo Domingo": {
+      "airports": [
+        "Santo Domingo International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Santo Domingo Branch)",
+        "Santo Domingo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Domingo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Domingo",
+        "Santo Domingo National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Santo Domingo",
+        "Panoramic City Viewpoint - Santo Domingo"
+      ]
+    },
+    "Sarchi": {
+      "airports": [
+        "Sarchi International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Sarchi Branch)",
+        "Sarchi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sarchi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sarchi",
+        "Sarchi National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Sarchi",
+        "Panoramic City Viewpoint - Sarchi"
+      ]
+    },
+    "Siquirres": {
+      "airports": [
+        "Siquirres International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Siquirres Branch)",
+        "Siquirres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siquirres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siquirres",
+        "Siquirres National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Siquirres",
+        "Panoramic City Viewpoint - Siquirres"
+      ]
+    },
+    "Tres Rios": {
+      "airports": [
+        "Tres Rios International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Tres Rios Branch)",
+        "Tres Rios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tres Rios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tres Rios",
+        "Tres Rios National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Tres Rios",
+        "Panoramic City Viewpoint - Tres Rios"
+      ]
+    },
+    "Turrialba": {
+      "airports": [
+        "Turrialba International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Turrialba Branch)",
+        "Turrialba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turrialba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turrialba",
+        "Turrialba National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Turrialba",
+        "Panoramic City Viewpoint - Turrialba"
+      ]
+    },
+    "Turrucares": {
+      "airports": [
+        "Turrucares International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Turrucares Branch)",
+        "Turrucares Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turrucares"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turrucares",
+        "Turrucares National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Turrucares",
+        "Panoramic City Viewpoint - Turrucares"
+      ]
+    },
+    "Zapote": {
+      "airports": [
+        "Zapote International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Zapote Branch)",
+        "Zapote Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zapote"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zapote",
+        "Zapote National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Zapote",
+        "Panoramic City Viewpoint - Zapote"
+      ]
+    },
+    "Zarcero": {
+      "airports": [
+        "Zarcero International Airport"
+      ],
+      "borders": [
+        "Costa Rica Outbound Terminal (Zarcero Branch)",
+        "Zarcero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zarcero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zarcero",
+        "Zarcero National Museum & Arts",
+        "Costa Rica Cultural Heritage Center in Zarcero",
+        "Panoramic City Viewpoint - Zarcero"
+      ]
+    }
+  }
+}

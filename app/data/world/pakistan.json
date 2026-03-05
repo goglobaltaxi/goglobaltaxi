@@ -1,0 +1,1462 @@
+{
+  "country": "Pakistan",
+  "iso2": "PK",
+  "iso3": "PAK",
+  "cities": {
+    "Lahore": {
+      "airports": [
+        "Lahore International Airport",
+        "Lahore Regional Airport"
+      ],
+      "borders": [
+        "Lahore Commercial Transit Border",
+        "Fast-Track Pass from Lahore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahore",
+        "Lahore National Museum",
+        "Panoramic Viewpoint - Lahore"
+      ]
+    },
+    "Faisalabad": {
+      "airports": [
+        "Faisalabad International Airport",
+        "Faisalabad Regional Airport"
+      ],
+      "borders": [
+        "Faisalabad Commercial Transit Border",
+        "Fast-Track Pass from Faisalabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faisalabad",
+        "Faisalabad National Museum",
+        "Panoramic Viewpoint - Faisalabad"
+      ]
+    },
+    "Rawalpindi": {
+      "airports": [
+        "Rawalpindi International Airport",
+        "Rawalpindi Regional Airport"
+      ],
+      "borders": [
+        "Rawalpindi Commercial Transit Border",
+        "Fast-Track Pass from Rawalpindi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rawalpindi",
+        "Rawalpindi National Museum",
+        "Panoramic Viewpoint - Rawalpindi"
+      ]
+    },
+    "Multan": {
+      "airports": [
+        "Multan International Airport",
+        "Multan Regional Airport"
+      ],
+      "borders": [
+        "Multan Commercial Transit Border",
+        "Fast-Track Pass from Multan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Multan",
+        "Multan National Museum",
+        "Panoramic Viewpoint - Multan"
+      ]
+    },
+    "Gujranwala": {
+      "airports": [
+        "Gujranwala International Airport",
+        "Gujranwala Regional Airport"
+      ],
+      "borders": [
+        "Gujranwala Commercial Transit Border",
+        "Fast-Track Pass from Gujranwala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gujranwala",
+        "Gujranwala National Museum",
+        "Panoramic Viewpoint - Gujranwala"
+      ]
+    },
+    "Sialkot": {
+      "airports": [
+        "Sialkot International Airport",
+        "Sialkot Regional Airport"
+      ],
+      "borders": [
+        "Sialkot Commercial Transit Border",
+        "Fast-Track Pass from Sialkot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sialkot",
+        "Sialkot National Museum",
+        "Panoramic Viewpoint - Sialkot"
+      ]
+    },
+    "Bahawalpur": {
+      "airports": [
+        "Bahawalpur International Airport",
+        "Bahawalpur Regional Airport"
+      ],
+      "borders": [
+        "Bahawalpur Commercial Transit Border",
+        "Fast-Track Pass from Bahawalpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahawalpur",
+        "Bahawalpur National Museum",
+        "Panoramic Viewpoint - Bahawalpur"
+      ]
+    },
+    "Sargodha": {
+      "airports": [
+        "Sargodha International Airport",
+        "Sargodha Regional Airport"
+      ],
+      "borders": [
+        "Sargodha Commercial Transit Border",
+        "Fast-Track Pass from Sargodha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sargodha",
+        "Sargodha National Museum",
+        "Panoramic Viewpoint - Sargodha"
+      ]
+    },
+    "Sheikhupura": {
+      "airports": [
+        "Sheikhupura International Airport",
+        "Sheikhupura Regional Airport"
+      ],
+      "borders": [
+        "Sheikhupura Commercial Transit Border",
+        "Fast-Track Pass from Sheikhupura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sheikhupura",
+        "Sheikhupura National Museum",
+        "Panoramic Viewpoint - Sheikhupura"
+      ]
+    },
+    "Rahim Yar Khan": {
+      "airports": [
+        "Rahim Yar Khan International Airport",
+        "Rahim Yar Khan Regional Airport"
+      ],
+      "borders": [
+        "Rahim Yar Khan Commercial Transit Border",
+        "Fast-Track Pass from Rahim Yar Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rahim Yar Khan",
+        "Rahim Yar Khan National Museum",
+        "Panoramic Viewpoint - Rahim Yar Khan"
+      ]
+    },
+    "Jhang": {
+      "airports": [
+        "Jhang International Airport",
+        "Jhang Regional Airport"
+      ],
+      "borders": [
+        "Jhang Commercial Transit Border",
+        "Fast-Track Pass from Jhang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jhang",
+        "Jhang National Museum",
+        "Panoramic Viewpoint - Jhang"
+      ]
+    },
+    "Gujrat": {
+      "airports": [
+        "Gujrat International Airport",
+        "Gujrat Regional Airport"
+      ],
+      "borders": [
+        "Gujrat Commercial Transit Border",
+        "Fast-Track Pass from Gujrat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gujrat",
+        "Gujrat National Museum",
+        "Panoramic Viewpoint - Gujrat"
+      ]
+    },
+    "Kasur": {
+      "airports": [
+        "Kasur International Airport",
+        "Kasur Regional Airport"
+      ],
+      "borders": [
+        "Kasur Commercial Transit Border",
+        "Fast-Track Pass from Kasur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kasur",
+        "Kasur National Museum",
+        "Panoramic Viewpoint - Kasur"
+      ]
+    },
+    "Okara": {
+      "airports": [
+        "Okara International Airport",
+        "Okara Regional Airport"
+      ],
+      "borders": [
+        "Okara Commercial Transit Border",
+        "Fast-Track Pass from Okara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okara",
+        "Okara National Museum",
+        "Panoramic Viewpoint - Okara"
+      ]
+    },
+    "Sahiwal": {
+      "airports": [
+        "Sahiwal International Airport",
+        "Sahiwal Regional Airport"
+      ],
+      "borders": [
+        "Sahiwal Commercial Transit Border",
+        "Fast-Track Pass from Sahiwal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sahiwal",
+        "Sahiwal National Museum",
+        "Panoramic Viewpoint - Sahiwal"
+      ]
+    },
+    "Chiniot": {
+      "airports": [
+        "Chiniot International Airport",
+        "Chiniot Regional Airport"
+      ],
+      "borders": [
+        "Chiniot Commercial Transit Border",
+        "Fast-Track Pass from Chiniot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiniot",
+        "Chiniot National Museum",
+        "Panoramic Viewpoint - Chiniot"
+      ]
+    },
+    "Kamoke": {
+      "airports": [
+        "Kamoke International Airport",
+        "Kamoke Regional Airport"
+      ],
+      "borders": [
+        "Kamoke Commercial Transit Border",
+        "Fast-Track Pass from Kamoke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamoke",
+        "Kamoke National Museum",
+        "Panoramic Viewpoint - Kamoke"
+      ]
+    },
+    "Mandi Bahauddin": {
+      "airports": [
+        "Mandi Bahauddin International Airport",
+        "Mandi Bahauddin Regional Airport"
+      ],
+      "borders": [
+        "Mandi Bahauddin Commercial Transit Border",
+        "Fast-Track Pass from Mandi Bahauddin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandi Bahauddin",
+        "Mandi Bahauddin National Museum",
+        "Panoramic Viewpoint - Mandi Bahauddin"
+      ]
+    },
+    "Vehari": {
+      "airports": [
+        "Vehari International Airport",
+        "Vehari Regional Airport"
+      ],
+      "borders": [
+        "Vehari Commercial Transit Border",
+        "Fast-Track Pass from Vehari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vehari",
+        "Vehari National Museum",
+        "Panoramic Viewpoint - Vehari"
+      ]
+    },
+    "Pakpattan": {
+      "airports": [
+        "Pakpattan International Airport",
+        "Pakpattan Regional Airport"
+      ],
+      "borders": [
+        "Pakpattan Commercial Transit Border",
+        "Fast-Track Pass from Pakpattan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pakpattan",
+        "Pakpattan National Museum",
+        "Panoramic Viewpoint - Pakpattan"
+      ]
+    },
+    "Khanewal": {
+      "airports": [
+        "Khanewal International Airport",
+        "Khanewal Regional Airport"
+      ],
+      "borders": [
+        "Khanewal Commercial Transit Border",
+        "Fast-Track Pass from Khanewal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khanewal",
+        "Khanewal National Museum",
+        "Panoramic Viewpoint - Khanewal"
+      ]
+    },
+    "Lodhran": {
+      "airports": [
+        "Lodhran International Airport",
+        "Lodhran Regional Airport"
+      ],
+      "borders": [
+        "Lodhran Commercial Transit Border",
+        "Fast-Track Pass from Lodhran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lodhran",
+        "Lodhran National Museum",
+        "Panoramic Viewpoint - Lodhran"
+      ]
+    },
+    "Dera Ghazi Khan": {
+      "airports": [
+        "Dera Ghazi Khan International Airport",
+        "Dera Ghazi Khan Regional Airport"
+      ],
+      "borders": [
+        "Dera Ghazi Khan Commercial Transit Border",
+        "Fast-Track Pass from Dera Ghazi Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dera Ghazi Khan",
+        "Dera Ghazi Khan National Museum",
+        "Panoramic Viewpoint - Dera Ghazi Khan"
+      ]
+    },
+    "Muzaffargarh": {
+      "airports": [
+        "Muzaffargarh International Airport",
+        "Muzaffargarh Regional Airport"
+      ],
+      "borders": [
+        "Muzaffargarh Commercial Transit Border",
+        "Fast-Track Pass from Muzaffargarh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muzaffargarh",
+        "Muzaffargarh National Museum",
+        "Panoramic Viewpoint - Muzaffargarh"
+      ]
+    },
+    "Bahawalnagar": {
+      "airports": [
+        "Bahawalnagar International Airport",
+        "Bahawalnagar Regional Airport"
+      ],
+      "borders": [
+        "Bahawalnagar Commercial Transit Border",
+        "Fast-Track Pass from Bahawalnagar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahawalnagar",
+        "Bahawalnagar National Museum",
+        "Panoramic Viewpoint - Bahawalnagar"
+      ]
+    },
+    "Bhakkar": {
+      "airports": [
+        "Bhakkar International Airport",
+        "Bhakkar Regional Airport"
+      ],
+      "borders": [
+        "Bhakkar Commercial Transit Border",
+        "Fast-Track Pass from Bhakkar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bhakkar",
+        "Bhakkar National Museum",
+        "Panoramic Viewpoint - Bhakkar"
+      ]
+    },
+    "Chakwal": {
+      "airports": [
+        "Chakwal International Airport",
+        "Chakwal Regional Airport"
+      ],
+      "borders": [
+        "Chakwal Commercial Transit Border",
+        "Fast-Track Pass from Chakwal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chakwal",
+        "Chakwal National Museum",
+        "Panoramic Viewpoint - Chakwal"
+      ]
+    },
+    "Jhelum": {
+      "airports": [
+        "Jhelum International Airport",
+        "Jhelum Regional Airport"
+      ],
+      "borders": [
+        "Jhelum Commercial Transit Border",
+        "Fast-Track Pass from Jhelum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jhelum",
+        "Jhelum National Museum",
+        "Panoramic Viewpoint - Jhelum"
+      ]
+    },
+    "Narowal": {
+      "airports": [
+        "Narowal International Airport",
+        "Narowal Regional Airport"
+      ],
+      "borders": [
+        "Narowal Commercial Transit Border",
+        "Fast-Track Pass from Narowal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narowal",
+        "Narowal National Museum",
+        "Panoramic Viewpoint - Narowal"
+      ]
+    },
+    "Attock": {
+      "airports": [
+        "Attock International Airport",
+        "Attock Regional Airport"
+      ],
+      "borders": [
+        "Attock Commercial Transit Border",
+        "Fast-Track Pass from Attock"
+      ],
+      "touristSpots": [
+        "Historic Downtown Attock",
+        "Attock National Museum",
+        "Panoramic Viewpoint - Attock"
+      ]
+    },
+    "Toba Tek Singh": {
+      "airports": [
+        "Toba Tek Singh International Airport",
+        "Toba Tek Singh Regional Airport"
+      ],
+      "borders": [
+        "Toba Tek Singh Commercial Transit Border",
+        "Fast-Track Pass from Toba Tek Singh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toba Tek Singh",
+        "Toba Tek Singh National Museum",
+        "Panoramic Viewpoint - Toba Tek Singh"
+      ]
+    },
+    "Hafizabad": {
+      "airports": [
+        "Hafizabad International Airport",
+        "Hafizabad Regional Airport"
+      ],
+      "borders": [
+        "Hafizabad Commercial Transit Border",
+        "Fast-Track Pass from Hafizabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hafizabad",
+        "Hafizabad National Museum",
+        "Panoramic Viewpoint - Hafizabad"
+      ]
+    },
+    "Mianwali": {
+      "airports": [
+        "Mianwali International Airport",
+        "Mianwali Regional Airport"
+      ],
+      "borders": [
+        "Mianwali Commercial Transit Border",
+        "Fast-Track Pass from Mianwali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mianwali",
+        "Mianwali National Museum",
+        "Panoramic Viewpoint - Mianwali"
+      ]
+    },
+    "Khushab": {
+      "airports": [
+        "Khushab International Airport",
+        "Khushab Regional Airport"
+      ],
+      "borders": [
+        "Khushab Commercial Transit Border",
+        "Fast-Track Pass from Khushab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khushab",
+        "Khushab National Museum",
+        "Panoramic Viewpoint - Khushab"
+      ]
+    },
+    "Kot Addu": {
+      "airports": [
+        "Kot Addu International Airport",
+        "Kot Addu Regional Airport"
+      ],
+      "borders": [
+        "Kot Addu Commercial Transit Border",
+        "Fast-Track Pass from Kot Addu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kot Addu",
+        "Kot Addu National Museum",
+        "Panoramic Viewpoint - Kot Addu"
+      ]
+    },
+    "Layyah": {
+      "airports": [
+        "Layyah International Airport",
+        "Layyah Regional Airport"
+      ],
+      "borders": [
+        "Layyah Commercial Transit Border",
+        "Fast-Track Pass from Layyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Layyah",
+        "Layyah National Museum",
+        "Panoramic Viewpoint - Layyah"
+      ]
+    },
+    "Talagang": {
+      "airports": [
+        "Talagang International Airport",
+        "Talagang Regional Airport"
+      ],
+      "borders": [
+        "Talagang Commercial Transit Border",
+        "Fast-Track Pass from Talagang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talagang",
+        "Talagang National Museum",
+        "Panoramic Viewpoint - Talagang"
+      ]
+    },
+    "Burewala": {
+      "airports": [
+        "Burewala International Airport",
+        "Burewala Regional Airport"
+      ],
+      "borders": [
+        "Burewala Commercial Transit Border",
+        "Fast-Track Pass from Burewala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burewala",
+        "Burewala National Museum",
+        "Panoramic Viewpoint - Burewala"
+      ]
+    },
+    "Arifwala": {
+      "airports": [
+        "Arifwala International Airport",
+        "Arifwala Regional Airport"
+      ],
+      "borders": [
+        "Arifwala Commercial Transit Border",
+        "Fast-Track Pass from Arifwala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arifwala",
+        "Arifwala National Museum",
+        "Panoramic Viewpoint - Arifwala"
+      ]
+    },
+    "Daska": {
+      "airports": [
+        "Daska International Airport",
+        "Daska Regional Airport"
+      ],
+      "borders": [
+        "Daska Commercial Transit Border",
+        "Fast-Track Pass from Daska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daska",
+        "Daska National Museum",
+        "Panoramic Viewpoint - Daska"
+      ]
+    },
+    "Sambrial": {
+      "airports": [
+        "Sambrial International Airport",
+        "Sambrial Regional Airport"
+      ],
+      "borders": [
+        "Sambrial Commercial Transit Border",
+        "Fast-Track Pass from Sambrial"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sambrial",
+        "Sambrial National Museum",
+        "Panoramic Viewpoint - Sambrial"
+      ]
+    },
+    "Karachi": {
+      "airports": [
+        "Karachi International Airport",
+        "Karachi Regional Airport"
+      ],
+      "borders": [
+        "Karachi Commercial Transit Border",
+        "Fast-Track Pass from Karachi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karachi",
+        "Karachi National Museum",
+        "Panoramic Viewpoint - Karachi"
+      ]
+    },
+    "Hyderabad": {
+      "airports": [
+        "Hyderabad International Airport",
+        "Hyderabad Regional Airport"
+      ],
+      "borders": [
+        "Hyderabad Commercial Transit Border",
+        "Fast-Track Pass from Hyderabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hyderabad",
+        "Hyderabad National Museum",
+        "Panoramic Viewpoint - Hyderabad"
+      ]
+    },
+    "Sukkur": {
+      "airports": [
+        "Sukkur International Airport",
+        "Sukkur Regional Airport"
+      ],
+      "borders": [
+        "Sukkur Commercial Transit Border",
+        "Fast-Track Pass from Sukkur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sukkur",
+        "Sukkur National Museum",
+        "Panoramic Viewpoint - Sukkur"
+      ]
+    },
+    "Larkana": {
+      "airports": [
+        "Larkana International Airport",
+        "Larkana Regional Airport"
+      ],
+      "borders": [
+        "Larkana Commercial Transit Border",
+        "Fast-Track Pass from Larkana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Larkana",
+        "Larkana National Museum",
+        "Panoramic Viewpoint - Larkana"
+      ]
+    },
+    "Nawabshah": {
+      "airports": [
+        "Nawabshah International Airport",
+        "Nawabshah Regional Airport"
+      ],
+      "borders": [
+        "Nawabshah Commercial Transit Border",
+        "Fast-Track Pass from Nawabshah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nawabshah",
+        "Nawabshah National Museum",
+        "Panoramic Viewpoint - Nawabshah"
+      ]
+    },
+    "Mirpur Khas": {
+      "airports": [
+        "Mirpur Khas International Airport",
+        "Mirpur Khas Regional Airport"
+      ],
+      "borders": [
+        "Mirpur Khas Commercial Transit Border",
+        "Fast-Track Pass from Mirpur Khas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mirpur Khas",
+        "Mirpur Khas National Museum",
+        "Panoramic Viewpoint - Mirpur Khas"
+      ]
+    },
+    "Jacobabad": {
+      "airports": [
+        "Jacobabad International Airport",
+        "Jacobabad Regional Airport"
+      ],
+      "borders": [
+        "Jacobabad Commercial Transit Border",
+        "Fast-Track Pass from Jacobabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jacobabad",
+        "Jacobabad National Museum",
+        "Panoramic Viewpoint - Jacobabad"
+      ]
+    },
+    "Shikarpur": {
+      "airports": [
+        "Shikarpur International Airport",
+        "Shikarpur Regional Airport"
+      ],
+      "borders": [
+        "Shikarpur Commercial Transit Border",
+        "Fast-Track Pass from Shikarpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shikarpur",
+        "Shikarpur National Museum",
+        "Panoramic Viewpoint - Shikarpur"
+      ]
+    },
+    "Khairpur": {
+      "airports": [
+        "Khairpur International Airport",
+        "Khairpur Regional Airport"
+      ],
+      "borders": [
+        "Khairpur Commercial Transit Border",
+        "Fast-Track Pass from Khairpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khairpur",
+        "Khairpur National Museum",
+        "Panoramic Viewpoint - Khairpur"
+      ]
+    },
+    "Dadu": {
+      "airports": [
+        "Dadu International Airport",
+        "Dadu Regional Airport"
+      ],
+      "borders": [
+        "Dadu Commercial Transit Border",
+        "Fast-Track Pass from Dadu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dadu",
+        "Dadu National Museum",
+        "Panoramic Viewpoint - Dadu"
+      ]
+    },
+    "Tando Adam": {
+      "airports": [
+        "Tando Adam International Airport",
+        "Tando Adam Regional Airport"
+      ],
+      "borders": [
+        "Tando Adam Commercial Transit Border",
+        "Fast-Track Pass from Tando Adam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tando Adam",
+        "Tando Adam National Museum",
+        "Panoramic Viewpoint - Tando Adam"
+      ]
+    },
+    "Tando Allahyar": {
+      "airports": [
+        "Tando Allahyar International Airport",
+        "Tando Allahyar Regional Airport"
+      ],
+      "borders": [
+        "Tando Allahyar Commercial Transit Border",
+        "Fast-Track Pass from Tando Allahyar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tando Allahyar",
+        "Tando Allahyar National Museum",
+        "Panoramic Viewpoint - Tando Allahyar"
+      ]
+    },
+    "Tando Muhammad Khan": {
+      "airports": [
+        "Tando Muhammad Khan International Airport",
+        "Tando Muhammad Khan Regional Airport"
+      ],
+      "borders": [
+        "Tando Muhammad Khan Commercial Transit Border",
+        "Fast-Track Pass from Tando Muhammad Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tando Muhammad Khan",
+        "Tando Muhammad Khan National Museum",
+        "Panoramic Viewpoint - Tando Muhammad Khan"
+      ]
+    },
+    "Thatta": {
+      "airports": [
+        "Thatta International Airport",
+        "Thatta Regional Airport"
+      ],
+      "borders": [
+        "Thatta Commercial Transit Border",
+        "Fast-Track Pass from Thatta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thatta",
+        "Thatta National Museum",
+        "Panoramic Viewpoint - Thatta"
+      ]
+    },
+    "Badin": {
+      "airports": [
+        "Badin International Airport",
+        "Badin Regional Airport"
+      ],
+      "borders": [
+        "Badin Commercial Transit Border",
+        "Fast-Track Pass from Badin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Badin",
+        "Badin National Museum",
+        "Panoramic Viewpoint - Badin"
+      ]
+    },
+    "Umerkot": {
+      "airports": [
+        "Umerkot International Airport",
+        "Umerkot Regional Airport"
+      ],
+      "borders": [
+        "Umerkot Commercial Transit Border",
+        "Fast-Track Pass from Umerkot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umerkot",
+        "Umerkot National Museum",
+        "Panoramic Viewpoint - Umerkot"
+      ]
+    },
+    "Kandhkot": {
+      "airports": [
+        "Kandhkot International Airport",
+        "Kandhkot Regional Airport"
+      ],
+      "borders": [
+        "Kandhkot Commercial Transit Border",
+        "Fast-Track Pass from Kandhkot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandhkot",
+        "Kandhkot National Museum",
+        "Panoramic Viewpoint - Kandhkot"
+      ]
+    },
+    "Kashmore": {
+      "airports": [
+        "Kashmore International Airport",
+        "Kashmore Regional Airport"
+      ],
+      "borders": [
+        "Kashmore Commercial Transit Border",
+        "Fast-Track Pass from Kashmore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kashmore",
+        "Kashmore National Museum",
+        "Panoramic Viewpoint - Kashmore"
+      ]
+    },
+    "Ghotki": {
+      "airports": [
+        "Ghotki International Airport",
+        "Ghotki Regional Airport"
+      ],
+      "borders": [
+        "Ghotki Commercial Transit Border",
+        "Fast-Track Pass from Ghotki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ghotki",
+        "Ghotki National Museum",
+        "Panoramic Viewpoint - Ghotki"
+      ]
+    },
+    "Moro": {
+      "airports": [
+        "Moro International Airport",
+        "Moro Regional Airport"
+      ],
+      "borders": [
+        "Moro Commercial Transit Border",
+        "Fast-Track Pass from Moro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moro",
+        "Moro National Museum",
+        "Panoramic Viewpoint - Moro"
+      ]
+    },
+    "Sanghar": {
+      "airports": [
+        "Sanghar International Airport",
+        "Sanghar Regional Airport"
+      ],
+      "borders": [
+        "Sanghar Commercial Transit Border",
+        "Fast-Track Pass from Sanghar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanghar",
+        "Sanghar National Museum",
+        "Panoramic Viewpoint - Sanghar"
+      ]
+    },
+    "Hala": {
+      "airports": [
+        "Hala International Airport",
+        "Hala Regional Airport"
+      ],
+      "borders": [
+        "Hala Commercial Transit Border",
+        "Fast-Track Pass from Hala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hala",
+        "Hala National Museum",
+        "Panoramic Viewpoint - Hala"
+      ]
+    },
+    "Kotri": {
+      "airports": [
+        "Kotri International Airport",
+        "Kotri Regional Airport"
+      ],
+      "borders": [
+        "Kotri Commercial Transit Border",
+        "Fast-Track Pass from Kotri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kotri",
+        "Kotri National Museum",
+        "Panoramic Viewpoint - Kotri"
+      ]
+    },
+    "Jamshoro": {
+      "airports": [
+        "Jamshoro International Airport",
+        "Jamshoro Regional Airport"
+      ],
+      "borders": [
+        "Jamshoro Commercial Transit Border",
+        "Fast-Track Pass from Jamshoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jamshoro",
+        "Jamshoro National Museum",
+        "Panoramic Viewpoint - Jamshoro"
+      ]
+    },
+    "Peshawar": {
+      "airports": [
+        "Peshawar International Airport",
+        "Peshawar Regional Airport"
+      ],
+      "borders": [
+        "Peshawar Commercial Transit Border",
+        "Fast-Track Pass from Peshawar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peshawar",
+        "Peshawar National Museum",
+        "Panoramic Viewpoint - Peshawar"
+      ]
+    },
+    "Mardan": {
+      "airports": [
+        "Mardan International Airport",
+        "Mardan Regional Airport"
+      ],
+      "borders": [
+        "Mardan Commercial Transit Border",
+        "Fast-Track Pass from Mardan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mardan",
+        "Mardan National Museum",
+        "Panoramic Viewpoint - Mardan"
+      ]
+    },
+    "Mingora": {
+      "airports": [
+        "Mingora International Airport",
+        "Mingora Regional Airport"
+      ],
+      "borders": [
+        "Mingora Commercial Transit Border",
+        "Fast-Track Pass from Mingora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mingora",
+        "Mingora National Museum",
+        "Panoramic Viewpoint - Mingora"
+      ]
+    },
+    "Abbottabad": {
+      "airports": [
+        "Abbottabad International Airport",
+        "Abbottabad Regional Airport"
+      ],
+      "borders": [
+        "Abbottabad Commercial Transit Border",
+        "Fast-Track Pass from Abbottabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abbottabad",
+        "Abbottabad National Museum",
+        "Panoramic Viewpoint - Abbottabad"
+      ]
+    },
+    "Kohat": {
+      "airports": [
+        "Kohat International Airport",
+        "Kohat Regional Airport"
+      ],
+      "borders": [
+        "Kohat Commercial Transit Border",
+        "Fast-Track Pass from Kohat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kohat",
+        "Kohat National Museum",
+        "Panoramic Viewpoint - Kohat"
+      ]
+    },
+    "Bannu": {
+      "airports": [
+        "Bannu International Airport",
+        "Bannu Regional Airport"
+      ],
+      "borders": [
+        "Bannu Commercial Transit Border",
+        "Fast-Track Pass from Bannu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bannu",
+        "Bannu National Museum",
+        "Panoramic Viewpoint - Bannu"
+      ]
+    },
+    "Dera Ismail Khan": {
+      "airports": [
+        "Dera Ismail Khan International Airport",
+        "Dera Ismail Khan Regional Airport"
+      ],
+      "borders": [
+        "Dera Ismail Khan Commercial Transit Border",
+        "Fast-Track Pass from Dera Ismail Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dera Ismail Khan",
+        "Dera Ismail Khan National Museum",
+        "Panoramic Viewpoint - Dera Ismail Khan"
+      ]
+    },
+    "Swabi": {
+      "airports": [
+        "Swabi International Airport",
+        "Swabi Regional Airport"
+      ],
+      "borders": [
+        "Swabi Commercial Transit Border",
+        "Fast-Track Pass from Swabi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Swabi",
+        "Swabi National Museum",
+        "Panoramic Viewpoint - Swabi"
+      ]
+    },
+    "Charsadda": {
+      "airports": [
+        "Charsadda International Airport",
+        "Charsadda Regional Airport"
+      ],
+      "borders": [
+        "Charsadda Commercial Transit Border",
+        "Fast-Track Pass from Charsadda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Charsadda",
+        "Charsadda National Museum",
+        "Panoramic Viewpoint - Charsadda"
+      ]
+    },
+    "Mansehra": {
+      "airports": [
+        "Mansehra International Airport",
+        "Mansehra Regional Airport"
+      ],
+      "borders": [
+        "Mansehra Commercial Transit Border",
+        "Fast-Track Pass from Mansehra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mansehra",
+        "Mansehra National Museum",
+        "Panoramic Viewpoint - Mansehra"
+      ]
+    },
+    "Nowshera": {
+      "airports": [
+        "Nowshera International Airport",
+        "Nowshera Regional Airport"
+      ],
+      "borders": [
+        "Nowshera Commercial Transit Border",
+        "Fast-Track Pass from Nowshera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nowshera",
+        "Nowshera National Museum",
+        "Panoramic Viewpoint - Nowshera"
+      ]
+    },
+    "Haripur": {
+      "airports": [
+        "Haripur International Airport",
+        "Haripur Regional Airport"
+      ],
+      "borders": [
+        "Haripur Commercial Transit Border",
+        "Fast-Track Pass from Haripur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haripur",
+        "Haripur National Museum",
+        "Panoramic Viewpoint - Haripur"
+      ]
+    },
+    "Battagram": {
+      "airports": [
+        "Battagram International Airport",
+        "Battagram Regional Airport"
+      ],
+      "borders": [
+        "Battagram Commercial Transit Border",
+        "Fast-Track Pass from Battagram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Battagram",
+        "Battagram National Museum",
+        "Panoramic Viewpoint - Battagram"
+      ]
+    },
+    "Tank": {
+      "airports": [
+        "Tank International Airport",
+        "Tank Regional Airport"
+      ],
+      "borders": [
+        "Tank Commercial Transit Border",
+        "Fast-Track Pass from Tank"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tank",
+        "Tank National Museum",
+        "Panoramic Viewpoint - Tank"
+      ]
+    },
+    "Hangu": {
+      "airports": [
+        "Hangu International Airport",
+        "Hangu Regional Airport"
+      ],
+      "borders": [
+        "Hangu Commercial Transit Border",
+        "Fast-Track Pass from Hangu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hangu",
+        "Hangu National Museum",
+        "Panoramic Viewpoint - Hangu"
+      ]
+    },
+    "Timergara": {
+      "airports": [
+        "Timergara International Airport",
+        "Timergara Regional Airport"
+      ],
+      "borders": [
+        "Timergara Commercial Transit Border",
+        "Fast-Track Pass from Timergara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Timergara",
+        "Timergara National Museum",
+        "Panoramic Viewpoint - Timergara"
+      ]
+    },
+    "Chitral": {
+      "airports": [
+        "Chitral International Airport",
+        "Chitral Regional Airport"
+      ],
+      "borders": [
+        "Chitral Commercial Transit Border",
+        "Fast-Track Pass from Chitral"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chitral",
+        "Chitral National Museum",
+        "Panoramic Viewpoint - Chitral"
+      ]
+    },
+    "Karak": {
+      "airports": [
+        "Karak International Airport",
+        "Karak Regional Airport"
+      ],
+      "borders": [
+        "Karak Commercial Transit Border",
+        "Fast-Track Pass from Karak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karak",
+        "Karak National Museum",
+        "Panoramic Viewpoint - Karak"
+      ]
+    },
+    "Lakki Marwat": {
+      "airports": [
+        "Lakki Marwat International Airport",
+        "Lakki Marwat Regional Airport"
+      ],
+      "borders": [
+        "Lakki Marwat Commercial Transit Border",
+        "Fast-Track Pass from Lakki Marwat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lakki Marwat",
+        "Lakki Marwat National Museum",
+        "Panoramic Viewpoint - Lakki Marwat"
+      ]
+    },
+    "Quetta": {
+      "airports": [
+        "Quetta International Airport",
+        "Quetta Regional Airport"
+      ],
+      "borders": [
+        "Quetta Commercial Transit Border",
+        "Fast-Track Pass from Quetta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quetta",
+        "Quetta National Museum",
+        "Panoramic Viewpoint - Quetta"
+      ]
+    },
+    "Gwadar": {
+      "airports": [
+        "Gwadar International Airport",
+        "Gwadar Regional Airport"
+      ],
+      "borders": [
+        "Gwadar Commercial Transit Border",
+        "Fast-Track Pass from Gwadar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gwadar",
+        "Gwadar National Museum",
+        "Panoramic Viewpoint - Gwadar"
+      ]
+    },
+    "Turbat": {
+      "airports": [
+        "Turbat International Airport",
+        "Turbat Regional Airport"
+      ],
+      "borders": [
+        "Turbat Commercial Transit Border",
+        "Fast-Track Pass from Turbat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turbat",
+        "Turbat National Museum",
+        "Panoramic Viewpoint - Turbat"
+      ]
+    },
+    "Khuzdar": {
+      "airports": [
+        "Khuzdar International Airport",
+        "Khuzdar Regional Airport"
+      ],
+      "borders": [
+        "Khuzdar Commercial Transit Border",
+        "Fast-Track Pass from Khuzdar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khuzdar",
+        "Khuzdar National Museum",
+        "Panoramic Viewpoint - Khuzdar"
+      ]
+    },
+    "Chaman": {
+      "airports": [
+        "Chaman International Airport",
+        "Chaman Regional Airport"
+      ],
+      "borders": [
+        "Chaman Commercial Transit Border",
+        "Fast-Track Pass from Chaman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chaman",
+        "Chaman National Museum",
+        "Panoramic Viewpoint - Chaman"
+      ]
+    },
+    "Zhob": {
+      "airports": [
+        "Zhob International Airport",
+        "Zhob Regional Airport"
+      ],
+      "borders": [
+        "Zhob Commercial Transit Border",
+        "Fast-Track Pass from Zhob"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhob",
+        "Zhob National Museum",
+        "Panoramic Viewpoint - Zhob"
+      ]
+    },
+    "Sibi": {
+      "airports": [
+        "Sibi International Airport",
+        "Sibi Regional Airport"
+      ],
+      "borders": [
+        "Sibi Commercial Transit Border",
+        "Fast-Track Pass from Sibi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sibi",
+        "Sibi National Museum",
+        "Panoramic Viewpoint - Sibi"
+      ]
+    },
+    "Hub": {
+      "airports": [
+        "Hub International Airport",
+        "Hub Regional Airport"
+      ],
+      "borders": [
+        "Hub Commercial Transit Border",
+        "Fast-Track Pass from Hub"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hub",
+        "Hub National Museum",
+        "Panoramic Viewpoint - Hub"
+      ]
+    },
+    "Pishin": {
+      "airports": [
+        "Pishin International Airport",
+        "Pishin Regional Airport"
+      ],
+      "borders": [
+        "Pishin Commercial Transit Border",
+        "Fast-Track Pass from Pishin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pishin",
+        "Pishin National Museum",
+        "Panoramic Viewpoint - Pishin"
+      ]
+    },
+    "Ziarat": {
+      "airports": [
+        "Ziarat International Airport",
+        "Ziarat Regional Airport"
+      ],
+      "borders": [
+        "Ziarat Commercial Transit Border",
+        "Fast-Track Pass from Ziarat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ziarat",
+        "Ziarat National Museum",
+        "Panoramic Viewpoint - Ziarat"
+      ]
+    },
+    "Dera Murad Jamali": {
+      "airports": [
+        "Dera Murad Jamali International Airport",
+        "Dera Murad Jamali Regional Airport"
+      ],
+      "borders": [
+        "Dera Murad Jamali Commercial Transit Border",
+        "Fast-Track Pass from Dera Murad Jamali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dera Murad Jamali",
+        "Dera Murad Jamali National Museum",
+        "Panoramic Viewpoint - Dera Murad Jamali"
+      ]
+    },
+    "Loralai": {
+      "airports": [
+        "Loralai International Airport",
+        "Loralai Regional Airport"
+      ],
+      "borders": [
+        "Loralai Commercial Transit Border",
+        "Fast-Track Pass from Loralai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loralai",
+        "Loralai National Museum",
+        "Panoramic Viewpoint - Loralai"
+      ]
+    },
+    "Islamabad": {
+      "airports": [
+        "Islamabad International Airport",
+        "Islamabad Regional Airport"
+      ],
+      "borders": [
+        "Islamabad Commercial Transit Border",
+        "Fast-Track Pass from Islamabad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Islamabad",
+        "Islamabad National Museum",
+        "Panoramic Viewpoint - Islamabad"
+      ]
+    }
+  }
+}

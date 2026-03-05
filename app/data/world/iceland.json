@@ -1,0 +1,295 @@
+{
+  "country": "Iceland",
+  "iso2": "IS",
+  "iso3": "ISL",
+  "cities": {
+    "Akranes": {
+      "airports": [
+        "Akranes International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Akranes Branch)",
+        "Akranes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Akranes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Akranes",
+        "Akranes National Museum & Arts",
+        "Iceland Cultural Heritage Center in Akranes",
+        "Panoramic City Viewpoint - Akranes"
+      ]
+    },
+    "Akureyri": {
+      "airports": [
+        "Akureyri International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Akureyri Branch)",
+        "Akureyri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Akureyri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Akureyri",
+        "Akureyri National Museum & Arts",
+        "Iceland Cultural Heritage Center in Akureyri",
+        "Panoramic City Viewpoint - Akureyri"
+      ]
+    },
+    "Borgarnes": {
+      "airports": [
+        "Borgarnes International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Borgarnes Branch)",
+        "Borgarnes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borgarnes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borgarnes",
+        "Borgarnes National Museum & Arts",
+        "Iceland Cultural Heritage Center in Borgarnes",
+        "Panoramic City Viewpoint - Borgarnes"
+      ]
+    },
+    "Dalvik": {
+      "airports": [
+        "Dalvik International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Dalvik Branch)",
+        "Dalvik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dalvik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dalvik",
+        "Dalvik National Museum & Arts",
+        "Iceland Cultural Heritage Center in Dalvik",
+        "Panoramic City Viewpoint - Dalvik"
+      ]
+    },
+    "Grindavik": {
+      "airports": [
+        "Grindavik International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Grindavik Branch)",
+        "Grindavik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grindavik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grindavik",
+        "Grindavik National Museum & Arts",
+        "Iceland Cultural Heritage Center in Grindavik",
+        "Panoramic City Viewpoint - Grindavik"
+      ]
+    },
+    "Hella": {
+      "airports": [
+        "Hella International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Hella Branch)",
+        "Hella Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hella"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hella",
+        "Hella National Museum & Arts",
+        "Iceland Cultural Heritage Center in Hella",
+        "Panoramic City Viewpoint - Hella"
+      ]
+    },
+    "Holmavik": {
+      "airports": [
+        "Holmavik International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Holmavik Branch)",
+        "Holmavik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holmavik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holmavik",
+        "Holmavik National Museum & Arts",
+        "Iceland Cultural Heritage Center in Holmavik",
+        "Panoramic City Viewpoint - Holmavik"
+      ]
+    },
+    "Husavik": {
+      "airports": [
+        "Husavik International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Husavik Branch)",
+        "Husavik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Husavik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Husavik",
+        "Husavik National Museum & Arts",
+        "Iceland Cultural Heritage Center in Husavik",
+        "Panoramic City Viewpoint - Husavik"
+      ]
+    },
+    "Hvammstangi": {
+      "airports": [
+        "Hvammstangi International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Hvammstangi Branch)",
+        "Hvammstangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hvammstangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hvammstangi",
+        "Hvammstangi National Museum & Arts",
+        "Iceland Cultural Heritage Center in Hvammstangi",
+        "Panoramic City Viewpoint - Hvammstangi"
+      ]
+    },
+    "Hveragerdi": {
+      "airports": [
+        "Hveragerdi International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Hveragerdi Branch)",
+        "Hveragerdi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hveragerdi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hveragerdi",
+        "Hveragerdi National Museum & Arts",
+        "Iceland Cultural Heritage Center in Hveragerdi",
+        "Panoramic City Viewpoint - Hveragerdi"
+      ]
+    },
+    "Hvolsvollur": {
+      "airports": [
+        "Hvolsvollur International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Hvolsvollur Branch)",
+        "Hvolsvollur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hvolsvollur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hvolsvollur",
+        "Hvolsvollur National Museum & Arts",
+        "Iceland Cultural Heritage Center in Hvolsvollur",
+        "Panoramic City Viewpoint - Hvolsvollur"
+      ]
+    },
+    "Kopavogur": {
+      "airports": [
+        "Kopavogur International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Kopavogur Branch)",
+        "Kopavogur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kopavogur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kopavogur",
+        "Kopavogur National Museum & Arts",
+        "Iceland Cultural Heritage Center in Kopavogur",
+        "Panoramic City Viewpoint - Kopavogur"
+      ]
+    },
+    "Reykjavik": {
+      "airports": [
+        "Reykjavik International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Reykjavik Branch)",
+        "Reykjavik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Reykjavik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Reykjavik",
+        "Reykjavik National Museum & Arts",
+        "Iceland Cultural Heritage Center in Reykjavik",
+        "Panoramic City Viewpoint - Reykjavik"
+      ]
+    },
+    "Selfoss": {
+      "airports": [
+        "Selfoss International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Selfoss Branch)",
+        "Selfoss Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selfoss"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selfoss",
+        "Selfoss National Museum & Arts",
+        "Iceland Cultural Heritage Center in Selfoss",
+        "Panoramic City Viewpoint - Selfoss"
+      ]
+    },
+    "Skagastrond": {
+      "airports": [
+        "Skagastrond International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Skagastrond Branch)",
+        "Skagastrond Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skagastrond"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skagastrond",
+        "Skagastrond National Museum & Arts",
+        "Iceland Cultural Heritage Center in Skagastrond",
+        "Panoramic City Viewpoint - Skagastrond"
+      ]
+    },
+    "Stokkseyri": {
+      "airports": [
+        "Stokkseyri International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Stokkseyri Branch)",
+        "Stokkseyri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stokkseyri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stokkseyri",
+        "Stokkseyri National Museum & Arts",
+        "Iceland Cultural Heritage Center in Stokkseyri",
+        "Panoramic City Viewpoint - Stokkseyri"
+      ]
+    },
+    "Vestmannaeyjar": {
+      "airports": [
+        "Vestmannaeyjar Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Vestmannaeyjar Branch)",
+        "Vestmannaeyjar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vestmannaeyjar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vestmannaeyjar",
+        "Vestmannaeyjar National Museum & Arts",
+        "Iceland Cultural Heritage Center in Vestmannaeyjar",
+        "Panoramic City Viewpoint - Vestmannaeyjar"
+      ]
+    },
+    "Vogar": {
+      "airports": [
+        "Vogar International Airport"
+      ],
+      "borders": [
+        "Iceland Outbound Terminal (Vogar Branch)",
+        "Vogar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vogar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vogar",
+        "Vogar National Museum & Arts",
+        "Iceland Cultural Heritage Center in Vogar",
+        "Panoramic City Viewpoint - Vogar"
+      ]
+    }
+  }
+}

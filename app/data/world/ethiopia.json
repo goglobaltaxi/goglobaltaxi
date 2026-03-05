@@ -1,0 +1,183 @@
+{
+  "country": "Ethiopia",
+  "iso2": "ET",
+  "iso3": "ETH",
+  "cities": {
+    "Addis Ababa": {
+      "airports": [
+        "Addis Ababa Bole International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Addis Ababa Branch)",
+        "Addis Ababa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Addis Ababa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Addis Ababa",
+        "Addis Ababa National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Addis Ababa",
+        "Panoramic City Viewpoint - Addis Ababa"
+      ]
+    },
+    "Afar": {
+      "airports": [
+        "Afar International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Afar Branch)",
+        "Afar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Afar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Afar",
+        "Afar National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Afar",
+        "Panoramic City Viewpoint - Afar"
+      ]
+    },
+    "Amhara": {
+      "airports": [
+        "Amhara International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Amhara Branch)",
+        "Amhara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amhara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amhara",
+        "Amhara National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Amhara",
+        "Panoramic City Viewpoint - Amhara"
+      ]
+    },
+    "Binshangul Gumuz": {
+      "airports": [
+        "Binshangul Gumuz International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Binshangul Gumuz Branch)",
+        "Binshangul Gumuz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binshangul Gumuz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binshangul Gumuz",
+        "Binshangul Gumuz National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Binshangul Gumuz",
+        "Panoramic City Viewpoint - Binshangul Gumuz"
+      ]
+    },
+    "Dire Dawa": {
+      "airports": [
+        "Aba Tenna Dejazmach Yilma International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Dire Dawa Branch)",
+        "Dire Dawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dire Dawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dire Dawa",
+        "Dire Dawa National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Dire Dawa",
+        "Panoramic City Viewpoint - Dire Dawa"
+      ]
+    },
+    "Gambela Hizboch": {
+      "airports": [
+        "Gambela Hizboch International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Gambela Hizboch Branch)",
+        "Gambela Hizboch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gambela Hizboch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gambela Hizboch",
+        "Gambela Hizboch National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Gambela Hizboch",
+        "Panoramic City Viewpoint - Gambela Hizboch"
+      ]
+    },
+    "Harari": {
+      "airports": [
+        "Harari International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Harari Branch)",
+        "Harari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Harari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Harari",
+        "Harari National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Harari",
+        "Panoramic City Viewpoint - Harari"
+      ]
+    },
+    "Oromia": {
+      "airports": [
+        "Oromia International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Oromia Branch)",
+        "Oromia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oromia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oromia",
+        "Oromia National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Oromia",
+        "Panoramic City Viewpoint - Oromia"
+      ]
+    },
+    "Somali": {
+      "airports": [
+        "Somali International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Somali Branch)",
+        "Somali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Somali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Somali",
+        "Somali National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Somali",
+        "Panoramic City Viewpoint - Somali"
+      ]
+    },
+    "Tigray": {
+      "airports": [
+        "Tigray International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Tigray Branch)",
+        "Tigray Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tigray"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tigray",
+        "Tigray National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Tigray",
+        "Panoramic City Viewpoint - Tigray"
+      ]
+    },
+    "Southern Nations, Nationalities, and Peoples Region": {
+      "airports": [
+        "Southern Nations, Nationalities, and Peoples Region International Airport"
+      ],
+      "borders": [
+        "Ethiopia Outbound Terminal (Southern Nations, Nationalities, and Peoples Region Branch)",
+        "Southern Nations, Nationalities, and Peoples Region Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Southern Nations, Nationalities, and Peoples Region"
+      ],
+      "touristSpots": [
+        "Historic Downtown Southern Nations, Nationalities, and Peoples Region",
+        "Southern Nations, Nationalities, and Peoples Region National Museum & Arts",
+        "Ethiopia Cultural Heritage Center in Southern Nations, Nationalities, and Peoples Region",
+        "Panoramic City Viewpoint - Southern Nations, Nationalities, and Peoples Region"
+      ]
+    }
+  }
+}

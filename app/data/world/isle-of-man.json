@@ -1,0 +1,215 @@
+{
+  "country": "Isle of Man",
+  "iso2": "IM",
+  "iso3": "IMN",
+  "cities": {
+    "Ballasalla": {
+      "airports": [
+        "Ballasalla International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Ballasalla Branch)",
+        "Ballasalla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ballasalla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ballasalla",
+        "Ballasalla National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Ballasalla",
+        "Panoramic City Viewpoint - Ballasalla"
+      ]
+    },
+    "Castletown": {
+      "airports": [
+        "Isle of Man Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Castletown Branch)",
+        "Castletown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Castletown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Castletown",
+        "Castletown National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Castletown",
+        "Panoramic City Viewpoint - Castletown"
+      ]
+    },
+    "Crosby": {
+      "airports": [
+        "Crosby International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Crosby Branch)",
+        "Crosby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Crosby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Crosby",
+        "Crosby National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Crosby",
+        "Panoramic City Viewpoint - Crosby"
+      ]
+    },
+    "Dalby": {
+      "airports": [
+        "Dalby International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Dalby Branch)",
+        "Dalby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dalby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dalby",
+        "Dalby National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Dalby",
+        "Panoramic City Viewpoint - Dalby"
+      ]
+    },
+    "Douglas": {
+      "airports": [
+        "Douglas International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Douglas Branch)",
+        "Douglas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Douglas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Douglas",
+        "Douglas National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Douglas",
+        "Panoramic City Viewpoint - Douglas"
+      ]
+    },
+    "Foxdale": {
+      "airports": [
+        "Foxdale International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Foxdale Branch)",
+        "Foxdale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Foxdale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Foxdale",
+        "Foxdale National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Foxdale",
+        "Panoramic City Viewpoint - Foxdale"
+      ]
+    },
+    "Laxey": {
+      "airports": [
+        "Laxey International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Laxey Branch)",
+        "Laxey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laxey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laxey",
+        "Laxey National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Laxey",
+        "Panoramic City Viewpoint - Laxey"
+      ]
+    },
+    "Onchan": {
+      "airports": [
+        "Onchan International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Onchan Branch)",
+        "Onchan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Onchan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Onchan",
+        "Onchan National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Onchan",
+        "Panoramic City Viewpoint - Onchan"
+      ]
+    },
+    "Peel": {
+      "airports": [
+        "Peel International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Peel Branch)",
+        "Peel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peel",
+        "Peel National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Peel",
+        "Panoramic City Viewpoint - Peel"
+      ]
+    },
+    "Port Erin": {
+      "airports": [
+        "Port Erin International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Port Erin Branch)",
+        "Port Erin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Erin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Erin",
+        "Port Erin National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Port Erin",
+        "Panoramic City Viewpoint - Port Erin"
+      ]
+    },
+    "Port Saint Mary": {
+      "airports": [
+        "Port Saint Mary International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Port Saint Mary Branch)",
+        "Port Saint Mary Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Saint Mary"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Saint Mary",
+        "Port Saint Mary National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Port Saint Mary",
+        "Panoramic City Viewpoint - Port Saint Mary"
+      ]
+    },
+    "Ramsey": {
+      "airports": [
+        "Ramsey International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Ramsey Branch)",
+        "Ramsey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ramsey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ramsey",
+        "Ramsey National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Ramsey",
+        "Panoramic City Viewpoint - Ramsey"
+      ]
+    },
+    "Saint Johns": {
+      "airports": [
+        "Saint Johns International Airport"
+      ],
+      "borders": [
+        "Isle of Man Outbound Terminal (Saint Johns Branch)",
+        "Saint Johns Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Johns"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Johns",
+        "Saint Johns National Museum & Arts",
+        "Isle of Man Cultural Heritage Center in Saint Johns",
+        "Panoramic City Viewpoint - Saint Johns"
+      ]
+    }
+  }
+}

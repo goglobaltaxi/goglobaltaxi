@@ -1,0 +1,231 @@
+{
+  "country": "Syria",
+  "iso2": "SY",
+  "iso3": "SYR",
+  "cities": {
+    "Al Hasakah": {
+      "airports": [
+        "Al Hasakah International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Al Hasakah Branch)",
+        "Al Hasakah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hasakah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hasakah",
+        "Al Hasakah National Museum & Arts",
+        "Syria Cultural Heritage Center in Al Hasakah",
+        "Panoramic City Viewpoint - Al Hasakah"
+      ]
+    },
+    "Al Ladhiqiyah": {
+      "airports": [
+        "Al Ladhiqiyah International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Al Ladhiqiyah Branch)",
+        "Al Ladhiqiyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Ladhiqiyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Ladhiqiyah",
+        "Al Ladhiqiyah National Museum & Arts",
+        "Syria Cultural Heritage Center in Al Ladhiqiyah",
+        "Panoramic City Viewpoint - Al Ladhiqiyah"
+      ]
+    },
+    "Al Qunaytirah": {
+      "airports": [
+        "Al Qunaytirah International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Al Qunaytirah Branch)",
+        "Al Qunaytirah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Qunaytirah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Qunaytirah",
+        "Al Qunaytirah National Museum & Arts",
+        "Syria Cultural Heritage Center in Al Qunaytirah",
+        "Panoramic City Viewpoint - Al Qunaytirah"
+      ]
+    },
+    "Ar Raqqah": {
+      "airports": [
+        "Ar Raqqah International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Ar Raqqah Branch)",
+        "Ar Raqqah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Raqqah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Raqqah",
+        "Ar Raqqah National Museum & Arts",
+        "Syria Cultural Heritage Center in Ar Raqqah",
+        "Panoramic City Viewpoint - Ar Raqqah"
+      ]
+    },
+    "As Suwayda'": {
+      "airports": [
+        "As Suwayda' International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (As Suwayda' Branch)",
+        "As Suwayda' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from As Suwayda'"
+      ],
+      "touristSpots": [
+        "Historic Downtown As Suwayda'",
+        "As Suwayda' National Museum & Arts",
+        "Syria Cultural Heritage Center in As Suwayda'",
+        "Panoramic City Viewpoint - As Suwayda'"
+      ]
+    },
+    "Dar'a": {
+      "airports": [
+        "Dar'a International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Dar'a Branch)",
+        "Dar'a Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dar'a"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dar'a",
+        "Dar'a National Museum & Arts",
+        "Syria Cultural Heritage Center in Dar'a",
+        "Panoramic City Viewpoint - Dar'a"
+      ]
+    },
+    "Dayr az Zawr": {
+      "airports": [
+        "Dayr az Zawr International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Dayr az Zawr Branch)",
+        "Dayr az Zawr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dayr az Zawr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dayr az Zawr",
+        "Dayr az Zawr National Museum & Arts",
+        "Syria Cultural Heritage Center in Dayr az Zawr",
+        "Panoramic City Viewpoint - Dayr az Zawr"
+      ]
+    },
+    "Dimashq": {
+      "airports": [
+        "Dimashq International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Dimashq Branch)",
+        "Dimashq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dimashq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dimashq",
+        "Dimashq National Museum & Arts",
+        "Syria Cultural Heritage Center in Dimashq",
+        "Panoramic City Viewpoint - Dimashq"
+      ]
+    },
+    "Halab": {
+      "airports": [
+        "Halab International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Halab Branch)",
+        "Halab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Halab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Halab",
+        "Halab National Museum & Arts",
+        "Syria Cultural Heritage Center in Halab",
+        "Panoramic City Viewpoint - Halab"
+      ]
+    },
+    "Hamah": {
+      "airports": [
+        "Hamah International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Hamah Branch)",
+        "Hamah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hamah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hamah",
+        "Hamah National Museum & Arts",
+        "Syria Cultural Heritage Center in Hamah",
+        "Panoramic City Viewpoint - Hamah"
+      ]
+    },
+    "Hims": {
+      "airports": [
+        "Hims International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Hims Branch)",
+        "Hims Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hims"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hims",
+        "Hims National Museum & Arts",
+        "Syria Cultural Heritage Center in Hims",
+        "Panoramic City Viewpoint - Hims"
+      ]
+    },
+    "Idlib": {
+      "airports": [
+        "Idlib International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Idlib Branch)",
+        "Idlib Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Idlib"
+      ],
+      "touristSpots": [
+        "Historic Downtown Idlib",
+        "Idlib National Museum & Arts",
+        "Syria Cultural Heritage Center in Idlib",
+        "Panoramic City Viewpoint - Idlib"
+      ]
+    },
+    "Rif Dimashq": {
+      "airports": [
+        "Rif Dimashq International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Rif Dimashq Branch)",
+        "Rif Dimashq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rif Dimashq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rif Dimashq",
+        "Rif Dimashq National Museum & Arts",
+        "Syria Cultural Heritage Center in Rif Dimashq",
+        "Panoramic City Viewpoint - Rif Dimashq"
+      ]
+    },
+    "Tartus": {
+      "airports": [
+        "Tartus International Airport"
+      ],
+      "borders": [
+        "Syria Outbound Terminal (Tartus Branch)",
+        "Tartus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tartus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tartus",
+        "Tartus National Museum & Arts",
+        "Syria Cultural Heritage Center in Tartus",
+        "Panoramic City Viewpoint - Tartus"
+      ]
+    }
+  }
+}

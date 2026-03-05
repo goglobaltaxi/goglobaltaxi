@@ -1,0 +1,311 @@
+{
+  "country": "Moldova",
+  "iso2": "MD",
+  "iso3": "MDA",
+  "cities": {
+    "Anenii Noi": {
+      "airports": [
+        "Anenii Noi International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Anenii Noi Branch)",
+        "Anenii Noi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anenii Noi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anenii Noi",
+        "Anenii Noi National Museum & Arts",
+        "Moldova Cultural Heritage Center in Anenii Noi",
+        "Panoramic City Viewpoint - Anenii Noi"
+      ]
+    },
+    "Briceni": {
+      "airports": [
+        "Briceni International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Briceni Branch)",
+        "Briceni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Briceni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Briceni",
+        "Briceni National Museum & Arts",
+        "Moldova Cultural Heritage Center in Briceni",
+        "Panoramic City Viewpoint - Briceni"
+      ]
+    },
+    "Cahul": {
+      "airports": [
+        "Cahul International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Cahul Branch)",
+        "Cahul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cahul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cahul",
+        "Cahul National Museum & Arts",
+        "Moldova Cultural Heritage Center in Cahul",
+        "Panoramic City Viewpoint - Cahul"
+      ]
+    },
+    "Calarasi": {
+      "airports": [
+        "Calarasi International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Calarasi Branch)",
+        "Calarasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calarasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calarasi",
+        "Calarasi National Museum & Arts",
+        "Moldova Cultural Heritage Center in Calarasi",
+        "Panoramic City Viewpoint - Calarasi"
+      ]
+    },
+    "Ciorescu": {
+      "airports": [
+        "Ciorescu International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Ciorescu Branch)",
+        "Ciorescu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciorescu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciorescu",
+        "Ciorescu National Museum & Arts",
+        "Moldova Cultural Heritage Center in Ciorescu",
+        "Panoramic City Viewpoint - Ciorescu"
+      ]
+    },
+    "Cojusna": {
+      "airports": [
+        "Cojusna International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Cojusna Branch)",
+        "Cojusna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cojusna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cojusna",
+        "Cojusna National Museum & Arts",
+        "Moldova Cultural Heritage Center in Cojusna",
+        "Panoramic City Viewpoint - Cojusna"
+      ]
+    },
+    "Comrat": {
+      "airports": [
+        "Comrat International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Comrat Branch)",
+        "Comrat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Comrat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Comrat",
+        "Comrat National Museum & Arts",
+        "Moldova Cultural Heritage Center in Comrat",
+        "Panoramic City Viewpoint - Comrat"
+      ]
+    },
+    "Drochia": {
+      "airports": [
+        "Drochia International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Drochia Branch)",
+        "Drochia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drochia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drochia",
+        "Drochia National Museum & Arts",
+        "Moldova Cultural Heritage Center in Drochia",
+        "Panoramic City Viewpoint - Drochia"
+      ]
+    },
+    "Durlesti": {
+      "airports": [
+        "Durlesti International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Durlesti Branch)",
+        "Durlesti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durlesti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durlesti",
+        "Durlesti National Museum & Arts",
+        "Moldova Cultural Heritage Center in Durlesti",
+        "Panoramic City Viewpoint - Durlesti"
+      ]
+    },
+    "Ialoveni": {
+      "airports": [
+        "Ialoveni International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Ialoveni Branch)",
+        "Ialoveni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ialoveni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ialoveni",
+        "Ialoveni National Museum & Arts",
+        "Moldova Cultural Heritage Center in Ialoveni",
+        "Panoramic City Viewpoint - Ialoveni"
+      ]
+    },
+    "Magdacesti": {
+      "airports": [
+        "Magdacesti International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Magdacesti Branch)",
+        "Magdacesti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magdacesti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magdacesti",
+        "Magdacesti National Museum & Arts",
+        "Moldova Cultural Heritage Center in Magdacesti",
+        "Panoramic City Viewpoint - Magdacesti"
+      ]
+    },
+    "Nisporeni": {
+      "airports": [
+        "Nisporeni International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Nisporeni Branch)",
+        "Nisporeni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nisporeni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nisporeni",
+        "Nisporeni National Museum & Arts",
+        "Moldova Cultural Heritage Center in Nisporeni",
+        "Panoramic City Viewpoint - Nisporeni"
+      ]
+    },
+    "Orhei": {
+      "airports": [
+        "Orhei International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Orhei Branch)",
+        "Orhei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orhei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orhei",
+        "Orhei National Museum & Arts",
+        "Moldova Cultural Heritage Center in Orhei",
+        "Panoramic City Viewpoint - Orhei"
+      ]
+    },
+    "Soroca": {
+      "airports": [
+        "Soroca International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Soroca Branch)",
+        "Soroca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soroca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soroca",
+        "Soroca National Museum & Arts",
+        "Moldova Cultural Heritage Center in Soroca",
+        "Panoramic City Viewpoint - Soroca"
+      ]
+    },
+    "Straseni": {
+      "airports": [
+        "Straseni International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Straseni Branch)",
+        "Straseni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Straseni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Straseni",
+        "Straseni National Museum & Arts",
+        "Moldova Cultural Heritage Center in Straseni",
+        "Panoramic City Viewpoint - Straseni"
+      ]
+    },
+    "Tighina": {
+      "airports": [
+        "Tighina International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Tighina Branch)",
+        "Tighina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tighina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tighina",
+        "Tighina National Museum & Arts",
+        "Moldova Cultural Heritage Center in Tighina",
+        "Panoramic City Viewpoint - Tighina"
+      ]
+    },
+    "Tiraspol": {
+      "airports": [
+        "Tiraspol Airfield"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Tiraspol Branch)",
+        "Tiraspol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiraspol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiraspol",
+        "Tiraspol National Museum & Arts",
+        "Moldova Cultural Heritage Center in Tiraspol",
+        "Panoramic City Viewpoint - Tiraspol"
+      ]
+    },
+    "Voinescu": {
+      "airports": [
+        "Voinescu International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Voinescu Branch)",
+        "Voinescu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Voinescu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Voinescu",
+        "Voinescu National Museum & Arts",
+        "Moldova Cultural Heritage Center in Voinescu",
+        "Panoramic City Viewpoint - Voinescu"
+      ]
+    },
+    "Vulcanesti": {
+      "airports": [
+        "Vulcanesti International Airport"
+      ],
+      "borders": [
+        "Moldova Outbound Terminal (Vulcanesti Branch)",
+        "Vulcanesti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vulcanesti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vulcanesti",
+        "Vulcanesti National Museum & Arts",
+        "Moldova Cultural Heritage Center in Vulcanesti",
+        "Panoramic City Viewpoint - Vulcanesti"
+      ]
+    }
+  }
+}

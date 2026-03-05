@@ -1,0 +1,1015 @@
+{
+  "country": "Bangladesh",
+  "iso2": "BD",
+  "iso3": "BGD",
+  "cities": {
+    "Bagerhat": {
+      "airports": [
+        "Bagerhat International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Bagerhat Branch)",
+        "Bagerhat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagerhat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagerhat",
+        "Bagerhat National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Bagerhat",
+        "Panoramic City Viewpoint - Bagerhat"
+      ]
+    },
+    "Bandarban": {
+      "airports": [
+        "Bandarban International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Bandarban Branch)",
+        "Bandarban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandarban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandarban",
+        "Bandarban National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Bandarban",
+        "Panoramic City Viewpoint - Bandarban"
+      ]
+    },
+    "Barguna": {
+      "airports": [
+        "Barguna International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Barguna Branch)",
+        "Barguna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barguna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barguna",
+        "Barguna National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Barguna",
+        "Panoramic City Viewpoint - Barguna"
+      ]
+    },
+    "Barishal": {
+      "airports": [
+        "Barishal International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Barishal Branch)",
+        "Barishal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barishal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barishal",
+        "Barishal National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Barishal",
+        "Panoramic City Viewpoint - Barishal"
+      ]
+    },
+    "Bhola": {
+      "airports": [
+        "Bhola International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Bhola Branch)",
+        "Bhola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bhola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bhola",
+        "Bhola National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Bhola",
+        "Panoramic City Viewpoint - Bhola"
+      ]
+    },
+    "Bogura": {
+      "airports": [
+        "Bogura International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Bogura Branch)",
+        "Bogura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bogura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bogura",
+        "Bogura National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Bogura",
+        "Panoramic City Viewpoint - Bogura"
+      ]
+    },
+    "Brahmanbaria": {
+      "airports": [
+        "Brahmanbaria International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Brahmanbaria Branch)",
+        "Brahmanbaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brahmanbaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brahmanbaria",
+        "Brahmanbaria National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Brahmanbaria",
+        "Panoramic City Viewpoint - Brahmanbaria"
+      ]
+    },
+    "Chandpur": {
+      "airports": [
+        "Chandpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Chandpur Branch)",
+        "Chandpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chandpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chandpur",
+        "Chandpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Chandpur",
+        "Panoramic City Viewpoint - Chandpur"
+      ]
+    },
+    "Chapai Nawabganj": {
+      "airports": [
+        "Chapai Nawabganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Chapai Nawabganj Branch)",
+        "Chapai Nawabganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chapai Nawabganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chapai Nawabganj",
+        "Chapai Nawabganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Chapai Nawabganj",
+        "Panoramic City Viewpoint - Chapai Nawabganj"
+      ]
+    },
+    "Chattogram": {
+      "airports": [
+        "Chattogram International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Chattogram Branch)",
+        "Chattogram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chattogram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chattogram",
+        "Chattogram National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Chattogram",
+        "Panoramic City Viewpoint - Chattogram"
+      ]
+    },
+    "Chuadanga": {
+      "airports": [
+        "Chuadanga International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Chuadanga Branch)",
+        "Chuadanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuadanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuadanga",
+        "Chuadanga National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Chuadanga",
+        "Panoramic City Viewpoint - Chuadanga"
+      ]
+    },
+    "Cox's Bazar": {
+      "airports": [
+        "Cox's Bazar Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Cox's Bazar Branch)",
+        "Cox's Bazar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cox's Bazar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cox's Bazar",
+        "Cox's Bazar National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Cox's Bazar",
+        "Panoramic City Viewpoint - Cox's Bazar"
+      ]
+    },
+    "Cumilla": {
+      "airports": [
+        "Cumilla International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Cumilla Branch)",
+        "Cumilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cumilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cumilla",
+        "Cumilla National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Cumilla",
+        "Panoramic City Viewpoint - Cumilla"
+      ]
+    },
+    "Dinajpur": {
+      "airports": [
+        "Dinajpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Dinajpur Branch)",
+        "Dinajpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dinajpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dinajpur",
+        "Dinajpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Dinajpur",
+        "Panoramic City Viewpoint - Dinajpur"
+      ]
+    },
+    "Dhaka": {
+      "airports": [
+        "Hazrat Shahjalal International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Dhaka Branch)",
+        "Dhaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dhaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dhaka",
+        "Dhaka National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Dhaka",
+        "Panoramic City Viewpoint - Dhaka"
+      ]
+    },
+    "Faridpur": {
+      "airports": [
+        "Faridpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Faridpur Branch)",
+        "Faridpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Faridpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faridpur",
+        "Faridpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Faridpur",
+        "Panoramic City Viewpoint - Faridpur"
+      ]
+    },
+    "Feni": {
+      "airports": [
+        "Feni International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Feni Branch)",
+        "Feni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Feni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Feni",
+        "Feni National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Feni",
+        "Panoramic City Viewpoint - Feni"
+      ]
+    },
+    "Gaibandha": {
+      "airports": [
+        "Gaibandha International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Gaibandha Branch)",
+        "Gaibandha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaibandha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaibandha",
+        "Gaibandha National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Gaibandha",
+        "Panoramic City Viewpoint - Gaibandha"
+      ]
+    },
+    "Gazipur": {
+      "airports": [
+        "Gazipur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Gazipur Branch)",
+        "Gazipur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gazipur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gazipur",
+        "Gazipur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Gazipur",
+        "Panoramic City Viewpoint - Gazipur"
+      ]
+    },
+    "Gopalganj": {
+      "airports": [
+        "Gopalganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Gopalganj Branch)",
+        "Gopalganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gopalganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gopalganj",
+        "Gopalganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Gopalganj",
+        "Panoramic City Viewpoint - Gopalganj"
+      ]
+    },
+    "Habiganj": {
+      "airports": [
+        "Habiganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Habiganj Branch)",
+        "Habiganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Habiganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Habiganj",
+        "Habiganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Habiganj",
+        "Panoramic City Viewpoint - Habiganj"
+      ]
+    },
+    "Jamalpur": {
+      "airports": [
+        "Jamalpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Jamalpur Branch)",
+        "Jamalpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jamalpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jamalpur",
+        "Jamalpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Jamalpur",
+        "Panoramic City Viewpoint - Jamalpur"
+      ]
+    },
+    "Jashore": {
+      "airports": [
+        "Jashore International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Jashore Branch)",
+        "Jashore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jashore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jashore",
+        "Jashore National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Jashore",
+        "Panoramic City Viewpoint - Jashore"
+      ]
+    },
+    "Jhalokathi": {
+      "airports": [
+        "Jhalokathi International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Jhalokathi Branch)",
+        "Jhalokathi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jhalokathi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jhalokathi",
+        "Jhalokathi National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Jhalokathi",
+        "Panoramic City Viewpoint - Jhalokathi"
+      ]
+    },
+    "Jhenaidah": {
+      "airports": [
+        "Jhenaidah International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Jhenaidah Branch)",
+        "Jhenaidah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jhenaidah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jhenaidah",
+        "Jhenaidah National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Jhenaidah",
+        "Panoramic City Viewpoint - Jhenaidah"
+      ]
+    },
+    "Joypurhat": {
+      "airports": [
+        "Joypurhat International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Joypurhat Branch)",
+        "Joypurhat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Joypurhat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Joypurhat",
+        "Joypurhat National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Joypurhat",
+        "Panoramic City Viewpoint - Joypurhat"
+      ]
+    },
+    "Khagrachhari": {
+      "airports": [
+        "Khagrachhari International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Khagrachhari Branch)",
+        "Khagrachhari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khagrachhari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khagrachhari",
+        "Khagrachhari National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Khagrachhari",
+        "Panoramic City Viewpoint - Khagrachhari"
+      ]
+    },
+    "Khulna": {
+      "airports": [
+        "Khulna International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Khulna Branch)",
+        "Khulna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khulna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khulna",
+        "Khulna National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Khulna",
+        "Panoramic City Viewpoint - Khulna"
+      ]
+    },
+    "Kishoreganj": {
+      "airports": [
+        "Kishoreganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Kishoreganj Branch)",
+        "Kishoreganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kishoreganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kishoreganj",
+        "Kishoreganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Kishoreganj",
+        "Panoramic City Viewpoint - Kishoreganj"
+      ]
+    },
+    "Kurigram": {
+      "airports": [
+        "Kurigram International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Kurigram Branch)",
+        "Kurigram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kurigram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kurigram",
+        "Kurigram National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Kurigram",
+        "Panoramic City Viewpoint - Kurigram"
+      ]
+    },
+    "Kushtia": {
+      "airports": [
+        "Kushtia International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Kushtia Branch)",
+        "Kushtia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kushtia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kushtia",
+        "Kushtia National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Kushtia",
+        "Panoramic City Viewpoint - Kushtia"
+      ]
+    },
+    "Lakshmipur": {
+      "airports": [
+        "Lakshmipur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Lakshmipur Branch)",
+        "Lakshmipur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lakshmipur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lakshmipur",
+        "Lakshmipur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Lakshmipur",
+        "Panoramic City Viewpoint - Lakshmipur"
+      ]
+    },
+    "Lalmonirhat": {
+      "airports": [
+        "Lalmonirhat International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Lalmonirhat Branch)",
+        "Lalmonirhat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lalmonirhat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lalmonirhat",
+        "Lalmonirhat National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Lalmonirhat",
+        "Panoramic City Viewpoint - Lalmonirhat"
+      ]
+    },
+    "Madaripur": {
+      "airports": [
+        "Madaripur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Madaripur Branch)",
+        "Madaripur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madaripur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madaripur",
+        "Madaripur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Madaripur",
+        "Panoramic City Viewpoint - Madaripur"
+      ]
+    },
+    "Magura": {
+      "airports": [
+        "Magura International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Magura Branch)",
+        "Magura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magura",
+        "Magura National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Magura",
+        "Panoramic City Viewpoint - Magura"
+      ]
+    },
+    "Manikganj": {
+      "airports": [
+        "Manikganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Manikganj Branch)",
+        "Manikganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manikganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manikganj",
+        "Manikganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Manikganj",
+        "Panoramic City Viewpoint - Manikganj"
+      ]
+    },
+    "Meherpur": {
+      "airports": [
+        "Meherpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Meherpur Branch)",
+        "Meherpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meherpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meherpur",
+        "Meherpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Meherpur",
+        "Panoramic City Viewpoint - Meherpur"
+      ]
+    },
+    "Moulvibazar": {
+      "airports": [
+        "Moulvibazar International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Moulvibazar Branch)",
+        "Moulvibazar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moulvibazar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moulvibazar",
+        "Moulvibazar National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Moulvibazar",
+        "Panoramic City Viewpoint - Moulvibazar"
+      ]
+    },
+    "Munshiganj": {
+      "airports": [
+        "Munshiganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Munshiganj Branch)",
+        "Munshiganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Munshiganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Munshiganj",
+        "Munshiganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Munshiganj",
+        "Panoramic City Viewpoint - Munshiganj"
+      ]
+    },
+    "Mymensingh": {
+      "airports": [
+        "Mymensingh International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Mymensingh Branch)",
+        "Mymensingh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mymensingh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mymensingh",
+        "Mymensingh National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Mymensingh",
+        "Panoramic City Viewpoint - Mymensingh"
+      ]
+    },
+    "Naogaon": {
+      "airports": [
+        "Naogaon International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Naogaon Branch)",
+        "Naogaon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naogaon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naogaon",
+        "Naogaon National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Naogaon",
+        "Panoramic City Viewpoint - Naogaon"
+      ]
+    },
+    "Narayanganj": {
+      "airports": [
+        "Narayanganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Narayanganj Branch)",
+        "Narayanganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narayanganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narayanganj",
+        "Narayanganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Narayanganj",
+        "Panoramic City Viewpoint - Narayanganj"
+      ]
+    },
+    "Narsingdi": {
+      "airports": [
+        "Narsingdi International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Narsingdi Branch)",
+        "Narsingdi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narsingdi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narsingdi",
+        "Narsingdi National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Narsingdi",
+        "Panoramic City Viewpoint - Narsingdi"
+      ]
+    },
+    "Natore": {
+      "airports": [
+        "Natore International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Natore Branch)",
+        "Natore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Natore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Natore",
+        "Natore National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Natore",
+        "Panoramic City Viewpoint - Natore"
+      ]
+    },
+    "Netrokona": {
+      "airports": [
+        "Netrokona International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Netrokona Branch)",
+        "Netrokona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Netrokona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Netrokona",
+        "Netrokona National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Netrokona",
+        "Panoramic City Viewpoint - Netrokona"
+      ]
+    },
+    "Nilphamari": {
+      "airports": [
+        "Nilphamari International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Nilphamari Branch)",
+        "Nilphamari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nilphamari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nilphamari",
+        "Nilphamari National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Nilphamari",
+        "Panoramic City Viewpoint - Nilphamari"
+      ]
+    },
+    "Noakhali": {
+      "airports": [
+        "Noakhali International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Noakhali Branch)",
+        "Noakhali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noakhali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noakhali",
+        "Noakhali National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Noakhali",
+        "Panoramic City Viewpoint - Noakhali"
+      ]
+    },
+    "Pabna": {
+      "airports": [
+        "Pabna International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Pabna Branch)",
+        "Pabna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pabna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pabna",
+        "Pabna National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Pabna",
+        "Panoramic City Viewpoint - Pabna"
+      ]
+    },
+    "Panchagarh": {
+      "airports": [
+        "Panchagarh International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Panchagarh Branch)",
+        "Panchagarh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panchagarh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panchagarh",
+        "Panchagarh National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Panchagarh",
+        "Panoramic City Viewpoint - Panchagarh"
+      ]
+    },
+    "Patuakhali": {
+      "airports": [
+        "Patuakhali International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Patuakhali Branch)",
+        "Patuakhali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Patuakhali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Patuakhali",
+        "Patuakhali National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Patuakhali",
+        "Panoramic City Viewpoint - Patuakhali"
+      ]
+    },
+    "Pirojpur": {
+      "airports": [
+        "Pirojpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Pirojpur Branch)",
+        "Pirojpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pirojpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pirojpur",
+        "Pirojpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Pirojpur",
+        "Panoramic City Viewpoint - Pirojpur"
+      ]
+    },
+    "Rajbari": {
+      "airports": [
+        "Rajbari International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Rajbari Branch)",
+        "Rajbari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rajbari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rajbari",
+        "Rajbari National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Rajbari",
+        "Panoramic City Viewpoint - Rajbari"
+      ]
+    },
+    "Rajshahi": {
+      "airports": [
+        "Shah Makhdum Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Rajshahi Branch)",
+        "Rajshahi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rajshahi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rajshahi",
+        "Rajshahi National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Rajshahi",
+        "Panoramic City Viewpoint - Rajshahi"
+      ]
+    },
+    "Rangamati": {
+      "airports": [
+        "Rangamati International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Rangamati Branch)",
+        "Rangamati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rangamati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rangamati",
+        "Rangamati National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Rangamati",
+        "Panoramic City Viewpoint - Rangamati"
+      ]
+    },
+    "Rangpur": {
+      "airports": [
+        "Rangpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Rangpur Branch)",
+        "Rangpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rangpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rangpur",
+        "Rangpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Rangpur",
+        "Panoramic City Viewpoint - Rangpur"
+      ]
+    },
+    "Satkhira": {
+      "airports": [
+        "Satkhira International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Satkhira Branch)",
+        "Satkhira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Satkhira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Satkhira",
+        "Satkhira National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Satkhira",
+        "Panoramic City Viewpoint - Satkhira"
+      ]
+    },
+    "Shariatpur": {
+      "airports": [
+        "Shariatpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Shariatpur Branch)",
+        "Shariatpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shariatpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shariatpur",
+        "Shariatpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Shariatpur",
+        "Panoramic City Viewpoint - Shariatpur"
+      ]
+    },
+    "Sherpur": {
+      "airports": [
+        "Sherpur International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Sherpur Branch)",
+        "Sherpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sherpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sherpur",
+        "Sherpur National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Sherpur",
+        "Panoramic City Viewpoint - Sherpur"
+      ]
+    },
+    "Sirajganj": {
+      "airports": [
+        "Sirajganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Sirajganj Branch)",
+        "Sirajganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sirajganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sirajganj",
+        "Sirajganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Sirajganj",
+        "Panoramic City Viewpoint - Sirajganj"
+      ]
+    },
+    "Sunamganj": {
+      "airports": [
+        "Sunamganj International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Sunamganj Branch)",
+        "Sunamganj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sunamganj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sunamganj",
+        "Sunamganj National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Sunamganj",
+        "Panoramic City Viewpoint - Sunamganj"
+      ]
+    },
+    "Sylhet": {
+      "airports": [
+        "Osmany International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Sylhet Branch)",
+        "Sylhet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sylhet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sylhet",
+        "Sylhet National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Sylhet",
+        "Panoramic City Viewpoint - Sylhet"
+      ]
+    },
+    "Tangail": {
+      "airports": [
+        "Tangail International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Tangail Branch)",
+        "Tangail Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tangail"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tangail",
+        "Tangail National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Tangail",
+        "Panoramic City Viewpoint - Tangail"
+      ]
+    },
+    "Thakurgaon": {
+      "airports": [
+        "Thakurgaon International Airport"
+      ],
+      "borders": [
+        "Bangladesh Outbound Terminal (Thakurgaon Branch)",
+        "Thakurgaon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thakurgaon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thakurgaon",
+        "Thakurgaon National Museum & Arts",
+        "Bangladesh Cultural Heritage Center in Thakurgaon",
+        "Panoramic City Viewpoint - Thakurgaon"
+      ]
+    }
+  }
+}

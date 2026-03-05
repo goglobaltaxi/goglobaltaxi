@@ -1,0 +1,775 @@
+{
+  "country": "Latvia",
+  "iso2": "LV",
+  "iso3": "LVA",
+  "cities": {
+    "Adazi": {
+      "airports": [
+        "Adazi International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Adazi Branch)",
+        "Adazi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adazi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adazi",
+        "Adazi National Museum & Arts",
+        "Latvia Cultural Heritage Center in Adazi",
+        "Panoramic City Viewpoint - Adazi"
+      ]
+    },
+    "Agenskalns": {
+      "airports": [
+        "Agenskalns International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Agenskalns Branch)",
+        "Agenskalns Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agenskalns"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agenskalns",
+        "Agenskalns National Museum & Arts",
+        "Latvia Cultural Heritage Center in Agenskalns",
+        "Panoramic City Viewpoint - Agenskalns"
+      ]
+    },
+    "Aizkraukle": {
+      "airports": [
+        "Aizkraukle International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Aizkraukle Branch)",
+        "Aizkraukle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aizkraukle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aizkraukle",
+        "Aizkraukle National Museum & Arts",
+        "Latvia Cultural Heritage Center in Aizkraukle",
+        "Panoramic City Viewpoint - Aizkraukle"
+      ]
+    },
+    "Aizpute": {
+      "airports": [
+        "Aizpute International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Aizpute Branch)",
+        "Aizpute Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aizpute"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aizpute",
+        "Aizpute National Museum & Arts",
+        "Latvia Cultural Heritage Center in Aizpute",
+        "Panoramic City Viewpoint - Aizpute"
+      ]
+    },
+    "Baldone": {
+      "airports": [
+        "Baldone International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Baldone Branch)",
+        "Baldone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baldone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baldone",
+        "Baldone National Museum & Arts",
+        "Latvia Cultural Heritage Center in Baldone",
+        "Panoramic City Viewpoint - Baldone"
+      ]
+    },
+    "Balvi": {
+      "airports": [
+        "Balvi International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Balvi Branch)",
+        "Balvi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balvi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balvi",
+        "Balvi National Museum & Arts",
+        "Latvia Cultural Heritage Center in Balvi",
+        "Panoramic City Viewpoint - Balvi"
+      ]
+    },
+    "Bauska": {
+      "airports": [
+        "Bauska International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Bauska Branch)",
+        "Bauska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bauska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bauska",
+        "Bauska National Museum & Arts",
+        "Latvia Cultural Heritage Center in Bauska",
+        "Panoramic City Viewpoint - Bauska"
+      ]
+    },
+    "Brankas": {
+      "airports": [
+        "Brankas International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Brankas Branch)",
+        "Brankas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brankas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brankas",
+        "Brankas National Museum & Arts",
+        "Latvia Cultural Heritage Center in Brankas",
+        "Panoramic City Viewpoint - Brankas"
+      ]
+    },
+    "Carnikava": {
+      "airports": [
+        "Carnikava International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Carnikava Branch)",
+        "Carnikava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carnikava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carnikava",
+        "Carnikava National Museum & Arts",
+        "Latvia Cultural Heritage Center in Carnikava",
+        "Panoramic City Viewpoint - Carnikava"
+      ]
+    },
+    "Centrs": {
+      "airports": [
+        "Centrs International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Centrs Branch)",
+        "Centrs Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centrs"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centrs",
+        "Centrs National Museum & Arts",
+        "Latvia Cultural Heritage Center in Centrs",
+        "Panoramic City Viewpoint - Centrs"
+      ]
+    },
+    "Daugavpils": {
+      "airports": [
+        "Daugavpils International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Daugavpils Branch)",
+        "Daugavpils Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daugavpils"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daugavpils",
+        "Daugavpils National Museum & Arts",
+        "Latvia Cultural Heritage Center in Daugavpils",
+        "Panoramic City Viewpoint - Daugavpils"
+      ]
+    },
+    "Dobele": {
+      "airports": [
+        "Dobele International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Dobele Branch)",
+        "Dobele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dobele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dobele",
+        "Dobele National Museum & Arts",
+        "Latvia Cultural Heritage Center in Dobele",
+        "Panoramic City Viewpoint - Dobele"
+      ]
+    },
+    "Durbe": {
+      "airports": [
+        "Durbe International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Durbe Branch)",
+        "Durbe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durbe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durbe",
+        "Durbe National Museum & Arts",
+        "Latvia Cultural Heritage Center in Durbe",
+        "Panoramic City Viewpoint - Durbe"
+      ]
+    },
+    "Gulbene": {
+      "airports": [
+        "Gulbene International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Gulbene Branch)",
+        "Gulbene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gulbene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gulbene",
+        "Gulbene National Museum & Arts",
+        "Latvia Cultural Heritage Center in Gulbene",
+        "Panoramic City Viewpoint - Gulbene"
+      ]
+    },
+    "Ilguciems": {
+      "airports": [
+        "Ilguciems International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Ilguciems Branch)",
+        "Ilguciems Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilguciems"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilguciems",
+        "Ilguciems National Museum & Arts",
+        "Latvia Cultural Heritage Center in Ilguciems",
+        "Panoramic City Viewpoint - Ilguciems"
+      ]
+    },
+    "Izvalta": {
+      "airports": [
+        "Izvalta International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Izvalta Branch)",
+        "Izvalta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Izvalta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Izvalta",
+        "Izvalta National Museum & Arts",
+        "Latvia Cultural Heritage Center in Izvalta",
+        "Panoramic City Viewpoint - Izvalta"
+      ]
+    },
+    "Jaunolaine": {
+      "airports": [
+        "Jaunolaine International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Jaunolaine Branch)",
+        "Jaunolaine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jaunolaine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jaunolaine",
+        "Jaunolaine National Museum & Arts",
+        "Latvia Cultural Heritage Center in Jaunolaine",
+        "Panoramic City Viewpoint - Jaunolaine"
+      ]
+    },
+    "Jelgava": {
+      "airports": [
+        "Jelgava International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Jelgava Branch)",
+        "Jelgava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jelgava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jelgava",
+        "Jelgava National Museum & Arts",
+        "Latvia Cultural Heritage Center in Jelgava",
+        "Panoramic City Viewpoint - Jelgava"
+      ]
+    },
+    "Kandava": {
+      "airports": [
+        "Kandava International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Kandava Branch)",
+        "Kandava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kandava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandava",
+        "Kandava National Museum & Arts",
+        "Latvia Cultural Heritage Center in Kandava",
+        "Panoramic City Viewpoint - Kandava"
+      ]
+    },
+    "Kolka": {
+      "airports": [
+        "Kolka International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Kolka Branch)",
+        "Kolka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kolka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kolka",
+        "Kolka National Museum & Arts",
+        "Latvia Cultural Heritage Center in Kolka",
+        "Panoramic City Viewpoint - Kolka"
+      ]
+    },
+    "Lapmezciems": {
+      "airports": [
+        "Lapmezciems International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Lapmezciems Branch)",
+        "Lapmezciems Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lapmezciems"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lapmezciems",
+        "Lapmezciems National Museum & Arts",
+        "Latvia Cultural Heritage Center in Lapmezciems",
+        "Panoramic City Viewpoint - Lapmezciems"
+      ]
+    },
+    "Liepa": {
+      "airports": [
+        "Liepa International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Liepa Branch)",
+        "Liepa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liepa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liepa",
+        "Liepa National Museum & Arts",
+        "Latvia Cultural Heritage Center in Liepa",
+        "Panoramic City Viewpoint - Liepa"
+      ]
+    },
+    "Ludza": {
+      "airports": [
+        "Ludza International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Ludza Branch)",
+        "Ludza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ludza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ludza",
+        "Ludza National Museum & Arts",
+        "Latvia Cultural Heritage Center in Ludza",
+        "Panoramic City Viewpoint - Ludza"
+      ]
+    },
+    "Madona": {
+      "airports": [
+        "Madona International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Madona Branch)",
+        "Madona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madona",
+        "Madona National Museum & Arts",
+        "Latvia Cultural Heritage Center in Madona",
+        "Panoramic City Viewpoint - Madona"
+      ]
+    },
+    "Malpils": {
+      "airports": [
+        "Malpils International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Malpils Branch)",
+        "Malpils Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malpils"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malpils",
+        "Malpils National Museum & Arts",
+        "Latvia Cultural Heritage Center in Malpils",
+        "Panoramic City Viewpoint - Malpils"
+      ]
+    },
+    "Malta": {
+      "airports": [
+        "Malta International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Malta Branch)",
+        "Malta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malta",
+        "Malta National Museum & Arts",
+        "Latvia Cultural Heritage Center in Malta",
+        "Panoramic City Viewpoint - Malta"
+      ]
+    },
+    "Marupe": {
+      "airports": [
+        "Marupe International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Marupe Branch)",
+        "Marupe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marupe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marupe",
+        "Marupe National Museum & Arts",
+        "Latvia Cultural Heritage Center in Marupe",
+        "Panoramic City Viewpoint - Marupe"
+      ]
+    },
+    "Mazsalaca": {
+      "airports": [
+        "Mazsalaca International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Mazsalaca Branch)",
+        "Mazsalaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mazsalaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mazsalaca",
+        "Mazsalaca National Museum & Arts",
+        "Latvia Cultural Heritage Center in Mazsalaca",
+        "Panoramic City Viewpoint - Mazsalaca"
+      ]
+    },
+    "Ogre": {
+      "airports": [
+        "Ogre International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Ogre Branch)",
+        "Ogre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ogre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ogre",
+        "Ogre National Museum & Arts",
+        "Latvia Cultural Heritage Center in Ogre",
+        "Panoramic City Viewpoint - Ogre"
+      ]
+    },
+    "Olaine": {
+      "airports": [
+        "Olaine International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Olaine Branch)",
+        "Olaine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olaine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olaine",
+        "Olaine National Museum & Arts",
+        "Latvia Cultural Heritage Center in Olaine",
+        "Panoramic City Viewpoint - Olaine"
+      ]
+    },
+    "Ozolnieki": {
+      "airports": [
+        "Ozolnieki International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Ozolnieki Branch)",
+        "Ozolnieki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ozolnieki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ozolnieki",
+        "Ozolnieki National Museum & Arts",
+        "Latvia Cultural Heritage Center in Ozolnieki",
+        "Panoramic City Viewpoint - Ozolnieki"
+      ]
+    },
+    "Pilsrundale": {
+      "airports": [
+        "Pilsrundale International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Pilsrundale Branch)",
+        "Pilsrundale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pilsrundale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pilsrundale",
+        "Pilsrundale National Museum & Arts",
+        "Latvia Cultural Heritage Center in Pilsrundale",
+        "Panoramic City Viewpoint - Pilsrundale"
+      ]
+    },
+    "Priedkalne": {
+      "airports": [
+        "Priedkalne International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Priedkalne Branch)",
+        "Priedkalne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Priedkalne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Priedkalne",
+        "Priedkalne National Museum & Arts",
+        "Latvia Cultural Heritage Center in Priedkalne",
+        "Panoramic City Viewpoint - Priedkalne"
+      ]
+    },
+    "Pure": {
+      "airports": [
+        "Pure International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Pure Branch)",
+        "Pure Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pure"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pure",
+        "Pure National Museum & Arts",
+        "Latvia Cultural Heritage Center in Pure",
+        "Panoramic City Viewpoint - Pure"
+      ]
+    },
+    "Riga": {
+      "airports": [
+        "Riga International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Riga Branch)",
+        "Riga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riga",
+        "Riga National Museum & Arts",
+        "Latvia Cultural Heritage Center in Riga",
+        "Panoramic City Viewpoint - Riga"
+      ]
+    },
+    "Salaspils": {
+      "airports": [
+        "Salaspils International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Salaspils Branch)",
+        "Salaspils Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salaspils"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salaspils",
+        "Salaspils National Museum & Arts",
+        "Latvia Cultural Heritage Center in Salaspils",
+        "Panoramic City Viewpoint - Salaspils"
+      ]
+    },
+    "Saldus": {
+      "airports": [
+        "Saldus International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Saldus Branch)",
+        "Saldus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saldus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saldus",
+        "Saldus National Museum & Arts",
+        "Latvia Cultural Heritage Center in Saldus",
+        "Panoramic City Viewpoint - Saldus"
+      ]
+    },
+    "Sigulda": {
+      "airports": [
+        "Sigulda International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Sigulda Branch)",
+        "Sigulda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sigulda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sigulda",
+        "Sigulda National Museum & Arts",
+        "Latvia Cultural Heritage Center in Sigulda",
+        "Panoramic City Viewpoint - Sigulda"
+      ]
+    },
+    "Smiltene": {
+      "airports": [
+        "Smiltene International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Smiltene Branch)",
+        "Smiltene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smiltene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smiltene",
+        "Smiltene National Museum & Arts",
+        "Latvia Cultural Heritage Center in Smiltene",
+        "Panoramic City Viewpoint - Smiltene"
+      ]
+    },
+    "Stalgene": {
+      "airports": [
+        "Stalgene International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Stalgene Branch)",
+        "Stalgene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stalgene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stalgene",
+        "Stalgene National Museum & Arts",
+        "Latvia Cultural Heritage Center in Stalgene",
+        "Panoramic City Viewpoint - Stalgene"
+      ]
+    },
+    "Talsi": {
+      "airports": [
+        "Talsi International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Talsi Branch)",
+        "Talsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talsi",
+        "Talsi National Museum & Arts",
+        "Latvia Cultural Heritage Center in Talsi",
+        "Panoramic City Viewpoint - Talsi"
+      ]
+    },
+    "Tukums": {
+      "airports": [
+        "Jūrmala Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Tukums Branch)",
+        "Tukums Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tukums"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tukums",
+        "Tukums National Museum & Arts",
+        "Latvia Cultural Heritage Center in Tukums",
+        "Panoramic City Viewpoint - Tukums"
+      ]
+    },
+    "Valka": {
+      "airports": [
+        "Valka International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Valka Branch)",
+        "Valka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valka",
+        "Valka National Museum & Arts",
+        "Latvia Cultural Heritage Center in Valka",
+        "Panoramic City Viewpoint - Valka"
+      ]
+    },
+    "Valmiera": {
+      "airports": [
+        "Valmiera International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Valmiera Branch)",
+        "Valmiera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valmiera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valmiera",
+        "Valmiera National Museum & Arts",
+        "Latvia Cultural Heritage Center in Valmiera",
+        "Panoramic City Viewpoint - Valmiera"
+      ]
+    },
+    "Varsava": {
+      "airports": [
+        "Varsava International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Varsava Branch)",
+        "Varsava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varsava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varsava",
+        "Varsava National Museum & Arts",
+        "Latvia Cultural Heritage Center in Varsava",
+        "Panoramic City Viewpoint - Varsava"
+      ]
+    },
+    "Ventspils": {
+      "airports": [
+        "Ventspils International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Ventspils Branch)",
+        "Ventspils Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ventspils"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ventspils",
+        "Ventspils National Museum & Arts",
+        "Latvia Cultural Heritage Center in Ventspils",
+        "Panoramic City Viewpoint - Ventspils"
+      ]
+    },
+    "Zasa": {
+      "airports": [
+        "Zasa International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Zasa Branch)",
+        "Zasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zasa",
+        "Zasa National Museum & Arts",
+        "Latvia Cultural Heritage Center in Zasa",
+        "Panoramic City Viewpoint - Zasa"
+      ]
+    },
+    "Zilupe": {
+      "airports": [
+        "Zilupe International Airport"
+      ],
+      "borders": [
+        "Latvia Outbound Terminal (Zilupe Branch)",
+        "Zilupe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zilupe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zilupe",
+        "Zilupe National Museum & Arts",
+        "Latvia Cultural Heritage Center in Zilupe",
+        "Panoramic City Viewpoint - Zilupe"
+      ]
+    }
+  }
+}

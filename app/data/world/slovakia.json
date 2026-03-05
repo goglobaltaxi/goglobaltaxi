@@ -1,0 +1,3687 @@
+{
+  "country": "Slovakia",
+  "iso2": "SK",
+  "iso3": "SVK",
+  "cities": {
+    "Bahon": {
+      "airports": [
+        "Bahon International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bahon Branch)",
+        "Bahon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bahon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahon",
+        "Bahon National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bahon",
+        "Panoramic City Viewpoint - Bahon"
+      ]
+    },
+    "Baka": {
+      "airports": [
+        "Baka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Baka Branch)",
+        "Baka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baka",
+        "Baka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Baka",
+        "Panoramic City Viewpoint - Baka"
+      ]
+    },
+    "Banovce nad Bebravou": {
+      "airports": [
+        "Banovce nad Bebravou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Banovce nad Bebravou Branch)",
+        "Banovce nad Bebravou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banovce nad Bebravou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banovce nad Bebravou",
+        "Banovce nad Bebravou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Banovce nad Bebravou",
+        "Panoramic City Viewpoint - Banovce nad Bebravou"
+      ]
+    },
+    "Bardejov": {
+      "airports": [
+        "Bardejov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bardejov Branch)",
+        "Bardejov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bardejov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bardejov",
+        "Bardejov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bardejov",
+        "Panoramic City Viewpoint - Bardejov"
+      ]
+    },
+    "Bela": {
+      "airports": [
+        "Bela International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bela Branch)",
+        "Bela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bela",
+        "Bela National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bela",
+        "Panoramic City Viewpoint - Bela"
+      ]
+    },
+    "Beladice": {
+      "airports": [
+        "Beladice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Beladice Branch)",
+        "Beladice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beladice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beladice",
+        "Beladice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Beladice",
+        "Panoramic City Viewpoint - Beladice"
+      ]
+    },
+    "Bernolakovo": {
+      "airports": [
+        "Bernolakovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bernolakovo Branch)",
+        "Bernolakovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bernolakovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bernolakovo",
+        "Bernolakovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bernolakovo",
+        "Panoramic City Viewpoint - Bernolakovo"
+      ]
+    },
+    "Besenov": {
+      "airports": [
+        "Besenov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Besenov Branch)",
+        "Besenov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Besenov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Besenov",
+        "Besenov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Besenov",
+        "Panoramic City Viewpoint - Besenov"
+      ]
+    },
+    "Blatnica": {
+      "airports": [
+        "Blatnica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Blatnica Branch)",
+        "Blatnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blatnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blatnica",
+        "Blatnica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Blatnica",
+        "Panoramic City Viewpoint - Blatnica"
+      ]
+    },
+    "Bobrov": {
+      "airports": [
+        "Bobrov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bobrov Branch)",
+        "Bobrov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bobrov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bobrov",
+        "Bobrov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bobrov",
+        "Panoramic City Viewpoint - Bobrov"
+      ]
+    },
+    "Bohdanovce": {
+      "airports": [
+        "Bohdanovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bohdanovce Branch)",
+        "Bohdanovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bohdanovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bohdanovce",
+        "Bohdanovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bohdanovce",
+        "Panoramic City Viewpoint - Bohdanovce"
+      ]
+    },
+    "Boleraz": {
+      "airports": [
+        "Boleraz International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Boleraz Branch)",
+        "Boleraz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boleraz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boleraz",
+        "Boleraz National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Boleraz",
+        "Panoramic City Viewpoint - Boleraz"
+      ]
+    },
+    "Borovce": {
+      "airports": [
+        "Borovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Borovce Branch)",
+        "Borovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borovce",
+        "Borovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Borovce",
+        "Panoramic City Viewpoint - Borovce"
+      ]
+    },
+    "Branc": {
+      "airports": [
+        "Branc International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Branc Branch)",
+        "Branc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Branc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Branc",
+        "Branc National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Branc",
+        "Panoramic City Viewpoint - Branc"
+      ]
+    },
+    "Bratislava": {
+      "airports": [
+        "M. R. Štefánik Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bratislava Branch)",
+        "Bratislava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bratislava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bratislava",
+        "Bratislava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bratislava",
+        "Panoramic City Viewpoint - Bratislava"
+      ]
+    },
+    "Brezno": {
+      "airports": [
+        "Brezno International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Brezno Branch)",
+        "Brezno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brezno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brezno",
+        "Brezno National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Brezno",
+        "Panoramic City Viewpoint - Brezno"
+      ]
+    },
+    "Brezova pod Bradlom": {
+      "airports": [
+        "Brezova pod Bradlom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Brezova pod Bradlom Branch)",
+        "Brezova pod Bradlom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brezova pod Bradlom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brezova pod Bradlom",
+        "Brezova pod Bradlom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Brezova pod Bradlom",
+        "Panoramic City Viewpoint - Brezova pod Bradlom"
+      ]
+    },
+    "Bystricka": {
+      "airports": [
+        "Bystricka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Bystricka Branch)",
+        "Bystricka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bystricka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bystricka",
+        "Bystricka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Bystricka",
+        "Panoramic City Viewpoint - Bystricka"
+      ]
+    },
+    "Cecejovce": {
+      "airports": [
+        "Cecejovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cecejovce Branch)",
+        "Cecejovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cecejovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cecejovce",
+        "Cecejovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cecejovce",
+        "Panoramic City Viewpoint - Cecejovce"
+      ]
+    },
+    "Cechynce": {
+      "airports": [
+        "Cechynce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cechynce Branch)",
+        "Cechynce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cechynce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cechynce",
+        "Cechynce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cechynce",
+        "Panoramic City Viewpoint - Cechynce"
+      ]
+    },
+    "Cerova": {
+      "airports": [
+        "Cerova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cerova Branch)",
+        "Cerova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerova",
+        "Cerova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cerova",
+        "Panoramic City Viewpoint - Cerova"
+      ]
+    },
+    "Cerveny Hradok": {
+      "airports": [
+        "Cerveny Hradok International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cerveny Hradok Branch)",
+        "Cerveny Hradok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerveny Hradok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerveny Hradok",
+        "Cerveny Hradok National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cerveny Hradok",
+        "Panoramic City Viewpoint - Cerveny Hradok"
+      ]
+    },
+    "Cerveny Kamen": {
+      "airports": [
+        "Cerveny Kamen International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cerveny Kamen Branch)",
+        "Cerveny Kamen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerveny Kamen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerveny Kamen",
+        "Cerveny Kamen National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cerveny Kamen",
+        "Panoramic City Viewpoint - Cerveny Kamen"
+      ]
+    },
+    "Chlebnice": {
+      "airports": [
+        "Chlebnice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Chlebnice Branch)",
+        "Chlebnice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chlebnice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chlebnice",
+        "Chlebnice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Chlebnice",
+        "Panoramic City Viewpoint - Chlebnice"
+      ]
+    },
+    "Chorvatsky Grob": {
+      "airports": [
+        "Chorvatsky Grob International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Chorvatsky Grob Branch)",
+        "Chorvatsky Grob Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chorvatsky Grob"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chorvatsky Grob",
+        "Chorvatsky Grob National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Chorvatsky Grob",
+        "Panoramic City Viewpoint - Chorvatsky Grob"
+      ]
+    },
+    "Chtelnica": {
+      "airports": [
+        "Chtelnica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Chtelnica Branch)",
+        "Chtelnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chtelnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chtelnica",
+        "Chtelnica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Chtelnica",
+        "Panoramic City Viewpoint - Chtelnica"
+      ]
+    },
+    "Cifer": {
+      "airports": [
+        "Cifer International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Cifer Branch)",
+        "Cifer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cifer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cifer",
+        "Cifer National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Cifer",
+        "Panoramic City Viewpoint - Cifer"
+      ]
+    },
+    "Detva": {
+      "airports": [
+        "Detva International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Detva Branch)",
+        "Detva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Detva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Detva",
+        "Detva National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Detva",
+        "Panoramic City Viewpoint - Detva"
+      ]
+    },
+    "Diakovce": {
+      "airports": [
+        "Diakovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Diakovce Branch)",
+        "Diakovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diakovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diakovce",
+        "Diakovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Diakovce",
+        "Panoramic City Viewpoint - Diakovce"
+      ]
+    },
+    "Diviaky nad Nitricou": {
+      "airports": [
+        "Diviaky nad Nitricou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Diviaky nad Nitricou Branch)",
+        "Diviaky nad Nitricou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diviaky nad Nitricou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diviaky nad Nitricou",
+        "Diviaky nad Nitricou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Diviaky nad Nitricou",
+        "Panoramic City Viewpoint - Diviaky nad Nitricou"
+      ]
+    },
+    "Dlha nad Oravou": {
+      "airports": [
+        "Dlha nad Oravou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dlha nad Oravou Branch)",
+        "Dlha nad Oravou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dlha nad Oravou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dlha nad Oravou",
+        "Dlha nad Oravou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dlha nad Oravou",
+        "Panoramic City Viewpoint - Dlha nad Oravou"
+      ]
+    },
+    "Dlhe Klcovo": {
+      "airports": [
+        "Dlhe Klcovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dlhe Klcovo Branch)",
+        "Dlhe Klcovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dlhe Klcovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dlhe Klcovo",
+        "Dlhe Klcovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dlhe Klcovo",
+        "Panoramic City Viewpoint - Dlhe Klcovo"
+      ]
+    },
+    "Dlhe nad Cirochou": {
+      "airports": [
+        "Dlhe nad Cirochou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dlhe nad Cirochou Branch)",
+        "Dlhe nad Cirochou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dlhe nad Cirochou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dlhe nad Cirochou",
+        "Dlhe nad Cirochou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dlhe nad Cirochou",
+        "Panoramic City Viewpoint - Dlhe nad Cirochou"
+      ]
+    },
+    "Dolna Marikova": {
+      "airports": [
+        "Dolna Marikova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolna Marikova Branch)",
+        "Dolna Marikova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolna Marikova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolna Marikova",
+        "Dolna Marikova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolna Marikova",
+        "Panoramic City Viewpoint - Dolna Marikova"
+      ]
+    },
+    "Dolna Streda": {
+      "airports": [
+        "Dolna Streda International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolna Streda Branch)",
+        "Dolna Streda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolna Streda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolna Streda",
+        "Dolna Streda National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolna Streda",
+        "Panoramic City Viewpoint - Dolna Streda"
+      ]
+    },
+    "Dolne Oresany": {
+      "airports": [
+        "Dolne Oresany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolne Oresany Branch)",
+        "Dolne Oresany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolne Oresany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolne Oresany",
+        "Dolne Oresany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolne Oresany",
+        "Panoramic City Viewpoint - Dolne Oresany"
+      ]
+    },
+    "Dolne Vestenice": {
+      "airports": [
+        "Dolne Vestenice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolne Vestenice Branch)",
+        "Dolne Vestenice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolne Vestenice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolne Vestenice",
+        "Dolne Vestenice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolne Vestenice",
+        "Panoramic City Viewpoint - Dolne Vestenice"
+      ]
+    },
+    "Dolny Hricov": {
+      "airports": [
+        "Dolny Hricov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolny Hricov Branch)",
+        "Dolny Hricov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolny Hricov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolny Hricov",
+        "Dolny Hricov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolny Hricov",
+        "Panoramic City Viewpoint - Dolny Hricov"
+      ]
+    },
+    "Dolny Stal": {
+      "airports": [
+        "Dolny Stal International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Dolny Stal Branch)",
+        "Dolny Stal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolny Stal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolny Stal",
+        "Dolny Stal National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Dolny Stal",
+        "Panoramic City Viewpoint - Dolny Stal"
+      ]
+    },
+    "Druzstevna pri Hornade": {
+      "airports": [
+        "Druzstevna pri Hornade International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Druzstevna pri Hornade Branch)",
+        "Druzstevna pri Hornade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Druzstevna pri Hornade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Druzstevna pri Hornade",
+        "Druzstevna pri Hornade National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Druzstevna pri Hornade",
+        "Panoramic City Viewpoint - Druzstevna pri Hornade"
+      ]
+    },
+    "Eliasovce": {
+      "airports": [
+        "Eliasovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Eliasovce Branch)",
+        "Eliasovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eliasovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eliasovce",
+        "Eliasovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Eliasovce",
+        "Panoramic City Viewpoint - Eliasovce"
+      ]
+    },
+    "Fintice": {
+      "airports": [
+        "Fintice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Fintice Branch)",
+        "Fintice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fintice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fintice",
+        "Fintice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Fintice",
+        "Panoramic City Viewpoint - Fintice"
+      ]
+    },
+    "Galanta": {
+      "airports": [
+        "Galanta International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Galanta Branch)",
+        "Galanta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Galanta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Galanta",
+        "Galanta National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Galanta",
+        "Panoramic City Viewpoint - Galanta"
+      ]
+    },
+    "Gbely": {
+      "airports": [
+        "Gbely International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Gbely Branch)",
+        "Gbely Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gbely"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gbely",
+        "Gbely National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Gbely",
+        "Panoramic City Viewpoint - Gbely"
+      ]
+    },
+    "Gelnica": {
+      "airports": [
+        "Gelnica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Gelnica Branch)",
+        "Gelnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gelnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gelnica",
+        "Gelnica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Gelnica",
+        "Panoramic City Viewpoint - Gelnica"
+      ]
+    },
+    "Giraltovce": {
+      "airports": [
+        "Giraltovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Giraltovce Branch)",
+        "Giraltovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giraltovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giraltovce",
+        "Giraltovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Giraltovce",
+        "Panoramic City Viewpoint - Giraltovce"
+      ]
+    },
+    "Golianovo": {
+      "airports": [
+        "Golianovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Golianovo Branch)",
+        "Golianovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Golianovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Golianovo",
+        "Golianovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Golianovo",
+        "Panoramic City Viewpoint - Golianovo"
+      ]
+    },
+    "Handlova": {
+      "airports": [
+        "Handlova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Handlova Branch)",
+        "Handlova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Handlova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Handlova",
+        "Handlova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Handlova",
+        "Panoramic City Viewpoint - Handlova"
+      ]
+    },
+    "Hencovce": {
+      "airports": [
+        "Hencovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hencovce Branch)",
+        "Hencovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hencovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hencovce",
+        "Hencovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hencovce",
+        "Panoramic City Viewpoint - Hencovce"
+      ]
+    },
+    "Hlinik": {
+      "airports": [
+        "Hlinik International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hlinik Branch)",
+        "Hlinik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hlinik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hlinik",
+        "Hlinik National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hlinik",
+        "Panoramic City Viewpoint - Hlinik"
+      ]
+    },
+    "Hlinik nad Hronom": {
+      "airports": [
+        "Hlinik nad Hronom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hlinik nad Hronom Branch)",
+        "Hlinik nad Hronom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hlinik nad Hronom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hlinik nad Hronom",
+        "Hlinik nad Hronom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hlinik nad Hronom",
+        "Panoramic City Viewpoint - Hlinik nad Hronom"
+      ]
+    },
+    "Hlohovec": {
+      "airports": [
+        "Hlohovec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hlohovec Branch)",
+        "Hlohovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hlohovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hlohovec",
+        "Hlohovec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hlohovec",
+        "Panoramic City Viewpoint - Hlohovec"
+      ]
+    },
+    "Holic": {
+      "airports": [
+        "Holic International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Holic Branch)",
+        "Holic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holic",
+        "Holic National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Holic",
+        "Panoramic City Viewpoint - Holic"
+      ]
+    },
+    "Holice": {
+      "airports": [
+        "Holice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Holice Branch)",
+        "Holice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holice",
+        "Holice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Holice",
+        "Panoramic City Viewpoint - Holice"
+      ]
+    },
+    "Horna Lehota": {
+      "airports": [
+        "Horna Lehota International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Horna Lehota Branch)",
+        "Horna Lehota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horna Lehota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horna Lehota",
+        "Horna Lehota National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Horna Lehota",
+        "Panoramic City Viewpoint - Horna Lehota"
+      ]
+    },
+    "Horna Stubna": {
+      "airports": [
+        "Horna Stubna International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Horna Stubna Branch)",
+        "Horna Stubna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horna Stubna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horna Stubna",
+        "Horna Stubna National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Horna Stubna",
+        "Panoramic City Viewpoint - Horna Stubna"
+      ]
+    },
+    "Horne Oresany": {
+      "airports": [
+        "Horne Oresany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Horne Oresany Branch)",
+        "Horne Oresany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horne Oresany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horne Oresany",
+        "Horne Oresany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Horne Oresany",
+        "Panoramic City Viewpoint - Horne Oresany"
+      ]
+    },
+    "Horne Saliby": {
+      "airports": [
+        "Horne Saliby International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Horne Saliby Branch)",
+        "Horne Saliby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horne Saliby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horne Saliby",
+        "Horne Saliby National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Horne Saliby",
+        "Panoramic City Viewpoint - Horne Saliby"
+      ]
+    },
+    "Horny Smokovec": {
+      "airports": [
+        "Horny Smokovec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Horny Smokovec Branch)",
+        "Horny Smokovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horny Smokovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horny Smokovec",
+        "Horny Smokovec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Horny Smokovec",
+        "Panoramic City Viewpoint - Horny Smokovec"
+      ]
+    },
+    "Hradiste": {
+      "airports": [
+        "Hradiste International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hradiste Branch)",
+        "Hradiste Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hradiste"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hradiste",
+        "Hradiste National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hradiste",
+        "Panoramic City Viewpoint - Hradiste"
+      ]
+    },
+    "Hrinova": {
+      "airports": [
+        "Hrinova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hrinova Branch)",
+        "Hrinova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrinova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrinova",
+        "Hrinova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hrinova",
+        "Panoramic City Viewpoint - Hrinova"
+      ]
+    },
+    "Hrochot,Slovakia": {
+      "airports": [
+        "Hrochot,Slovakia International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hrochot,Slovakia Branch)",
+        "Hrochot,Slovakia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrochot,Slovakia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrochot,Slovakia",
+        "Hrochot,Slovakia National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hrochot,Slovakia",
+        "Panoramic City Viewpoint - Hrochot,Slovakia"
+      ]
+    },
+    "Hruby Sur": {
+      "airports": [
+        "Hruby Sur International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Hruby Sur Branch)",
+        "Hruby Sur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hruby Sur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hruby Sur",
+        "Hruby Sur National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Hruby Sur",
+        "Panoramic City Viewpoint - Hruby Sur"
+      ]
+    },
+    "Ilava": {
+      "airports": [
+        "Ilava International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ilava Branch)",
+        "Ilava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilava",
+        "Ilava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ilava",
+        "Panoramic City Viewpoint - Ilava"
+      ]
+    },
+    "Istebne": {
+      "airports": [
+        "Istebne International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Istebne Branch)",
+        "Istebne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Istebne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Istebne",
+        "Istebne National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Istebne",
+        "Panoramic City Viewpoint - Istebne"
+      ]
+    },
+    "Ivanka pri Dunaji": {
+      "airports": [
+        "Ivanka pri Dunaji International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ivanka pri Dunaji Branch)",
+        "Ivanka pri Dunaji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivanka pri Dunaji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivanka pri Dunaji",
+        "Ivanka pri Dunaji National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ivanka pri Dunaji",
+        "Panoramic City Viewpoint - Ivanka pri Dunaji"
+      ]
+    },
+    "Jablonove": {
+      "airports": [
+        "Jablonove International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jablonove Branch)",
+        "Jablonove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jablonove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jablonove",
+        "Jablonove National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jablonove",
+        "Panoramic City Viewpoint - Jablonove"
+      ]
+    },
+    "Jacovce": {
+      "airports": [
+        "Jacovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jacovce Branch)",
+        "Jacovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jacovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jacovce",
+        "Jacovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jacovce",
+        "Panoramic City Viewpoint - Jacovce"
+      ]
+    },
+    "Jasenica": {
+      "airports": [
+        "Jasenica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jasenica Branch)",
+        "Jasenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jasenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jasenica",
+        "Jasenica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jasenica",
+        "Panoramic City Viewpoint - Jasenica"
+      ]
+    },
+    "Jaslovske Bohunice": {
+      "airports": [
+        "Jaslovske Bohunice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jaslovske Bohunice Branch)",
+        "Jaslovske Bohunice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jaslovske Bohunice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jaslovske Bohunice",
+        "Jaslovske Bohunice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jaslovske Bohunice",
+        "Panoramic City Viewpoint - Jaslovske Bohunice"
+      ]
+    },
+    "Jelenec": {
+      "airports": [
+        "Jelenec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jelenec Branch)",
+        "Jelenec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jelenec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jelenec",
+        "Jelenec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jelenec",
+        "Panoramic City Viewpoint - Jelenec"
+      ]
+    },
+    "Jelka": {
+      "airports": [
+        "Jelka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Jelka Branch)",
+        "Jelka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jelka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jelka",
+        "Jelka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Jelka",
+        "Panoramic City Viewpoint - Jelka"
+      ]
+    },
+    "Kajal": {
+      "airports": [
+        "Kajal International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kajal Branch)",
+        "Kajal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kajal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kajal",
+        "Kajal National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kajal",
+        "Panoramic City Viewpoint - Kajal"
+      ]
+    },
+    "Kanianka": {
+      "airports": [
+        "Kanianka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kanianka Branch)",
+        "Kanianka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kanianka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kanianka",
+        "Kanianka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kanianka",
+        "Panoramic City Viewpoint - Kanianka"
+      ]
+    },
+    "Klatova Nova Ves": {
+      "airports": [
+        "Klatova Nova Ves International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Klatova Nova Ves Branch)",
+        "Klatova Nova Ves Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klatova Nova Ves"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klatova Nova Ves",
+        "Klatova Nova Ves National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Klatova Nova Ves",
+        "Panoramic City Viewpoint - Klatova Nova Ves"
+      ]
+    },
+    "Klokoc": {
+      "airports": [
+        "Klokoc International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Klokoc Branch)",
+        "Klokoc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klokoc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klokoc",
+        "Klokoc National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Klokoc",
+        "Panoramic City Viewpoint - Klokoc"
+      ]
+    },
+    "Klokocov": {
+      "airports": [
+        "Klokocov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Klokocov Branch)",
+        "Klokocov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klokocov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klokocov",
+        "Klokocov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Klokocov",
+        "Panoramic City Viewpoint - Klokocov"
+      ]
+    },
+    "Kolarovo": {
+      "airports": [
+        "Kolarovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kolarovo Branch)",
+        "Kolarovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kolarovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kolarovo",
+        "Kolarovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kolarovo",
+        "Panoramic City Viewpoint - Kolarovo"
+      ]
+    },
+    "Komjatice": {
+      "airports": [
+        "Komjatice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Komjatice Branch)",
+        "Komjatice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Komjatice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Komjatice",
+        "Komjatice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Komjatice",
+        "Panoramic City Viewpoint - Komjatice"
+      ]
+    },
+    "Kopcany": {
+      "airports": [
+        "Kopcany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kopcany Branch)",
+        "Kopcany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kopcany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kopcany",
+        "Kopcany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kopcany",
+        "Panoramic City Viewpoint - Kopcany"
+      ]
+    },
+    "Kosicka Nova Ves": {
+      "airports": [
+        "Kosicka Nova Ves International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kosicka Nova Ves Branch)",
+        "Kosicka Nova Ves Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kosicka Nova Ves"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kosicka Nova Ves",
+        "Kosicka Nova Ves National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kosicka Nova Ves",
+        "Panoramic City Viewpoint - Kosicka Nova Ves"
+      ]
+    },
+    "Kremnica": {
+      "airports": [
+        "Kremnica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kremnica Branch)",
+        "Kremnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kremnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kremnica",
+        "Kremnica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kremnica",
+        "Panoramic City Viewpoint - Kremnica"
+      ]
+    },
+    "Krizovany nad Dudvahom": {
+      "airports": [
+        "Krizovany nad Dudvahom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Krizovany nad Dudvahom Branch)",
+        "Krizovany nad Dudvahom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krizovany nad Dudvahom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krizovany nad Dudvahom",
+        "Krizovany nad Dudvahom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Krizovany nad Dudvahom",
+        "Panoramic City Viewpoint - Krizovany nad Dudvahom"
+      ]
+    },
+    "Krompachy": {
+      "airports": [
+        "Krompachy International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Krompachy Branch)",
+        "Krompachy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krompachy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krompachy",
+        "Krompachy National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Krompachy",
+        "Panoramic City Viewpoint - Krompachy"
+      ]
+    },
+    "Krupina": {
+      "airports": [
+        "Krupina International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Krupina Branch)",
+        "Krupina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krupina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krupina",
+        "Krupina National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Krupina",
+        "Panoramic City Viewpoint - Krupina"
+      ]
+    },
+    "Krusovce": {
+      "airports": [
+        "Krusovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Krusovce Branch)",
+        "Krusovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krusovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krusovce",
+        "Krusovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Krusovce",
+        "Panoramic City Viewpoint - Krusovce"
+      ]
+    },
+    "Kukova": {
+      "airports": [
+        "Kukova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kukova Branch)",
+        "Kukova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kukova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kukova",
+        "Kukova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kukova",
+        "Panoramic City Viewpoint - Kukova"
+      ]
+    },
+    "Kvetoslavov": {
+      "airports": [
+        "Kvetoslavov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kvetoslavov Branch)",
+        "Kvetoslavov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kvetoslavov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kvetoslavov",
+        "Kvetoslavov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kvetoslavov",
+        "Panoramic City Viewpoint - Kvetoslavov"
+      ]
+    },
+    "Kysucky Lieskovec": {
+      "airports": [
+        "Kysucky Lieskovec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Kysucky Lieskovec Branch)",
+        "Kysucky Lieskovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kysucky Lieskovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kysucky Lieskovec",
+        "Kysucky Lieskovec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Kysucky Lieskovec",
+        "Panoramic City Viewpoint - Kysucky Lieskovec"
+      ]
+    },
+    "Ladce": {
+      "airports": [
+        "Ladce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ladce Branch)",
+        "Ladce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ladce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ladce",
+        "Ladce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ladce",
+        "Panoramic City Viewpoint - Ladce"
+      ]
+    },
+    "Lednicke Rovne": {
+      "airports": [
+        "Lednicke Rovne International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lednicke Rovne Branch)",
+        "Lednicke Rovne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lednicke Rovne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lednicke Rovne",
+        "Lednicke Rovne National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lednicke Rovne",
+        "Panoramic City Viewpoint - Lednicke Rovne"
+      ]
+    },
+    "Lehota": {
+      "airports": [
+        "Lehota International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lehota Branch)",
+        "Lehota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lehota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lehota",
+        "Lehota National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lehota",
+        "Panoramic City Viewpoint - Lehota"
+      ]
+    },
+    "Lemesany": {
+      "airports": [
+        "Lemesany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lemesany Branch)",
+        "Lemesany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lemesany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lemesany",
+        "Lemesany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lemesany",
+        "Panoramic City Viewpoint - Lemesany"
+      ]
+    },
+    "Levice": {
+      "airports": [
+        "Levice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Levice Branch)",
+        "Levice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Levice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Levice",
+        "Levice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Levice",
+        "Panoramic City Viewpoint - Levice"
+      ]
+    },
+    "Likavka": {
+      "airports": [
+        "Likavka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Likavka Branch)",
+        "Likavka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Likavka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Likavka",
+        "Likavka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Likavka",
+        "Panoramic City Viewpoint - Likavka"
+      ]
+    },
+    "Liptovske Revuce": {
+      "airports": [
+        "Liptovske Revuce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Liptovske Revuce Branch)",
+        "Liptovske Revuce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liptovske Revuce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liptovske Revuce",
+        "Liptovske Revuce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Liptovske Revuce",
+        "Panoramic City Viewpoint - Liptovske Revuce"
+      ]
+    },
+    "Liptovsky Hradok": {
+      "airports": [
+        "Liptovsky Hradok International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Liptovsky Hradok Branch)",
+        "Liptovsky Hradok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liptovsky Hradok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liptovsky Hradok",
+        "Liptovsky Hradok National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Liptovsky Hradok",
+        "Panoramic City Viewpoint - Liptovsky Hradok"
+      ]
+    },
+    "Lozorno": {
+      "airports": [
+        "Lozorno International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lozorno Branch)",
+        "Lozorno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lozorno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lozorno",
+        "Lozorno National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lozorno",
+        "Panoramic City Viewpoint - Lozorno"
+      ]
+    },
+    "Lubina": {
+      "airports": [
+        "Lubina International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lubina Branch)",
+        "Lubina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubina",
+        "Lubina National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lubina",
+        "Panoramic City Viewpoint - Lubina"
+      ]
+    },
+    "Ludanice": {
+      "airports": [
+        "Ludanice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ludanice Branch)",
+        "Ludanice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ludanice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ludanice",
+        "Ludanice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ludanice",
+        "Panoramic City Viewpoint - Ludanice"
+      ]
+    },
+    "Lukacovce": {
+      "airports": [
+        "Lukacovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Lukacovce Branch)",
+        "Lukacovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lukacovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lukacovce",
+        "Lukacovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Lukacovce",
+        "Panoramic City Viewpoint - Lukacovce"
+      ]
+    },
+    "Madunice": {
+      "airports": [
+        "Madunice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Madunice Branch)",
+        "Madunice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madunice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madunice",
+        "Madunice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Madunice",
+        "Panoramic City Viewpoint - Madunice"
+      ]
+    },
+    "Malacky": {
+      "airports": [
+        "Malacky/Kuchyňa Air Base"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Malacky Branch)",
+        "Malacky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malacky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malacky",
+        "Malacky National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Malacky",
+        "Panoramic City Viewpoint - Malacky"
+      ]
+    },
+    "Maly Lapas": {
+      "airports": [
+        "Maly Lapas International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Maly Lapas Branch)",
+        "Maly Lapas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maly Lapas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maly Lapas",
+        "Maly Lapas National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Maly Lapas",
+        "Panoramic City Viewpoint - Maly Lapas"
+      ]
+    },
+    "Marianka": {
+      "airports": [
+        "Marianka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Marianka Branch)",
+        "Marianka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marianka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marianka",
+        "Marianka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Marianka",
+        "Panoramic City Viewpoint - Marianka"
+      ]
+    },
+    "Martin": {
+      "airports": [
+        "Martin International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Martin Branch)",
+        "Martin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Martin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Martin",
+        "Martin National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Martin",
+        "Panoramic City Viewpoint - Martin"
+      ]
+    },
+    "Mesto": {
+      "airports": [
+        "Mesto International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Mesto Branch)",
+        "Mesto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mesto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mesto",
+        "Mesto National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Mesto",
+        "Panoramic City Viewpoint - Mesto"
+      ]
+    },
+    "Michalovce": {
+      "airports": [
+        "Michalovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Michalovce Branch)",
+        "Michalovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Michalovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Michalovce",
+        "Michalovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Michalovce",
+        "Panoramic City Viewpoint - Michalovce"
+      ]
+    },
+    "Miloslavov": {
+      "airports": [
+        "Miloslavov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Miloslavov Branch)",
+        "Miloslavov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miloslavov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miloslavov",
+        "Miloslavov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Miloslavov",
+        "Panoramic City Viewpoint - Miloslavov"
+      ]
+    },
+    "Mojmirovce": {
+      "airports": [
+        "Mojmirovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Mojmirovce Branch)",
+        "Mojmirovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mojmirovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mojmirovce",
+        "Mojmirovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Mojmirovce",
+        "Panoramic City Viewpoint - Mojmirovce"
+      ]
+    },
+    "Moldava nad Bodvou": {
+      "airports": [
+        "Moldava nad Bodvou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Moldava nad Bodvou Branch)",
+        "Moldava nad Bodvou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moldava nad Bodvou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moldava nad Bodvou",
+        "Moldava nad Bodvou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Moldava nad Bodvou",
+        "Panoramic City Viewpoint - Moldava nad Bodvou"
+      ]
+    },
+    "Moravany nad Vahom": {
+      "airports": [
+        "Moravany nad Vahom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Moravany nad Vahom Branch)",
+        "Moravany nad Vahom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moravany nad Vahom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moravany nad Vahom",
+        "Moravany nad Vahom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Moravany nad Vahom",
+        "Panoramic City Viewpoint - Moravany nad Vahom"
+      ]
+    },
+    "Mutne": {
+      "airports": [
+        "Mutne International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Mutne Branch)",
+        "Mutne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mutne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mutne",
+        "Mutne National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Mutne",
+        "Panoramic City Viewpoint - Mutne"
+      ]
+    },
+    "Myjava": {
+      "airports": [
+        "Myjava International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Myjava Branch)",
+        "Myjava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Myjava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Myjava",
+        "Myjava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Myjava",
+        "Panoramic City Viewpoint - Myjava"
+      ]
+    },
+    "Nana": {
+      "airports": [
+        "Nana International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nana Branch)",
+        "Nana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nana",
+        "Nana National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nana",
+        "Panoramic City Viewpoint - Nana"
+      ]
+    },
+    "Nededza": {
+      "airports": [
+        "Nededza International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nededza Branch)",
+        "Nededza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nededza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nededza",
+        "Nededza National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nededza",
+        "Panoramic City Viewpoint - Nededza"
+      ]
+    },
+    "Nitra": {
+      "airports": [
+        "Nitra International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nitra Branch)",
+        "Nitra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nitra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nitra",
+        "Nitra National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nitra",
+        "Panoramic City Viewpoint - Nitra"
+      ]
+    },
+    "Nitrianske Rudno": {
+      "airports": [
+        "Nitrianske Rudno International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nitrianske Rudno Branch)",
+        "Nitrianske Rudno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nitrianske Rudno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nitrianske Rudno",
+        "Nitrianske Rudno National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nitrianske Rudno",
+        "Panoramic City Viewpoint - Nitrianske Rudno"
+      ]
+    },
+    "Nitrianske Sucany": {
+      "airports": [
+        "Nitrianske Sucany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nitrianske Sucany Branch)",
+        "Nitrianske Sucany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nitrianske Sucany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nitrianske Sucany",
+        "Nitrianske Sucany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nitrianske Sucany",
+        "Panoramic City Viewpoint - Nitrianske Sucany"
+      ]
+    },
+    "Nizna": {
+      "airports": [
+        "Nizna International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nizna Branch)",
+        "Nizna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nizna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nizna",
+        "Nizna National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nizna",
+        "Panoramic City Viewpoint - Nizna"
+      ]
+    },
+    "Nizna Kamenica": {
+      "airports": [
+        "Nizna Kamenica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nizna Kamenica Branch)",
+        "Nizna Kamenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nizna Kamenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nizna Kamenica",
+        "Nizna Kamenica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nizna Kamenica",
+        "Panoramic City Viewpoint - Nizna Kamenica"
+      ]
+    },
+    "Nova Bana": {
+      "airports": [
+        "Nova Bana International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nova Bana Branch)",
+        "Nova Bana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Bana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Bana",
+        "Nova Bana National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nova Bana",
+        "Panoramic City Viewpoint - Nova Bana"
+      ]
+    },
+    "Novaky": {
+      "airports": [
+        "Novaky International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Novaky Branch)",
+        "Novaky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novaky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novaky",
+        "Novaky National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Novaky",
+        "Panoramic City Viewpoint - Novaky"
+      ]
+    },
+    "Nove Sady": {
+      "airports": [
+        "Nove Sady International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nove Sady Branch)",
+        "Nove Sady Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nove Sady"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nove Sady",
+        "Nove Sady National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nove Sady",
+        "Panoramic City Viewpoint - Nove Sady"
+      ]
+    },
+    "Novy Salas": {
+      "airports": [
+        "Novy Salas International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Novy Salas Branch)",
+        "Novy Salas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novy Salas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novy Salas",
+        "Novy Salas National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Novy Salas",
+        "Panoramic City Viewpoint - Novy Salas"
+      ]
+    },
+    "Nyrovce": {
+      "airports": [
+        "Nyrovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Nyrovce Branch)",
+        "Nyrovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nyrovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nyrovce",
+        "Nyrovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Nyrovce",
+        "Panoramic City Viewpoint - Nyrovce"
+      ]
+    },
+    "Okoc": {
+      "airports": [
+        "Okoc International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Okoc Branch)",
+        "Okoc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okoc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okoc",
+        "Okoc National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Okoc",
+        "Panoramic City Viewpoint - Okoc"
+      ]
+    },
+    "Olesna": {
+      "airports": [
+        "Olesna International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Olesna Branch)",
+        "Olesna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olesna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olesna",
+        "Olesna National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Olesna",
+        "Panoramic City Viewpoint - Olesna"
+      ]
+    },
+    "Opatovce nad Nitrou": {
+      "airports": [
+        "Opatovce nad Nitrou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Opatovce nad Nitrou Branch)",
+        "Opatovce nad Nitrou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opatovce nad Nitrou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opatovce nad Nitrou",
+        "Opatovce nad Nitrou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Opatovce nad Nitrou",
+        "Panoramic City Viewpoint - Opatovce nad Nitrou"
+      ]
+    },
+    "Opoj": {
+      "airports": [
+        "Opoj International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Opoj Branch)",
+        "Opoj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opoj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opoj",
+        "Opoj National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Opoj",
+        "Panoramic City Viewpoint - Opoj"
+      ]
+    },
+    "Oravske Vesele": {
+      "airports": [
+        "Oravske Vesele International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Oravske Vesele Branch)",
+        "Oravske Vesele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oravske Vesele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oravske Vesele",
+        "Oravske Vesele National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Oravske Vesele",
+        "Panoramic City Viewpoint - Oravske Vesele"
+      ]
+    },
+    "Pastuchov": {
+      "airports": [
+        "Pastuchov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pastuchov Branch)",
+        "Pastuchov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pastuchov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pastuchov",
+        "Pastuchov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pastuchov",
+        "Panoramic City Viewpoint - Pastuchov"
+      ]
+    },
+    "Pata": {
+      "airports": [
+        "Pata International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pata Branch)",
+        "Pata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pata",
+        "Pata National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pata",
+        "Panoramic City Viewpoint - Pata"
+      ]
+    },
+    "Pernek": {
+      "airports": [
+        "Pernek International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pernek Branch)",
+        "Pernek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pernek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pernek",
+        "Pernek National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pernek",
+        "Panoramic City Viewpoint - Pernek"
+      ]
+    },
+    "Pezinok": {
+      "airports": [
+        "Pezinok International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pezinok Branch)",
+        "Pezinok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pezinok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pezinok",
+        "Pezinok National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pezinok",
+        "Panoramic City Viewpoint - Pezinok"
+      ]
+    },
+    "Plave Vozokany": {
+      "airports": [
+        "Plave Vozokany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Plave Vozokany Branch)",
+        "Plave Vozokany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plave Vozokany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plave Vozokany",
+        "Plave Vozokany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Plave Vozokany",
+        "Panoramic City Viewpoint - Plave Vozokany"
+      ]
+    },
+    "Plavecke Podhradie": {
+      "airports": [
+        "Plavecke Podhradie International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Plavecke Podhradie Branch)",
+        "Plavecke Podhradie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plavecke Podhradie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plavecke Podhradie",
+        "Plavecke Podhradie National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Plavecke Podhradie",
+        "Panoramic City Viewpoint - Plavecke Podhradie"
+      ]
+    },
+    "Pliesovce": {
+      "airports": [
+        "Pliesovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pliesovce Branch)",
+        "Pliesovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pliesovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pliesovce",
+        "Pliesovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pliesovce",
+        "Panoramic City Viewpoint - Pliesovce"
+      ]
+    },
+    "Pobedim": {
+      "airports": [
+        "Pobedim International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Pobedim Branch)",
+        "Pobedim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pobedim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pobedim",
+        "Pobedim National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Pobedim",
+        "Panoramic City Viewpoint - Pobedim"
+      ]
+    },
+    "Podbrezova": {
+      "airports": [
+        "Podbrezova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Podbrezova Branch)",
+        "Podbrezova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podbrezova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podbrezova",
+        "Podbrezova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Podbrezova",
+        "Panoramic City Viewpoint - Podbrezova"
+      ]
+    },
+    "Podolie": {
+      "airports": [
+        "Podolie International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Podolie Branch)",
+        "Podolie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podolie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podolie",
+        "Podolie National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Podolie",
+        "Panoramic City Viewpoint - Podolie"
+      ]
+    },
+    "Polomka": {
+      "airports": [
+        "Polomka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Polomka Branch)",
+        "Polomka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polomka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polomka",
+        "Polomka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Polomka",
+        "Panoramic City Viewpoint - Polomka"
+      ]
+    },
+    "Poprad": {
+      "airports": [
+        "Poprad-Tatry Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Poprad Branch)",
+        "Poprad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poprad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poprad",
+        "Poprad National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Poprad",
+        "Panoramic City Viewpoint - Poprad"
+      ]
+    },
+    "Potvorice": {
+      "airports": [
+        "Potvorice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Potvorice Branch)",
+        "Potvorice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Potvorice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Potvorice",
+        "Potvorice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Potvorice",
+        "Panoramic City Viewpoint - Potvorice"
+      ]
+    },
+    "Praha": {
+      "airports": [
+        "Praha International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Praha Branch)",
+        "Praha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Praha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Praha",
+        "Praha National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Praha",
+        "Panoramic City Viewpoint - Praha"
+      ]
+    },
+    "Prakovce": {
+      "airports": [
+        "Prakovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Prakovce Branch)",
+        "Prakovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prakovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prakovce",
+        "Prakovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Prakovce",
+        "Panoramic City Viewpoint - Prakovce"
+      ]
+    },
+    "Praznovce": {
+      "airports": [
+        "Praznovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Praznovce Branch)",
+        "Praznovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Praznovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Praznovce",
+        "Praznovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Praznovce",
+        "Panoramic City Viewpoint - Praznovce"
+      ]
+    },
+    "Prievidza": {
+      "airports": [
+        "Prievidza International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Prievidza Branch)",
+        "Prievidza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prievidza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prievidza",
+        "Prievidza National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Prievidza",
+        "Panoramic City Viewpoint - Prievidza"
+      ]
+    },
+    "Proc": {
+      "airports": [
+        "Proc International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Proc Branch)",
+        "Proc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Proc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Proc",
+        "Proc National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Proc",
+        "Panoramic City Viewpoint - Proc"
+      ]
+    },
+    "Reca": {
+      "airports": [
+        "Reca International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Reca Branch)",
+        "Reca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Reca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Reca",
+        "Reca National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Reca",
+        "Panoramic City Viewpoint - Reca"
+      ]
+    },
+    "Rosina": {
+      "airports": [
+        "Rosina International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Rosina Branch)",
+        "Rosina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosina",
+        "Rosina National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Rosina",
+        "Panoramic City Viewpoint - Rosina"
+      ]
+    },
+    "Rovinka": {
+      "airports": [
+        "Rovinka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Rovinka Branch)",
+        "Rovinka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rovinka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rovinka",
+        "Rovinka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Rovinka",
+        "Panoramic City Viewpoint - Rovinka"
+      ]
+    },
+    "Ruzindol": {
+      "airports": [
+        "Ruzindol International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ruzindol Branch)",
+        "Ruzindol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruzindol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruzindol",
+        "Ruzindol National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ruzindol",
+        "Panoramic City Viewpoint - Ruzindol"
+      ]
+    },
+    "Sabinov": {
+      "airports": [
+        "Sabinov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sabinov Branch)",
+        "Sabinov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabinov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabinov",
+        "Sabinov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sabinov",
+        "Panoramic City Viewpoint - Sabinov"
+      ]
+    },
+    "Samorin": {
+      "airports": [
+        "Samorin International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Samorin Branch)",
+        "Samorin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samorin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samorin",
+        "Samorin National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Samorin",
+        "Panoramic City Viewpoint - Samorin"
+      ]
+    },
+    "Sarisske Bohdanovce": {
+      "airports": [
+        "Sarisske Bohdanovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sarisske Bohdanovce Branch)",
+        "Sarisske Bohdanovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sarisske Bohdanovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sarisske Bohdanovce",
+        "Sarisske Bohdanovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sarisske Bohdanovce",
+        "Panoramic City Viewpoint - Sarisske Bohdanovce"
+      ]
+    },
+    "Secovce": {
+      "airports": [
+        "Secovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Secovce Branch)",
+        "Secovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Secovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Secovce",
+        "Secovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Secovce",
+        "Panoramic City Viewpoint - Secovce"
+      ]
+    },
+    "Secovska Polianka": {
+      "airports": [
+        "Secovska Polianka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Secovska Polianka Branch)",
+        "Secovska Polianka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Secovska Polianka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Secovska Polianka",
+        "Secovska Polianka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Secovska Polianka",
+        "Panoramic City Viewpoint - Secovska Polianka"
+      ]
+    },
+    "Selice": {
+      "airports": [
+        "Selice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Selice Branch)",
+        "Selice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selice",
+        "Selice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Selice",
+        "Panoramic City Viewpoint - Selice"
+      ]
+    },
+    "Selpice": {
+      "airports": [
+        "Selpice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Selpice Branch)",
+        "Selpice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selpice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selpice",
+        "Selpice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Selpice",
+        "Panoramic City Viewpoint - Selpice"
+      ]
+    },
+    "Sena": {
+      "airports": [
+        "Sena International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sena Branch)",
+        "Sena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sena",
+        "Sena National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sena",
+        "Panoramic City Viewpoint - Sena"
+      ]
+    },
+    "Senec": {
+      "airports": [
+        "Senec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Senec Branch)",
+        "Senec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senec",
+        "Senec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Senec",
+        "Panoramic City Viewpoint - Senec"
+      ]
+    },
+    "Senica": {
+      "airports": [
+        "Senica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Senica Branch)",
+        "Senica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senica",
+        "Senica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Senica",
+        "Panoramic City Viewpoint - Senica"
+      ]
+    },
+    "Sipkove": {
+      "airports": [
+        "Sipkove International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sipkove Branch)",
+        "Sipkove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sipkove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sipkove",
+        "Sipkove National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sipkove",
+        "Panoramic City Viewpoint - Sipkove"
+      ]
+    },
+    "Skalica": {
+      "airports": [
+        "Skalica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Skalica Branch)",
+        "Skalica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skalica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skalica",
+        "Skalica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Skalica",
+        "Panoramic City Viewpoint - Skalica"
+      ]
+    },
+    "Sladkovicovo": {
+      "airports": [
+        "Sladkovicovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sladkovicovo Branch)",
+        "Sladkovicovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sladkovicovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sladkovicovo",
+        "Sladkovicovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sladkovicovo",
+        "Panoramic City Viewpoint - Sladkovicovo"
+      ]
+    },
+    "Slovenska Ves": {
+      "airports": [
+        "Slovenska Ves International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Slovenska Ves Branch)",
+        "Slovenska Ves Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slovenska Ves"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slovenska Ves",
+        "Slovenska Ves National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Slovenska Ves",
+        "Panoramic City Viewpoint - Slovenska Ves"
+      ]
+    },
+    "Slovensky Grob": {
+      "airports": [
+        "Slovensky Grob International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Slovensky Grob Branch)",
+        "Slovensky Grob Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slovensky Grob"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slovensky Grob",
+        "Slovensky Grob National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Slovensky Grob",
+        "Panoramic City Viewpoint - Slovensky Grob"
+      ]
+    },
+    "Smizany": {
+      "airports": [
+        "Smizany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Smizany Branch)",
+        "Smizany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smizany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smizany",
+        "Smizany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Smizany",
+        "Panoramic City Viewpoint - Smizany"
+      ]
+    },
+    "Snina": {
+      "airports": [
+        "Snina International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Snina Branch)",
+        "Snina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Snina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Snina",
+        "Snina National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Snina",
+        "Panoramic City Viewpoint - Snina"
+      ]
+    },
+    "Sobrance": {
+      "airports": [
+        "Sobrance International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sobrance Branch)",
+        "Sobrance Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sobrance"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sobrance",
+        "Sobrance National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sobrance",
+        "Panoramic City Viewpoint - Sobrance"
+      ]
+    },
+    "Solosnica": {
+      "airports": [
+        "Solosnica International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Solosnica Branch)",
+        "Solosnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Solosnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Solosnica",
+        "Solosnica National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Solosnica",
+        "Panoramic City Viewpoint - Solosnica"
+      ]
+    },
+    "Spacince": {
+      "airports": [
+        "Spacince International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Spacince Branch)",
+        "Spacince Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spacince"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spacince",
+        "Spacince National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Spacince",
+        "Panoramic City Viewpoint - Spacince"
+      ]
+    },
+    "Spissky Hrusov": {
+      "airports": [
+        "Spissky Hrusov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Spissky Hrusov Branch)",
+        "Spissky Hrusov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spissky Hrusov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spissky Hrusov",
+        "Spissky Hrusov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Spissky Hrusov",
+        "Panoramic City Viewpoint - Spissky Hrusov"
+      ]
+    },
+    "Spissky Stiavnik": {
+      "airports": [
+        "Spissky Stiavnik International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Spissky Stiavnik Branch)",
+        "Spissky Stiavnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spissky Stiavnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spissky Stiavnik",
+        "Spissky Stiavnik National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Spissky Stiavnik",
+        "Panoramic City Viewpoint - Spissky Stiavnik"
+      ]
+    },
+    "Spissky Stvrtok": {
+      "airports": [
+        "Spissky Stvrtok International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Spissky Stvrtok Branch)",
+        "Spissky Stvrtok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spissky Stvrtok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spissky Stvrtok",
+        "Spissky Stvrtok National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Spissky Stvrtok",
+        "Panoramic City Viewpoint - Spissky Stvrtok"
+      ]
+    },
+    "Stara Lesna": {
+      "airports": [
+        "Stara Lesna International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stara Lesna Branch)",
+        "Stara Lesna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stara Lesna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stara Lesna",
+        "Stara Lesna National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stara Lesna",
+        "Panoramic City Viewpoint - Stara Lesna"
+      ]
+    },
+    "Stara Tura": {
+      "airports": [
+        "Stara Tura International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stara Tura Branch)",
+        "Stara Tura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stara Tura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stara Tura",
+        "Stara Tura National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stara Tura",
+        "Panoramic City Viewpoint - Stara Tura"
+      ]
+    },
+    "Stary Smokovec": {
+      "airports": [
+        "Stary Smokovec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stary Smokovec Branch)",
+        "Stary Smokovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stary Smokovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stary Smokovec",
+        "Stary Smokovec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stary Smokovec",
+        "Panoramic City Viewpoint - Stary Smokovec"
+      ]
+    },
+    "Staskov": {
+      "airports": [
+        "Staskov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Staskov Branch)",
+        "Staskov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Staskov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Staskov",
+        "Staskov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Staskov",
+        "Panoramic City Viewpoint - Staskov"
+      ]
+    },
+    "Stefanov": {
+      "airports": [
+        "Stefanov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stefanov Branch)",
+        "Stefanov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stefanov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stefanov",
+        "Stefanov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stefanov",
+        "Panoramic City Viewpoint - Stefanov"
+      ]
+    },
+    "Stropkov": {
+      "airports": [
+        "Stropkov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stropkov Branch)",
+        "Stropkov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stropkov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stropkov",
+        "Stropkov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stropkov",
+        "Panoramic City Viewpoint - Stropkov"
+      ]
+    },
+    "Studienka": {
+      "airports": [
+        "Studienka International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Studienka Branch)",
+        "Studienka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Studienka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Studienka",
+        "Studienka National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Studienka",
+        "Panoramic City Viewpoint - Studienka"
+      ]
+    },
+    "Stupava": {
+      "airports": [
+        "Stupava International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Stupava Branch)",
+        "Stupava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stupava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stupava",
+        "Stupava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Stupava",
+        "Panoramic City Viewpoint - Stupava"
+      ]
+    },
+    "Sucany": {
+      "airports": [
+        "Sucany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sucany Branch)",
+        "Sucany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sucany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sucany",
+        "Sucany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sucany",
+        "Panoramic City Viewpoint - Sucany"
+      ]
+    },
+    "Sucha nad Parnou": {
+      "airports": [
+        "Sucha nad Parnou International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Sucha nad Parnou Branch)",
+        "Sucha nad Parnou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sucha nad Parnou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sucha nad Parnou",
+        "Sucha nad Parnou National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Sucha nad Parnou",
+        "Panoramic City Viewpoint - Sucha nad Parnou"
+      ]
+    },
+    "Svaty Kriz": {
+      "airports": [
+        "Svaty Kriz International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Svaty Kriz Branch)",
+        "Svaty Kriz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svaty Kriz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svaty Kriz",
+        "Svaty Kriz National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Svaty Kriz",
+        "Panoramic City Viewpoint - Svaty Kriz"
+      ]
+    },
+    "Svaty Peter": {
+      "airports": [
+        "Svaty Peter International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Svaty Peter Branch)",
+        "Svaty Peter Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svaty Peter"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svaty Peter",
+        "Svaty Peter National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Svaty Peter",
+        "Panoramic City Viewpoint - Svaty Peter"
+      ]
+    },
+    "Svit": {
+      "airports": [
+        "Svit International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Svit Branch)",
+        "Svit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svit",
+        "Svit National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Svit",
+        "Panoramic City Viewpoint - Svit"
+      ]
+    },
+    "Svodin": {
+      "airports": [
+        "Svodin International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Svodin Branch)",
+        "Svodin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svodin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svodin",
+        "Svodin National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Svodin",
+        "Panoramic City Viewpoint - Svodin"
+      ]
+    },
+    "Tajov": {
+      "airports": [
+        "Tajov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tajov Branch)",
+        "Tajov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tajov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tajov",
+        "Tajov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tajov",
+        "Panoramic City Viewpoint - Tajov"
+      ]
+    },
+    "Terchova": {
+      "airports": [
+        "Terchova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Terchova Branch)",
+        "Terchova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Terchova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Terchova",
+        "Terchova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Terchova",
+        "Panoramic City Viewpoint - Terchova"
+      ]
+    },
+    "Tesedikovo": {
+      "airports": [
+        "Tesedikovo International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tesedikovo Branch)",
+        "Tesedikovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tesedikovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tesedikovo",
+        "Tesedikovo National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tesedikovo",
+        "Panoramic City Viewpoint - Tesedikovo"
+      ]
+    },
+    "Tlmace": {
+      "airports": [
+        "Tlmace International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tlmace Branch)",
+        "Tlmace Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tlmace"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tlmace",
+        "Tlmace National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tlmace",
+        "Panoramic City Viewpoint - Tlmace"
+      ]
+    },
+    "Tomasov": {
+      "airports": [
+        "Tomasov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tomasov Branch)",
+        "Tomasov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tomasov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tomasov",
+        "Tomasov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tomasov",
+        "Panoramic City Viewpoint - Tomasov"
+      ]
+    },
+    "Torysky": {
+      "airports": [
+        "Torysky International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Torysky Branch)",
+        "Torysky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torysky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torysky",
+        "Torysky National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Torysky",
+        "Panoramic City Viewpoint - Torysky"
+      ]
+    },
+    "Trnava": {
+      "airports": [
+        "Trnava International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Trnava Branch)",
+        "Trnava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trnava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trnava",
+        "Trnava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Trnava",
+        "Panoramic City Viewpoint - Trnava"
+      ]
+    },
+    "Trnovec nad Vahom": {
+      "airports": [
+        "Trnovec nad Vahom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Trnovec nad Vahom Branch)",
+        "Trnovec nad Vahom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trnovec nad Vahom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trnovec nad Vahom",
+        "Trnovec nad Vahom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Trnovec nad Vahom",
+        "Panoramic City Viewpoint - Trnovec nad Vahom"
+      ]
+    },
+    "Trstena": {
+      "airports": [
+        "Trstena International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Trstena Branch)",
+        "Trstena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trstena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trstena",
+        "Trstena National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Trstena",
+        "Panoramic City Viewpoint - Trstena"
+      ]
+    },
+    "Turany": {
+      "airports": [
+        "Turany International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Turany Branch)",
+        "Turany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turany",
+        "Turany National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Turany",
+        "Panoramic City Viewpoint - Turany"
+      ]
+    },
+    "Tvrdosin": {
+      "airports": [
+        "Tvrdosin International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tvrdosin Branch)",
+        "Tvrdosin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tvrdosin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tvrdosin",
+        "Tvrdosin National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tvrdosin",
+        "Panoramic City Viewpoint - Tvrdosin"
+      ]
+    },
+    "Tvrdosovce": {
+      "airports": [
+        "Tvrdosovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Tvrdosovce Branch)",
+        "Tvrdosovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tvrdosovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tvrdosovce",
+        "Tvrdosovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Tvrdosovce",
+        "Panoramic City Viewpoint - Tvrdosovce"
+      ]
+    },
+    "Udavske": {
+      "airports": [
+        "Udavske International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Udavske Branch)",
+        "Udavske Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Udavske"
+      ],
+      "touristSpots": [
+        "Historic Downtown Udavske",
+        "Udavske National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Udavske",
+        "Panoramic City Viewpoint - Udavske"
+      ]
+    },
+    "Urmince": {
+      "airports": [
+        "Urmince International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Urmince Branch)",
+        "Urmince Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Urmince"
+      ],
+      "touristSpots": [
+        "Historic Downtown Urmince",
+        "Urmince National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Urmince",
+        "Panoramic City Viewpoint - Urmince"
+      ]
+    },
+    "Vahovce": {
+      "airports": [
+        "Vahovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vahovce Branch)",
+        "Vahovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vahovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vahovce",
+        "Vahovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vahovce",
+        "Panoramic City Viewpoint - Vahovce"
+      ]
+    },
+    "Varhanovce": {
+      "airports": [
+        "Varhanovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Varhanovce Branch)",
+        "Varhanovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varhanovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varhanovce",
+        "Varhanovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Varhanovce",
+        "Panoramic City Viewpoint - Varhanovce"
+      ]
+    },
+    "Varin": {
+      "airports": [
+        "Varin International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Varin Branch)",
+        "Varin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varin",
+        "Varin National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Varin",
+        "Panoramic City Viewpoint - Varin"
+      ]
+    },
+    "Vecelkov": {
+      "airports": [
+        "Vecelkov International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vecelkov Branch)",
+        "Vecelkov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vecelkov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vecelkov",
+        "Vecelkov National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vecelkov",
+        "Panoramic City Viewpoint - Vecelkov"
+      ]
+    },
+    "Velcice": {
+      "airports": [
+        "Velcice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Velcice Branch)",
+        "Velcice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velcice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velcice",
+        "Velcice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Velcice",
+        "Panoramic City Viewpoint - Velcice"
+      ]
+    },
+    "Velicna": {
+      "airports": [
+        "Velicna International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Velicna Branch)",
+        "Velicna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velicna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velicna",
+        "Velicna National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Velicna",
+        "Panoramic City Viewpoint - Velicna"
+      ]
+    },
+    "Velky Meder": {
+      "airports": [
+        "Velky Meder International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Velky Meder Branch)",
+        "Velky Meder Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velky Meder"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velky Meder",
+        "Velky Meder National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Velky Meder",
+        "Panoramic City Viewpoint - Velky Meder"
+      ]
+    },
+    "Vinne": {
+      "airports": [
+        "Vinne International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vinne Branch)",
+        "Vinne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinne",
+        "Vinne National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vinne",
+        "Panoramic City Viewpoint - Vinne"
+      ]
+    },
+    "Vitanova": {
+      "airports": [
+        "Vitanova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vitanova Branch)",
+        "Vitanova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vitanova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vitanova",
+        "Vitanova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vitanova",
+        "Panoramic City Viewpoint - Vitanova"
+      ]
+    },
+    "Vlckovce": {
+      "airports": [
+        "Vlckovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vlckovce Branch)",
+        "Vlckovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vlckovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vlckovce",
+        "Vlckovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vlckovce",
+        "Panoramic City Viewpoint - Vlckovce"
+      ]
+    },
+    "Vlkanova": {
+      "airports": [
+        "Vlkanova International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vlkanova Branch)",
+        "Vlkanova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vlkanova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vlkanova",
+        "Vlkanova National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vlkanova",
+        "Panoramic City Viewpoint - Vlkanova"
+      ]
+    },
+    "Vojcice": {
+      "airports": [
+        "Vojcice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vojcice Branch)",
+        "Vojcice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vojcice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vojcice",
+        "Vojcice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vojcice",
+        "Panoramic City Viewpoint - Vojcice"
+      ]
+    },
+    "Vrable": {
+      "airports": [
+        "Vrable International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vrable Branch)",
+        "Vrable Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrable"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrable",
+        "Vrable National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vrable",
+        "Panoramic City Viewpoint - Vrable"
+      ]
+    },
+    "Vrutky": {
+      "airports": [
+        "Vrutky International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vrutky Branch)",
+        "Vrutky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrutky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrutky",
+        "Vrutky National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vrutky",
+        "Panoramic City Viewpoint - Vrutky"
+      ]
+    },
+    "Vysne Raslavice": {
+      "airports": [
+        "Vysne Raslavice International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vysne Raslavice Branch)",
+        "Vysne Raslavice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vysne Raslavice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vysne Raslavice",
+        "Vysne Raslavice National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vysne Raslavice",
+        "Panoramic City Viewpoint - Vysne Raslavice"
+      ]
+    },
+    "Vysny Orlik": {
+      "airports": [
+        "Vysny Orlik International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Vysny Orlik Branch)",
+        "Vysny Orlik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vysny Orlik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vysny Orlik",
+        "Vysny Orlik National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Vysny Orlik",
+        "Panoramic City Viewpoint - Vysny Orlik"
+      ]
+    },
+    "Zakamenne": {
+      "airports": [
+        "Zakamenne International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zakamenne Branch)",
+        "Zakamenne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zakamenne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zakamenne",
+        "Zakamenne National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zakamenne",
+        "Panoramic City Viewpoint - Zakamenne"
+      ]
+    },
+    "Zavod": {
+      "airports": [
+        "Zavod International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zavod Branch)",
+        "Zavod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zavod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zavod",
+        "Zavod National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zavod",
+        "Panoramic City Viewpoint - Zavod"
+      ]
+    },
+    "Zbince": {
+      "airports": [
+        "Zbince International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zbince Branch)",
+        "Zbince Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zbince"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zbince",
+        "Zbince National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zbince",
+        "Panoramic City Viewpoint - Zbince"
+      ]
+    },
+    "Zelenec": {
+      "airports": [
+        "Zelenec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zelenec Branch)",
+        "Zelenec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zelenec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zelenec",
+        "Zelenec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zelenec",
+        "Panoramic City Viewpoint - Zelenec"
+      ]
+    },
+    "Zeliezovce": {
+      "airports": [
+        "Zeliezovce International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zeliezovce Branch)",
+        "Zeliezovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zeliezovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zeliezovce",
+        "Zeliezovce National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zeliezovce",
+        "Panoramic City Viewpoint - Zeliezovce"
+      ]
+    },
+    "Ziar nad Hronom": {
+      "airports": [
+        "Ziar nad Hronom International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Ziar nad Hronom Branch)",
+        "Ziar nad Hronom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ziar nad Hronom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ziar nad Hronom",
+        "Ziar nad Hronom National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Ziar nad Hronom",
+        "Panoramic City Viewpoint - Ziar nad Hronom"
+      ]
+    },
+    "Zikava": {
+      "airports": [
+        "Zikava International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zikava Branch)",
+        "Zikava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zikava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zikava",
+        "Zikava National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zikava",
+        "Panoramic City Viewpoint - Zikava"
+      ]
+    },
+    "Zlate": {
+      "airports": [
+        "Zlate International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zlate Branch)",
+        "Zlate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlate",
+        "Zlate National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zlate",
+        "Panoramic City Viewpoint - Zlate"
+      ]
+    },
+    "Zuberec": {
+      "airports": [
+        "Zuberec International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zuberec Branch)",
+        "Zuberec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zuberec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zuberec",
+        "Zuberec National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zuberec",
+        "Panoramic City Viewpoint - Zuberec"
+      ]
+    },
+    "Zvolen": {
+      "airports": [
+        "Zvolen International Airport"
+      ],
+      "borders": [
+        "Slovakia Outbound Terminal (Zvolen Branch)",
+        "Zvolen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zvolen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zvolen",
+        "Zvolen National Museum & Arts",
+        "Slovakia Cultural Heritage Center in Zvolen",
+        "Panoramic City Viewpoint - Zvolen"
+      ]
+    }
+  }
+}

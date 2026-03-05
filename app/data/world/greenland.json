@@ -1,0 +1,279 @@
+{
+  "country": "Greenland",
+  "iso2": "GL",
+  "iso3": "GRL",
+  "cities": {
+    "Aasiaat": {
+      "airports": [
+        "Aasiaat Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Aasiaat Branch)",
+        "Aasiaat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aasiaat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aasiaat",
+        "Aasiaat National Museum & Arts",
+        "Greenland Cultural Heritage Center in Aasiaat",
+        "Panoramic City Viewpoint - Aasiaat"
+      ]
+    },
+    "Ilulissat": {
+      "airports": [
+        "Ilulissat Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Ilulissat Branch)",
+        "Ilulissat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilulissat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilulissat",
+        "Ilulissat National Museum & Arts",
+        "Greenland Cultural Heritage Center in Ilulissat",
+        "Panoramic City Viewpoint - Ilulissat"
+      ]
+    },
+    "Kapisillit": {
+      "airports": [
+        "Kapisillit International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Kapisillit Branch)",
+        "Kapisillit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kapisillit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kapisillit",
+        "Kapisillit National Museum & Arts",
+        "Greenland Cultural Heritage Center in Kapisillit",
+        "Panoramic City Viewpoint - Kapisillit"
+      ]
+    },
+    "Maniitsoq": {
+      "airports": [
+        "Maniitsoq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Maniitsoq Branch)",
+        "Maniitsoq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maniitsoq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maniitsoq",
+        "Maniitsoq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Maniitsoq",
+        "Panoramic City Viewpoint - Maniitsoq"
+      ]
+    },
+    "Narsaq": {
+      "airports": [
+        "Narsaq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Narsaq Branch)",
+        "Narsaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narsaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narsaq",
+        "Narsaq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Narsaq",
+        "Panoramic City Viewpoint - Narsaq"
+      ]
+    },
+    "Narsarsuaq": {
+      "airports": [
+        "Narsarsuaq Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Narsarsuaq Branch)",
+        "Narsarsuaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narsarsuaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narsarsuaq",
+        "Narsarsuaq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Narsarsuaq",
+        "Panoramic City Viewpoint - Narsarsuaq"
+      ]
+    },
+    "Nuuk": {
+      "airports": [
+        "Nuuk International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Nuuk Branch)",
+        "Nuuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nuuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nuuk",
+        "Nuuk National Museum & Arts",
+        "Greenland Cultural Heritage Center in Nuuk",
+        "Panoramic City Viewpoint - Nuuk"
+      ]
+    },
+    "Nuussuaq": {
+      "airports": [
+        "Nuussuaq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Nuussuaq Branch)",
+        "Nuussuaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nuussuaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nuussuaq",
+        "Nuussuaq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Nuussuaq",
+        "Panoramic City Viewpoint - Nuussuaq"
+      ]
+    },
+    "Paamiut": {
+      "airports": [
+        "Paamiut International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Paamiut Branch)",
+        "Paamiut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paamiut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paamiut",
+        "Paamiut National Museum & Arts",
+        "Greenland Cultural Heritage Center in Paamiut",
+        "Panoramic City Viewpoint - Paamiut"
+      ]
+    },
+    "Qaqortoq": {
+      "airports": [
+        "Qaqortoq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Qaqortoq Branch)",
+        "Qaqortoq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qaqortoq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qaqortoq",
+        "Qaqortoq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Qaqortoq",
+        "Panoramic City Viewpoint - Qaqortoq"
+      ]
+    },
+    "Qasigiannguit": {
+      "airports": [
+        "Qasigiannguit International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Qasigiannguit Branch)",
+        "Qasigiannguit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qasigiannguit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qasigiannguit",
+        "Qasigiannguit National Museum & Arts",
+        "Greenland Cultural Heritage Center in Qasigiannguit",
+        "Panoramic City Viewpoint - Qasigiannguit"
+      ]
+    },
+    "Qeqertarsuaq": {
+      "airports": [
+        "Qeqertarsuaq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Qeqertarsuaq Branch)",
+        "Qeqertarsuaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qeqertarsuaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qeqertarsuaq",
+        "Qeqertarsuaq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Qeqertarsuaq",
+        "Panoramic City Viewpoint - Qeqertarsuaq"
+      ]
+    },
+    "Qeqertat": {
+      "airports": [
+        "Qeqertat International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Qeqertat Branch)",
+        "Qeqertat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qeqertat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qeqertat",
+        "Qeqertat National Museum & Arts",
+        "Greenland Cultural Heritage Center in Qeqertat",
+        "Panoramic City Viewpoint - Qeqertat"
+      ]
+    },
+    "Sisimiut": {
+      "airports": [
+        "Sisimiut Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Sisimiut Branch)",
+        "Sisimiut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sisimiut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sisimiut",
+        "Sisimiut National Museum & Arts",
+        "Greenland Cultural Heritage Center in Sisimiut",
+        "Panoramic City Viewpoint - Sisimiut"
+      ]
+    },
+    "Tasiilaq": {
+      "airports": [
+        "Tasiilaq International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Tasiilaq Branch)",
+        "Tasiilaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tasiilaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tasiilaq",
+        "Tasiilaq National Museum & Arts",
+        "Greenland Cultural Heritage Center in Tasiilaq",
+        "Panoramic City Viewpoint - Tasiilaq"
+      ]
+    },
+    "Upernavik": {
+      "airports": [
+        "Upernavik International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Upernavik Branch)",
+        "Upernavik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upernavik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upernavik",
+        "Upernavik National Museum & Arts",
+        "Greenland Cultural Heritage Center in Upernavik",
+        "Panoramic City Viewpoint - Upernavik"
+      ]
+    },
+    "Uummannaq Kommune": {
+      "airports": [
+        "Uummannaq Kommune International Airport"
+      ],
+      "borders": [
+        "Greenland Outbound Terminal (Uummannaq Kommune Branch)",
+        "Uummannaq Kommune Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uummannaq Kommune"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uummannaq Kommune",
+        "Uummannaq Kommune National Museum & Arts",
+        "Greenland Cultural Heritage Center in Uummannaq Kommune",
+        "Panoramic City Viewpoint - Uummannaq Kommune"
+      ]
+    }
+  }
+}

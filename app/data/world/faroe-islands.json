@@ -1,0 +1,135 @@
+{
+  "country": "Faroe Islands",
+  "iso2": "FO",
+  "iso3": "FRO",
+  "cities": {
+    "Argir": {
+      "airports": [
+        "Argir International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Argir Branch)",
+        "Argir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Argir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Argir",
+        "Argir National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Argir",
+        "Panoramic City Viewpoint - Argir"
+      ]
+    },
+    "Glyvrar": {
+      "airports": [
+        "Glyvrar International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Glyvrar Branch)",
+        "Glyvrar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glyvrar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glyvrar",
+        "Glyvrar National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Glyvrar",
+        "Panoramic City Viewpoint - Glyvrar"
+      ]
+    },
+    "Hvalba": {
+      "airports": [
+        "Hvalba International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Hvalba Branch)",
+        "Hvalba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hvalba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hvalba",
+        "Hvalba National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Hvalba",
+        "Panoramic City Viewpoint - Hvalba"
+      ]
+    },
+    "Innan Glyvur": {
+      "airports": [
+        "Innan Glyvur International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Innan Glyvur Branch)",
+        "Innan Glyvur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Innan Glyvur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Innan Glyvur",
+        "Innan Glyvur National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Innan Glyvur",
+        "Panoramic City Viewpoint - Innan Glyvur"
+      ]
+    },
+    "Leirvik": {
+      "airports": [
+        "Leirvik International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Leirvik Branch)",
+        "Leirvik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leirvik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leirvik",
+        "Leirvik National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Leirvik",
+        "Panoramic City Viewpoint - Leirvik"
+      ]
+    },
+    "Saltangara": {
+      "airports": [
+        "Saltangara International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Saltangara Branch)",
+        "Saltangara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saltangara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saltangara",
+        "Saltangara National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Saltangara",
+        "Panoramic City Viewpoint - Saltangara"
+      ]
+    },
+    "Signabour": {
+      "airports": [
+        "Signabour International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Signabour Branch)",
+        "Signabour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Signabour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Signabour",
+        "Signabour National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Signabour",
+        "Panoramic City Viewpoint - Signabour"
+      ]
+    },
+    "Strendur": {
+      "airports": [
+        "Strendur International Airport"
+      ],
+      "borders": [
+        "Faroe Islands Outbound Terminal (Strendur Branch)",
+        "Strendur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strendur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strendur",
+        "Strendur National Museum & Arts",
+        "Faroe Islands Cultural Heritage Center in Strendur",
+        "Panoramic City Viewpoint - Strendur"
+      ]
+    }
+  }
+}

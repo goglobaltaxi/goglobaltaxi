@@ -1,0 +1,151 @@
+{
+  "country": "Cameroon",
+  "iso2": "CM",
+  "iso3": "CMR",
+  "cities": {
+    "Bafia": {
+      "airports": [
+        "Bafia International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Bafia Branch)",
+        "Bafia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bafia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bafia",
+        "Bafia National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Bafia",
+        "Panoramic City Viewpoint - Bafia"
+      ]
+    },
+    "Bafoussam": {
+      "airports": [
+        "Bafoussam Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Bafoussam Branch)",
+        "Bafoussam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bafoussam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bafoussam",
+        "Bafoussam National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Bafoussam",
+        "Panoramic City Viewpoint - Bafoussam"
+      ]
+    },
+    "Bamenda": {
+      "airports": [
+        "Bamenda Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Bamenda Branch)",
+        "Bamenda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bamenda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bamenda",
+        "Bamenda National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Bamenda",
+        "Panoramic City Viewpoint - Bamenda"
+      ]
+    },
+    "Buea": {
+      "airports": [
+        "Buea International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Buea Branch)",
+        "Buea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buea",
+        "Buea National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Buea",
+        "Panoramic City Viewpoint - Buea"
+      ]
+    },
+    "Douala": {
+      "airports": [
+        "Douala International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Douala Branch)",
+        "Douala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Douala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Douala",
+        "Douala National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Douala",
+        "Panoramic City Viewpoint - Douala"
+      ]
+    },
+    "Kribi": {
+      "airports": [
+        "Kribi International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Kribi Branch)",
+        "Kribi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kribi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kribi",
+        "Kribi National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Kribi",
+        "Panoramic City Viewpoint - Kribi"
+      ]
+    },
+    "Kumba": {
+      "airports": [
+        "Kumba International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Kumba Branch)",
+        "Kumba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumba",
+        "Kumba National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Kumba",
+        "Panoramic City Viewpoint - Kumba"
+      ]
+    },
+    "Ringo": {
+      "airports": [
+        "Ringo International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Ringo Branch)",
+        "Ringo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ringo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ringo",
+        "Ringo National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Ringo",
+        "Panoramic City Viewpoint - Ringo"
+      ]
+    },
+    "Tibati": {
+      "airports": [
+        "Tibati International Airport"
+      ],
+      "borders": [
+        "Cameroon Outbound Terminal (Tibati Branch)",
+        "Tibati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tibati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tibati",
+        "Tibati National Museum & Arts",
+        "Cameroon Cultural Heritage Center in Tibati",
+        "Panoramic City Viewpoint - Tibati"
+      ]
+    }
+  }
+}

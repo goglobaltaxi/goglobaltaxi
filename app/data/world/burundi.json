@@ -1,0 +1,279 @@
+{
+  "country": "Burundi",
+  "iso2": "BI",
+  "iso3": "BDI",
+  "cities": {
+    "Bubanza": {
+      "airports": [
+        "Bubanza International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Bubanza Branch)",
+        "Bubanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bubanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bubanza",
+        "Bubanza National Museum & Arts",
+        "Burundi Cultural Heritage Center in Bubanza",
+        "Panoramic City Viewpoint - Bubanza"
+      ]
+    },
+    "Bujumbura Mairie": {
+      "airports": [
+        "Bujumbura Mairie International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Bujumbura Mairie Branch)",
+        "Bujumbura Mairie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bujumbura Mairie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bujumbura Mairie",
+        "Bujumbura Mairie National Museum & Arts",
+        "Burundi Cultural Heritage Center in Bujumbura Mairie",
+        "Panoramic City Viewpoint - Bujumbura Mairie"
+      ]
+    },
+    "Bujumbura Rural": {
+      "airports": [
+        "Bujumbura Rural International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Bujumbura Rural Branch)",
+        "Bujumbura Rural Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bujumbura Rural"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bujumbura Rural",
+        "Bujumbura Rural National Museum & Arts",
+        "Burundi Cultural Heritage Center in Bujumbura Rural",
+        "Panoramic City Viewpoint - Bujumbura Rural"
+      ]
+    },
+    "Bururi": {
+      "airports": [
+        "Bururi International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Bururi Branch)",
+        "Bururi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bururi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bururi",
+        "Bururi National Museum & Arts",
+        "Burundi Cultural Heritage Center in Bururi",
+        "Panoramic City Viewpoint - Bururi"
+      ]
+    },
+    "Cankuzo": {
+      "airports": [
+        "Cankuzo International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Cankuzo Branch)",
+        "Cankuzo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cankuzo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cankuzo",
+        "Cankuzo National Museum & Arts",
+        "Burundi Cultural Heritage Center in Cankuzo",
+        "Panoramic City Viewpoint - Cankuzo"
+      ]
+    },
+    "Cibitoke": {
+      "airports": [
+        "Cibitoke International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Cibitoke Branch)",
+        "Cibitoke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cibitoke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cibitoke",
+        "Cibitoke National Museum & Arts",
+        "Burundi Cultural Heritage Center in Cibitoke",
+        "Panoramic City Viewpoint - Cibitoke"
+      ]
+    },
+    "Gitega": {
+      "airports": [
+        "Gitega Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Gitega Branch)",
+        "Gitega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gitega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gitega",
+        "Gitega National Museum & Arts",
+        "Burundi Cultural Heritage Center in Gitega",
+        "Panoramic City Viewpoint - Gitega"
+      ]
+    },
+    "Karuzi": {
+      "airports": [
+        "Karuzi International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Karuzi Branch)",
+        "Karuzi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karuzi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karuzi",
+        "Karuzi National Museum & Arts",
+        "Burundi Cultural Heritage Center in Karuzi",
+        "Panoramic City Viewpoint - Karuzi"
+      ]
+    },
+    "Kayanza": {
+      "airports": [
+        "Kayanza International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Kayanza Branch)",
+        "Kayanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayanza",
+        "Kayanza National Museum & Arts",
+        "Burundi Cultural Heritage Center in Kayanza",
+        "Panoramic City Viewpoint - Kayanza"
+      ]
+    },
+    "Kirundo": {
+      "airports": [
+        "Kirundo International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Kirundo Branch)",
+        "Kirundo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirundo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirundo",
+        "Kirundo National Museum & Arts",
+        "Burundi Cultural Heritage Center in Kirundo",
+        "Panoramic City Viewpoint - Kirundo"
+      ]
+    },
+    "Makamba": {
+      "airports": [
+        "Makamba International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Makamba Branch)",
+        "Makamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makamba",
+        "Makamba National Museum & Arts",
+        "Burundi Cultural Heritage Center in Makamba",
+        "Panoramic City Viewpoint - Makamba"
+      ]
+    },
+    "Muramvya": {
+      "airports": [
+        "Muramvya International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Muramvya Branch)",
+        "Muramvya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muramvya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muramvya",
+        "Muramvya National Museum & Arts",
+        "Burundi Cultural Heritage Center in Muramvya",
+        "Panoramic City Viewpoint - Muramvya"
+      ]
+    },
+    "Muyinga": {
+      "airports": [
+        "Muyinga International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Muyinga Branch)",
+        "Muyinga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muyinga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muyinga",
+        "Muyinga National Museum & Arts",
+        "Burundi Cultural Heritage Center in Muyinga",
+        "Panoramic City Viewpoint - Muyinga"
+      ]
+    },
+    "Mwaro": {
+      "airports": [
+        "Mwaro International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Mwaro Branch)",
+        "Mwaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mwaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mwaro",
+        "Mwaro National Museum & Arts",
+        "Burundi Cultural Heritage Center in Mwaro",
+        "Panoramic City Viewpoint - Mwaro"
+      ]
+    },
+    "Ngozi": {
+      "airports": [
+        "Ngozi International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Ngozi Branch)",
+        "Ngozi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngozi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngozi",
+        "Ngozi National Museum & Arts",
+        "Burundi Cultural Heritage Center in Ngozi",
+        "Panoramic City Viewpoint - Ngozi"
+      ]
+    },
+    "Rutana": {
+      "airports": [
+        "Rutana International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Rutana Branch)",
+        "Rutana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rutana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rutana",
+        "Rutana National Museum & Arts",
+        "Burundi Cultural Heritage Center in Rutana",
+        "Panoramic City Viewpoint - Rutana"
+      ]
+    },
+    "Ruyigi": {
+      "airports": [
+        "Ruyigi International Airport"
+      ],
+      "borders": [
+        "Burundi Outbound Terminal (Ruyigi Branch)",
+        "Ruyigi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruyigi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruyigi",
+        "Ruyigi National Museum & Arts",
+        "Burundi Cultural Heritage Center in Ruyigi",
+        "Panoramic City Viewpoint - Ruyigi"
+      ]
+    }
+  }
+}

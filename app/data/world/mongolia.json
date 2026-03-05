@@ -1,0 +1,343 @@
+{
+  "country": "Mongolia",
+  "iso2": "MN",
+  "iso3": "MNG",
+  "cities": {
+    "Altai": {
+      "airports": [
+        "Altai Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Altai Branch)",
+        "Altai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Altai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Altai",
+        "Altai National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Altai",
+        "Panoramic City Viewpoint - Altai"
+      ]
+    },
+    "Arvayheer": {
+      "airports": [
+        "Arvayheer International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Arvayheer Branch)",
+        "Arvayheer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arvayheer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arvayheer",
+        "Arvayheer National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Arvayheer",
+        "Panoramic City Viewpoint - Arvayheer"
+      ]
+    },
+    "Baruun-Urt": {
+      "airports": [
+        "Baruun-Urt International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Baruun-Urt Branch)",
+        "Baruun-Urt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baruun-Urt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baruun-Urt",
+        "Baruun-Urt National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Baruun-Urt",
+        "Panoramic City Viewpoint - Baruun-Urt"
+      ]
+    },
+    "Bayangol": {
+      "airports": [
+        "Bayangol International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Bayangol Branch)",
+        "Bayangol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayangol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayangol",
+        "Bayangol National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Bayangol",
+        "Panoramic City Viewpoint - Bayangol"
+      ]
+    },
+    "Bayanhongor": {
+      "airports": [
+        "Bayanhongor International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Bayanhongor Branch)",
+        "Bayanhongor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayanhongor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayanhongor",
+        "Bayanhongor National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Bayanhongor",
+        "Panoramic City Viewpoint - Bayanhongor"
+      ]
+    },
+    "Cecerleg": {
+      "airports": [
+        "Cecerleg International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Cecerleg Branch)",
+        "Cecerleg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cecerleg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cecerleg",
+        "Cecerleg National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Cecerleg",
+        "Panoramic City Viewpoint - Cecerleg"
+      ]
+    },
+    "Chihertey": {
+      "airports": [
+        "Chihertey International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Chihertey Branch)",
+        "Chihertey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chihertey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chihertey",
+        "Chihertey National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Chihertey",
+        "Panoramic City Viewpoint - Chihertey"
+      ]
+    },
+    "Choyr": {
+      "airports": [
+        "Choyr International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Choyr Branch)",
+        "Choyr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choyr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choyr",
+        "Choyr National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Choyr",
+        "Panoramic City Viewpoint - Choyr"
+      ]
+    },
+    "Dalandzadgad": {
+      "airports": [
+        "Dalandzadgad International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Dalandzadgad Branch)",
+        "Dalandzadgad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dalandzadgad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dalandzadgad",
+        "Dalandzadgad National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Dalandzadgad",
+        "Panoramic City Viewpoint - Dalandzadgad"
+      ]
+    },
+    "Darhan": {
+      "airports": [
+        "Darhan International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Darhan Branch)",
+        "Darhan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darhan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darhan",
+        "Darhan National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Darhan",
+        "Panoramic City Viewpoint - Darhan"
+      ]
+    },
+    "Han-Uul": {
+      "airports": [
+        "Han-Uul International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Han-Uul Branch)",
+        "Han-Uul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Han-Uul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Han-Uul",
+        "Han-Uul National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Han-Uul",
+        "Panoramic City Viewpoint - Han-Uul"
+      ]
+    },
+    "Javhlant": {
+      "airports": [
+        "Javhlant International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Javhlant Branch)",
+        "Javhlant Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Javhlant"
+      ],
+      "touristSpots": [
+        "Historic Downtown Javhlant",
+        "Javhlant National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Javhlant",
+        "Panoramic City Viewpoint - Javhlant"
+      ]
+    },
+    "Khovd": {
+      "airports": [
+        "Khovd Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Khovd Branch)",
+        "Khovd Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khovd"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khovd",
+        "Khovd National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Khovd",
+        "Panoramic City Viewpoint - Khovd"
+      ]
+    },
+    "Mandalgovi": {
+      "airports": [
+        "Mandalgovi International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Mandalgovi Branch)",
+        "Mandalgovi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandalgovi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandalgovi",
+        "Mandalgovi National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Mandalgovi",
+        "Panoramic City Viewpoint - Mandalgovi"
+      ]
+    },
+    "Ovoot": {
+      "airports": [
+        "Ovoot International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Ovoot Branch)",
+        "Ovoot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ovoot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ovoot",
+        "Ovoot National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Ovoot",
+        "Panoramic City Viewpoint - Ovoot"
+      ]
+    },
+    "Saynshand": {
+      "airports": [
+        "Saynshand International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Saynshand Branch)",
+        "Saynshand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saynshand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saynshand",
+        "Saynshand National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Saynshand",
+        "Panoramic City Viewpoint - Saynshand"
+      ]
+    },
+    "Toyrim": {
+      "airports": [
+        "Toyrim International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Toyrim Branch)",
+        "Toyrim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toyrim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toyrim",
+        "Toyrim National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Toyrim",
+        "Panoramic City Viewpoint - Toyrim"
+      ]
+    },
+    "Ulaan-Uul": {
+      "airports": [
+        "Ulaan-Uul International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Ulaan-Uul Branch)",
+        "Ulaan-Uul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulaan-Uul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulaan-Uul",
+        "Ulaan-Uul National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Ulaan-Uul",
+        "Panoramic City Viewpoint - Ulaan-Uul"
+      ]
+    },
+    "Ulan Bator": {
+      "airports": [
+        "Ulan Bator International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Ulan Bator Branch)",
+        "Ulan Bator Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulan Bator"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulan Bator",
+        "Ulan Bator National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Ulan Bator",
+        "Panoramic City Viewpoint - Ulan Bator"
+      ]
+    },
+    "Uliastay": {
+      "airports": [
+        "Uliastay International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Uliastay Branch)",
+        "Uliastay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uliastay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uliastay",
+        "Uliastay National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Uliastay",
+        "Panoramic City Viewpoint - Uliastay"
+      ]
+    },
+    "Undurkhaan": {
+      "airports": [
+        "Undurkhaan International Airport"
+      ],
+      "borders": [
+        "Mongolia Outbound Terminal (Undurkhaan Branch)",
+        "Undurkhaan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Undurkhaan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Undurkhaan",
+        "Undurkhaan National Museum & Arts",
+        "Mongolia Cultural Heritage Center in Undurkhaan",
+        "Panoramic City Viewpoint - Undurkhaan"
+      ]
+    }
+  }
+}

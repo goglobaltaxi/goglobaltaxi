@@ -1,0 +1,1400 @@
+{
+  "country": "Puerto Rico",
+  "iso2": "PR",
+  "iso3": "PRI",
+  "cities": {
+    "Adjuntas": {
+      "airports": [
+        "Adjuntas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Adjuntas Branch)",
+        "Adjuntas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adjuntas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adjuntas",
+        "Adjuntas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Adjuntas",
+        "Panoramic City Viewpoint - Adjuntas"
+      ]
+    },
+    "Aguada": {
+      "airports": [
+        "Aguada International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Aguada Branch)",
+        "Aguada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguada",
+        "Aguada National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Aguada",
+        "Panoramic City Viewpoint - Aguada"
+      ]
+    },
+    "Aguadilla": {
+      "airports": [
+        "Rafael Hernández International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Aguadilla Branch)",
+        "Aguadilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguadilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguadilla",
+        "Aguadilla National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Aguadilla",
+        "Panoramic City Viewpoint - Aguadilla"
+      ]
+    },
+    "Aguas Buenas": {
+      "airports": [
+        "Aguas Buenas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Aguas Buenas Branch)",
+        "Aguas Buenas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguas Buenas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguas Buenas",
+        "Aguas Buenas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Aguas Buenas",
+        "Panoramic City Viewpoint - Aguas Buenas"
+      ]
+    },
+    "Aibonito": {
+      "airports": [
+        "Aibonito International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Aibonito Branch)",
+        "Aibonito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aibonito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aibonito",
+        "Aibonito National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Aibonito",
+        "Panoramic City Viewpoint - Aibonito"
+      ]
+    },
+    "Anasco": {
+      "airports": [
+        "Anasco International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Anasco Branch)",
+        "Anasco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anasco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anasco",
+        "Anasco National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Anasco",
+        "Panoramic City Viewpoint - Anasco"
+      ]
+    },
+    "Arecibo": {
+      "airports": [
+        "Antonio Nery Juarbe Pol Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Arecibo Branch)",
+        "Arecibo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arecibo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arecibo",
+        "Arecibo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Arecibo",
+        "Panoramic City Viewpoint - Arecibo"
+      ]
+    },
+    "Arroyo": {
+      "airports": [
+        "Arroyo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Arroyo Branch)",
+        "Arroyo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arroyo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arroyo",
+        "Arroyo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Arroyo",
+        "Panoramic City Viewpoint - Arroyo"
+      ]
+    },
+    "Bajadero": {
+      "airports": [
+        "Bajadero International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Bajadero Branch)",
+        "Bajadero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bajadero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bajadero",
+        "Bajadero National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Bajadero",
+        "Panoramic City Viewpoint - Bajadero"
+      ]
+    },
+    "Barceloneta": {
+      "airports": [
+        "Barceloneta International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Barceloneta Branch)",
+        "Barceloneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barceloneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barceloneta",
+        "Barceloneta National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Barceloneta",
+        "Panoramic City Viewpoint - Barceloneta"
+      ]
+    },
+    "Barranquitas": {
+      "airports": [
+        "Barranquitas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Barranquitas Branch)",
+        "Barranquitas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barranquitas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barranquitas",
+        "Barranquitas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Barranquitas",
+        "Panoramic City Viewpoint - Barranquitas"
+      ]
+    },
+    "Boqueron": {
+      "airports": [
+        "Boqueron International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Boqueron Branch)",
+        "Boqueron Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boqueron"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boqueron",
+        "Boqueron National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Boqueron",
+        "Panoramic City Viewpoint - Boqueron"
+      ]
+    },
+    "Cabo Rojo": {
+      "airports": [
+        "Cabo Rojo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Cabo Rojo Branch)",
+        "Cabo Rojo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabo Rojo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabo Rojo",
+        "Cabo Rojo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Cabo Rojo",
+        "Panoramic City Viewpoint - Cabo Rojo"
+      ]
+    },
+    "Caguas": {
+      "airports": [
+        "Caguas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Caguas Branch)",
+        "Caguas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caguas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caguas",
+        "Caguas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Caguas",
+        "Panoramic City Viewpoint - Caguas"
+      ]
+    },
+    "Camuy": {
+      "airports": [
+        "Camuy International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Camuy Branch)",
+        "Camuy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Camuy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Camuy",
+        "Camuy National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Camuy",
+        "Panoramic City Viewpoint - Camuy"
+      ]
+    },
+    "Canovanas": {
+      "airports": [
+        "Canovanas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Canovanas Branch)",
+        "Canovanas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canovanas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canovanas",
+        "Canovanas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Canovanas",
+        "Panoramic City Viewpoint - Canovanas"
+      ]
+    },
+    "Carolina": {
+      "airports": [
+        "Carolina International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Carolina Branch)",
+        "Carolina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carolina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carolina",
+        "Carolina National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Carolina",
+        "Panoramic City Viewpoint - Carolina"
+      ]
+    },
+    "Catano": {
+      "airports": [
+        "Catano International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Catano Branch)",
+        "Catano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Catano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Catano",
+        "Catano National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Catano",
+        "Panoramic City Viewpoint - Catano"
+      ]
+    },
+    "Cayey": {
+      "airports": [
+        "Cayey International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Cayey Branch)",
+        "Cayey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cayey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cayey",
+        "Cayey National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Cayey",
+        "Panoramic City Viewpoint - Cayey"
+      ]
+    },
+    "Ceiba": {
+      "airports": [
+        "José Aponte de la Torre Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Ceiba Branch)",
+        "Ceiba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ceiba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ceiba",
+        "Ceiba National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Ceiba",
+        "Panoramic City Viewpoint - Ceiba"
+      ]
+    },
+    "Ciales": {
+      "airports": [
+        "Ciales International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Ciales Branch)",
+        "Ciales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciales",
+        "Ciales National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Ciales",
+        "Panoramic City Viewpoint - Ciales"
+      ]
+    },
+    "Cidra": {
+      "airports": [
+        "Cidra International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Cidra Branch)",
+        "Cidra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cidra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cidra",
+        "Cidra National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Cidra",
+        "Panoramic City Viewpoint - Cidra"
+      ]
+    },
+    "Coamo": {
+      "airports": [
+        "Coamo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Coamo Branch)",
+        "Coamo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coamo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coamo",
+        "Coamo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Coamo",
+        "Panoramic City Viewpoint - Coamo"
+      ]
+    },
+    "Corozal": {
+      "airports": [
+        "Corozal International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Corozal Branch)",
+        "Corozal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corozal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corozal",
+        "Corozal National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Corozal",
+        "Panoramic City Viewpoint - Corozal"
+      ]
+    },
+    "Coto Laurel": {
+      "airports": [
+        "Coto Laurel International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Coto Laurel Branch)",
+        "Coto Laurel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coto Laurel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coto Laurel",
+        "Coto Laurel National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Coto Laurel",
+        "Panoramic City Viewpoint - Coto Laurel"
+      ]
+    },
+    "Culebra": {
+      "airports": [
+        "Benjamin Rivera Noriega Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Culebra Branch)",
+        "Culebra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Culebra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Culebra",
+        "Culebra National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Culebra",
+        "Panoramic City Viewpoint - Culebra"
+      ]
+    },
+    "Dorado": {
+      "airports": [
+        "Dorado International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Dorado Branch)",
+        "Dorado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dorado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dorado",
+        "Dorado National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Dorado",
+        "Panoramic City Viewpoint - Dorado"
+      ]
+    },
+    "Ensenada": {
+      "airports": [
+        "Ensenada International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Ensenada Branch)",
+        "Ensenada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ensenada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ensenada",
+        "Ensenada National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Ensenada",
+        "Panoramic City Viewpoint - Ensenada"
+      ]
+    },
+    "Fajardo": {
+      "airports": [
+        "Fajardo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Fajardo Branch)",
+        "Fajardo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fajardo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fajardo",
+        "Fajardo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Fajardo",
+        "Panoramic City Viewpoint - Fajardo"
+      ]
+    },
+    "Florida": {
+      "airports": [
+        "Florida International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Florida Branch)",
+        "Florida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florida",
+        "Florida National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Florida",
+        "Panoramic City Viewpoint - Florida"
+      ]
+    },
+    "Garrochales": {
+      "airports": [
+        "Garrochales International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Garrochales Branch)",
+        "Garrochales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Garrochales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Garrochales",
+        "Garrochales National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Garrochales",
+        "Panoramic City Viewpoint - Garrochales"
+      ]
+    },
+    "Guanica": {
+      "airports": [
+        "Guanica International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Guanica Branch)",
+        "Guanica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guanica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guanica",
+        "Guanica National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Guanica",
+        "Panoramic City Viewpoint - Guanica"
+      ]
+    },
+    "Guayama": {
+      "airports": [
+        "Guayama International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Guayama Branch)",
+        "Guayama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayama",
+        "Guayama National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Guayama",
+        "Panoramic City Viewpoint - Guayama"
+      ]
+    },
+    "Guayanilla": {
+      "airports": [
+        "Guayanilla International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Guayanilla Branch)",
+        "Guayanilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayanilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayanilla",
+        "Guayanilla National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Guayanilla",
+        "Panoramic City Viewpoint - Guayanilla"
+      ]
+    },
+    "Guaynabo": {
+      "airports": [
+        "Guaynabo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Guaynabo Branch)",
+        "Guaynabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guaynabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guaynabo",
+        "Guaynabo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Guaynabo",
+        "Panoramic City Viewpoint - Guaynabo"
+      ]
+    },
+    "Gurabo": {
+      "airports": [
+        "Gurabo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Gurabo Branch)",
+        "Gurabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gurabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gurabo",
+        "Gurabo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Gurabo",
+        "Panoramic City Viewpoint - Gurabo"
+      ]
+    },
+    "Hatillo": {
+      "airports": [
+        "Hatillo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Hatillo Branch)",
+        "Hatillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hatillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hatillo",
+        "Hatillo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Hatillo",
+        "Panoramic City Viewpoint - Hatillo"
+      ]
+    },
+    "Hormigueros": {
+      "airports": [
+        "Hormigueros International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Hormigueros Branch)",
+        "Hormigueros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hormigueros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hormigueros",
+        "Hormigueros National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Hormigueros",
+        "Panoramic City Viewpoint - Hormigueros"
+      ]
+    },
+    "Humacao": {
+      "airports": [
+        "Humacao International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Humacao Branch)",
+        "Humacao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Humacao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Humacao",
+        "Humacao National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Humacao",
+        "Panoramic City Viewpoint - Humacao"
+      ]
+    },
+    "Isabela": {
+      "airports": [
+        "Isabela International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Isabela Branch)",
+        "Isabela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isabela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isabela",
+        "Isabela National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Isabela",
+        "Panoramic City Viewpoint - Isabela"
+      ]
+    },
+    "Jayuya": {
+      "airports": [
+        "Jayuya International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Jayuya Branch)",
+        "Jayuya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jayuya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jayuya",
+        "Jayuya National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Jayuya",
+        "Panoramic City Viewpoint - Jayuya"
+      ]
+    },
+    "Juana Diaz": {
+      "airports": [
+        "Juana Diaz International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Juana Diaz Branch)",
+        "Juana Diaz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juana Diaz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juana Diaz",
+        "Juana Diaz National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Juana Diaz",
+        "Panoramic City Viewpoint - Juana Diaz"
+      ]
+    },
+    "Juncos": {
+      "airports": [
+        "Juncos International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Juncos Branch)",
+        "Juncos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juncos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juncos",
+        "Juncos National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Juncos",
+        "Panoramic City Viewpoint - Juncos"
+      ]
+    },
+    "Lajas": {
+      "airports": [
+        "Lajas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Lajas Branch)",
+        "Lajas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lajas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lajas",
+        "Lajas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Lajas",
+        "Panoramic City Viewpoint - Lajas"
+      ]
+    },
+    "Lares": {
+      "airports": [
+        "Lares International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Lares Branch)",
+        "Lares Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lares"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lares",
+        "Lares National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Lares",
+        "Panoramic City Viewpoint - Lares"
+      ]
+    },
+    "Las Piedras": {
+      "airports": [
+        "Las Piedras International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Las Piedras Branch)",
+        "Las Piedras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Piedras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Piedras",
+        "Las Piedras National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Las Piedras",
+        "Panoramic City Viewpoint - Las Piedras"
+      ]
+    },
+    "Loiza": {
+      "airports": [
+        "Loiza International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Loiza Branch)",
+        "Loiza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loiza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loiza",
+        "Loiza National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Loiza",
+        "Panoramic City Viewpoint - Loiza"
+      ]
+    },
+    "Luquillo": {
+      "airports": [
+        "Luquillo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Luquillo Branch)",
+        "Luquillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luquillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luquillo",
+        "Luquillo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Luquillo",
+        "Panoramic City Viewpoint - Luquillo"
+      ]
+    },
+    "Manati": {
+      "airports": [
+        "Manati International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Manati Branch)",
+        "Manati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manati",
+        "Manati National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Manati",
+        "Panoramic City Viewpoint - Manati"
+      ]
+    },
+    "Maricao": {
+      "airports": [
+        "Maricao International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Maricao Branch)",
+        "Maricao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maricao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maricao",
+        "Maricao National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Maricao",
+        "Panoramic City Viewpoint - Maricao"
+      ]
+    },
+    "Maunabo": {
+      "airports": [
+        "Maunabo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Maunabo Branch)",
+        "Maunabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maunabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maunabo",
+        "Maunabo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Maunabo",
+        "Panoramic City Viewpoint - Maunabo"
+      ]
+    },
+    "Mayaguez": {
+      "airports": [
+        "Eugenio Maria De Hostos Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Mayaguez Branch)",
+        "Mayaguez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mayaguez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mayaguez",
+        "Mayaguez National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Mayaguez",
+        "Panoramic City Viewpoint - Mayaguez"
+      ]
+    },
+    "Mercedita": {
+      "airports": [
+        "Mercedita International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Mercedita Branch)",
+        "Mercedita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mercedita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mercedita",
+        "Mercedita National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Mercedita",
+        "Panoramic City Viewpoint - Mercedita"
+      ]
+    },
+    "Moca": {
+      "airports": [
+        "Moca International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Moca Branch)",
+        "Moca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moca",
+        "Moca National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Moca",
+        "Panoramic City Viewpoint - Moca"
+      ]
+    },
+    "Morovis": {
+      "airports": [
+        "Morovis International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Morovis Branch)",
+        "Morovis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morovis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morovis",
+        "Morovis National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Morovis",
+        "Panoramic City Viewpoint - Morovis"
+      ]
+    },
+    "Naguabo": {
+      "airports": [
+        "Naguabo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Naguabo Branch)",
+        "Naguabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naguabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naguabo",
+        "Naguabo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Naguabo",
+        "Panoramic City Viewpoint - Naguabo"
+      ]
+    },
+    "Naranjito": {
+      "airports": [
+        "Naranjito International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Naranjito Branch)",
+        "Naranjito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naranjito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naranjito",
+        "Naranjito National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Naranjito",
+        "Panoramic City Viewpoint - Naranjito"
+      ]
+    },
+    "Orocovis": {
+      "airports": [
+        "Orocovis International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Orocovis Branch)",
+        "Orocovis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orocovis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orocovis",
+        "Orocovis National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Orocovis",
+        "Panoramic City Viewpoint - Orocovis"
+      ]
+    },
+    "Palmer": {
+      "airports": [
+        "Palmer International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Palmer Branch)",
+        "Palmer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palmer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palmer",
+        "Palmer National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Palmer",
+        "Panoramic City Viewpoint - Palmer"
+      ]
+    },
+    "Patillas": {
+      "airports": [
+        "Patillas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Patillas Branch)",
+        "Patillas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Patillas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Patillas",
+        "Patillas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Patillas",
+        "Panoramic City Viewpoint - Patillas"
+      ]
+    },
+    "Penuelas": {
+      "airports": [
+        "Penuelas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Penuelas Branch)",
+        "Penuelas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penuelas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penuelas",
+        "Penuelas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Penuelas",
+        "Panoramic City Viewpoint - Penuelas"
+      ]
+    },
+    "Ponce": {
+      "airports": [
+        "Mercedita International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Ponce Branch)",
+        "Ponce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ponce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ponce",
+        "Ponce National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Ponce",
+        "Panoramic City Viewpoint - Ponce"
+      ]
+    },
+    "Punta Santiago": {
+      "airports": [
+        "Punta Santiago International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Punta Santiago Branch)",
+        "Punta Santiago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punta Santiago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punta Santiago",
+        "Punta Santiago National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Punta Santiago",
+        "Panoramic City Viewpoint - Punta Santiago"
+      ]
+    },
+    "Quebradillas": {
+      "airports": [
+        "Quebradillas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Quebradillas Branch)",
+        "Quebradillas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quebradillas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quebradillas",
+        "Quebradillas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Quebradillas",
+        "Panoramic City Viewpoint - Quebradillas"
+      ]
+    },
+    "Residencial Puerto Real": {
+      "airports": [
+        "Residencial Puerto Real International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Residencial Puerto Real Branch)",
+        "Residencial Puerto Real Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Residencial Puerto Real"
+      ],
+      "touristSpots": [
+        "Historic Downtown Residencial Puerto Real",
+        "Residencial Puerto Real National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Residencial Puerto Real",
+        "Panoramic City Viewpoint - Residencial Puerto Real"
+      ]
+    },
+    "Rincon": {
+      "airports": [
+        "Rincon International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Rincon Branch)",
+        "Rincon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rincon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rincon",
+        "Rincon National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Rincon",
+        "Panoramic City Viewpoint - Rincon"
+      ]
+    },
+    "Rio Grande": {
+      "airports": [
+        "Rio Grande International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Rio Grande Branch)",
+        "Rio Grande Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rio Grande"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rio Grande",
+        "Rio Grande National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Rio Grande",
+        "Panoramic City Viewpoint - Rio Grande"
+      ]
+    },
+    "Sabana Grande": {
+      "airports": [
+        "Sabana Grande International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Sabana Grande Branch)",
+        "Sabana Grande Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabana Grande"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabana Grande",
+        "Sabana Grande National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Sabana Grande",
+        "Panoramic City Viewpoint - Sabana Grande"
+      ]
+    },
+    "Sabana Seca": {
+      "airports": [
+        "Sabana Seca International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Sabana Seca Branch)",
+        "Sabana Seca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabana Seca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabana Seca",
+        "Sabana Seca National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Sabana Seca",
+        "Panoramic City Viewpoint - Sabana Seca"
+      ]
+    },
+    "Saint Just": {
+      "airports": [
+        "Saint Just International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Saint Just Branch)",
+        "Saint Just Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Just"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Just",
+        "Saint Just National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Saint Just",
+        "Panoramic City Viewpoint - Saint Just"
+      ]
+    },
+    "Salinas": {
+      "airports": [
+        "Salinas International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Salinas Branch)",
+        "Salinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salinas",
+        "Salinas National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Salinas",
+        "Panoramic City Viewpoint - Salinas"
+      ]
+    },
+    "San Antonio": {
+      "airports": [
+        "San Antonio International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (San Antonio Branch)",
+        "San Antonio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Antonio"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Antonio",
+        "San Antonio National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in San Antonio",
+        "Panoramic City Viewpoint - San Antonio"
+      ]
+    },
+    "San German": {
+      "airports": [
+        "San German International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (San German Branch)",
+        "San German Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San German"
+      ],
+      "touristSpots": [
+        "Historic Downtown San German",
+        "San German National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in San German",
+        "Panoramic City Viewpoint - San German"
+      ]
+    },
+    "San Juan": {
+      "airports": [
+        "Fernando Luis Ribas Dominicci Airport",
+        "Luis Munoz Marin International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (San Juan Branch)",
+        "San Juan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan",
+        "San Juan National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in San Juan",
+        "Panoramic City Viewpoint - San Juan"
+      ]
+    },
+    "San Lorenzo": {
+      "airports": [
+        "San Lorenzo International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (San Lorenzo Branch)",
+        "San Lorenzo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Lorenzo"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Lorenzo",
+        "San Lorenzo National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in San Lorenzo",
+        "Panoramic City Viewpoint - San Lorenzo"
+      ]
+    },
+    "San Sebastian": {
+      "airports": [
+        "San Sebastian International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (San Sebastian Branch)",
+        "San Sebastian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Sebastian"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Sebastian",
+        "San Sebastian National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in San Sebastian",
+        "Panoramic City Viewpoint - San Sebastian"
+      ]
+    },
+    "Santa Isabel": {
+      "airports": [
+        "Santa Isabel International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Santa Isabel Branch)",
+        "Santa Isabel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Isabel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Isabel",
+        "Santa Isabel National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Santa Isabel",
+        "Panoramic City Viewpoint - Santa Isabel"
+      ]
+    },
+    "Toa Alta": {
+      "airports": [
+        "Toa Alta International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Toa Alta Branch)",
+        "Toa Alta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toa Alta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toa Alta",
+        "Toa Alta National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Toa Alta",
+        "Panoramic City Viewpoint - Toa Alta"
+      ]
+    },
+    "Toa Baja": {
+      "airports": [
+        "Toa Baja International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Toa Baja Branch)",
+        "Toa Baja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toa Baja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toa Baja",
+        "Toa Baja National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Toa Baja",
+        "Panoramic City Viewpoint - Toa Baja"
+      ]
+    },
+    "Trujillo Alto": {
+      "airports": [
+        "Trujillo Alto International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Trujillo Alto Branch)",
+        "Trujillo Alto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trujillo Alto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trujillo Alto",
+        "Trujillo Alto National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Trujillo Alto",
+        "Panoramic City Viewpoint - Trujillo Alto"
+      ]
+    },
+    "Utuado": {
+      "airports": [
+        "Utuado International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Utuado Branch)",
+        "Utuado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Utuado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Utuado",
+        "Utuado National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Utuado",
+        "Panoramic City Viewpoint - Utuado"
+      ]
+    },
+    "Vega Alta": {
+      "airports": [
+        "Vega Alta International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Vega Alta Branch)",
+        "Vega Alta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vega Alta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vega Alta",
+        "Vega Alta National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Vega Alta",
+        "Panoramic City Viewpoint - Vega Alta"
+      ]
+    },
+    "Vega Baja": {
+      "airports": [
+        "Vega Baja International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Vega Baja Branch)",
+        "Vega Baja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vega Baja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vega Baja",
+        "Vega Baja National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Vega Baja",
+        "Panoramic City Viewpoint - Vega Baja"
+      ]
+    },
+    "Vieques": {
+      "airports": [
+        "Antonio Rivera Rodriguez Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Vieques Branch)",
+        "Vieques Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vieques"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vieques",
+        "Vieques National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Vieques",
+        "Panoramic City Viewpoint - Vieques"
+      ]
+    },
+    "Villalba": {
+      "airports": [
+        "Villalba International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Villalba Branch)",
+        "Villalba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villalba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villalba",
+        "Villalba National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Villalba",
+        "Panoramic City Viewpoint - Villalba"
+      ]
+    },
+    "Yabucoa": {
+      "airports": [
+        "Yabucoa International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Yabucoa Branch)",
+        "Yabucoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yabucoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yabucoa",
+        "Yabucoa National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Yabucoa",
+        "Panoramic City Viewpoint - Yabucoa"
+      ]
+    },
+    "Yauco": {
+      "airports": [
+        "Yauco International Airport"
+      ],
+      "borders": [
+        "Puerto Rico Outbound Terminal (Yauco Branch)",
+        "Yauco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yauco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yauco",
+        "Yauco National Museum & Arts",
+        "Puerto Rico Cultural Heritage Center in Yauco",
+        "Panoramic City Viewpoint - Yauco"
+      ]
+    }
+  }
+}

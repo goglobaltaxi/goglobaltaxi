@@ -1,0 +1,279 @@
+{
+  "country": "Central African Republic",
+  "iso2": "CF",
+  "iso3": "CAF",
+  "cities": {
+    "Bamingui-Bangoran": {
+      "airports": [
+        "Bamingui-Bangoran International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Bamingui-Bangoran Branch)",
+        "Bamingui-Bangoran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bamingui-Bangoran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bamingui-Bangoran",
+        "Bamingui-Bangoran National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Bamingui-Bangoran",
+        "Panoramic City Viewpoint - Bamingui-Bangoran"
+      ]
+    },
+    "Bangui": {
+      "airports": [
+        "Bangui M'Poko International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Bangui Branch)",
+        "Bangui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangui",
+        "Bangui National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Bangui",
+        "Panoramic City Viewpoint - Bangui"
+      ]
+    },
+    "Basse-Kotto": {
+      "airports": [
+        "Basse-Kotto International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Basse-Kotto Branch)",
+        "Basse-Kotto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basse-Kotto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basse-Kotto",
+        "Basse-Kotto National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Basse-Kotto",
+        "Panoramic City Viewpoint - Basse-Kotto"
+      ]
+    },
+    "Haute-Kotto": {
+      "airports": [
+        "Haute-Kotto International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Haute-Kotto Branch)",
+        "Haute-Kotto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haute-Kotto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haute-Kotto",
+        "Haute-Kotto National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Haute-Kotto",
+        "Panoramic City Viewpoint - Haute-Kotto"
+      ]
+    },
+    "Haut-Mbomou": {
+      "airports": [
+        "Haut-Mbomou International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Haut-Mbomou Branch)",
+        "Haut-Mbomou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haut-Mbomou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haut-Mbomou",
+        "Haut-Mbomou National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Haut-Mbomou",
+        "Panoramic City Viewpoint - Haut-Mbomou"
+      ]
+    },
+    "Kemo": {
+      "airports": [
+        "Kemo International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Kemo Branch)",
+        "Kemo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kemo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kemo",
+        "Kemo National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Kemo",
+        "Panoramic City Viewpoint - Kemo"
+      ]
+    },
+    "Lobaye": {
+      "airports": [
+        "Lobaye International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Lobaye Branch)",
+        "Lobaye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lobaye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lobaye",
+        "Lobaye National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Lobaye",
+        "Panoramic City Viewpoint - Lobaye"
+      ]
+    },
+    "Mambere-Kadei": {
+      "airports": [
+        "Mambere-Kadei International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Mambere-Kadei Branch)",
+        "Mambere-Kadei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mambere-Kadei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mambere-Kadei",
+        "Mambere-Kadei National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Mambere-Kadei",
+        "Panoramic City Viewpoint - Mambere-Kadei"
+      ]
+    },
+    "Mbomou": {
+      "airports": [
+        "Mbomou International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Mbomou Branch)",
+        "Mbomou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mbomou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mbomou",
+        "Mbomou National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Mbomou",
+        "Panoramic City Viewpoint - Mbomou"
+      ]
+    },
+    "Nana-Grebizi": {
+      "airports": [
+        "Nana-Grebizi International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Nana-Grebizi Branch)",
+        "Nana-Grebizi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nana-Grebizi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nana-Grebizi",
+        "Nana-Grebizi National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Nana-Grebizi",
+        "Panoramic City Viewpoint - Nana-Grebizi"
+      ]
+    },
+    "Nana-Mambere": {
+      "airports": [
+        "Nana-Mambere International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Nana-Mambere Branch)",
+        "Nana-Mambere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nana-Mambere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nana-Mambere",
+        "Nana-Mambere National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Nana-Mambere",
+        "Panoramic City Viewpoint - Nana-Mambere"
+      ]
+    },
+    "Ombella-Mpoko": {
+      "airports": [
+        "Ombella-Mpoko International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Ombella-Mpoko Branch)",
+        "Ombella-Mpoko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ombella-Mpoko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ombella-Mpoko",
+        "Ombella-Mpoko National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Ombella-Mpoko",
+        "Panoramic City Viewpoint - Ombella-Mpoko"
+      ]
+    },
+    "Ouaka": {
+      "airports": [
+        "Ouaka International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Ouaka Branch)",
+        "Ouaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouaka",
+        "Ouaka National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Ouaka",
+        "Panoramic City Viewpoint - Ouaka"
+      ]
+    },
+    "Ouham": {
+      "airports": [
+        "Ouham International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Ouham Branch)",
+        "Ouham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouham",
+        "Ouham National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Ouham",
+        "Panoramic City Viewpoint - Ouham"
+      ]
+    },
+    "Ouham-Pende": {
+      "airports": [
+        "Ouham-Pende International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Ouham-Pende Branch)",
+        "Ouham-Pende Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouham-Pende"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouham-Pende",
+        "Ouham-Pende National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Ouham-Pende",
+        "Panoramic City Viewpoint - Ouham-Pende"
+      ]
+    },
+    "Sangha-Mbaere": {
+      "airports": [
+        "Sangha-Mbaere International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Sangha-Mbaere Branch)",
+        "Sangha-Mbaere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sangha-Mbaere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sangha-Mbaere",
+        "Sangha-Mbaere National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Sangha-Mbaere",
+        "Panoramic City Viewpoint - Sangha-Mbaere"
+      ]
+    },
+    "Vakaga": {
+      "airports": [
+        "Vakaga International Airport"
+      ],
+      "borders": [
+        "Central African Republic Outbound Terminal (Vakaga Branch)",
+        "Vakaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vakaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vakaga",
+        "Vakaga National Museum & Arts",
+        "Central African Republic Cultural Heritage Center in Vakaga",
+        "Panoramic City Viewpoint - Vakaga"
+      ]
+    }
+  }
+}

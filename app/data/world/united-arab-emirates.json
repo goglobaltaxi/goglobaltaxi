@@ -1,0 +1,169 @@
+{
+  "country": "United Arab Emirates",
+  "iso2": "AE",
+  "iso3": "ARE",
+  "cities": {
+    "Abu Dhabi": {
+      "airports": [
+        "Zayed International Airport",
+        "Al Bateen Executive Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Abu Dhabi Branch)",
+        "Abu Dhabi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abu Dhabi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abu Dhabi",
+        "Abu Dhabi National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Abu Dhabi",
+        "Panoramic City Viewpoint - Abu Dhabi"
+      ]
+    },
+    "Al Ain": {
+      "airports": [
+        "Al Ain International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Al Ain Branch)",
+        "Al Ain Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Ain"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Ain",
+        "Al Ain National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Al Ain",
+        "Panoramic City Viewpoint - Al Ain"
+      ]
+    },
+    "Al Khan": {
+      "airports": [
+        "Al Khan International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Al Khan Branch)",
+        "Al Khan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Khan",
+        "Al Khan National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Al Khan",
+        "Panoramic City Viewpoint - Al Khan"
+      ]
+    },
+    "Ar Ruways": {
+      "airports": [
+        "Ar Ruways International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Ar Ruways Branch)",
+        "Ar Ruways Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Ruways"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Ruways",
+        "Ar Ruways National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Ar Ruways",
+        "Panoramic City Viewpoint - Ar Ruways"
+      ]
+    },
+    "As Satwah": {
+      "airports": [
+        "As Satwah International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (As Satwah Branch)",
+        "As Satwah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from As Satwah"
+      ],
+      "touristSpots": [
+        "Historic Downtown As Satwah",
+        "As Satwah National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in As Satwah",
+        "Panoramic City Viewpoint - As Satwah"
+      ]
+    },
+    "Dayrah": {
+      "airports": [
+        "Dayrah International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Dayrah Branch)",
+        "Dayrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dayrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dayrah",
+        "Dayrah National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Dayrah",
+        "Panoramic City Viewpoint - Dayrah"
+      ]
+    },
+    "Dubai": {
+      "airports": [
+        "Dubai International Airport",
+        "Al Minhad Air Base"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Dubai Branch)",
+        "Dubai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dubai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dubai",
+        "Dubai National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Dubai",
+        "Panoramic City Viewpoint - Dubai"
+      ]
+    },
+    "Fujairah": {
+      "airports": [
+        "Fujairah International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Fujairah Branch)",
+        "Fujairah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fujairah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fujairah",
+        "Fujairah National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Fujairah",
+        "Panoramic City Viewpoint - Fujairah"
+      ]
+    },
+    "Ras al-Khaimah": {
+      "airports": [
+        "Ras al-Khaimah International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Ras al-Khaimah Branch)",
+        "Ras al-Khaimah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ras al-Khaimah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ras al-Khaimah",
+        "Ras al-Khaimah National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Ras al-Khaimah",
+        "Panoramic City Viewpoint - Ras al-Khaimah"
+      ]
+    },
+    "Sharjah": {
+      "airports": [
+        "Sharjah International Airport"
+      ],
+      "borders": [
+        "United Arab Emirates Outbound Terminal (Sharjah Branch)",
+        "Sharjah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sharjah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sharjah",
+        "Sharjah National Museum & Arts",
+        "United Arab Emirates Cultural Heritage Center in Sharjah",
+        "Panoramic City Viewpoint - Sharjah"
+      ]
+    }
+  }
+}

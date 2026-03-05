@@ -1,0 +1,87 @@
+{
+  "country": "New Caledonia",
+  "iso2": "NC",
+  "iso3": "NCL",
+  "cities": {
+    "Dumbea": {
+      "airports": [
+        "Dumbea International Airport"
+      ],
+      "borders": [
+        "New Caledonia Outbound Terminal (Dumbea Branch)",
+        "Dumbea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dumbea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dumbea",
+        "Dumbea National Museum & Arts",
+        "New Caledonia Cultural Heritage Center in Dumbea",
+        "Panoramic City Viewpoint - Dumbea"
+      ]
+    },
+    "Mont-Dore": {
+      "airports": [
+        "Mont-Dore International Airport"
+      ],
+      "borders": [
+        "New Caledonia Outbound Terminal (Mont-Dore Branch)",
+        "Mont-Dore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mont-Dore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mont-Dore",
+        "Mont-Dore National Museum & Arts",
+        "New Caledonia Cultural Heritage Center in Mont-Dore",
+        "Panoramic City Viewpoint - Mont-Dore"
+      ]
+    },
+    "Noumea": {
+      "airports": [
+        "Noumea International Airport"
+      ],
+      "borders": [
+        "New Caledonia Outbound Terminal (Noumea Branch)",
+        "Noumea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noumea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noumea",
+        "Noumea National Museum & Arts",
+        "New Caledonia Cultural Heritage Center in Noumea",
+        "Panoramic City Viewpoint - Noumea"
+      ]
+    },
+    "Nouville": {
+      "airports": [
+        "Nouville International Airport"
+      ],
+      "borders": [
+        "New Caledonia Outbound Terminal (Nouville Branch)",
+        "Nouville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nouville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nouville",
+        "Nouville National Museum & Arts",
+        "New Caledonia Cultural Heritage Center in Nouville",
+        "Panoramic City Viewpoint - Nouville"
+      ]
+    },
+    "Paita": {
+      "airports": [
+        "Paita International Airport"
+      ],
+      "borders": [
+        "New Caledonia Outbound Terminal (Paita Branch)",
+        "Paita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paita",
+        "Paita National Museum & Arts",
+        "New Caledonia Cultural Heritage Center in Paita",
+        "Panoramic City Viewpoint - Paita"
+      ]
+    }
+  }
+}

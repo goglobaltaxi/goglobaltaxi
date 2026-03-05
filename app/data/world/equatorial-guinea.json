@@ -1,0 +1,119 @@
+{
+  "country": "Equatorial Guinea",
+  "iso2": "GQ",
+  "iso3": "GNQ",
+  "cities": {
+    "Annobon": {
+      "airports": [
+        "Annobon International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Annobon Branch)",
+        "Annobon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Annobon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Annobon",
+        "Annobon National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Annobon",
+        "Panoramic City Viewpoint - Annobon"
+      ]
+    },
+    "Bioko Norte": {
+      "airports": [
+        "Bioko Norte International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Bioko Norte Branch)",
+        "Bioko Norte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bioko Norte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bioko Norte",
+        "Bioko Norte National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Bioko Norte",
+        "Panoramic City Viewpoint - Bioko Norte"
+      ]
+    },
+    "Bioko Sur": {
+      "airports": [
+        "Bioko Sur International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Bioko Sur Branch)",
+        "Bioko Sur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bioko Sur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bioko Sur",
+        "Bioko Sur National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Bioko Sur",
+        "Panoramic City Viewpoint - Bioko Sur"
+      ]
+    },
+    "Centro Sur": {
+      "airports": [
+        "Centro Sur International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Centro Sur Branch)",
+        "Centro Sur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centro Sur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centro Sur",
+        "Centro Sur National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Centro Sur",
+        "Panoramic City Viewpoint - Centro Sur"
+      ]
+    },
+    "Kie-Ntem": {
+      "airports": [
+        "Kie-Ntem International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Kie-Ntem Branch)",
+        "Kie-Ntem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kie-Ntem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kie-Ntem",
+        "Kie-Ntem National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Kie-Ntem",
+        "Panoramic City Viewpoint - Kie-Ntem"
+      ]
+    },
+    "Litoral": {
+      "airports": [
+        "Litoral International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Litoral Branch)",
+        "Litoral Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Litoral"
+      ],
+      "touristSpots": [
+        "Historic Downtown Litoral",
+        "Litoral National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Litoral",
+        "Panoramic City Viewpoint - Litoral"
+      ]
+    },
+    "Wele-Nzas": {
+      "airports": [
+        "Wele-Nzas International Airport"
+      ],
+      "borders": [
+        "Equatorial Guinea Outbound Terminal (Wele-Nzas Branch)",
+        "Wele-Nzas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wele-Nzas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wele-Nzas",
+        "Wele-Nzas National Museum & Arts",
+        "Equatorial Guinea Cultural Heritage Center in Wele-Nzas",
+        "Panoramic City Viewpoint - Wele-Nzas"
+      ]
+    }
+  }
+}

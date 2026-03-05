@@ -1,0 +1,168 @@
+{
+  "country": "Cuba",
+  "iso2": "CU",
+  "iso3": "CUB",
+  "cities": {
+    "Bayamo": {
+      "airports": [
+        "Carlos Manuel de Cespedes Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Bayamo Branch)",
+        "Bayamo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayamo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayamo",
+        "Bayamo National Museum & Arts",
+        "Cuba Cultural Heritage Center in Bayamo",
+        "Panoramic City Viewpoint - Bayamo"
+      ]
+    },
+    "Cienfuegos": {
+      "airports": [
+        "Jaime Gonzalez Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Cienfuegos Branch)",
+        "Cienfuegos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cienfuegos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cienfuegos",
+        "Cienfuegos National Museum & Arts",
+        "Cuba Cultural Heritage Center in Cienfuegos",
+        "Panoramic City Viewpoint - Cienfuegos"
+      ]
+    },
+    "Habana": {
+      "airports": [
+        "Habana International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Habana Branch)",
+        "Habana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Habana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Habana",
+        "Habana National Museum & Arts",
+        "Cuba Cultural Heritage Center in Habana",
+        "Panoramic City Viewpoint - Habana"
+      ]
+    },
+    "Havana": {
+      "airports": [
+        "José Martí International Airport",
+        "Playa Baracoa Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Havana Branch)",
+        "Havana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Havana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Havana",
+        "Havana National Museum & Arts",
+        "Cuba Cultural Heritage Center in Havana",
+        "Panoramic City Viewpoint - Havana"
+      ]
+    },
+    "La Habana": {
+      "airports": [
+        "La Habana International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (La Habana Branch)",
+        "La Habana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Habana"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Habana",
+        "La Habana National Museum & Arts",
+        "Cuba Cultural Heritage Center in La Habana",
+        "Panoramic City Viewpoint - La Habana"
+      ]
+    },
+    "Las Tunas": {
+      "airports": [
+        "Hermanos Ameijeiras Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Las Tunas Branch)",
+        "Las Tunas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Tunas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Tunas",
+        "Las Tunas National Museum & Arts",
+        "Cuba Cultural Heritage Center in Las Tunas",
+        "Panoramic City Viewpoint - Las Tunas"
+      ]
+    },
+    "Matanzas": {
+      "airports": [
+        "Juan Gualberto Gomez International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Matanzas Branch)",
+        "Matanzas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matanzas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matanzas",
+        "Matanzas National Museum & Arts",
+        "Cuba Cultural Heritage Center in Matanzas",
+        "Panoramic City Viewpoint - Matanzas"
+      ]
+    },
+    "Santiago de Cuba": {
+      "airports": [
+        "Santiago de Cuba International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Santiago de Cuba Branch)",
+        "Santiago de Cuba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago de Cuba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago de Cuba",
+        "Santiago de Cuba National Museum & Arts",
+        "Cuba Cultural Heritage Center in Santiago de Cuba",
+        "Panoramic City Viewpoint - Santiago de Cuba"
+      ]
+    },
+    "Varadero": {
+      "airports": [
+        "Varadero International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Varadero Branch)",
+        "Varadero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varadero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varadero",
+        "Varadero National Museum & Arts",
+        "Cuba Cultural Heritage Center in Varadero",
+        "Panoramic City Viewpoint - Varadero"
+      ]
+    },
+    "Villa": {
+      "airports": [
+        "Villa International Airport"
+      ],
+      "borders": [
+        "Cuba Outbound Terminal (Villa Branch)",
+        "Villa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villa",
+        "Villa National Museum & Arts",
+        "Cuba Cultural Heritage Center in Villa",
+        "Panoramic City Viewpoint - Villa"
+      ]
+    }
+  }
+}

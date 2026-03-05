@@ -1,0 +1,87 @@
+{
+  "country": "Togo",
+  "iso2": "TG",
+  "iso3": "TGO",
+  "cities": {
+    "Kara": {
+      "airports": [
+        "Kara International Airport"
+      ],
+      "borders": [
+        "Togo Outbound Terminal (Kara Branch)",
+        "Kara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kara",
+        "Kara National Museum & Arts",
+        "Togo Cultural Heritage Center in Kara",
+        "Panoramic City Viewpoint - Kara"
+      ]
+    },
+    "Plateaux": {
+      "airports": [
+        "Plateaux International Airport"
+      ],
+      "borders": [
+        "Togo Outbound Terminal (Plateaux Branch)",
+        "Plateaux Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plateaux"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plateaux",
+        "Plateaux National Museum & Arts",
+        "Togo Cultural Heritage Center in Plateaux",
+        "Panoramic City Viewpoint - Plateaux"
+      ]
+    },
+    "Savanes": {
+      "airports": [
+        "Savanes International Airport"
+      ],
+      "borders": [
+        "Togo Outbound Terminal (Savanes Branch)",
+        "Savanes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Savanes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Savanes",
+        "Savanes National Museum & Arts",
+        "Togo Cultural Heritage Center in Savanes",
+        "Panoramic City Viewpoint - Savanes"
+      ]
+    },
+    "Centrale": {
+      "airports": [
+        "Centrale International Airport"
+      ],
+      "borders": [
+        "Togo Outbound Terminal (Centrale Branch)",
+        "Centrale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centrale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centrale",
+        "Centrale National Museum & Arts",
+        "Togo Cultural Heritage Center in Centrale",
+        "Panoramic City Viewpoint - Centrale"
+      ]
+    },
+    "Maritime": {
+      "airports": [
+        "Maritime International Airport"
+      ],
+      "borders": [
+        "Togo Outbound Terminal (Maritime Branch)",
+        "Maritime Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maritime"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maritime",
+        "Maritime National Museum & Arts",
+        "Togo Cultural Heritage Center in Maritime",
+        "Panoramic City Viewpoint - Maritime"
+      ]
+    }
+  }
+}

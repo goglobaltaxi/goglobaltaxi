@@ -1,0 +1,3527 @@
+{
+  "country": "Bulgaria",
+  "iso2": "BG",
+  "iso3": "BGR",
+  "cities": {
+    "Akhtopol": {
+      "airports": [
+        "Akhtopol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Akhtopol Branch)",
+        "Akhtopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Akhtopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Akhtopol",
+        "Akhtopol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Akhtopol",
+        "Panoramic City Viewpoint - Akhtopol"
+      ]
+    },
+    "Aksakovo": {
+      "airports": [
+        "Aksakovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Aksakovo Branch)",
+        "Aksakovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aksakovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aksakovo",
+        "Aksakovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Aksakovo",
+        "Panoramic City Viewpoint - Aksakovo"
+      ]
+    },
+    "Aleksandriya": {
+      "airports": [
+        "Aleksandriya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Aleksandriya Branch)",
+        "Aleksandriya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aleksandriya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aleksandriya",
+        "Aleksandriya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Aleksandriya",
+        "Panoramic City Viewpoint - Aleksandriya"
+      ]
+    },
+    "Alfatar": {
+      "airports": [
+        "Alfatar International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Alfatar Branch)",
+        "Alfatar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alfatar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alfatar",
+        "Alfatar National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Alfatar",
+        "Panoramic City Viewpoint - Alfatar"
+      ]
+    },
+    "Anton": {
+      "airports": [
+        "Anton International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Anton Branch)",
+        "Anton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anton",
+        "Anton National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Anton",
+        "Panoramic City Viewpoint - Anton"
+      ]
+    },
+    "Antonovo": {
+      "airports": [
+        "Antonovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Antonovo Branch)",
+        "Antonovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antonovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antonovo",
+        "Antonovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Antonovo",
+        "Panoramic City Viewpoint - Antonovo"
+      ]
+    },
+    "Ardino": {
+      "airports": [
+        "Ardino International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ardino Branch)",
+        "Ardino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ardino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ardino",
+        "Ardino National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ardino",
+        "Panoramic City Viewpoint - Ardino"
+      ]
+    },
+    "Asenovgrad": {
+      "airports": [
+        "Asenovgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Asenovgrad Branch)",
+        "Asenovgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Asenovgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Asenovgrad",
+        "Asenovgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Asenovgrad",
+        "Panoramic City Viewpoint - Asenovgrad"
+      ]
+    },
+    "Aytos": {
+      "airports": [
+        "Aytos International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Aytos Branch)",
+        "Aytos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aytos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aytos",
+        "Aytos National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Aytos",
+        "Panoramic City Viewpoint - Aytos"
+      ]
+    },
+    "Babovo": {
+      "airports": [
+        "Babovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Babovo Branch)",
+        "Babovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Babovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Babovo",
+        "Babovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Babovo",
+        "Panoramic City Viewpoint - Babovo"
+      ]
+    },
+    "Baltchik": {
+      "airports": [
+        "Baltchik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Baltchik Branch)",
+        "Baltchik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baltchik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baltchik",
+        "Baltchik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Baltchik",
+        "Panoramic City Viewpoint - Baltchik"
+      ]
+    },
+    "Banite": {
+      "airports": [
+        "Banite International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Banite Branch)",
+        "Banite Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banite"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banite",
+        "Banite National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Banite",
+        "Panoramic City Viewpoint - Banite"
+      ]
+    },
+    "Bankya": {
+      "airports": [
+        "Bankya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bankya Branch)",
+        "Bankya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bankya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bankya",
+        "Bankya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bankya",
+        "Panoramic City Viewpoint - Bankya"
+      ]
+    },
+    "Bansko": {
+      "airports": [
+        "Bansko International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bansko Branch)",
+        "Bansko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bansko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bansko",
+        "Bansko National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bansko",
+        "Panoramic City Viewpoint - Bansko"
+      ]
+    },
+    "Barutin": {
+      "airports": [
+        "Barutin International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Barutin Branch)",
+        "Barutin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barutin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barutin",
+        "Barutin National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Barutin",
+        "Panoramic City Viewpoint - Barutin"
+      ]
+    },
+    "Batak": {
+      "airports": [
+        "Batak International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Batak Branch)",
+        "Batak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batak",
+        "Batak National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Batak",
+        "Panoramic City Viewpoint - Batak"
+      ]
+    },
+    "Belene": {
+      "airports": [
+        "Belene International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Belene Branch)",
+        "Belene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belene",
+        "Belene National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Belene",
+        "Panoramic City Viewpoint - Belene"
+      ]
+    },
+    "Belogradchik": {
+      "airports": [
+        "Belogradchik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Belogradchik Branch)",
+        "Belogradchik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belogradchik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belogradchik",
+        "Belogradchik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Belogradchik",
+        "Panoramic City Viewpoint - Belogradchik"
+      ]
+    },
+    "Beloslav": {
+      "airports": [
+        "Beloslav International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Beloslav Branch)",
+        "Beloslav Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beloslav"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beloslav",
+        "Beloslav National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Beloslav",
+        "Panoramic City Viewpoint - Beloslav"
+      ]
+    },
+    "Belovo": {
+      "airports": [
+        "Belovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Belovo Branch)",
+        "Belovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belovo",
+        "Belovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Belovo",
+        "Panoramic City Viewpoint - Belovo"
+      ]
+    },
+    "Berkovitsa": {
+      "airports": [
+        "Berkovitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Berkovitsa Branch)",
+        "Berkovitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berkovitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berkovitsa",
+        "Berkovitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Berkovitsa",
+        "Panoramic City Viewpoint - Berkovitsa"
+      ]
+    },
+    "Bistritsa": {
+      "airports": [
+        "Bistritsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bistritsa Branch)",
+        "Bistritsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bistritsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bistritsa",
+        "Bistritsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bistritsa",
+        "Panoramic City Viewpoint - Bistritsa"
+      ]
+    },
+    "Blagoevgrad": {
+      "airports": [
+        "Blagoevgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Blagoevgrad Branch)",
+        "Blagoevgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blagoevgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blagoevgrad",
+        "Blagoevgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Blagoevgrad",
+        "Panoramic City Viewpoint - Blagoevgrad"
+      ]
+    },
+    "Boboshevo": {
+      "airports": [
+        "Boboshevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Boboshevo Branch)",
+        "Boboshevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boboshevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boboshevo",
+        "Boboshevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Boboshevo",
+        "Panoramic City Viewpoint - Boboshevo"
+      ]
+    },
+    "Bobovdol": {
+      "airports": [
+        "Bobovdol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bobovdol Branch)",
+        "Bobovdol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bobovdol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bobovdol",
+        "Bobovdol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bobovdol",
+        "Panoramic City Viewpoint - Bobovdol"
+      ]
+    },
+    "Borovan": {
+      "airports": [
+        "Borovan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Borovan Branch)",
+        "Borovan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borovan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borovan",
+        "Borovan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Borovan",
+        "Panoramic City Viewpoint - Borovan"
+      ]
+    },
+    "Borovo": {
+      "airports": [
+        "Borovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Borovo Branch)",
+        "Borovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borovo",
+        "Borovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Borovo",
+        "Panoramic City Viewpoint - Borovo"
+      ]
+    },
+    "Botevgrad": {
+      "airports": [
+        "Botevgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Botevgrad Branch)",
+        "Botevgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Botevgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Botevgrad",
+        "Botevgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Botevgrad",
+        "Panoramic City Viewpoint - Botevgrad"
+      ]
+    },
+    "Bratsigovo": {
+      "airports": [
+        "Bratsigovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bratsigovo Branch)",
+        "Bratsigovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bratsigovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bratsigovo",
+        "Bratsigovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bratsigovo",
+        "Panoramic City Viewpoint - Bratsigovo"
+      ]
+    },
+    "Bregare": {
+      "airports": [
+        "Bregare International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bregare Branch)",
+        "Bregare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bregare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bregare",
+        "Bregare National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bregare",
+        "Panoramic City Viewpoint - Bregare"
+      ]
+    },
+    "Bukovo": {
+      "airports": [
+        "Bukovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Bukovo Branch)",
+        "Bukovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukovo",
+        "Bukovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Bukovo",
+        "Panoramic City Viewpoint - Bukovo"
+      ]
+    },
+    "Burgas": {
+      "airports": [
+        "Burgas Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Burgas Branch)",
+        "Burgas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burgas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burgas",
+        "Burgas National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Burgas",
+        "Panoramic City Viewpoint - Burgas"
+      ]
+    },
+    "Byala": {
+      "airports": [
+        "Byala International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Byala Branch)",
+        "Byala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Byala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Byala",
+        "Byala National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Byala",
+        "Panoramic City Viewpoint - Byala"
+      ]
+    },
+    "Byala Slatina": {
+      "airports": [
+        "Byala Slatina International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Byala Slatina Branch)",
+        "Byala Slatina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Byala Slatina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Byala Slatina",
+        "Byala Slatina National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Byala Slatina",
+        "Panoramic City Viewpoint - Byala Slatina"
+      ]
+    },
+    "Chakalarovo": {
+      "airports": [
+        "Chakalarovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Chakalarovo Branch)",
+        "Chakalarovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chakalarovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chakalarovo",
+        "Chakalarovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Chakalarovo",
+        "Panoramic City Viewpoint - Chakalarovo"
+      ]
+    },
+    "Chernolik": {
+      "airports": [
+        "Chernolik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Chernolik Branch)",
+        "Chernolik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chernolik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chernolik",
+        "Chernolik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Chernolik",
+        "Panoramic City Viewpoint - Chernolik"
+      ]
+    },
+    "Chernomorets": {
+      "airports": [
+        "Chernomorets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Chernomorets Branch)",
+        "Chernomorets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chernomorets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chernomorets",
+        "Chernomorets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Chernomorets",
+        "Panoramic City Viewpoint - Chernomorets"
+      ]
+    },
+    "Cherven": {
+      "airports": [
+        "Cherven International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Cherven Branch)",
+        "Cherven Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cherven"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cherven",
+        "Cherven National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Cherven",
+        "Panoramic City Viewpoint - Cherven"
+      ]
+    },
+    "Cherven Bryag": {
+      "airports": [
+        "Cherven Bryag International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Cherven Bryag Branch)",
+        "Cherven Bryag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cherven Bryag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cherven Bryag",
+        "Cherven Bryag National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Cherven Bryag",
+        "Panoramic City Viewpoint - Cherven Bryag"
+      ]
+    },
+    "Chiprovtsi": {
+      "airports": [
+        "Chiprovtsi International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Chiprovtsi Branch)",
+        "Chiprovtsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiprovtsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiprovtsi",
+        "Chiprovtsi National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Chiprovtsi",
+        "Panoramic City Viewpoint - Chiprovtsi"
+      ]
+    },
+    "Chirpan": {
+      "airports": [
+        "Chirpan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Chirpan Branch)",
+        "Chirpan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chirpan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chirpan",
+        "Chirpan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Chirpan",
+        "Panoramic City Viewpoint - Chirpan"
+      ]
+    },
+    "Choba": {
+      "airports": [
+        "Choba International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Choba Branch)",
+        "Choba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choba",
+        "Choba National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Choba",
+        "Panoramic City Viewpoint - Choba"
+      ]
+    },
+    "Debelets": {
+      "airports": [
+        "Debelets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Debelets Branch)",
+        "Debelets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debelets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debelets",
+        "Debelets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Debelets",
+        "Panoramic City Viewpoint - Debelets"
+      ]
+    },
+    "Devin": {
+      "airports": [
+        "Devin International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Devin Branch)",
+        "Devin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Devin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Devin",
+        "Devin National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Devin",
+        "Panoramic City Viewpoint - Devin"
+      ]
+    },
+    "Dimitrovgrad": {
+      "airports": [
+        "Dimitrovgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dimitrovgrad Branch)",
+        "Dimitrovgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dimitrovgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dimitrovgrad",
+        "Dimitrovgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dimitrovgrad",
+        "Panoramic City Viewpoint - Dimitrovgrad"
+      ]
+    },
+    "Dobrich": {
+      "airports": [
+        "Dobrich International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dobrich Branch)",
+        "Dobrich Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dobrich"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dobrich",
+        "Dobrich National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dobrich",
+        "Panoramic City Viewpoint - Dobrich"
+      ]
+    },
+    "Dolna Banya": {
+      "airports": [
+        "Dolna Banya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dolna Banya Branch)",
+        "Dolna Banya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolna Banya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolna Banya",
+        "Dolna Banya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dolna Banya",
+        "Panoramic City Viewpoint - Dolna Banya"
+      ]
+    },
+    "Dolna Mitropoliya": {
+      "airports": [
+        "Dolna Mitropoliya Air Base"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dolna Mitropoliya Branch)",
+        "Dolna Mitropoliya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolna Mitropoliya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolna Mitropoliya",
+        "Dolna Mitropoliya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dolna Mitropoliya",
+        "Panoramic City Viewpoint - Dolna Mitropoliya"
+      ]
+    },
+    "Dolna Oryakhovitsa": {
+      "airports": [
+        "Dolna Oryakhovitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dolna Oryakhovitsa Branch)",
+        "Dolna Oryakhovitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolna Oryakhovitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolna Oryakhovitsa",
+        "Dolna Oryakhovitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dolna Oryakhovitsa",
+        "Panoramic City Viewpoint - Dolna Oryakhovitsa"
+      ]
+    },
+    "Dospat": {
+      "airports": [
+        "Dospat International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dospat Branch)",
+        "Dospat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dospat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dospat",
+        "Dospat National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dospat",
+        "Panoramic City Viewpoint - Dospat"
+      ]
+    },
+    "Dragash Voyvoda": {
+      "airports": [
+        "Dragash Voyvoda International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dragash Voyvoda Branch)",
+        "Dragash Voyvoda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dragash Voyvoda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dragash Voyvoda",
+        "Dragash Voyvoda National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dragash Voyvoda",
+        "Panoramic City Viewpoint - Dragash Voyvoda"
+      ]
+    },
+    "Draginovo": {
+      "airports": [
+        "Draginovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Draginovo Branch)",
+        "Draginovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Draginovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Draginovo",
+        "Draginovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Draginovo",
+        "Panoramic City Viewpoint - Draginovo"
+      ]
+    },
+    "Dragizhevo": {
+      "airports": [
+        "Dragizhevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dragizhevo Branch)",
+        "Dragizhevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dragizhevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dragizhevo",
+        "Dragizhevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dragizhevo",
+        "Panoramic City Viewpoint - Dragizhevo"
+      ]
+    },
+    "Dryanovo": {
+      "airports": [
+        "Dryanovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dryanovo Branch)",
+        "Dryanovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dryanovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dryanovo",
+        "Dryanovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dryanovo",
+        "Panoramic City Viewpoint - Dryanovo"
+      ]
+    },
+    "Dulgopol": {
+      "airports": [
+        "Dulgopol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dulgopol Branch)",
+        "Dulgopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dulgopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dulgopol",
+        "Dulgopol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dulgopol",
+        "Panoramic City Viewpoint - Dulgopol"
+      ]
+    },
+    "Dulovo": {
+      "airports": [
+        "Dulovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dulovo Branch)",
+        "Dulovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dulovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dulovo",
+        "Dulovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dulovo",
+        "Panoramic City Viewpoint - Dulovo"
+      ]
+    },
+    "Dupnitsa": {
+      "airports": [
+        "Dupnitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Dupnitsa Branch)",
+        "Dupnitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dupnitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dupnitsa",
+        "Dupnitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Dupnitsa",
+        "Panoramic City Viewpoint - Dupnitsa"
+      ]
+    },
+    "Elena": {
+      "airports": [
+        "Elena International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Elena Branch)",
+        "Elena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elena",
+        "Elena National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Elena",
+        "Panoramic City Viewpoint - Elena"
+      ]
+    },
+    "Elin Pelin": {
+      "airports": [
+        "Elin Pelin International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Elin Pelin Branch)",
+        "Elin Pelin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elin Pelin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elin Pelin",
+        "Elin Pelin National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Elin Pelin",
+        "Panoramic City Viewpoint - Elin Pelin"
+      ]
+    },
+    "Elkhovo": {
+      "airports": [
+        "Elkhovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Elkhovo Branch)",
+        "Elkhovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elkhovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elkhovo",
+        "Elkhovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Elkhovo",
+        "Panoramic City Viewpoint - Elkhovo"
+      ]
+    },
+    "Etropole": {
+      "airports": [
+        "Etropole International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Etropole Branch)",
+        "Etropole Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Etropole"
+      ],
+      "touristSpots": [
+        "Historic Downtown Etropole",
+        "Etropole National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Etropole",
+        "Panoramic City Viewpoint - Etropole"
+      ]
+    },
+    "Gabrovo": {
+      "airports": [
+        "Gabrovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gabrovo Branch)",
+        "Gabrovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gabrovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gabrovo",
+        "Gabrovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gabrovo",
+        "Panoramic City Viewpoint - Gabrovo"
+      ]
+    },
+    "Ganchovo": {
+      "airports": [
+        "Ganchovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ganchovo Branch)",
+        "Ganchovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ganchovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ganchovo",
+        "Ganchovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ganchovo",
+        "Panoramic City Viewpoint - Ganchovo"
+      ]
+    },
+    "General-Toshevo": {
+      "airports": [
+        "General-Toshevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (General-Toshevo Branch)",
+        "General-Toshevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from General-Toshevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown General-Toshevo",
+        "General-Toshevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in General-Toshevo",
+        "Panoramic City Viewpoint - General-Toshevo"
+      ]
+    },
+    "Glogovo": {
+      "airports": [
+        "Glogovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Glogovo Branch)",
+        "Glogovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glogovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glogovo",
+        "Glogovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Glogovo",
+        "Panoramic City Viewpoint - Glogovo"
+      ]
+    },
+    "Godech": {
+      "airports": [
+        "Godech International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Godech Branch)",
+        "Godech Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Godech"
+      ],
+      "touristSpots": [
+        "Historic Downtown Godech",
+        "Godech National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Godech",
+        "Panoramic City Viewpoint - Godech"
+      ]
+    },
+    "Gorna Oryakhovitsa": {
+      "airports": [
+        "Gorna Oryakhovitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gorna Oryakhovitsa Branch)",
+        "Gorna Oryakhovitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorna Oryakhovitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorna Oryakhovitsa",
+        "Gorna Oryakhovitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gorna Oryakhovitsa",
+        "Panoramic City Viewpoint - Gorna Oryakhovitsa"
+      ]
+    },
+    "Gotse Delchev": {
+      "airports": [
+        "Gotse Delchev International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gotse Delchev Branch)",
+        "Gotse Delchev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gotse Delchev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gotse Delchev",
+        "Gotse Delchev National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gotse Delchev",
+        "Panoramic City Viewpoint - Gotse Delchev"
+      ]
+    },
+    "Gulubovo": {
+      "airports": [
+        "Gulubovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gulubovo Branch)",
+        "Gulubovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gulubovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gulubovo",
+        "Gulubovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gulubovo",
+        "Panoramic City Viewpoint - Gulubovo"
+      ]
+    },
+    "Gurkovo": {
+      "airports": [
+        "Gurkovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gurkovo Branch)",
+        "Gurkovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gurkovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gurkovo",
+        "Gurkovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gurkovo",
+        "Panoramic City Viewpoint - Gurkovo"
+      ]
+    },
+    "Gurmazovo": {
+      "airports": [
+        "Gurmazovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Gurmazovo Branch)",
+        "Gurmazovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gurmazovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gurmazovo",
+        "Gurmazovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Gurmazovo",
+        "Panoramic City Viewpoint - Gurmazovo"
+      ]
+    },
+    "Haskovo": {
+      "airports": [
+        "Haskovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Haskovo Branch)",
+        "Haskovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haskovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haskovo",
+        "Haskovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Haskovo",
+        "Panoramic City Viewpoint - Haskovo"
+      ]
+    },
+    "Ikhtiman": {
+      "airports": [
+        "Ikhtiman International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ikhtiman Branch)",
+        "Ikhtiman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ikhtiman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ikhtiman",
+        "Ikhtiman National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ikhtiman",
+        "Panoramic City Viewpoint - Ikhtiman"
+      ]
+    },
+    "Iskrets": {
+      "airports": [
+        "Iskrets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Iskrets Branch)",
+        "Iskrets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iskrets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iskrets",
+        "Iskrets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Iskrets",
+        "Panoramic City Viewpoint - Iskrets"
+      ]
+    },
+    "Isperikh": {
+      "airports": [
+        "Isperikh International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Isperikh Branch)",
+        "Isperikh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isperikh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isperikh",
+        "Isperikh National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Isperikh",
+        "Panoramic City Viewpoint - Isperikh"
+      ]
+    },
+    "Isperikhovo": {
+      "airports": [
+        "Isperikhovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Isperikhovo Branch)",
+        "Isperikhovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isperikhovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isperikhovo",
+        "Isperikhovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Isperikhovo",
+        "Panoramic City Viewpoint - Isperikhovo"
+      ]
+    },
+    "Ivaylovgrad": {
+      "airports": [
+        "Ivaylovgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ivaylovgrad Branch)",
+        "Ivaylovgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivaylovgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivaylovgrad",
+        "Ivaylovgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ivaylovgrad",
+        "Panoramic City Viewpoint - Ivaylovgrad"
+      ]
+    },
+    "Kableshkovo": {
+      "airports": [
+        "Kableshkovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kableshkovo Branch)",
+        "Kableshkovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kableshkovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kableshkovo",
+        "Kableshkovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kableshkovo",
+        "Panoramic City Viewpoint - Kableshkovo"
+      ]
+    },
+    "Kamenovo": {
+      "airports": [
+        "Kamenovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kamenovo Branch)",
+        "Kamenovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamenovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamenovo",
+        "Kamenovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kamenovo",
+        "Panoramic City Viewpoint - Kamenovo"
+      ]
+    },
+    "Kardzhali": {
+      "airports": [
+        "Kardzhali International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kardzhali Branch)",
+        "Kardzhali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kardzhali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kardzhali",
+        "Kardzhali National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kardzhali",
+        "Panoramic City Viewpoint - Kardzhali"
+      ]
+    },
+    "Karlovo": {
+      "airports": [
+        "Karlovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Karlovo Branch)",
+        "Karlovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karlovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karlovo",
+        "Karlovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Karlovo",
+        "Panoramic City Viewpoint - Karlovo"
+      ]
+    },
+    "Karnobat": {
+      "airports": [
+        "Karnobat International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Karnobat Branch)",
+        "Karnobat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karnobat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karnobat",
+        "Karnobat National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Karnobat",
+        "Panoramic City Viewpoint - Karnobat"
+      ]
+    },
+    "Kavarna": {
+      "airports": [
+        "Kavarna International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kavarna Branch)",
+        "Kavarna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kavarna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kavarna",
+        "Kavarna National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kavarna",
+        "Panoramic City Viewpoint - Kavarna"
+      ]
+    },
+    "Kazanlak": {
+      "airports": [
+        "Kazanlak International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kazanlak Branch)",
+        "Kazanlak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kazanlak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kazanlak",
+        "Kazanlak National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kazanlak",
+        "Panoramic City Viewpoint - Kazanlak"
+      ]
+    },
+    "Kazashka Reka": {
+      "airports": [
+        "Kazashka Reka International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kazashka Reka Branch)",
+        "Kazashka Reka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kazashka Reka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kazashka Reka",
+        "Kazashka Reka National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kazashka Reka",
+        "Panoramic City Viewpoint - Kazashka Reka"
+      ]
+    },
+    "Kharmanli": {
+      "airports": [
+        "Kharmanli International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kharmanli Branch)",
+        "Kharmanli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kharmanli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kharmanli",
+        "Kharmanli National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kharmanli",
+        "Panoramic City Viewpoint - Kharmanli"
+      ]
+    },
+    "Khisarya": {
+      "airports": [
+        "Khisarya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Khisarya Branch)",
+        "Khisarya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khisarya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khisarya",
+        "Khisarya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Khisarya",
+        "Panoramic City Viewpoint - Khisarya"
+      ]
+    },
+    "Knezha": {
+      "airports": [
+        "Knezha International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Knezha Branch)",
+        "Knezha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Knezha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Knezha",
+        "Knezha National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Knezha",
+        "Panoramic City Viewpoint - Knezha"
+      ]
+    },
+    "Konush": {
+      "airports": [
+        "Konush International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Konush Branch)",
+        "Konush Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Konush"
+      ],
+      "touristSpots": [
+        "Historic Downtown Konush",
+        "Konush National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Konush",
+        "Panoramic City Viewpoint - Konush"
+      ]
+    },
+    "Koprivets": {
+      "airports": [
+        "Koprivets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Koprivets Branch)",
+        "Koprivets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koprivets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koprivets",
+        "Koprivets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Koprivets",
+        "Panoramic City Viewpoint - Koprivets"
+      ]
+    },
+    "Koprivlen": {
+      "airports": [
+        "Koprivlen International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Koprivlen Branch)",
+        "Koprivlen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koprivlen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koprivlen",
+        "Koprivlen National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Koprivlen",
+        "Panoramic City Viewpoint - Koprivlen"
+      ]
+    },
+    "Kostenets": {
+      "airports": [
+        "Kostenets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kostenets Branch)",
+        "Kostenets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kostenets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kostenets",
+        "Kostenets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kostenets",
+        "Panoramic City Viewpoint - Kostenets"
+      ]
+    },
+    "Kostievo": {
+      "airports": [
+        "Kostievo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kostievo Branch)",
+        "Kostievo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kostievo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kostievo",
+        "Kostievo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kostievo",
+        "Panoramic City Viewpoint - Kostievo"
+      ]
+    },
+    "Kostinbrod": {
+      "airports": [
+        "Kostinbrod International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kostinbrod Branch)",
+        "Kostinbrod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kostinbrod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kostinbrod",
+        "Kostinbrod National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kostinbrod",
+        "Panoramic City Viewpoint - Kostinbrod"
+      ]
+    },
+    "Kovachite": {
+      "airports": [
+        "Kovachite International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kovachite Branch)",
+        "Kovachite Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kovachite"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kovachite",
+        "Kovachite National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kovachite",
+        "Panoramic City Viewpoint - Kovachite"
+      ]
+    },
+    "Kozloduy": {
+      "airports": [
+        "Kozloduy International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kozloduy Branch)",
+        "Kozloduy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kozloduy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kozloduy",
+        "Kozloduy National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kozloduy",
+        "Panoramic City Viewpoint - Kozloduy"
+      ]
+    },
+    "Kran": {
+      "airports": [
+        "Kran International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kran Branch)",
+        "Kran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kran",
+        "Kran National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kran",
+        "Panoramic City Viewpoint - Kran"
+      ]
+    },
+    "Krichim": {
+      "airports": [
+        "Krichim International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Krichim Branch)",
+        "Krichim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krichim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krichim",
+        "Krichim National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Krichim",
+        "Panoramic City Viewpoint - Krichim"
+      ]
+    },
+    "Krivodol": {
+      "airports": [
+        "Krivodol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Krivodol Branch)",
+        "Krivodol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krivodol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krivodol",
+        "Krivodol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Krivodol",
+        "Panoramic City Viewpoint - Krivodol"
+      ]
+    },
+    "Krumovgrad": {
+      "airports": [
+        "Krumovgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Krumovgrad Branch)",
+        "Krumovgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krumovgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krumovgrad",
+        "Krumovgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Krumovgrad",
+        "Panoramic City Viewpoint - Krumovgrad"
+      ]
+    },
+    "Krupnik": {
+      "airports": [
+        "Krupnik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Krupnik Branch)",
+        "Krupnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krupnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krupnik",
+        "Krupnik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Krupnik",
+        "Panoramic City Viewpoint - Krupnik"
+      ]
+    },
+    "Kula": {
+      "airports": [
+        "Kula International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kula Branch)",
+        "Kula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kula",
+        "Kula National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kula",
+        "Panoramic City Viewpoint - Kula"
+      ]
+    },
+    "Kyustendil": {
+      "airports": [
+        "Kyustendil International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Kyustendil Branch)",
+        "Kyustendil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyustendil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyustendil",
+        "Kyustendil National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Kyustendil",
+        "Panoramic City Viewpoint - Kyustendil"
+      ]
+    },
+    "Lom": {
+      "airports": [
+        "Lom International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lom Branch)",
+        "Lom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lom",
+        "Lom National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lom",
+        "Panoramic City Viewpoint - Lom"
+      ]
+    },
+    "Lovech": {
+      "airports": [
+        "Lovech International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lovech Branch)",
+        "Lovech Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lovech"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lovech",
+        "Lovech National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lovech",
+        "Panoramic City Viewpoint - Lovech"
+      ]
+    },
+    "Lozno": {
+      "airports": [
+        "Lozno International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lozno Branch)",
+        "Lozno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lozno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lozno",
+        "Lozno National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lozno",
+        "Panoramic City Viewpoint - Lozno"
+      ]
+    },
+    "Lukovit": {
+      "airports": [
+        "Lukovit International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lukovit Branch)",
+        "Lukovit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lukovit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lukovit",
+        "Lukovit National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lukovit",
+        "Panoramic City Viewpoint - Lukovit"
+      ]
+    },
+    "Lyaskovets": {
+      "airports": [
+        "Lyaskovets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lyaskovets Branch)",
+        "Lyaskovets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyaskovets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyaskovets",
+        "Lyaskovets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lyaskovets",
+        "Panoramic City Viewpoint - Lyaskovets"
+      ]
+    },
+    "Lyulyakovo": {
+      "airports": [
+        "Lyulyakovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Lyulyakovo Branch)",
+        "Lyulyakovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyulyakovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyulyakovo",
+        "Lyulyakovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Lyulyakovo",
+        "Panoramic City Viewpoint - Lyulyakovo"
+      ]
+    },
+    "Madan": {
+      "airports": [
+        "Madan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Madan Branch)",
+        "Madan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madan",
+        "Madan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Madan",
+        "Panoramic City Viewpoint - Madan"
+      ]
+    },
+    "Malo Konare": {
+      "airports": [
+        "Malo Konare International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Malo Konare Branch)",
+        "Malo Konare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malo Konare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malo Konare",
+        "Malo Konare National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Malo Konare",
+        "Panoramic City Viewpoint - Malo Konare"
+      ]
+    },
+    "Marikostinovo": {
+      "airports": [
+        "Marikostinovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Marikostinovo Branch)",
+        "Marikostinovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marikostinovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marikostinovo",
+        "Marikostinovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Marikostinovo",
+        "Panoramic City Viewpoint - Marikostinovo"
+      ]
+    },
+    "Markovo": {
+      "airports": [
+        "Markovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Markovo Branch)",
+        "Markovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Markovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Markovo",
+        "Markovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Markovo",
+        "Panoramic City Viewpoint - Markovo"
+      ]
+    },
+    "Mesta": {
+      "airports": [
+        "Mesta International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Mesta Branch)",
+        "Mesta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mesta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mesta",
+        "Mesta National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Mesta",
+        "Panoramic City Viewpoint - Mesta"
+      ]
+    },
+    "Mezdra": {
+      "airports": [
+        "Mezdra International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Mezdra Branch)",
+        "Mezdra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mezdra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mezdra",
+        "Mezdra National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Mezdra",
+        "Panoramic City Viewpoint - Mezdra"
+      ]
+    },
+    "Mikrevo": {
+      "airports": [
+        "Mikrevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Mikrevo Branch)",
+        "Mikrevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mikrevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mikrevo",
+        "Mikrevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Mikrevo",
+        "Panoramic City Viewpoint - Mikrevo"
+      ]
+    },
+    "Moderno Predgradie": {
+      "airports": [
+        "Moderno Predgradie International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Moderno Predgradie Branch)",
+        "Moderno Predgradie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moderno Predgradie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moderno Predgradie",
+        "Moderno Predgradie National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Moderno Predgradie",
+        "Panoramic City Viewpoint - Moderno Predgradie"
+      ]
+    },
+    "Momchilgrad": {
+      "airports": [
+        "Momchilgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Momchilgrad Branch)",
+        "Momchilgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Momchilgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Momchilgrad",
+        "Momchilgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Momchilgrad",
+        "Panoramic City Viewpoint - Momchilgrad"
+      ]
+    },
+    "Montana": {
+      "airports": [
+        "Montana International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Montana Branch)",
+        "Montana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montana",
+        "Montana National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Montana",
+        "Panoramic City Viewpoint - Montana"
+      ]
+    },
+    "Moravka": {
+      "airports": [
+        "Moravka International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Moravka Branch)",
+        "Moravka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moravka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moravka",
+        "Moravka National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Moravka",
+        "Panoramic City Viewpoint - Moravka"
+      ]
+    },
+    "Muglizh": {
+      "airports": [
+        "Muglizh International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Muglizh Branch)",
+        "Muglizh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muglizh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muglizh",
+        "Muglizh National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Muglizh",
+        "Panoramic City Viewpoint - Muglizh"
+      ]
+    },
+    "Nesebar": {
+      "airports": [
+        "Nesebar International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Nesebar Branch)",
+        "Nesebar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nesebar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nesebar",
+        "Nesebar National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Nesebar",
+        "Panoramic City Viewpoint - Nesebar"
+      ]
+    },
+    "Nikopol": {
+      "airports": [
+        "Nikopol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Nikopol Branch)",
+        "Nikopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nikopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nikopol",
+        "Nikopol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Nikopol",
+        "Panoramic City Viewpoint - Nikopol"
+      ]
+    },
+    "Nova Zagora": {
+      "airports": [
+        "Nova Zagora International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Nova Zagora Branch)",
+        "Nova Zagora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Zagora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Zagora",
+        "Nova Zagora National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Nova Zagora",
+        "Panoramic City Viewpoint - Nova Zagora"
+      ]
+    },
+    "Novi Iskur": {
+      "airports": [
+        "Novi Iskur International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Novi Iskur Branch)",
+        "Novi Iskur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Iskur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Iskur",
+        "Novi Iskur National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Novi Iskur",
+        "Panoramic City Viewpoint - Novi Iskur"
+      ]
+    },
+    "Novi Pazar": {
+      "airports": [
+        "Novi Pazar International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Novi Pazar Branch)",
+        "Novi Pazar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Pazar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Pazar",
+        "Novi Pazar National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Novi Pazar",
+        "Panoramic City Viewpoint - Novi Pazar"
+      ]
+    },
+    "Obzor": {
+      "airports": [
+        "Obzor International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Obzor Branch)",
+        "Obzor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Obzor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Obzor",
+        "Obzor National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Obzor",
+        "Panoramic City Viewpoint - Obzor"
+      ]
+    },
+    "Omurtag": {
+      "airports": [
+        "Omurtag International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Omurtag Branch)",
+        "Omurtag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Omurtag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Omurtag",
+        "Omurtag National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Omurtag",
+        "Panoramic City Viewpoint - Omurtag"
+      ]
+    },
+    "Orizovo": {
+      "airports": [
+        "Orizovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Orizovo Branch)",
+        "Orizovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orizovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orizovo",
+        "Orizovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Orizovo",
+        "Panoramic City Viewpoint - Orizovo"
+      ]
+    },
+    "Orlovets": {
+      "airports": [
+        "Orlovets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Orlovets Branch)",
+        "Orlovets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orlovets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orlovets",
+        "Orlovets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Orlovets",
+        "Panoramic City Viewpoint - Orlovets"
+      ]
+    },
+    "Oryakhovets": {
+      "airports": [
+        "Oryakhovets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Oryakhovets Branch)",
+        "Oryakhovets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oryakhovets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oryakhovets",
+        "Oryakhovets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Oryakhovets",
+        "Panoramic City Viewpoint - Oryakhovets"
+      ]
+    },
+    "Oryakhovitsa": {
+      "airports": [
+        "Oryakhovitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Oryakhovitsa Branch)",
+        "Oryakhovitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oryakhovitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oryakhovitsa",
+        "Oryakhovitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Oryakhovitsa",
+        "Panoramic City Viewpoint - Oryakhovitsa"
+      ]
+    },
+    "Ovoshtnik": {
+      "airports": [
+        "Ovoshtnik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ovoshtnik Branch)",
+        "Ovoshtnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ovoshtnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ovoshtnik",
+        "Ovoshtnik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ovoshtnik",
+        "Panoramic City Viewpoint - Ovoshtnik"
+      ]
+    },
+    "Panagyurishte": {
+      "airports": [
+        "Panagyurishte International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Panagyurishte Branch)",
+        "Panagyurishte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panagyurishte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panagyurishte",
+        "Panagyurishte National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Panagyurishte",
+        "Panoramic City Viewpoint - Panagyurishte"
+      ]
+    },
+    "Pavel Banya": {
+      "airports": [
+        "Pavel Banya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pavel Banya Branch)",
+        "Pavel Banya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavel Banya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavel Banya",
+        "Pavel Banya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pavel Banya",
+        "Panoramic City Viewpoint - Pavel Banya"
+      ]
+    },
+    "Pavlikeni": {
+      "airports": [
+        "Pavlikeni International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pavlikeni Branch)",
+        "Pavlikeni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavlikeni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavlikeni",
+        "Pavlikeni National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pavlikeni",
+        "Panoramic City Viewpoint - Pavlikeni"
+      ]
+    },
+    "Pazardzhik": {
+      "airports": [
+        "Pazardzhik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pazardzhik Branch)",
+        "Pazardzhik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pazardzhik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pazardzhik",
+        "Pazardzhik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pazardzhik",
+        "Panoramic City Viewpoint - Pazardzhik"
+      ]
+    },
+    "Pchelishte": {
+      "airports": [
+        "Pchelishte International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pchelishte Branch)",
+        "Pchelishte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pchelishte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pchelishte",
+        "Pchelishte National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pchelishte",
+        "Panoramic City Viewpoint - Pchelishte"
+      ]
+    },
+    "Pernik": {
+      "airports": [
+        "Pernik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pernik Branch)",
+        "Pernik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pernik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pernik",
+        "Pernik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pernik",
+        "Panoramic City Viewpoint - Pernik"
+      ]
+    },
+    "Peshtera": {
+      "airports": [
+        "Peshtera International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Peshtera Branch)",
+        "Peshtera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peshtera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peshtera",
+        "Peshtera National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Peshtera",
+        "Panoramic City Viewpoint - Peshtera"
+      ]
+    },
+    "Petrich": {
+      "airports": [
+        "Petrich International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Petrich Branch)",
+        "Petrich Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrich"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrich",
+        "Petrich National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Petrich",
+        "Panoramic City Viewpoint - Petrich"
+      ]
+    },
+    "Pleven": {
+      "airports": [
+        "Pleven International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pleven Branch)",
+        "Pleven Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pleven"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pleven",
+        "Pleven National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pleven",
+        "Panoramic City Viewpoint - Pleven"
+      ]
+    },
+    "Plovdiv": {
+      "airports": [
+        "Plovdiv International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Plovdiv Branch)",
+        "Plovdiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plovdiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plovdiv",
+        "Plovdiv National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Plovdiv",
+        "Panoramic City Viewpoint - Plovdiv"
+      ]
+    },
+    "Poleto": {
+      "airports": [
+        "Poleto International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Poleto Branch)",
+        "Poleto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poleto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poleto",
+        "Poleto National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Poleto",
+        "Panoramic City Viewpoint - Poleto"
+      ]
+    },
+    "Polski Trumbesh": {
+      "airports": [
+        "Polski Trumbesh International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Polski Trumbesh Branch)",
+        "Polski Trumbesh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polski Trumbesh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polski Trumbesh",
+        "Polski Trumbesh National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Polski Trumbesh",
+        "Panoramic City Viewpoint - Polski Trumbesh"
+      ]
+    },
+    "Pomorie": {
+      "airports": [
+        "Pomorie International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pomorie Branch)",
+        "Pomorie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pomorie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pomorie",
+        "Pomorie National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pomorie",
+        "Panoramic City Viewpoint - Pomorie"
+      ]
+    },
+    "Popovo": {
+      "airports": [
+        "Popovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Popovo Branch)",
+        "Popovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Popovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Popovo",
+        "Popovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Popovo",
+        "Panoramic City Viewpoint - Popovo"
+      ]
+    },
+    "Pravets": {
+      "airports": [
+        "Pravets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Pravets Branch)",
+        "Pravets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pravets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pravets",
+        "Pravets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Pravets",
+        "Panoramic City Viewpoint - Pravets"
+      ]
+    },
+    "Prespa": {
+      "airports": [
+        "Prespa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Prespa Branch)",
+        "Prespa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prespa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prespa",
+        "Prespa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Prespa",
+        "Panoramic City Viewpoint - Prespa"
+      ]
+    },
+    "Provadiya": {
+      "airports": [
+        "Provadiya International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Provadiya Branch)",
+        "Provadiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Provadiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Provadiya",
+        "Provadiya National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Provadiya",
+        "Panoramic City Viewpoint - Provadiya"
+      ]
+    },
+    "Radnevo": {
+      "airports": [
+        "Radnevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Radnevo Branch)",
+        "Radnevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radnevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radnevo",
+        "Radnevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Radnevo",
+        "Panoramic City Viewpoint - Radnevo"
+      ]
+    },
+    "Raduil": {
+      "airports": [
+        "Raduil International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Raduil Branch)",
+        "Raduil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Raduil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Raduil",
+        "Raduil National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Raduil",
+        "Panoramic City Viewpoint - Raduil"
+      ]
+    },
+    "Rakitovo": {
+      "airports": [
+        "Rakitovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rakitovo Branch)",
+        "Rakitovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakitovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakitovo",
+        "Rakitovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rakitovo",
+        "Panoramic City Viewpoint - Rakitovo"
+      ]
+    },
+    "Rakovski": {
+      "airports": [
+        "Rakovski International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rakovski Branch)",
+        "Rakovski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakovski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakovski",
+        "Rakovski National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rakovski",
+        "Panoramic City Viewpoint - Rakovski"
+      ]
+    },
+    "Ravda": {
+      "airports": [
+        "Ravda International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ravda Branch)",
+        "Ravda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ravda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ravda",
+        "Ravda National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ravda",
+        "Panoramic City Viewpoint - Ravda"
+      ]
+    },
+    "Razgrad": {
+      "airports": [
+        "Razgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Razgrad Branch)",
+        "Razgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Razgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Razgrad",
+        "Razgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Razgrad",
+        "Panoramic City Viewpoint - Razgrad"
+      ]
+    },
+    "Razlog": {
+      "airports": [
+        "Razlog International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Razlog Branch)",
+        "Razlog Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Razlog"
+      ],
+      "touristSpots": [
+        "Historic Downtown Razlog",
+        "Razlog National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Razlog",
+        "Panoramic City Viewpoint - Razlog"
+      ]
+    },
+    "Rila": {
+      "airports": [
+        "Rila International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rila Branch)",
+        "Rila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rila",
+        "Rila National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rila",
+        "Panoramic City Viewpoint - Rila"
+      ]
+    },
+    "Rodopi": {
+      "airports": [
+        "Rodopi International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rodopi Branch)",
+        "Rodopi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rodopi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rodopi",
+        "Rodopi National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rodopi",
+        "Panoramic City Viewpoint - Rodopi"
+      ]
+    },
+    "Rousse": {
+      "airports": [
+        "Rousse International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rousse Branch)",
+        "Rousse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rousse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rousse",
+        "Rousse National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rousse",
+        "Panoramic City Viewpoint - Rousse"
+      ]
+    },
+    "Rozino": {
+      "airports": [
+        "Rozino International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rozino Branch)",
+        "Rozino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rozino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rozino",
+        "Rozino National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rozino",
+        "Panoramic City Viewpoint - Rozino"
+      ]
+    },
+    "Rudozem": {
+      "airports": [
+        "Rudozem International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Rudozem Branch)",
+        "Rudozem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rudozem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rudozem",
+        "Rudozem National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Rudozem",
+        "Panoramic City Viewpoint - Rudozem"
+      ]
+    },
+    "Ruen": {
+      "airports": [
+        "Ruen International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Ruen Branch)",
+        "Ruen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruen",
+        "Ruen National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Ruen",
+        "Panoramic City Viewpoint - Ruen"
+      ]
+    },
+    "Samokov": {
+      "airports": [
+        "Samokov International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Samokov Branch)",
+        "Samokov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samokov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samokov",
+        "Samokov National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Samokov",
+        "Panoramic City Viewpoint - Samokov"
+      ]
+    },
+    "Samovodene": {
+      "airports": [
+        "Samovodene International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Samovodene Branch)",
+        "Samovodene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samovodene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samovodene",
+        "Samovodene National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Samovodene",
+        "Panoramic City Viewpoint - Samovodene"
+      ]
+    },
+    "Samuil": {
+      "airports": [
+        "Samuil International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Samuil Branch)",
+        "Samuil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samuil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samuil",
+        "Samuil National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Samuil",
+        "Panoramic City Viewpoint - Samuil"
+      ]
+    },
+    "Sandanski": {
+      "airports": [
+        "Sandanski International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sandanski Branch)",
+        "Sandanski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandanski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandanski",
+        "Sandanski National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sandanski",
+        "Panoramic City Viewpoint - Sandanski"
+      ]
+    },
+    "Sandrovo": {
+      "airports": [
+        "Sandrovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sandrovo Branch)",
+        "Sandrovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandrovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandrovo",
+        "Sandrovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sandrovo",
+        "Panoramic City Viewpoint - Sandrovo"
+      ]
+    },
+    "Septemvri": {
+      "airports": [
+        "Septemvri International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Septemvri Branch)",
+        "Septemvri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Septemvri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Septemvri",
+        "Septemvri National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Septemvri",
+        "Panoramic City Viewpoint - Septemvri"
+      ]
+    },
+    "Sevlievo": {
+      "airports": [
+        "Sevlievo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sevlievo Branch)",
+        "Sevlievo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sevlievo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sevlievo",
+        "Sevlievo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sevlievo",
+        "Panoramic City Viewpoint - Sevlievo"
+      ]
+    },
+    "Shabla": {
+      "airports": [
+        "Shabla International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Shabla Branch)",
+        "Shabla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shabla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shabla",
+        "Shabla National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Shabla",
+        "Panoramic City Viewpoint - Shabla"
+      ]
+    },
+    "Shivachevo": {
+      "airports": [
+        "Shivachevo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Shivachevo Branch)",
+        "Shivachevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shivachevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shivachevo",
+        "Shivachevo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Shivachevo",
+        "Panoramic City Viewpoint - Shivachevo"
+      ]
+    },
+    "Shumen": {
+      "airports": [
+        "Shumen International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Shumen Branch)",
+        "Shumen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shumen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shumen",
+        "Shumen National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Shumen",
+        "Panoramic City Viewpoint - Shumen"
+      ]
+    },
+    "Silistra": {
+      "airports": [
+        "Silistra International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Silistra Branch)",
+        "Silistra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silistra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silistra",
+        "Silistra National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Silistra",
+        "Panoramic City Viewpoint - Silistra"
+      ]
+    },
+    "Simeonovgrad": {
+      "airports": [
+        "Simeonovgrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Simeonovgrad Branch)",
+        "Simeonovgrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simeonovgrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simeonovgrad",
+        "Simeonovgrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Simeonovgrad",
+        "Panoramic City Viewpoint - Simeonovgrad"
+      ]
+    },
+    "Simitli": {
+      "airports": [
+        "Simitli International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Simitli Branch)",
+        "Simitli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simitli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simitli",
+        "Simitli National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Simitli",
+        "Panoramic City Viewpoint - Simitli"
+      ]
+    },
+    "Skravena": {
+      "airports": [
+        "Skravena International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Skravena Branch)",
+        "Skravena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skravena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skravena",
+        "Skravena National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Skravena",
+        "Panoramic City Viewpoint - Skravena"
+      ]
+    },
+    "Slatina": {
+      "airports": [
+        "Slatina International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Slatina Branch)",
+        "Slatina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slatina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slatina",
+        "Slatina National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Slatina",
+        "Panoramic City Viewpoint - Slatina"
+      ]
+    },
+    "Sliven": {
+      "airports": [
+        "Sliven International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sliven Branch)",
+        "Sliven Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sliven"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sliven",
+        "Sliven National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sliven",
+        "Panoramic City Viewpoint - Sliven"
+      ]
+    },
+    "Slivnitsa": {
+      "airports": [
+        "Slivnitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Slivnitsa Branch)",
+        "Slivnitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slivnitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slivnitsa",
+        "Slivnitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Slivnitsa",
+        "Panoramic City Viewpoint - Slivnitsa"
+      ]
+    },
+    "Smolyan": {
+      "airports": [
+        "Smolyan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Smolyan Branch)",
+        "Smolyan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smolyan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smolyan",
+        "Smolyan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Smolyan",
+        "Panoramic City Viewpoint - Smolyan"
+      ]
+    },
+    "Smyadovo": {
+      "airports": [
+        "Smyadovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Smyadovo Branch)",
+        "Smyadovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smyadovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smyadovo",
+        "Smyadovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Smyadovo",
+        "Panoramic City Viewpoint - Smyadovo"
+      ]
+    },
+    "Sofia": {
+      "airports": [
+        "Sofia Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sofia Branch)",
+        "Sofia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sofia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sofia",
+        "Sofia National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sofia",
+        "Panoramic City Viewpoint - Sofia"
+      ]
+    },
+    "Sofronievo": {
+      "airports": [
+        "Sofronievo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sofronievo Branch)",
+        "Sofronievo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sofronievo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sofronievo",
+        "Sofronievo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sofronievo",
+        "Panoramic City Viewpoint - Sofronievo"
+      ]
+    },
+    "Sokolets": {
+      "airports": [
+        "Sokolets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sokolets Branch)",
+        "Sokolets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sokolets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sokolets",
+        "Sokolets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sokolets",
+        "Panoramic City Viewpoint - Sokolets"
+      ]
+    },
+    "Sopot": {
+      "airports": [
+        "Sopot International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sopot Branch)",
+        "Sopot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sopot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sopot",
+        "Sopot National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sopot",
+        "Panoramic City Viewpoint - Sopot"
+      ]
+    },
+    "Sozopol": {
+      "airports": [
+        "Sozopol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sozopol Branch)",
+        "Sozopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sozopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sozopol",
+        "Sozopol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sozopol",
+        "Panoramic City Viewpoint - Sozopol"
+      ]
+    },
+    "Sredets": {
+      "airports": [
+        "Sredets International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Sredets Branch)",
+        "Sredets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sredets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sredets",
+        "Sredets National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Sredets",
+        "Panoramic City Viewpoint - Sredets"
+      ]
+    },
+    "Stamboliyski": {
+      "airports": [
+        "Stamboliyski International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Stamboliyski Branch)",
+        "Stamboliyski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stamboliyski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stamboliyski",
+        "Stamboliyski National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Stamboliyski",
+        "Panoramic City Viewpoint - Stamboliyski"
+      ]
+    },
+    "Stara Zagora": {
+      "airports": [
+        "Stara Zagora International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Stara Zagora Branch)",
+        "Stara Zagora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stara Zagora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stara Zagora",
+        "Stara Zagora National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Stara Zagora",
+        "Panoramic City Viewpoint - Stara Zagora"
+      ]
+    },
+    "Strazhitsa": {
+      "airports": [
+        "Strazhitsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Strazhitsa Branch)",
+        "Strazhitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strazhitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strazhitsa",
+        "Strazhitsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Strazhitsa",
+        "Panoramic City Viewpoint - Strazhitsa"
+      ]
+    },
+    "Strelcha": {
+      "airports": [
+        "Strelcha International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Strelcha Branch)",
+        "Strelcha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strelcha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strelcha",
+        "Strelcha National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Strelcha",
+        "Panoramic City Viewpoint - Strelcha"
+      ]
+    },
+    "Suedinenie": {
+      "airports": [
+        "Suedinenie International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Suedinenie Branch)",
+        "Suedinenie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suedinenie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suedinenie",
+        "Suedinenie National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Suedinenie",
+        "Panoramic City Viewpoint - Suedinenie"
+      ]
+    },
+    "Svilengrad": {
+      "airports": [
+        "Svilengrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Svilengrad Branch)",
+        "Svilengrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svilengrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svilengrad",
+        "Svilengrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Svilengrad",
+        "Panoramic City Viewpoint - Svilengrad"
+      ]
+    },
+    "Svishtov": {
+      "airports": [
+        "Svishtov International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Svishtov Branch)",
+        "Svishtov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svishtov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svishtov",
+        "Svishtov National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Svishtov",
+        "Panoramic City Viewpoint - Svishtov"
+      ]
+    },
+    "Svoge": {
+      "airports": [
+        "Svoge International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Svoge Branch)",
+        "Svoge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svoge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svoge",
+        "Svoge National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Svoge",
+        "Panoramic City Viewpoint - Svoge"
+      ]
+    },
+    "Targovishte": {
+      "airports": [
+        "Targovishte International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Targovishte Branch)",
+        "Targovishte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Targovishte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Targovishte",
+        "Targovishte National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Targovishte",
+        "Panoramic City Viewpoint - Targovishte"
+      ]
+    },
+    "Tervel": {
+      "airports": [
+        "Tervel International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Tervel Branch)",
+        "Tervel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tervel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tervel",
+        "Tervel National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Tervel",
+        "Panoramic City Viewpoint - Tervel"
+      ]
+    },
+    "Tochilari": {
+      "airports": [
+        "Tochilari International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Tochilari Branch)",
+        "Tochilari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tochilari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tochilari",
+        "Tochilari National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Tochilari",
+        "Panoramic City Viewpoint - Tochilari"
+      ]
+    },
+    "Topoli": {
+      "airports": [
+        "Topoli International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Topoli Branch)",
+        "Topoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Topoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Topoli",
+        "Topoli National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Topoli",
+        "Panoramic City Viewpoint - Topoli"
+      ]
+    },
+    "Topolovo": {
+      "airports": [
+        "Topolovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Topolovo Branch)",
+        "Topolovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Topolovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Topolovo",
+        "Topolovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Topolovo",
+        "Panoramic City Viewpoint - Topolovo"
+      ]
+    },
+    "Troyan": {
+      "airports": [
+        "Troyan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Troyan Branch)",
+        "Troyan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Troyan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Troyan",
+        "Troyan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Troyan",
+        "Panoramic City Viewpoint - Troyan"
+      ]
+    },
+    "Trustenik": {
+      "airports": [
+        "Trustenik International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Trustenik Branch)",
+        "Trustenik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trustenik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trustenik",
+        "Trustenik National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Trustenik",
+        "Panoramic City Viewpoint - Trustenik"
+      ]
+    },
+    "Tryavna": {
+      "airports": [
+        "Tryavna International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Tryavna Branch)",
+        "Tryavna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tryavna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tryavna",
+        "Tryavna National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Tryavna",
+        "Panoramic City Viewpoint - Tryavna"
+      ]
+    },
+    "Tutrakan": {
+      "airports": [
+        "Tutrakan International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Tutrakan Branch)",
+        "Tutrakan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tutrakan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tutrakan",
+        "Tutrakan National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Tutrakan",
+        "Panoramic City Viewpoint - Tutrakan"
+      ]
+    },
+    "Varna": {
+      "airports": [
+        "Varna Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Varna Branch)",
+        "Varna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varna",
+        "Varna National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Varna",
+        "Panoramic City Viewpoint - Varna"
+      ]
+    },
+    "Veliko": {
+      "airports": [
+        "Veliko International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Veliko Branch)",
+        "Veliko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veliko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veliko",
+        "Veliko National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Veliko",
+        "Panoramic City Viewpoint - Veliko"
+      ]
+    },
+    "Veliko Tarnovo": {
+      "airports": [
+        "Veliko Tarnovo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Veliko Tarnovo Branch)",
+        "Veliko Tarnovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veliko Tarnovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veliko Tarnovo",
+        "Veliko Tarnovo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Veliko Tarnovo",
+        "Panoramic City Viewpoint - Veliko Tarnovo"
+      ]
+    },
+    "Velingrad": {
+      "airports": [
+        "Velingrad International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Velingrad Branch)",
+        "Velingrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velingrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velingrad",
+        "Velingrad National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Velingrad",
+        "Panoramic City Viewpoint - Velingrad"
+      ]
+    },
+    "Vetren": {
+      "airports": [
+        "Vetren International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vetren Branch)",
+        "Vetren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vetren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vetren",
+        "Vetren National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vetren",
+        "Panoramic City Viewpoint - Vetren"
+      ]
+    },
+    "Vidin": {
+      "airports": [
+        "Vidin International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vidin Branch)",
+        "Vidin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vidin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vidin",
+        "Vidin National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vidin",
+        "Panoramic City Viewpoint - Vidin"
+      ]
+    },
+    "Vievo": {
+      "airports": [
+        "Vievo International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vievo Branch)",
+        "Vievo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vievo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vievo",
+        "Vievo National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vievo",
+        "Panoramic City Viewpoint - Vievo"
+      ]
+    },
+    "Vlado Trichkov": {
+      "airports": [
+        "Vlado Trichkov International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vlado Trichkov Branch)",
+        "Vlado Trichkov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vlado Trichkov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vlado Trichkov",
+        "Vlado Trichkov National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vlado Trichkov",
+        "Panoramic City Viewpoint - Vlado Trichkov"
+      ]
+    },
+    "Vrachesh": {
+      "airports": [
+        "Vrachesh International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vrachesh Branch)",
+        "Vrachesh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrachesh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrachesh",
+        "Vrachesh National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vrachesh",
+        "Panoramic City Viewpoint - Vrachesh"
+      ]
+    },
+    "Vratsa": {
+      "airports": [
+        "Vratsa International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Vratsa Branch)",
+        "Vratsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vratsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vratsa",
+        "Vratsa National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Vratsa",
+        "Panoramic City Viewpoint - Vratsa"
+      ]
+    },
+    "Yakoruda": {
+      "airports": [
+        "Yakoruda International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Yakoruda Branch)",
+        "Yakoruda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yakoruda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yakoruda",
+        "Yakoruda National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Yakoruda",
+        "Panoramic City Viewpoint - Yakoruda"
+      ]
+    },
+    "Yambol": {
+      "airports": [
+        "Yambol International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Yambol Branch)",
+        "Yambol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yambol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yambol",
+        "Yambol National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Yambol",
+        "Panoramic City Viewpoint - Yambol"
+      ]
+    },
+    "Zavet": {
+      "airports": [
+        "Zavet International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Zavet Branch)",
+        "Zavet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zavet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zavet",
+        "Zavet National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Zavet",
+        "Panoramic City Viewpoint - Zavet"
+      ]
+    },
+    "Zlatitrap": {
+      "airports": [
+        "Zlatitrap International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Zlatitrap Branch)",
+        "Zlatitrap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlatitrap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlatitrap",
+        "Zlatitrap National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Zlatitrap",
+        "Panoramic City Viewpoint - Zlatitrap"
+      ]
+    },
+    "Zlatograd": {
+      "airports": [
+        "Zlatograd International Airport"
+      ],
+      "borders": [
+        "Bulgaria Outbound Terminal (Zlatograd Branch)",
+        "Zlatograd Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlatograd"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlatograd",
+        "Zlatograd National Museum & Arts",
+        "Bulgaria Cultural Heritage Center in Zlatograd",
+        "Panoramic City Viewpoint - Zlatograd"
+      ]
+    }
+  }
+}

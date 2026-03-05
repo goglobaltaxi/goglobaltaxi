@@ -1,0 +1,5214 @@
+{
+  "country": "South Africa",
+  "iso2": "ZA",
+  "iso3": "ZAF",
+  "cities": {
+    "Alberton": {
+      "airports": [
+        "Alberton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Alberton Branch)",
+        "Alberton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alberton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alberton",
+        "Alberton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Alberton",
+        "Panoramic City Viewpoint - Alberton"
+      ]
+    },
+    "Alice": {
+      "airports": [
+        "Alice International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Alice Branch)",
+        "Alice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alice",
+        "Alice National Museum & Arts",
+        "South Africa Cultural Heritage Center in Alice",
+        "Panoramic City Viewpoint - Alice"
+      ]
+    },
+    "Alrode": {
+      "airports": [
+        "Alrode International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Alrode Branch)",
+        "Alrode Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alrode"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alrode",
+        "Alrode National Museum & Arts",
+        "South Africa Cultural Heritage Center in Alrode",
+        "Panoramic City Viewpoint - Alrode"
+      ]
+    },
+    "Amanzimtoti": {
+      "airports": [
+        "Amanzimtoti International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Amanzimtoti Branch)",
+        "Amanzimtoti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amanzimtoti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amanzimtoti",
+        "Amanzimtoti National Museum & Arts",
+        "South Africa Cultural Heritage Center in Amanzimtoti",
+        "Panoramic City Viewpoint - Amanzimtoti"
+      ]
+    },
+    "Ashton": {
+      "airports": [
+        "Ashton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ashton Branch)",
+        "Ashton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ashton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ashton",
+        "Ashton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ashton",
+        "Panoramic City Viewpoint - Ashton"
+      ]
+    },
+    "Atlantis": {
+      "airports": [
+        "Atlantis International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Atlantis Branch)",
+        "Atlantis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atlantis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atlantis",
+        "Atlantis National Museum & Arts",
+        "South Africa Cultural Heritage Center in Atlantis",
+        "Panoramic City Viewpoint - Atlantis"
+      ]
+    },
+    "Balfour": {
+      "airports": [
+        "Balfour International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Balfour Branch)",
+        "Balfour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balfour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balfour",
+        "Balfour National Museum & Arts",
+        "South Africa Cultural Heritage Center in Balfour",
+        "Panoramic City Viewpoint - Balfour"
+      ]
+    },
+    "Bathurst": {
+      "airports": [
+        "Bathurst International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bathurst Branch)",
+        "Bathurst Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bathurst"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bathurst",
+        "Bathurst National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bathurst",
+        "Panoramic City Viewpoint - Bathurst"
+      ]
+    },
+    "Beaufort West": {
+      "airports": [
+        "Beaufort West International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Beaufort West Branch)",
+        "Beaufort West Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beaufort West"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beaufort West",
+        "Beaufort West National Museum & Arts",
+        "South Africa Cultural Heritage Center in Beaufort West",
+        "Panoramic City Viewpoint - Beaufort West"
+      ]
+    },
+    "Bedfordview": {
+      "airports": [
+        "Bedfordview International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bedfordview Branch)",
+        "Bedfordview Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bedfordview"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bedfordview",
+        "Bedfordview National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bedfordview",
+        "Panoramic City Viewpoint - Bedfordview"
+      ]
+    },
+    "Belhar": {
+      "airports": [
+        "Belhar International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Belhar Branch)",
+        "Belhar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belhar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belhar",
+        "Belhar National Museum & Arts",
+        "South Africa Cultural Heritage Center in Belhar",
+        "Panoramic City Viewpoint - Belhar"
+      ]
+    },
+    "Bellville": {
+      "airports": [
+        "Bellville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bellville Branch)",
+        "Bellville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bellville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bellville",
+        "Bellville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bellville",
+        "Panoramic City Viewpoint - Bellville"
+      ]
+    },
+    "Benoni": {
+      "airports": [
+        "Benoni International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Benoni Branch)",
+        "Benoni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benoni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benoni",
+        "Benoni National Museum & Arts",
+        "South Africa Cultural Heritage Center in Benoni",
+        "Panoramic City Viewpoint - Benoni"
+      ]
+    },
+    "Bergvliet": {
+      "airports": [
+        "Bergvliet International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bergvliet Branch)",
+        "Bergvliet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bergvliet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bergvliet",
+        "Bergvliet National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bergvliet",
+        "Panoramic City Viewpoint - Bergvliet"
+      ]
+    },
+    "Bethal": {
+      "airports": [
+        "Bethal International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bethal Branch)",
+        "Bethal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bethal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bethal",
+        "Bethal National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bethal",
+        "Panoramic City Viewpoint - Bethal"
+      ]
+    },
+    "Bethlehem": {
+      "airports": [
+        "Bethlehem International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bethlehem Branch)",
+        "Bethlehem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bethlehem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bethlehem",
+        "Bethlehem National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bethlehem",
+        "Panoramic City Viewpoint - Bethlehem"
+      ]
+    },
+    "Bloemfontein": {
+      "airports": [
+        "Bram Fischer International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bloemfontein Branch)",
+        "Bloemfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bloemfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bloemfontein",
+        "Bloemfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bloemfontein",
+        "Panoramic City Viewpoint - Bloemfontein"
+      ]
+    },
+    "Boksburg": {
+      "airports": [
+        "Boksburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Boksburg Branch)",
+        "Boksburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boksburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boksburg",
+        "Boksburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Boksburg",
+        "Panoramic City Viewpoint - Boksburg"
+      ]
+    },
+    "Bothasig": {
+      "airports": [
+        "Bothasig International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bothasig Branch)",
+        "Bothasig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bothasig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bothasig",
+        "Bothasig National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bothasig",
+        "Panoramic City Viewpoint - Bothasig"
+      ]
+    },
+    "Botshabelo": {
+      "airports": [
+        "Botshabelo International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Botshabelo Branch)",
+        "Botshabelo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Botshabelo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Botshabelo",
+        "Botshabelo National Museum & Arts",
+        "South Africa Cultural Heritage Center in Botshabelo",
+        "Panoramic City Viewpoint - Botshabelo"
+      ]
+    },
+    "Braamfontein": {
+      "airports": [
+        "Braamfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Braamfontein Branch)",
+        "Braamfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Braamfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Braamfontein",
+        "Braamfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Braamfontein",
+        "Panoramic City Viewpoint - Braamfontein"
+      ]
+    },
+    "Brackenfell": {
+      "airports": [
+        "Brackenfell International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Brackenfell Branch)",
+        "Brackenfell Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brackenfell"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brackenfell",
+        "Brackenfell National Museum & Arts",
+        "South Africa Cultural Heritage Center in Brackenfell",
+        "Panoramic City Viewpoint - Brackenfell"
+      ]
+    },
+    "Brakpan": {
+      "airports": [
+        "Brakpan International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Brakpan Branch)",
+        "Brakpan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brakpan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brakpan",
+        "Brakpan National Museum & Arts",
+        "South Africa Cultural Heritage Center in Brakpan",
+        "Panoramic City Viewpoint - Brakpan"
+      ]
+    },
+    "Bredasdorp": {
+      "airports": [
+        "Bredasdorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bredasdorp Branch)",
+        "Bredasdorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bredasdorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bredasdorp",
+        "Bredasdorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bredasdorp",
+        "Panoramic City Viewpoint - Bredasdorp"
+      ]
+    },
+    "Brits": {
+      "airports": [
+        "Brits International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Brits Branch)",
+        "Brits Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brits"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brits",
+        "Brits National Museum & Arts",
+        "South Africa Cultural Heritage Center in Brits",
+        "Panoramic City Viewpoint - Brits"
+      ]
+    },
+    "Bronkhorstspruit": {
+      "airports": [
+        "Bronkhorstspruit International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bronkhorstspruit Branch)",
+        "Bronkhorstspruit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bronkhorstspruit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bronkhorstspruit",
+        "Bronkhorstspruit National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bronkhorstspruit",
+        "Panoramic City Viewpoint - Bronkhorstspruit"
+      ]
+    },
+    "Brooklyn": {
+      "airports": [
+        "Brooklyn International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Brooklyn Branch)",
+        "Brooklyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brooklyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brooklyn",
+        "Brooklyn National Museum & Arts",
+        "South Africa Cultural Heritage Center in Brooklyn",
+        "Panoramic City Viewpoint - Brooklyn"
+      ]
+    },
+    "Bryanston": {
+      "airports": [
+        "Bryanston International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Bryanston Branch)",
+        "Bryanston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bryanston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bryanston",
+        "Bryanston National Museum & Arts",
+        "South Africa Cultural Heritage Center in Bryanston",
+        "Panoramic City Viewpoint - Bryanston"
+      ]
+    },
+    "Buffalo": {
+      "airports": [
+        "Buffalo International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Buffalo Branch)",
+        "Buffalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buffalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buffalo",
+        "Buffalo National Museum & Arts",
+        "South Africa Cultural Heritage Center in Buffalo",
+        "Panoramic City Viewpoint - Buffalo"
+      ]
+    },
+    "Butterworth": {
+      "airports": [
+        "Butterworth International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Butterworth Branch)",
+        "Butterworth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Butterworth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Butterworth",
+        "Butterworth National Museum & Arts",
+        "South Africa Cultural Heritage Center in Butterworth",
+        "Panoramic City Viewpoint - Butterworth"
+      ]
+    },
+    "Cape Town": {
+      "airports": [
+        "Cape Town International Airport",
+        "Ysterplaat Air Force Base"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Cape Town Branch)",
+        "Cape Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cape Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cape Town",
+        "Cape Town National Museum & Arts",
+        "South Africa Cultural Heritage Center in Cape Town",
+        "Panoramic City Viewpoint - Cape Town"
+      ]
+    },
+    "Capital Park": {
+      "airports": [
+        "Capital Park International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Capital Park Branch)",
+        "Capital Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Capital Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Capital Park",
+        "Capital Park National Museum & Arts",
+        "South Africa Cultural Heritage Center in Capital Park",
+        "Panoramic City Viewpoint - Capital Park"
+      ]
+    },
+    "Carletonville": {
+      "airports": [
+        "Carletonville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Carletonville Branch)",
+        "Carletonville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carletonville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carletonville",
+        "Carletonville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Carletonville",
+        "Panoramic City Viewpoint - Carletonville"
+      ]
+    },
+    "Carolina": {
+      "airports": [
+        "Carolina International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Carolina Branch)",
+        "Carolina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carolina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carolina",
+        "Carolina National Museum & Arts",
+        "South Africa Cultural Heritage Center in Carolina",
+        "Panoramic City Viewpoint - Carolina"
+      ]
+    },
+    "Centurion": {
+      "airports": [
+        "Centurion International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Centurion Branch)",
+        "Centurion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centurion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centurion",
+        "Centurion National Museum & Arts",
+        "South Africa Cultural Heritage Center in Centurion",
+        "Panoramic City Viewpoint - Centurion"
+      ]
+    },
+    "City of Cape Town": {
+      "airports": [
+        "City of Cape Town International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (City of Cape Town Branch)",
+        "City of Cape Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from City of Cape Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown City of Cape Town",
+        "City of Cape Town National Museum & Arts",
+        "South Africa Cultural Heritage Center in City of Cape Town",
+        "Panoramic City Viewpoint - City of Cape Town"
+      ]
+    },
+    "Clanwilliam": {
+      "airports": [
+        "Clanwilliam International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Clanwilliam Branch)",
+        "Clanwilliam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clanwilliam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clanwilliam",
+        "Clanwilliam National Museum & Arts",
+        "South Africa Cultural Heritage Center in Clanwilliam",
+        "Panoramic City Viewpoint - Clanwilliam"
+      ]
+    },
+    "Claremont": {
+      "airports": [
+        "Claremont International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Claremont Branch)",
+        "Claremont Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Claremont"
+      ],
+      "touristSpots": [
+        "Historic Downtown Claremont",
+        "Claremont National Museum & Arts",
+        "South Africa Cultural Heritage Center in Claremont",
+        "Panoramic City Viewpoint - Claremont"
+      ]
+    },
+    "Coega": {
+      "airports": [
+        "Coega International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Coega Branch)",
+        "Coega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coega",
+        "Coega National Museum & Arts",
+        "South Africa Cultural Heritage Center in Coega",
+        "Panoramic City Viewpoint - Coega"
+      ]
+    },
+    "Coligny": {
+      "airports": [
+        "Coligny International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Coligny Branch)",
+        "Coligny Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coligny"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coligny",
+        "Coligny National Museum & Arts",
+        "South Africa Cultural Heritage Center in Coligny",
+        "Panoramic City Viewpoint - Coligny"
+      ]
+    },
+    "Constantia": {
+      "airports": [
+        "Constantia International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Constantia Branch)",
+        "Constantia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Constantia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Constantia",
+        "Constantia National Museum & Arts",
+        "South Africa Cultural Heritage Center in Constantia",
+        "Panoramic City Viewpoint - Constantia"
+      ]
+    },
+    "Craighall": {
+      "airports": [
+        "Craighall International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Craighall Branch)",
+        "Craighall Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Craighall"
+      ],
+      "touristSpots": [
+        "Historic Downtown Craighall",
+        "Craighall National Museum & Arts",
+        "South Africa Cultural Heritage Center in Craighall",
+        "Panoramic City Viewpoint - Craighall"
+      ]
+    },
+    "Cullinan": {
+      "airports": [
+        "Cullinan International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Cullinan Branch)",
+        "Cullinan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cullinan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cullinan",
+        "Cullinan National Museum & Arts",
+        "South Africa Cultural Heritage Center in Cullinan",
+        "Panoramic City Viewpoint - Cullinan"
+      ]
+    },
+    "De Aar": {
+      "airports": [
+        "De Aar International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (De Aar Branch)",
+        "De Aar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from De Aar"
+      ],
+      "touristSpots": [
+        "Historic Downtown De Aar",
+        "De Aar National Museum & Arts",
+        "South Africa Cultural Heritage Center in De Aar",
+        "Panoramic City Viewpoint - De Aar"
+      ]
+    },
+    "Delmas": {
+      "airports": [
+        "Delmas International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Delmas Branch)",
+        "Delmas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delmas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delmas",
+        "Delmas National Museum & Arts",
+        "South Africa Cultural Heritage Center in Delmas",
+        "Panoramic City Viewpoint - Delmas"
+      ]
+    },
+    "Deneysville": {
+      "airports": [
+        "Deneysville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Deneysville Branch)",
+        "Deneysville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Deneysville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Deneysville",
+        "Deneysville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Deneysville",
+        "Panoramic City Viewpoint - Deneysville"
+      ]
+    },
+    "Despatch": {
+      "airports": [
+        "Despatch International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Despatch Branch)",
+        "Despatch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Despatch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Despatch",
+        "Despatch National Museum & Arts",
+        "South Africa Cultural Heritage Center in Despatch",
+        "Panoramic City Viewpoint - Despatch"
+      ]
+    },
+    "Doornfontein": {
+      "airports": [
+        "Doornfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Doornfontein Branch)",
+        "Doornfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Doornfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Doornfontein",
+        "Doornfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Doornfontein",
+        "Panoramic City Viewpoint - Doornfontein"
+      ]
+    },
+    "Dube Location": {
+      "airports": [
+        "Dube Location International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Dube Location Branch)",
+        "Dube Location Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dube Location"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dube Location",
+        "Dube Location National Museum & Arts",
+        "South Africa Cultural Heritage Center in Dube Location",
+        "Panoramic City Viewpoint - Dube Location"
+      ]
+    },
+    "Duiwelskloof": {
+      "airports": [
+        "Duiwelskloof International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Duiwelskloof Branch)",
+        "Duiwelskloof Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duiwelskloof"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duiwelskloof",
+        "Duiwelskloof National Museum & Arts",
+        "South Africa Cultural Heritage Center in Duiwelskloof",
+        "Panoramic City Viewpoint - Duiwelskloof"
+      ]
+    },
+    "Dullstroom": {
+      "airports": [
+        "Dullstroom International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Dullstroom Branch)",
+        "Dullstroom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dullstroom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dullstroom",
+        "Dullstroom National Museum & Arts",
+        "South Africa Cultural Heritage Center in Dullstroom",
+        "Panoramic City Viewpoint - Dullstroom"
+      ]
+    },
+    "Dundee": {
+      "airports": [
+        "Dundee International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Dundee Branch)",
+        "Dundee Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dundee"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dundee",
+        "Dundee National Museum & Arts",
+        "South Africa Cultural Heritage Center in Dundee",
+        "Panoramic City Viewpoint - Dundee"
+      ]
+    },
+    "Durban": {
+      "airports": [
+        "King Shaka International Airport",
+        "Virginia Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Durban Branch)",
+        "Durban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durban",
+        "Durban National Museum & Arts",
+        "South Africa Cultural Heritage Center in Durban",
+        "Panoramic City Viewpoint - Durban"
+      ]
+    },
+    "Durbanville": {
+      "airports": [
+        "Durbanville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Durbanville Branch)",
+        "Durbanville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durbanville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durbanville",
+        "Durbanville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Durbanville",
+        "Panoramic City Viewpoint - Durbanville"
+      ]
+    },
+    "East London": {
+      "airports": [
+        "King Phalo Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (East London Branch)",
+        "East London Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from East London"
+      ],
+      "touristSpots": [
+        "Historic Downtown East London",
+        "East London National Museum & Arts",
+        "South Africa Cultural Heritage Center in East London",
+        "Panoramic City Viewpoint - East London"
+      ]
+    },
+    "Edenburg": {
+      "airports": [
+        "Saldanha/Vredenburg Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Edenburg Branch)",
+        "Edenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Edenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Edenburg",
+        "Edenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Edenburg",
+        "Panoramic City Viewpoint - Edenburg"
+      ]
+    },
+    "Edenvale": {
+      "airports": [
+        "Edenvale International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Edenvale Branch)",
+        "Edenvale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Edenvale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Edenvale",
+        "Edenvale National Museum & Arts",
+        "South Africa Cultural Heritage Center in Edenvale",
+        "Panoramic City Viewpoint - Edenvale"
+      ]
+    },
+    "Eersterivier": {
+      "airports": [
+        "Eersterivier International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Eersterivier Branch)",
+        "Eersterivier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eersterivier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eersterivier",
+        "Eersterivier National Museum & Arts",
+        "South Africa Cultural Heritage Center in Eersterivier",
+        "Panoramic City Viewpoint - Eersterivier"
+      ]
+    },
+    "Elandsfontein": {
+      "airports": [
+        "Elandsfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Elandsfontein Branch)",
+        "Elandsfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elandsfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elandsfontein",
+        "Elandsfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Elandsfontein",
+        "Panoramic City Viewpoint - Elandsfontein"
+      ]
+    },
+    "Elarduspark": {
+      "airports": [
+        "Elarduspark International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Elarduspark Branch)",
+        "Elarduspark Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elarduspark"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elarduspark",
+        "Elarduspark National Museum & Arts",
+        "South Africa Cultural Heritage Center in Elarduspark",
+        "Panoramic City Viewpoint - Elarduspark"
+      ]
+    },
+    "Eloff": {
+      "airports": [
+        "Eloff International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Eloff Branch)",
+        "Eloff Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eloff"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eloff",
+        "Eloff National Museum & Arts",
+        "South Africa Cultural Heritage Center in Eloff",
+        "Panoramic City Viewpoint - Eloff"
+      ]
+    },
+    "Elsburg": {
+      "airports": [
+        "Elsburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Elsburg Branch)",
+        "Elsburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elsburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elsburg",
+        "Elsburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Elsburg",
+        "Panoramic City Viewpoint - Elsburg"
+      ]
+    },
+    "Elsenburg": {
+      "airports": [
+        "Elsenburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Elsenburg Branch)",
+        "Elsenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elsenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elsenburg",
+        "Elsenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Elsenburg",
+        "Panoramic City Viewpoint - Elsenburg"
+      ]
+    },
+    "Emerald Hill": {
+      "airports": [
+        "Emerald Hill International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Emerald Hill Branch)",
+        "Emerald Hill Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Emerald Hill"
+      ],
+      "touristSpots": [
+        "Historic Downtown Emerald Hill",
+        "Emerald Hill National Museum & Arts",
+        "South Africa Cultural Heritage Center in Emerald Hill",
+        "Panoramic City Viewpoint - Emerald Hill"
+      ]
+    },
+    "Emnambithi-Ladysmith": {
+      "airports": [
+        "Emnambithi-Ladysmith International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Emnambithi-Ladysmith Branch)",
+        "Emnambithi-Ladysmith Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Emnambithi-Ladysmith"
+      ],
+      "touristSpots": [
+        "Historic Downtown Emnambithi-Ladysmith",
+        "Emnambithi-Ladysmith National Museum & Arts",
+        "South Africa Cultural Heritage Center in Emnambithi-Ladysmith",
+        "Panoramic City Viewpoint - Emnambithi-Ladysmith"
+      ]
+    },
+    "Empangeni": {
+      "airports": [
+        "Empangeni International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Empangeni Branch)",
+        "Empangeni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Empangeni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Empangeni",
+        "Empangeni National Museum & Arts",
+        "South Africa Cultural Heritage Center in Empangeni",
+        "Panoramic City Viewpoint - Empangeni"
+      ]
+    },
+    "Erasmia": {
+      "airports": [
+        "Erasmia International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Erasmia Branch)",
+        "Erasmia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erasmia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erasmia",
+        "Erasmia National Museum & Arts",
+        "South Africa Cultural Heritage Center in Erasmia",
+        "Panoramic City Viewpoint - Erasmia"
+      ]
+    },
+    "Ermelo": {
+      "airports": [
+        "Ermelo Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ermelo Branch)",
+        "Ermelo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ermelo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ermelo",
+        "Ermelo National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ermelo",
+        "Panoramic City Viewpoint - Ermelo"
+      ]
+    },
+    "Eshowe": {
+      "airports": [
+        "Eshowe International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Eshowe Branch)",
+        "Eshowe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eshowe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eshowe",
+        "Eshowe National Museum & Arts",
+        "South Africa Cultural Heritage Center in Eshowe",
+        "Panoramic City Viewpoint - Eshowe"
+      ]
+    },
+    "Evander": {
+      "airports": [
+        "Evander International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Evander Branch)",
+        "Evander Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Evander"
+      ],
+      "touristSpots": [
+        "Historic Downtown Evander",
+        "Evander National Museum & Arts",
+        "South Africa Cultural Heritage Center in Evander",
+        "Panoramic City Viewpoint - Evander"
+      ]
+    },
+    "Faure": {
+      "airports": [
+        "Faure International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Faure Branch)",
+        "Faure Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Faure"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faure",
+        "Faure National Museum & Arts",
+        "South Africa Cultural Heritage Center in Faure",
+        "Panoramic City Viewpoint - Faure"
+      ]
+    },
+    "Florida Glen": {
+      "airports": [
+        "Florida Glen International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Florida Glen Branch)",
+        "Florida Glen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florida Glen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florida Glen",
+        "Florida Glen National Museum & Arts",
+        "South Africa Cultural Heritage Center in Florida Glen",
+        "Panoramic City Viewpoint - Florida Glen"
+      ]
+    },
+    "Fochville": {
+      "airports": [
+        "Fochville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Fochville Branch)",
+        "Fochville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fochville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fochville",
+        "Fochville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Fochville",
+        "Panoramic City Viewpoint - Fochville"
+      ]
+    },
+    "Fordsburg": {
+      "airports": [
+        "Fordsburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Fordsburg Branch)",
+        "Fordsburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fordsburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fordsburg",
+        "Fordsburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Fordsburg",
+        "Panoramic City Viewpoint - Fordsburg"
+      ]
+    },
+    "Fort Cox": {
+      "airports": [
+        "Fort Cox International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Fort Cox Branch)",
+        "Fort Cox Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fort Cox"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fort Cox",
+        "Fort Cox National Museum & Arts",
+        "South Africa Cultural Heritage Center in Fort Cox",
+        "Panoramic City Viewpoint - Fort Cox"
+      ]
+    },
+    "Franschhoek": {
+      "airports": [
+        "Franschhoek International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Franschhoek Branch)",
+        "Franschhoek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Franschhoek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Franschhoek",
+        "Franschhoek National Museum & Arts",
+        "South Africa Cultural Heritage Center in Franschhoek",
+        "Panoramic City Viewpoint - Franschhoek"
+      ]
+    },
+    "Gansbaai": {
+      "airports": [
+        "Gansbaai International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Gansbaai Branch)",
+        "Gansbaai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gansbaai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gansbaai",
+        "Gansbaai National Museum & Arts",
+        "South Africa Cultural Heritage Center in Gansbaai",
+        "Panoramic City Viewpoint - Gansbaai"
+      ]
+    },
+    "Ganspan": {
+      "airports": [
+        "Ganspan International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ganspan Branch)",
+        "Ganspan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ganspan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ganspan",
+        "Ganspan National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ganspan",
+        "Panoramic City Viewpoint - Ganspan"
+      ]
+    },
+    "George": {
+      "airports": [
+        "George Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (George Branch)",
+        "George Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from George"
+      ],
+      "touristSpots": [
+        "Historic Downtown George",
+        "George National Museum & Arts",
+        "South Africa Cultural Heritage Center in George",
+        "Panoramic City Viewpoint - George"
+      ]
+    },
+    "Germiston": {
+      "airports": [
+        "Germiston International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Germiston Branch)",
+        "Germiston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Germiston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Germiston",
+        "Germiston National Museum & Arts",
+        "South Africa Cultural Heritage Center in Germiston",
+        "Panoramic City Viewpoint - Germiston"
+      ]
+    },
+    "Gezina": {
+      "airports": [
+        "Gezina International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Gezina Branch)",
+        "Gezina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gezina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gezina",
+        "Gezina National Museum & Arts",
+        "South Africa Cultural Heritage Center in Gezina",
+        "Panoramic City Viewpoint - Gezina"
+      ]
+    },
+    "Gillitts": {
+      "airports": [
+        "Gillitts International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Gillitts Branch)",
+        "Gillitts Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gillitts"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gillitts",
+        "Gillitts National Museum & Arts",
+        "South Africa Cultural Heritage Center in Gillitts",
+        "Panoramic City Viewpoint - Gillitts"
+      ]
+    },
+    "Gingindlovu": {
+      "airports": [
+        "Gingindlovu International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Gingindlovu Branch)",
+        "Gingindlovu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gingindlovu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gingindlovu",
+        "Gingindlovu National Museum & Arts",
+        "South Africa Cultural Heritage Center in Gingindlovu",
+        "Panoramic City Viewpoint - Gingindlovu"
+      ]
+    },
+    "Glen Austin": {
+      "airports": [
+        "Glen Austin International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Glen Austin Branch)",
+        "Glen Austin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glen Austin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glen Austin",
+        "Glen Austin National Museum & Arts",
+        "South Africa Cultural Heritage Center in Glen Austin",
+        "Panoramic City Viewpoint - Glen Austin"
+      ]
+    },
+    "Goodwood": {
+      "airports": [
+        "Goodwood International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Goodwood Branch)",
+        "Goodwood Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goodwood"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goodwood",
+        "Goodwood National Museum & Arts",
+        "South Africa Cultural Heritage Center in Goodwood",
+        "Panoramic City Viewpoint - Goodwood"
+      ]
+    },
+    "Graaff Reinet": {
+      "airports": [
+        "Graaff Reinet International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Graaff Reinet Branch)",
+        "Graaff Reinet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Graaff Reinet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Graaff Reinet",
+        "Graaff Reinet National Museum & Arts",
+        "South Africa Cultural Heritage Center in Graaff Reinet",
+        "Panoramic City Viewpoint - Graaff Reinet"
+      ]
+    },
+    "Grabouw": {
+      "airports": [
+        "Grabouw International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Grabouw Branch)",
+        "Grabouw Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grabouw"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grabouw",
+        "Grabouw National Museum & Arts",
+        "South Africa Cultural Heritage Center in Grabouw",
+        "Panoramic City Viewpoint - Grabouw"
+      ]
+    },
+    "Grahamstown": {
+      "airports": [
+        "Grahamstown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Grahamstown Branch)",
+        "Grahamstown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grahamstown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grahamstown",
+        "Grahamstown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Grahamstown",
+        "Panoramic City Viewpoint - Grahamstown"
+      ]
+    },
+    "Greytown": {
+      "airports": [
+        "Greytown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Greytown Branch)",
+        "Greytown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Greytown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Greytown",
+        "Greytown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Greytown",
+        "Panoramic City Viewpoint - Greytown"
+      ]
+    },
+    "Groblersdal": {
+      "airports": [
+        "Groblersdal International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Groblersdal Branch)",
+        "Groblersdal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Groblersdal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Groblersdal",
+        "Groblersdal National Museum & Arts",
+        "South Africa Cultural Heritage Center in Groblersdal",
+        "Panoramic City Viewpoint - Groblersdal"
+      ]
+    },
+    "Haenertsburg": {
+      "airports": [
+        "Haenertsburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Haenertsburg Branch)",
+        "Haenertsburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haenertsburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haenertsburg",
+        "Haenertsburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Haenertsburg",
+        "Panoramic City Viewpoint - Haenertsburg"
+      ]
+    },
+    "Harrismith": {
+      "airports": [
+        "Harrismith Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Harrismith Branch)",
+        "Harrismith Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Harrismith"
+      ],
+      "touristSpots": [
+        "Historic Downtown Harrismith",
+        "Harrismith National Museum & Arts",
+        "South Africa Cultural Heritage Center in Harrismith",
+        "Panoramic City Viewpoint - Harrismith"
+      ]
+    },
+    "Hartbeespoort": {
+      "airports": [
+        "Hartbeespoort International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hartbeespoort Branch)",
+        "Hartbeespoort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hartbeespoort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hartbeespoort",
+        "Hartbeespoort National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hartbeespoort",
+        "Panoramic City Viewpoint - Hartbeespoort"
+      ]
+    },
+    "Hartenbos": {
+      "airports": [
+        "Hartenbos International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hartenbos Branch)",
+        "Hartenbos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hartenbos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hartenbos",
+        "Hartenbos National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hartenbos",
+        "Panoramic City Viewpoint - Hartenbos"
+      ]
+    },
+    "Hartswater": {
+      "airports": [
+        "Hartswater International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hartswater Branch)",
+        "Hartswater Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hartswater"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hartswater",
+        "Hartswater National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hartswater",
+        "Panoramic City Viewpoint - Hartswater"
+      ]
+    },
+    "Hatfield": {
+      "airports": [
+        "Hatfield International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hatfield Branch)",
+        "Hatfield Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hatfield"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hatfield",
+        "Hatfield National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hatfield",
+        "Panoramic City Viewpoint - Hatfield"
+      ]
+    },
+    "Hawston": {
+      "airports": [
+        "Hawston International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hawston Branch)",
+        "Hawston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hawston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hawston",
+        "Hawston National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hawston",
+        "Panoramic City Viewpoint - Hawston"
+      ]
+    },
+    "Hazyview": {
+      "airports": [
+        "Hazyview International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hazyview Branch)",
+        "Hazyview Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hazyview"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hazyview",
+        "Hazyview National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hazyview",
+        "Panoramic City Viewpoint - Hazyview"
+      ]
+    },
+    "Heidelberg": {
+      "airports": [
+        "Heidelberg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Heidelberg Branch)",
+        "Heidelberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heidelberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heidelberg",
+        "Heidelberg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Heidelberg",
+        "Panoramic City Viewpoint - Heidelberg"
+      ]
+    },
+    "Hekpoort": {
+      "airports": [
+        "Hekpoort International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hekpoort Branch)",
+        "Hekpoort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hekpoort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hekpoort",
+        "Hekpoort National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hekpoort",
+        "Panoramic City Viewpoint - Hekpoort"
+      ]
+    },
+    "Henley on Klip": {
+      "airports": [
+        "Henley on Klip International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Henley on Klip Branch)",
+        "Henley on Klip Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Henley on Klip"
+      ],
+      "touristSpots": [
+        "Historic Downtown Henley on Klip",
+        "Henley on Klip National Museum & Arts",
+        "South Africa Cultural Heritage Center in Henley on Klip",
+        "Panoramic City Viewpoint - Henley on Klip"
+      ]
+    },
+    "Hennenman": {
+      "airports": [
+        "Hennenman International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hennenman Branch)",
+        "Hennenman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hennenman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hennenman",
+        "Hennenman National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hennenman",
+        "Panoramic City Viewpoint - Hennenman"
+      ]
+    },
+    "Hermanus": {
+      "airports": [
+        "Hermanus International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hermanus Branch)",
+        "Hermanus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hermanus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hermanus",
+        "Hermanus National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hermanus",
+        "Panoramic City Viewpoint - Hermanus"
+      ]
+    },
+    "Hillcrest": {
+      "airports": [
+        "Hillcrest International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hillcrest Branch)",
+        "Hillcrest Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hillcrest"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hillcrest",
+        "Hillcrest National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hillcrest",
+        "Panoramic City Viewpoint - Hillcrest"
+      ]
+    },
+    "Hilton": {
+      "airports": [
+        "Hilton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hilton Branch)",
+        "Hilton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hilton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hilton",
+        "Hilton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hilton",
+        "Panoramic City Viewpoint - Hilton"
+      ]
+    },
+    "Himeville": {
+      "airports": [
+        "Himeville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Himeville Branch)",
+        "Himeville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Himeville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Himeville",
+        "Himeville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Himeville",
+        "Panoramic City Viewpoint - Himeville"
+      ]
+    },
+    "Hluhluwe": {
+      "airports": [
+        "Hluhluwe International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hluhluwe Branch)",
+        "Hluhluwe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hluhluwe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hluhluwe",
+        "Hluhluwe National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hluhluwe",
+        "Panoramic City Viewpoint - Hluhluwe"
+      ]
+    },
+    "Hoedspruit": {
+      "airports": [
+        "Eastgate Airport / Air Force Base Hoedspruit"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hoedspruit Branch)",
+        "Hoedspruit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hoedspruit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hoedspruit",
+        "Hoedspruit National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hoedspruit",
+        "Panoramic City Viewpoint - Hoedspruit"
+      ]
+    },
+    "Hogsback": {
+      "airports": [
+        "Hogsback International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hogsback Branch)",
+        "Hogsback Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hogsback"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hogsback",
+        "Hogsback National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hogsback",
+        "Panoramic City Viewpoint - Hogsback"
+      ]
+    },
+    "Houghton Estate": {
+      "airports": [
+        "Houghton Estate International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Houghton Estate Branch)",
+        "Houghton Estate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Houghton Estate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Houghton Estate",
+        "Houghton Estate National Museum & Arts",
+        "South Africa Cultural Heritage Center in Houghton Estate",
+        "Panoramic City Viewpoint - Houghton Estate"
+      ]
+    },
+    "Hout Bay": {
+      "airports": [
+        "Hout Bay International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hout Bay Branch)",
+        "Hout Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hout Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hout Bay",
+        "Hout Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hout Bay",
+        "Panoramic City Viewpoint - Hout Bay"
+      ]
+    },
+    "Howick": {
+      "airports": [
+        "Howick International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Howick Branch)",
+        "Howick Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Howick"
+      ],
+      "touristSpots": [
+        "Historic Downtown Howick",
+        "Howick National Museum & Arts",
+        "South Africa Cultural Heritage Center in Howick",
+        "Panoramic City Viewpoint - Howick"
+      ]
+    },
+    "Humansdorp": {
+      "airports": [
+        "Humansdorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Humansdorp Branch)",
+        "Humansdorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Humansdorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Humansdorp",
+        "Humansdorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Humansdorp",
+        "Panoramic City Viewpoint - Humansdorp"
+      ]
+    },
+    "Hyde Park": {
+      "airports": [
+        "Hyde Park International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Hyde Park Branch)",
+        "Hyde Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hyde Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hyde Park",
+        "Hyde Park National Museum & Arts",
+        "South Africa Cultural Heritage Center in Hyde Park",
+        "Panoramic City Viewpoint - Hyde Park"
+      ]
+    },
+    "Irene": {
+      "airports": [
+        "Irene International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Irene Branch)",
+        "Irene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Irene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Irene",
+        "Irene National Museum & Arts",
+        "South Africa Cultural Heritage Center in Irene",
+        "Panoramic City Viewpoint - Irene"
+      ]
+    },
+    "Isando": {
+      "airports": [
+        "Isando International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Isando Branch)",
+        "Isando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isando"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isando",
+        "Isando National Museum & Arts",
+        "South Africa Cultural Heritage Center in Isando",
+        "Panoramic City Viewpoint - Isando"
+      ]
+    },
+    "Ixopo": {
+      "airports": [
+        "Ixopo International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ixopo Branch)",
+        "Ixopo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ixopo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ixopo",
+        "Ixopo National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ixopo",
+        "Panoramic City Viewpoint - Ixopo"
+      ]
+    },
+    "Johannesburg": {
+      "airports": [
+        "Rand Airport",
+        "Lanseria International Airport",
+        "O.R. Tambo International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Johannesburg Branch)",
+        "Johannesburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Johannesburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Johannesburg",
+        "Johannesburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Johannesburg",
+        "Panoramic City Viewpoint - Johannesburg"
+      ]
+    },
+    "Kalkbaai": {
+      "airports": [
+        "Kalkbaai International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kalkbaai Branch)",
+        "Kalkbaai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalkbaai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalkbaai",
+        "Kalkbaai National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kalkbaai",
+        "Panoramic City Viewpoint - Kalkbaai"
+      ]
+    },
+    "Katlehong": {
+      "airports": [
+        "Katlehong International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Katlehong Branch)",
+        "Katlehong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katlehong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katlehong",
+        "Katlehong National Museum & Arts",
+        "South Africa Cultural Heritage Center in Katlehong",
+        "Panoramic City Viewpoint - Katlehong"
+      ]
+    },
+    "Kempton Park": {
+      "airports": [
+        "Kempton Park International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kempton Park Branch)",
+        "Kempton Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kempton Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kempton Park",
+        "Kempton Park National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kempton Park",
+        "Panoramic City Viewpoint - Kempton Park"
+      ]
+    },
+    "Kimberley": {
+      "airports": [
+        "Kimberley Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kimberley Branch)",
+        "Kimberley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kimberley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kimberley",
+        "Kimberley National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kimberley",
+        "Panoramic City Viewpoint - Kimberley"
+      ]
+    },
+    "Kingsborough": {
+      "airports": [
+        "Kingsborough International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kingsborough Branch)",
+        "Kingsborough Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kingsborough"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kingsborough",
+        "Kingsborough National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kingsborough",
+        "Panoramic City Viewpoint - Kingsborough"
+      ]
+    },
+    "Kingsley": {
+      "airports": [
+        "Kingsley International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kingsley Branch)",
+        "Kingsley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kingsley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kingsley",
+        "Kingsley National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kingsley",
+        "Panoramic City Viewpoint - Kingsley"
+      ]
+    },
+    "Kingsmead": {
+      "airports": [
+        "Kingsmead International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kingsmead Branch)",
+        "Kingsmead Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kingsmead"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kingsmead",
+        "Kingsmead National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kingsmead",
+        "Panoramic City Viewpoint - Kingsmead"
+      ]
+    },
+    "Kinross": {
+      "airports": [
+        "Kinross International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kinross Branch)",
+        "Kinross Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kinross"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kinross",
+        "Kinross National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kinross",
+        "Panoramic City Viewpoint - Kinross"
+      ]
+    },
+    "Kleinmond": {
+      "airports": [
+        "Kleinmond International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kleinmond Branch)",
+        "Kleinmond Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kleinmond"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kleinmond",
+        "Kleinmond National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kleinmond",
+        "Panoramic City Viewpoint - Kleinmond"
+      ]
+    },
+    "Klerksdorp": {
+      "airports": [
+        "P C Pelser Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Klerksdorp Branch)",
+        "Klerksdorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klerksdorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klerksdorp",
+        "Klerksdorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Klerksdorp",
+        "Panoramic City Viewpoint - Klerksdorp"
+      ]
+    },
+    "Kloof": {
+      "airports": [
+        "Waterkloof Air Force Base"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kloof Branch)",
+        "Kloof Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kloof"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kloof",
+        "Kloof National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kloof",
+        "Panoramic City Viewpoint - Kloof"
+      ]
+    },
+    "Knysna": {
+      "airports": [
+        "Knysna International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Knysna Branch)",
+        "Knysna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Knysna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Knysna",
+        "Knysna National Museum & Arts",
+        "South Africa Cultural Heritage Center in Knysna",
+        "Panoramic City Viewpoint - Knysna"
+      ]
+    },
+    "Kokstad": {
+      "airports": [
+        "Kokstad International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kokstad Branch)",
+        "Kokstad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kokstad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kokstad",
+        "Kokstad National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kokstad",
+        "Panoramic City Viewpoint - Kokstad"
+      ]
+    },
+    "Kraaifontein": {
+      "airports": [
+        "Kraaifontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kraaifontein Branch)",
+        "Kraaifontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kraaifontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kraaifontein",
+        "Kraaifontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kraaifontein",
+        "Panoramic City Viewpoint - Kraaifontein"
+      ]
+    },
+    "Kranskop": {
+      "airports": [
+        "Kranskop International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kranskop Branch)",
+        "Kranskop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kranskop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kranskop",
+        "Kranskop National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kranskop",
+        "Panoramic City Viewpoint - Kranskop"
+      ]
+    },
+    "Kriel": {
+      "airports": [
+        "Kriel International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kriel Branch)",
+        "Kriel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kriel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kriel",
+        "Kriel National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kriel",
+        "Panoramic City Viewpoint - Kriel"
+      ]
+    },
+    "Kroonstad": {
+      "airports": [
+        "Kroonstad International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kroonstad Branch)",
+        "Kroonstad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kroonstad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kroonstad",
+        "Kroonstad National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kroonstad",
+        "Panoramic City Viewpoint - Kroonstad"
+      ]
+    },
+    "Krugersdorp": {
+      "airports": [
+        "Krugersdorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Krugersdorp Branch)",
+        "Krugersdorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krugersdorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krugersdorp",
+        "Krugersdorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Krugersdorp",
+        "Panoramic City Viewpoint - Krugersdorp"
+      ]
+    },
+    "Kuils River": {
+      "airports": [
+        "Kuils River International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Kuils River Branch)",
+        "Kuils River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuils River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuils River",
+        "Kuils River National Museum & Arts",
+        "South Africa Cultural Heritage Center in Kuils River",
+        "Panoramic City Viewpoint - Kuils River"
+      ]
+    },
+    "KwaDukuza": {
+      "airports": [
+        "KwaDukuza International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (KwaDukuza Branch)",
+        "KwaDukuza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from KwaDukuza"
+      ],
+      "touristSpots": [
+        "Historic Downtown KwaDukuza",
+        "KwaDukuza National Museum & Arts",
+        "South Africa Cultural Heritage Center in KwaDukuza",
+        "Panoramic City Viewpoint - KwaDukuza"
+      ]
+    },
+    "La Lucia": {
+      "airports": [
+        "La Lucia International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (La Lucia Branch)",
+        "La Lucia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Lucia"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Lucia",
+        "La Lucia National Museum & Arts",
+        "South Africa Cultural Heritage Center in La Lucia",
+        "Panoramic City Viewpoint - La Lucia"
+      ]
+    },
+    "La Motte": {
+      "airports": [
+        "La Motte International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (La Motte Branch)",
+        "La Motte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Motte"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Motte",
+        "La Motte National Museum & Arts",
+        "South Africa Cultural Heritage Center in La Motte",
+        "Panoramic City Viewpoint - La Motte"
+      ]
+    },
+    "Ladybrand": {
+      "airports": [
+        "Ladybrand International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ladybrand Branch)",
+        "Ladybrand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ladybrand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ladybrand",
+        "Ladybrand National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ladybrand",
+        "Panoramic City Viewpoint - Ladybrand"
+      ]
+    },
+    "Lansdowne": {
+      "airports": [
+        "Lansdowne International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lansdowne Branch)",
+        "Lansdowne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lansdowne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lansdowne",
+        "Lansdowne National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lansdowne",
+        "Panoramic City Viewpoint - Lansdowne"
+      ]
+    },
+    "Laudium": {
+      "airports": [
+        "Laudium International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Laudium Branch)",
+        "Laudium Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laudium"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laudium",
+        "Laudium National Museum & Arts",
+        "South Africa Cultural Heritage Center in Laudium",
+        "Panoramic City Viewpoint - Laudium"
+      ]
+    },
+    "Lephalale": {
+      "airports": [
+        "Lephalale International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lephalale Branch)",
+        "Lephalale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lephalale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lephalale",
+        "Lephalale National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lephalale",
+        "Panoramic City Viewpoint - Lephalale"
+      ]
+    },
+    "Lichtenburg": {
+      "airports": [
+        "Lichtenburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lichtenburg Branch)",
+        "Lichtenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lichtenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lichtenburg",
+        "Lichtenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lichtenburg",
+        "Panoramic City Viewpoint - Lichtenburg"
+      ]
+    },
+    "Lombardy East": {
+      "airports": [
+        "Lombardy East International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lombardy East Branch)",
+        "Lombardy East Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lombardy East"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lombardy East",
+        "Lombardy East National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lombardy East",
+        "Panoramic City Viewpoint - Lombardy East"
+      ]
+    },
+    "London": {
+      "airports": [
+        "London International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (London Branch)",
+        "London Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from London"
+      ],
+      "touristSpots": [
+        "Historic Downtown London",
+        "London National Museum & Arts",
+        "South Africa Cultural Heritage Center in London",
+        "Panoramic City Viewpoint - London"
+      ]
+    },
+    "Louis Trichardt": {
+      "airports": [
+        "Louis Trichardt International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Louis Trichardt Branch)",
+        "Louis Trichardt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Louis Trichardt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Louis Trichardt",
+        "Louis Trichardt National Museum & Arts",
+        "South Africa Cultural Heritage Center in Louis Trichardt",
+        "Panoramic City Viewpoint - Louis Trichardt"
+      ]
+    },
+    "Lutzville": {
+      "airports": [
+        "Lutzville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lutzville Branch)",
+        "Lutzville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lutzville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lutzville",
+        "Lutzville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lutzville",
+        "Panoramic City Viewpoint - Lutzville"
+      ]
+    },
+    "Lydenburg": {
+      "airports": [
+        "Lydenburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lydenburg Branch)",
+        "Lydenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lydenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lydenburg",
+        "Lydenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lydenburg",
+        "Panoramic City Viewpoint - Lydenburg"
+      ]
+    },
+    "Lyndhurst": {
+      "airports": [
+        "Lyndhurst International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lyndhurst Branch)",
+        "Lyndhurst Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyndhurst"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyndhurst",
+        "Lyndhurst National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lyndhurst",
+        "Panoramic City Viewpoint - Lyndhurst"
+      ]
+    },
+    "Lynnwood": {
+      "airports": [
+        "Lynnwood International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lynnwood Branch)",
+        "Lynnwood Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lynnwood"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lynnwood",
+        "Lynnwood National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lynnwood",
+        "Panoramic City Viewpoint - Lynnwood"
+      ]
+    },
+    "Lyttelton": {
+      "airports": [
+        "Lyttelton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Lyttelton Branch)",
+        "Lyttelton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lyttelton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lyttelton",
+        "Lyttelton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Lyttelton",
+        "Panoramic City Viewpoint - Lyttelton"
+      ]
+    },
+    "Machadodorp": {
+      "airports": [
+        "Machadodorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Machadodorp Branch)",
+        "Machadodorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machadodorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machadodorp",
+        "Machadodorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Machadodorp",
+        "Panoramic City Viewpoint - Machadodorp"
+      ]
+    },
+    "Mafikeng": {
+      "airports": [
+        "Mafikeng International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mafikeng Branch)",
+        "Mafikeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mafikeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mafikeng",
+        "Mafikeng National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mafikeng",
+        "Panoramic City Viewpoint - Mafikeng"
+      ]
+    },
+    "Maidstone": {
+      "airports": [
+        "Maidstone International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Maidstone Branch)",
+        "Maidstone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maidstone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maidstone",
+        "Maidstone National Museum & Arts",
+        "South Africa Cultural Heritage Center in Maidstone",
+        "Panoramic City Viewpoint - Maidstone"
+      ]
+    },
+    "Majuba": {
+      "airports": [
+        "Majuba International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Majuba Branch)",
+        "Majuba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Majuba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Majuba",
+        "Majuba National Museum & Arts",
+        "South Africa Cultural Heritage Center in Majuba",
+        "Panoramic City Viewpoint - Majuba"
+      ]
+    },
+    "Malmesbury": {
+      "airports": [
+        "Malmesbury International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Malmesbury Branch)",
+        "Malmesbury Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malmesbury"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malmesbury",
+        "Malmesbury National Museum & Arts",
+        "South Africa Cultural Heritage Center in Malmesbury",
+        "Panoramic City Viewpoint - Malmesbury"
+      ]
+    },
+    "Malvern": {
+      "airports": [
+        "Malvern International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Malvern Branch)",
+        "Malvern Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malvern"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malvern",
+        "Malvern National Museum & Arts",
+        "South Africa Cultural Heritage Center in Malvern",
+        "Panoramic City Viewpoint - Malvern"
+      ]
+    },
+    "Maraisburg": {
+      "airports": [
+        "Maraisburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Maraisburg Branch)",
+        "Maraisburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maraisburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maraisburg",
+        "Maraisburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Maraisburg",
+        "Panoramic City Viewpoint - Maraisburg"
+      ]
+    },
+    "Margate": {
+      "airports": [
+        "Margate Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Margate Branch)",
+        "Margate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Margate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Margate",
+        "Margate National Museum & Arts",
+        "South Africa Cultural Heritage Center in Margate",
+        "Panoramic City Viewpoint - Margate"
+      ]
+    },
+    "Marshalltown": {
+      "airports": [
+        "Marshalltown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Marshalltown Branch)",
+        "Marshalltown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marshalltown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marshalltown",
+        "Marshalltown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Marshalltown",
+        "Panoramic City Viewpoint - Marshalltown"
+      ]
+    },
+    "Meadowridge": {
+      "airports": [
+        "Meadowridge International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Meadowridge Branch)",
+        "Meadowridge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meadowridge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meadowridge",
+        "Meadowridge National Museum & Arts",
+        "South Africa Cultural Heritage Center in Meadowridge",
+        "Panoramic City Viewpoint - Meadowridge"
+      ]
+    },
+    "Medunsa": {
+      "airports": [
+        "Medunsa International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Medunsa Branch)",
+        "Medunsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medunsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medunsa",
+        "Medunsa National Museum & Arts",
+        "South Africa Cultural Heritage Center in Medunsa",
+        "Panoramic City Viewpoint - Medunsa"
+      ]
+    },
+    "Melkbosstrand": {
+      "airports": [
+        "Melkbosstrand International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Melkbosstrand Branch)",
+        "Melkbosstrand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melkbosstrand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melkbosstrand",
+        "Melkbosstrand National Museum & Arts",
+        "South Africa Cultural Heritage Center in Melkbosstrand",
+        "Panoramic City Viewpoint - Melkbosstrand"
+      ]
+    },
+    "Merrivale": {
+      "airports": [
+        "Merrivale International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Merrivale Branch)",
+        "Merrivale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merrivale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merrivale",
+        "Merrivale National Museum & Arts",
+        "South Africa Cultural Heritage Center in Merrivale",
+        "Panoramic City Viewpoint - Merrivale"
+      ]
+    },
+    "Messina": {
+      "airports": [
+        "Messina International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Messina Branch)",
+        "Messina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Messina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Messina",
+        "Messina National Museum & Arts",
+        "South Africa Cultural Heritage Center in Messina",
+        "Panoramic City Viewpoint - Messina"
+      ]
+    },
+    "Meyerton": {
+      "airports": [
+        "Meyerton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Meyerton Branch)",
+        "Meyerton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meyerton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meyerton",
+        "Meyerton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Meyerton",
+        "Panoramic City Viewpoint - Meyerton"
+      ]
+    },
+    "Middelburg": {
+      "airports": [
+        "Middelburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Middelburg Branch)",
+        "Middelburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Middelburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Middelburg",
+        "Middelburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Middelburg",
+        "Panoramic City Viewpoint - Middelburg"
+      ]
+    },
+    "Midrand": {
+      "airports": [
+        "Grand Central Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Midrand Branch)",
+        "Midrand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Midrand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Midrand",
+        "Midrand National Museum & Arts",
+        "South Africa Cultural Heritage Center in Midrand",
+        "Panoramic City Viewpoint - Midrand"
+      ]
+    },
+    "Milnerton": {
+      "airports": [
+        "Milnerton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Milnerton Branch)",
+        "Milnerton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Milnerton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Milnerton",
+        "Milnerton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Milnerton",
+        "Panoramic City Viewpoint - Milnerton"
+      ]
+    },
+    "Mmabatho": {
+      "airports": [
+        "Mmabatho International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mmabatho Branch)",
+        "Mmabatho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mmabatho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mmabatho",
+        "Mmabatho National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mmabatho",
+        "Panoramic City Viewpoint - Mmabatho"
+      ]
+    },
+    "Mobeni": {
+      "airports": [
+        "Mobeni International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mobeni Branch)",
+        "Mobeni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mobeni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mobeni",
+        "Mobeni National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mobeni",
+        "Panoramic City Viewpoint - Mobeni"
+      ]
+    },
+    "Modderfontein": {
+      "airports": [
+        "Modderfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Modderfontein Branch)",
+        "Modderfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Modderfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Modderfontein",
+        "Modderfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Modderfontein",
+        "Panoramic City Viewpoint - Modderfontein"
+      ]
+    },
+    "Mokopane": {
+      "airports": [
+        "Mokopane International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mokopane Branch)",
+        "Mokopane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mokopane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mokopane",
+        "Mokopane National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mokopane",
+        "Panoramic City Viewpoint - Mokopane"
+      ]
+    },
+    "Montagu": {
+      "airports": [
+        "Montagu International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Montagu Branch)",
+        "Montagu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montagu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montagu",
+        "Montagu National Museum & Arts",
+        "South Africa Cultural Heritage Center in Montagu",
+        "Panoramic City Viewpoint - Montagu"
+      ]
+    },
+    "Monument Park": {
+      "airports": [
+        "Monument Park International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Monument Park Branch)",
+        "Monument Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monument Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monument Park",
+        "Monument Park National Museum & Arts",
+        "South Africa Cultural Heritage Center in Monument Park",
+        "Panoramic City Viewpoint - Monument Park"
+      ]
+    },
+    "Mooi River": {
+      "airports": [
+        "Mooi River International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mooi River Branch)",
+        "Mooi River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mooi River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mooi River",
+        "Mooi River National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mooi River",
+        "Panoramic City Viewpoint - Mooi River"
+      ]
+    },
+    "Mookgophong": {
+      "airports": [
+        "Mookgophong International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mookgophong Branch)",
+        "Mookgophong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mookgophong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mookgophong",
+        "Mookgophong National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mookgophong",
+        "Panoramic City Viewpoint - Mookgophong"
+      ]
+    },
+    "Moorreesburg": {
+      "airports": [
+        "Moorreesburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Moorreesburg Branch)",
+        "Moorreesburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moorreesburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moorreesburg",
+        "Moorreesburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Moorreesburg",
+        "Panoramic City Viewpoint - Moorreesburg"
+      ]
+    },
+    "Morningside Manor": {
+      "airports": [
+        "Morningside Manor International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Morningside Manor Branch)",
+        "Morningside Manor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morningside Manor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morningside Manor",
+        "Morningside Manor National Museum & Arts",
+        "South Africa Cultural Heritage Center in Morningside Manor",
+        "Panoramic City Viewpoint - Morningside Manor"
+      ]
+    },
+    "Mossel Bay": {
+      "airports": [
+        "Mossel Bay International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mossel Bay Branch)",
+        "Mossel Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mossel Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mossel Bay",
+        "Mossel Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mossel Bay",
+        "Panoramic City Viewpoint - Mossel Bay"
+      ]
+    },
+    "Mount Edgecombe": {
+      "airports": [
+        "Mount Edgecombe International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mount Edgecombe Branch)",
+        "Mount Edgecombe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mount Edgecombe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mount Edgecombe",
+        "Mount Edgecombe National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mount Edgecombe",
+        "Panoramic City Viewpoint - Mount Edgecombe"
+      ]
+    },
+    "Mthatha": {
+      "airports": [
+        "K. D. Matanzima Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Mthatha Branch)",
+        "Mthatha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mthatha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mthatha",
+        "Mthatha National Museum & Arts",
+        "South Africa Cultural Heritage Center in Mthatha",
+        "Panoramic City Viewpoint - Mthatha"
+      ]
+    },
+    "Muizenberg": {
+      "airports": [
+        "Muizenberg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Muizenberg Branch)",
+        "Muizenberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muizenberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muizenberg",
+        "Muizenberg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Muizenberg",
+        "Panoramic City Viewpoint - Muizenberg"
+      ]
+    },
+    "Napier": {
+      "airports": [
+        "Napier International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Napier Branch)",
+        "Napier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Napier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Napier",
+        "Napier National Museum & Arts",
+        "South Africa Cultural Heritage Center in Napier",
+        "Panoramic City Viewpoint - Napier"
+      ]
+    },
+    "Nelspruit": {
+      "airports": [
+        "Nelspruit International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Nelspruit Branch)",
+        "Nelspruit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nelspruit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nelspruit",
+        "Nelspruit National Museum & Arts",
+        "South Africa Cultural Heritage Center in Nelspruit",
+        "Panoramic City Viewpoint - Nelspruit"
+      ]
+    },
+    "New Germany": {
+      "airports": [
+        "New Germany International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (New Germany Branch)",
+        "New Germany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Germany"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Germany",
+        "New Germany National Museum & Arts",
+        "South Africa Cultural Heritage Center in New Germany",
+        "Panoramic City Viewpoint - New Germany"
+      ]
+    },
+    "Newcastle": {
+      "airports": [
+        "Newcastle Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Newcastle Branch)",
+        "Newcastle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Newcastle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Newcastle",
+        "Newcastle National Museum & Arts",
+        "South Africa Cultural Heritage Center in Newcastle",
+        "Panoramic City Viewpoint - Newcastle"
+      ]
+    },
+    "Newlands": {
+      "airports": [
+        "Newlands International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Newlands Branch)",
+        "Newlands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Newlands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Newlands",
+        "Newlands National Museum & Arts",
+        "South Africa Cultural Heritage Center in Newlands",
+        "Panoramic City Viewpoint - Newlands"
+      ]
+    },
+    "Nigel": {
+      "airports": [
+        "Nigel International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Nigel Branch)",
+        "Nigel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nigel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nigel",
+        "Nigel National Museum & Arts",
+        "South Africa Cultural Heritage Center in Nigel",
+        "Panoramic City Viewpoint - Nigel"
+      ]
+    },
+    "Northcliff": {
+      "airports": [
+        "Northcliff International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Northcliff Branch)",
+        "Northcliff Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Northcliff"
+      ],
+      "touristSpots": [
+        "Historic Downtown Northcliff",
+        "Northcliff National Museum & Arts",
+        "South Africa Cultural Heritage Center in Northcliff",
+        "Panoramic City Viewpoint - Northcliff"
+      ]
+    },
+    "Odendaalsrus": {
+      "airports": [
+        "Odendaalsrus International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Odendaalsrus Branch)",
+        "Odendaalsrus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Odendaalsrus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Odendaalsrus",
+        "Odendaalsrus National Museum & Arts",
+        "South Africa Cultural Heritage Center in Odendaalsrus",
+        "Panoramic City Viewpoint - Odendaalsrus"
+      ]
+    },
+    "Ogies": {
+      "airports": [
+        "Ogies International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ogies Branch)",
+        "Ogies Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ogies"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ogies",
+        "Ogies National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ogies",
+        "Panoramic City Viewpoint - Ogies"
+      ]
+    },
+    "Olifantsfontein": {
+      "airports": [
+        "Olifantsfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Olifantsfontein Branch)",
+        "Olifantsfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olifantsfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olifantsfontein",
+        "Olifantsfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Olifantsfontein",
+        "Panoramic City Viewpoint - Olifantsfontein"
+      ]
+    },
+    "Onderstepoort": {
+      "airports": [
+        "Onderstepoort International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Onderstepoort Branch)",
+        "Onderstepoort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Onderstepoort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Onderstepoort",
+        "Onderstepoort National Museum & Arts",
+        "South Africa Cultural Heritage Center in Onderstepoort",
+        "Panoramic City Viewpoint - Onderstepoort"
+      ]
+    },
+    "Onverwacht": {
+      "airports": [
+        "Onverwacht International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Onverwacht Branch)",
+        "Onverwacht Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Onverwacht"
+      ],
+      "touristSpots": [
+        "Historic Downtown Onverwacht",
+        "Onverwacht National Museum & Arts",
+        "South Africa Cultural Heritage Center in Onverwacht",
+        "Panoramic City Viewpoint - Onverwacht"
+      ]
+    },
+    "Oranjeville": {
+      "airports": [
+        "Oranjeville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Oranjeville Branch)",
+        "Oranjeville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oranjeville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oranjeville",
+        "Oranjeville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Oranjeville",
+        "Panoramic City Viewpoint - Oranjeville"
+      ]
+    },
+    "Oranjezicht": {
+      "airports": [
+        "Oranjezicht International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Oranjezicht Branch)",
+        "Oranjezicht Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oranjezicht"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oranjezicht",
+        "Oranjezicht National Museum & Arts",
+        "South Africa Cultural Heritage Center in Oranjezicht",
+        "Panoramic City Viewpoint - Oranjezicht"
+      ]
+    },
+    "Ottosdal": {
+      "airports": [
+        "Ottosdal International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Ottosdal Branch)",
+        "Ottosdal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ottosdal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ottosdal",
+        "Ottosdal National Museum & Arts",
+        "South Africa Cultural Heritage Center in Ottosdal",
+        "Panoramic City Viewpoint - Ottosdal"
+      ]
+    },
+    "Oudtshoorn": {
+      "airports": [
+        "Oudtshoorn Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Oudtshoorn Branch)",
+        "Oudtshoorn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oudtshoorn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oudtshoorn",
+        "Oudtshoorn National Museum & Arts",
+        "South Africa Cultural Heritage Center in Oudtshoorn",
+        "Panoramic City Viewpoint - Oudtshoorn"
+      ]
+    },
+    "Overport": {
+      "airports": [
+        "Overport International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Overport Branch)",
+        "Overport Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Overport"
+      ],
+      "touristSpots": [
+        "Historic Downtown Overport",
+        "Overport National Museum & Arts",
+        "South Africa Cultural Heritage Center in Overport",
+        "Panoramic City Viewpoint - Overport"
+      ]
+    },
+    "Paarl": {
+      "airports": [
+        "Paarl International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Paarl Branch)",
+        "Paarl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paarl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paarl",
+        "Paarl National Museum & Arts",
+        "South Africa Cultural Heritage Center in Paarl",
+        "Panoramic City Viewpoint - Paarl"
+      ]
+    },
+    "Panorama": {
+      "airports": [
+        "Panorama International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Panorama Branch)",
+        "Panorama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panorama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panorama",
+        "Panorama National Museum & Arts",
+        "South Africa Cultural Heritage Center in Panorama",
+        "Panoramic City Viewpoint - Panorama"
+      ]
+    },
+    "Parktown": {
+      "airports": [
+        "Parktown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Parktown Branch)",
+        "Parktown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parktown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parktown",
+        "Parktown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Parktown",
+        "Panoramic City Viewpoint - Parktown"
+      ]
+    },
+    "Parkview": {
+      "airports": [
+        "Parkview International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Parkview Branch)",
+        "Parkview Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parkview"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parkview",
+        "Parkview National Museum & Arts",
+        "South Africa Cultural Heritage Center in Parkview",
+        "Panoramic City Viewpoint - Parkview"
+      ]
+    },
+    "Parow": {
+      "airports": [
+        "Parow International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Parow Branch)",
+        "Parow Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parow"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parow",
+        "Parow National Museum & Arts",
+        "South Africa Cultural Heritage Center in Parow",
+        "Panoramic City Viewpoint - Parow"
+      ]
+    },
+    "Peninsula": {
+      "airports": [
+        "Peninsula International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Peninsula Branch)",
+        "Peninsula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peninsula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peninsula",
+        "Peninsula National Museum & Arts",
+        "South Africa Cultural Heritage Center in Peninsula",
+        "Panoramic City Viewpoint - Peninsula"
+      ]
+    },
+    "Phalaborwa": {
+      "airports": [
+        "Hendrik Van Eck Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Phalaborwa Branch)",
+        "Phalaborwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phalaborwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phalaborwa",
+        "Phalaborwa National Museum & Arts",
+        "South Africa Cultural Heritage Center in Phalaborwa",
+        "Panoramic City Viewpoint - Phalaborwa"
+      ]
+    },
+    "Philadelphia": {
+      "airports": [
+        "Philadelphia International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Philadelphia Branch)",
+        "Philadelphia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Philadelphia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Philadelphia",
+        "Philadelphia National Museum & Arts",
+        "South Africa Cultural Heritage Center in Philadelphia",
+        "Panoramic City Viewpoint - Philadelphia"
+      ]
+    },
+    "Philipstown": {
+      "airports": [
+        "Philipstown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Philipstown Branch)",
+        "Philipstown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Philipstown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Philipstown",
+        "Philipstown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Philipstown",
+        "Panoramic City Viewpoint - Philipstown"
+      ]
+    },
+    "Phoenix": {
+      "airports": [
+        "Phoenix International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Phoenix Branch)",
+        "Phoenix Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phoenix"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phoenix",
+        "Phoenix National Museum & Arts",
+        "South Africa Cultural Heritage Center in Phoenix",
+        "Panoramic City Viewpoint - Phoenix"
+      ]
+    },
+    "Phokeng": {
+      "airports": [
+        "Phokeng International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Phokeng Branch)",
+        "Phokeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phokeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phokeng",
+        "Phokeng National Museum & Arts",
+        "South Africa Cultural Heritage Center in Phokeng",
+        "Panoramic City Viewpoint - Phokeng"
+      ]
+    },
+    "Pietermaritzburg": {
+      "airports": [
+        "Pietermaritzburg Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pietermaritzburg Branch)",
+        "Pietermaritzburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pietermaritzburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pietermaritzburg",
+        "Pietermaritzburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pietermaritzburg",
+        "Panoramic City Viewpoint - Pietermaritzburg"
+      ]
+    },
+    "Pinelands": {
+      "airports": [
+        "Pinelands International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pinelands Branch)",
+        "Pinelands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pinelands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pinelands",
+        "Pinelands National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pinelands",
+        "Panoramic City Viewpoint - Pinelands"
+      ]
+    },
+    "Pinetown": {
+      "airports": [
+        "Pinetown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pinetown Branch)",
+        "Pinetown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pinetown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pinetown",
+        "Pinetown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pinetown",
+        "Panoramic City Viewpoint - Pinetown"
+      ]
+    },
+    "Plettenberg Bay": {
+      "airports": [
+        "Plettenberg Bay Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Plettenberg Bay Branch)",
+        "Plettenberg Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plettenberg Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plettenberg Bay",
+        "Plettenberg Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Plettenberg Bay",
+        "Panoramic City Viewpoint - Plettenberg Bay"
+      ]
+    },
+    "Plumstead": {
+      "airports": [
+        "Plumstead International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Plumstead Branch)",
+        "Plumstead Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plumstead"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plumstead",
+        "Plumstead National Museum & Arts",
+        "South Africa Cultural Heritage Center in Plumstead",
+        "Panoramic City Viewpoint - Plumstead"
+      ]
+    },
+    "Polokwane": {
+      "airports": [
+        "Pietersburg Municipal Airport",
+        "Polokwane International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Polokwane Branch)",
+        "Polokwane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polokwane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polokwane",
+        "Polokwane National Museum & Arts",
+        "South Africa Cultural Heritage Center in Polokwane",
+        "Panoramic City Viewpoint - Polokwane"
+      ]
+    },
+    "Pongola": {
+      "airports": [
+        "Pongola International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pongola Branch)",
+        "Pongola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pongola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pongola",
+        "Pongola National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pongola",
+        "Panoramic City Viewpoint - Pongola"
+      ]
+    },
+    "Port Alfred": {
+      "airports": [
+        "Port Alfred International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Port Alfred Branch)",
+        "Port Alfred Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Alfred"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Alfred",
+        "Port Alfred National Museum & Arts",
+        "South Africa Cultural Heritage Center in Port Alfred",
+        "Panoramic City Viewpoint - Port Alfred"
+      ]
+    },
+    "Port Elizabeth": {
+      "airports": [
+        "Port Elizabeth International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Port Elizabeth Branch)",
+        "Port Elizabeth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Elizabeth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Elizabeth",
+        "Port Elizabeth National Museum & Arts",
+        "South Africa Cultural Heritage Center in Port Elizabeth",
+        "Panoramic City Viewpoint - Port Elizabeth"
+      ]
+    },
+    "Port Shepstone": {
+      "airports": [
+        "Port Shepstone International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Port Shepstone Branch)",
+        "Port Shepstone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Shepstone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Shepstone",
+        "Port Shepstone National Museum & Arts",
+        "South Africa Cultural Heritage Center in Port Shepstone",
+        "Panoramic City Viewpoint - Port Shepstone"
+      ]
+    },
+    "Potchefstroom": {
+      "airports": [
+        "Potchefstroom Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Potchefstroom Branch)",
+        "Potchefstroom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Potchefstroom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Potchefstroom",
+        "Potchefstroom National Museum & Arts",
+        "South Africa Cultural Heritage Center in Potchefstroom",
+        "Panoramic City Viewpoint - Potchefstroom"
+      ]
+    },
+    "Pretoria": {
+      "airports": [
+        "Swartkop Air Force Base",
+        "Wonderboom Airport",
+        "Waterkloof Air Force Base"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pretoria Branch)",
+        "Pretoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pretoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pretoria",
+        "Pretoria National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pretoria",
+        "Panoramic City Viewpoint - Pretoria"
+      ]
+    },
+    "Prieska": {
+      "airports": [
+        "Prieska International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Prieska Branch)",
+        "Prieska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prieska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prieska",
+        "Prieska National Museum & Arts",
+        "South Africa Cultural Heritage Center in Prieska",
+        "Panoramic City Viewpoint - Prieska"
+      ]
+    },
+    "Primrose": {
+      "airports": [
+        "Primrose International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Primrose Branch)",
+        "Primrose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Primrose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Primrose",
+        "Primrose National Museum & Arts",
+        "South Africa Cultural Heritage Center in Primrose",
+        "Panoramic City Viewpoint - Primrose"
+      ]
+    },
+    "Pringle Bay": {
+      "airports": [
+        "Pringle Bay International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Pringle Bay Branch)",
+        "Pringle Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pringle Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pringle Bay",
+        "Pringle Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Pringle Bay",
+        "Panoramic City Viewpoint - Pringle Bay"
+      ]
+    },
+    "Queensburgh": {
+      "airports": [
+        "Queensburgh International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Queensburgh Branch)",
+        "Queensburgh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Queensburgh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Queensburgh",
+        "Queensburgh National Museum & Arts",
+        "South Africa Cultural Heritage Center in Queensburgh",
+        "Panoramic City Viewpoint - Queensburgh"
+      ]
+    },
+    "Queenstown": {
+      "airports": [
+        "Queenstown Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Queenstown Branch)",
+        "Queenstown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Queenstown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Queenstown",
+        "Queenstown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Queenstown",
+        "Panoramic City Viewpoint - Queenstown"
+      ]
+    },
+    "Queenswood": {
+      "airports": [
+        "Queenswood International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Queenswood Branch)",
+        "Queenswood Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Queenswood"
+      ],
+      "touristSpots": [
+        "Historic Downtown Queenswood",
+        "Queenswood National Museum & Arts",
+        "South Africa Cultural Heritage Center in Queenswood",
+        "Panoramic City Viewpoint - Queenswood"
+      ]
+    },
+    "Randburg": {
+      "airports": [
+        "Randburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Randburg Branch)",
+        "Randburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Randburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Randburg",
+        "Randburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Randburg",
+        "Panoramic City Viewpoint - Randburg"
+      ]
+    },
+    "Randfontein": {
+      "airports": [
+        "Randfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Randfontein Branch)",
+        "Randfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Randfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Randfontein",
+        "Randfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Randfontein",
+        "Panoramic City Viewpoint - Randfontein"
+      ]
+    },
+    "Rawsonville": {
+      "airports": [
+        "Rawsonville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rawsonville Branch)",
+        "Rawsonville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rawsonville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rawsonville",
+        "Rawsonville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rawsonville",
+        "Panoramic City Viewpoint - Rawsonville"
+      ]
+    },
+    "Rhodes": {
+      "airports": [
+        "Rhodes International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rhodes Branch)",
+        "Rhodes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rhodes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rhodes",
+        "Rhodes National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rhodes",
+        "Panoramic City Viewpoint - Rhodes"
+      ]
+    },
+    "Richards Bay": {
+      "airports": [
+        "Richards Bay Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Richards Bay Branch)",
+        "Richards Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Richards Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Richards Bay",
+        "Richards Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Richards Bay",
+        "Panoramic City Viewpoint - Richards Bay"
+      ]
+    },
+    "Richmond": {
+      "airports": [
+        "Richmond International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Richmond Branch)",
+        "Richmond Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Richmond"
+      ],
+      "touristSpots": [
+        "Historic Downtown Richmond",
+        "Richmond National Museum & Arts",
+        "South Africa Cultural Heritage Center in Richmond",
+        "Panoramic City Viewpoint - Richmond"
+      ]
+    },
+    "Riebeek-Kasteel": {
+      "airports": [
+        "Riebeek-Kasteel International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Riebeek-Kasteel Branch)",
+        "Riebeek-Kasteel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riebeek-Kasteel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riebeek-Kasteel",
+        "Riebeek-Kasteel National Museum & Arts",
+        "South Africa Cultural Heritage Center in Riebeek-Kasteel",
+        "Panoramic City Viewpoint - Riebeek-Kasteel"
+      ]
+    },
+    "Rivonia": {
+      "airports": [
+        "Rivonia International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rivonia Branch)",
+        "Rivonia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rivonia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rivonia",
+        "Rivonia National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rivonia",
+        "Panoramic City Viewpoint - Rivonia"
+      ]
+    },
+    "Roggebaai": {
+      "airports": [
+        "Roggebaai International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Roggebaai Branch)",
+        "Roggebaai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roggebaai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roggebaai",
+        "Roggebaai National Museum & Arts",
+        "South Africa Cultural Heritage Center in Roggebaai",
+        "Panoramic City Viewpoint - Roggebaai"
+      ]
+    },
+    "Roodepoort": {
+      "airports": [
+        "Roodepoort International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Roodepoort Branch)",
+        "Roodepoort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roodepoort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roodepoort",
+        "Roodepoort National Museum & Arts",
+        "South Africa Cultural Heritage Center in Roodepoort",
+        "Panoramic City Viewpoint - Roodepoort"
+      ]
+    },
+    "Rooigrond": {
+      "airports": [
+        "Rooigrond International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rooigrond Branch)",
+        "Rooigrond Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rooigrond"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rooigrond",
+        "Rooigrond National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rooigrond",
+        "Panoramic City Viewpoint - Rooigrond"
+      ]
+    },
+    "Rooihuiskraal": {
+      "airports": [
+        "Rooihuiskraal International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rooihuiskraal Branch)",
+        "Rooihuiskraal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rooihuiskraal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rooihuiskraal",
+        "Rooihuiskraal National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rooihuiskraal",
+        "Panoramic City Viewpoint - Rooihuiskraal"
+      ]
+    },
+    "Rosebank": {
+      "airports": [
+        "Rosebank International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rosebank Branch)",
+        "Rosebank Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosebank"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosebank",
+        "Rosebank National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rosebank",
+        "Panoramic City Viewpoint - Rosebank"
+      ]
+    },
+    "Rosettenville": {
+      "airports": [
+        "Rosettenville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rosettenville Branch)",
+        "Rosettenville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosettenville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosettenville",
+        "Rosettenville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rosettenville",
+        "Panoramic City Viewpoint - Rosettenville"
+      ]
+    },
+    "Rosslyn": {
+      "airports": [
+        "Rosslyn International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rosslyn Branch)",
+        "Rosslyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosslyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosslyn",
+        "Rosslyn National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rosslyn",
+        "Panoramic City Viewpoint - Rosslyn"
+      ]
+    },
+    "Rustenburg": {
+      "airports": [
+        "Rustenburg Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Rustenburg Branch)",
+        "Rustenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rustenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rustenburg",
+        "Rustenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Rustenburg",
+        "Panoramic City Viewpoint - Rustenburg"
+      ]
+    },
+    "Sabie": {
+      "airports": [
+        "Sabie International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sabie Branch)",
+        "Sabie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabie",
+        "Sabie National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sabie",
+        "Panoramic City Viewpoint - Sabie"
+      ]
+    },
+    "Saint Helena Bay": {
+      "airports": [
+        "Saint Helena Bay International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Saint Helena Bay Branch)",
+        "Saint Helena Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Helena Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Helena Bay",
+        "Saint Helena Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Saint Helena Bay",
+        "Panoramic City Viewpoint - Saint Helena Bay"
+      ]
+    },
+    "Saint James": {
+      "airports": [
+        "Saint James International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Saint James Branch)",
+        "Saint James Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint James"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint James",
+        "Saint James National Museum & Arts",
+        "South Africa Cultural Heritage Center in Saint James",
+        "Panoramic City Viewpoint - Saint James"
+      ]
+    },
+    "Saldanha": {
+      "airports": [
+        "Saldanha/Vredenburg Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Saldanha Branch)",
+        "Saldanha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saldanha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saldanha",
+        "Saldanha National Museum & Arts",
+        "South Africa Cultural Heritage Center in Saldanha",
+        "Panoramic City Viewpoint - Saldanha"
+      ]
+    },
+    "Salt Rock": {
+      "airports": [
+        "Salt Rock International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Salt Rock Branch)",
+        "Salt Rock Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salt Rock"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salt Rock",
+        "Salt Rock National Museum & Arts",
+        "South Africa Cultural Heritage Center in Salt Rock",
+        "Panoramic City Viewpoint - Salt Rock"
+      ]
+    },
+    "Sandown": {
+      "airports": [
+        "Sandown International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sandown Branch)",
+        "Sandown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandown",
+        "Sandown National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sandown",
+        "Panoramic City Viewpoint - Sandown"
+      ]
+    },
+    "Sandton": {
+      "airports": [
+        "Sandton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sandton Branch)",
+        "Sandton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandton",
+        "Sandton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sandton",
+        "Panoramic City Viewpoint - Sandton"
+      ]
+    },
+    "Sasolburg": {
+      "airports": [
+        "Sasolburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sasolburg Branch)",
+        "Sasolburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sasolburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sasolburg",
+        "Sasolburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sasolburg",
+        "Panoramic City Viewpoint - Sasolburg"
+      ]
+    },
+    "Schweizer-Reneke": {
+      "airports": [
+        "Schweizer-Reneke International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Schweizer-Reneke Branch)",
+        "Schweizer-Reneke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schweizer-Reneke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schweizer-Reneke",
+        "Schweizer-Reneke National Museum & Arts",
+        "South Africa Cultural Heritage Center in Schweizer-Reneke",
+        "Panoramic City Viewpoint - Schweizer-Reneke"
+      ]
+    },
+    "Scottburgh": {
+      "airports": [
+        "Scottburgh International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Scottburgh Branch)",
+        "Scottburgh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Scottburgh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Scottburgh",
+        "Scottburgh National Museum & Arts",
+        "South Africa Cultural Heritage Center in Scottburgh",
+        "Panoramic City Viewpoint - Scottburgh"
+      ]
+    },
+    "Sebokeng": {
+      "airports": [
+        "Sebokeng International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sebokeng Branch)",
+        "Sebokeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sebokeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sebokeng",
+        "Sebokeng National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sebokeng",
+        "Panoramic City Viewpoint - Sebokeng"
+      ]
+    },
+    "Secunda": {
+      "airports": [
+        "Secunda Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Secunda Branch)",
+        "Secunda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Secunda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Secunda",
+        "Secunda National Museum & Arts",
+        "South Africa Cultural Heritage Center in Secunda",
+        "Panoramic City Viewpoint - Secunda"
+      ]
+    },
+    "Sedgefield": {
+      "airports": [
+        "Sedgefield International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sedgefield Branch)",
+        "Sedgefield Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sedgefield"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sedgefield",
+        "Sedgefield National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sedgefield",
+        "Panoramic City Viewpoint - Sedgefield"
+      ]
+    },
+    "Senekal": {
+      "airports": [
+        "Senekal International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Senekal Branch)",
+        "Senekal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senekal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senekal",
+        "Senekal National Museum & Arts",
+        "South Africa Cultural Heritage Center in Senekal",
+        "Panoramic City Viewpoint - Senekal"
+      ]
+    },
+    "Shelly Beach": {
+      "airports": [
+        "Shelly Beach International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Shelly Beach Branch)",
+        "Shelly Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shelly Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shelly Beach",
+        "Shelly Beach National Museum & Arts",
+        "South Africa Cultural Heritage Center in Shelly Beach",
+        "Panoramic City Viewpoint - Shelly Beach"
+      ]
+    },
+    "Silverton": {
+      "airports": [
+        "Silverton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Silverton Branch)",
+        "Silverton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silverton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silverton",
+        "Silverton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Silverton",
+        "Panoramic City Viewpoint - Silverton"
+      ]
+    },
+    "Sinoville": {
+      "airports": [
+        "Sinoville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sinoville Branch)",
+        "Sinoville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sinoville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sinoville",
+        "Sinoville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sinoville",
+        "Panoramic City Viewpoint - Sinoville"
+      ]
+    },
+    "Somerset West": {
+      "airports": [
+        "Somerset West International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Somerset West Branch)",
+        "Somerset West Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Somerset West"
+      ],
+      "touristSpots": [
+        "Historic Downtown Somerset West",
+        "Somerset West National Museum & Arts",
+        "South Africa Cultural Heritage Center in Somerset West",
+        "Panoramic City Viewpoint - Somerset West"
+      ]
+    },
+    "Soshanguve": {
+      "airports": [
+        "Soshanguve International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Soshanguve Branch)",
+        "Soshanguve Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soshanguve"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soshanguve",
+        "Soshanguve National Museum & Arts",
+        "South Africa Cultural Heritage Center in Soshanguve",
+        "Panoramic City Viewpoint - Soshanguve"
+      ]
+    },
+    "Soweto": {
+      "airports": [
+        "Soweto International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Soweto Branch)",
+        "Soweto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soweto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soweto",
+        "Soweto National Museum & Arts",
+        "South Africa Cultural Heritage Center in Soweto",
+        "Panoramic City Viewpoint - Soweto"
+      ]
+    },
+    "Springs": {
+      "airports": [
+        "Springs International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Springs Branch)",
+        "Springs Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Springs"
+      ],
+      "touristSpots": [
+        "Historic Downtown Springs",
+        "Springs National Museum & Arts",
+        "South Africa Cultural Heritage Center in Springs",
+        "Panoramic City Viewpoint - Springs"
+      ]
+    },
+    "Standerton": {
+      "airports": [
+        "Standerton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Standerton Branch)",
+        "Standerton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Standerton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Standerton",
+        "Standerton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Standerton",
+        "Panoramic City Viewpoint - Standerton"
+      ]
+    },
+    "Stanford": {
+      "airports": [
+        "Stanford International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Stanford Branch)",
+        "Stanford Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stanford"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stanford",
+        "Stanford National Museum & Arts",
+        "South Africa Cultural Heritage Center in Stanford",
+        "Panoramic City Viewpoint - Stanford"
+      ]
+    },
+    "Stellenbosch": {
+      "airports": [
+        "Stellenbosch International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Stellenbosch Branch)",
+        "Stellenbosch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stellenbosch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stellenbosch",
+        "Stellenbosch National Museum & Arts",
+        "South Africa Cultural Heritage Center in Stellenbosch",
+        "Panoramic City Viewpoint - Stellenbosch"
+      ]
+    },
+    "Stilfontein": {
+      "airports": [
+        "Stilfontein International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Stilfontein Branch)",
+        "Stilfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stilfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stilfontein",
+        "Stilfontein National Museum & Arts",
+        "South Africa Cultural Heritage Center in Stilfontein",
+        "Panoramic City Viewpoint - Stilfontein"
+      ]
+    },
+    "Strand": {
+      "airports": [
+        "Strand International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Strand Branch)",
+        "Strand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strand",
+        "Strand National Museum & Arts",
+        "South Africa Cultural Heritage Center in Strand",
+        "Panoramic City Viewpoint - Strand"
+      ]
+    },
+    "Sun Valley": {
+      "airports": [
+        "Sun Valley International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Sun Valley Branch)",
+        "Sun Valley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sun Valley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sun Valley",
+        "Sun Valley National Museum & Arts",
+        "South Africa Cultural Heritage Center in Sun Valley",
+        "Panoramic City Viewpoint - Sun Valley"
+      ]
+    },
+    "Swartkops": {
+      "airports": [
+        "Swartkops International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Swartkops Branch)",
+        "Swartkops Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Swartkops"
+      ],
+      "touristSpots": [
+        "Historic Downtown Swartkops",
+        "Swartkops National Museum & Arts",
+        "South Africa Cultural Heritage Center in Swartkops",
+        "Panoramic City Viewpoint - Swartkops"
+      ]
+    },
+    "Temba": {
+      "airports": [
+        "Temba International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Temba Branch)",
+        "Temba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temba",
+        "Temba National Museum & Arts",
+        "South Africa Cultural Heritage Center in Temba",
+        "Panoramic City Viewpoint - Temba"
+      ]
+    },
+    "Tembisa": {
+      "airports": [
+        "Tembisa International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Tembisa Branch)",
+        "Tembisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tembisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tembisa",
+        "Tembisa National Museum & Arts",
+        "South Africa Cultural Heritage Center in Tembisa",
+        "Panoramic City Viewpoint - Tembisa"
+      ]
+    },
+    "Thabazimbi": {
+      "airports": [
+        "Thabazimbi International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Thabazimbi Branch)",
+        "Thabazimbi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thabazimbi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thabazimbi",
+        "Thabazimbi National Museum & Arts",
+        "South Africa Cultural Heritage Center in Thabazimbi",
+        "Panoramic City Viewpoint - Thabazimbi"
+      ]
+    },
+    "The Rest": {
+      "airports": [
+        "The Rest International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (The Rest Branch)",
+        "The Rest Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from The Rest"
+      ],
+      "touristSpots": [
+        "Historic Downtown The Rest",
+        "The Rest National Museum & Arts",
+        "South Africa Cultural Heritage Center in The Rest",
+        "Panoramic City Viewpoint - The Rest"
+      ]
+    },
+    "Thohoyandou": {
+      "airports": [
+        "Thohoyandou International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Thohoyandou Branch)",
+        "Thohoyandou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thohoyandou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thohoyandou",
+        "Thohoyandou National Museum & Arts",
+        "South Africa Cultural Heritage Center in Thohoyandou",
+        "Panoramic City Viewpoint - Thohoyandou"
+      ]
+    },
+    "Three Anchor Bay": {
+      "airports": [
+        "Three Anchor Bay International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Three Anchor Bay Branch)",
+        "Three Anchor Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Three Anchor Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Three Anchor Bay",
+        "Three Anchor Bay National Museum & Arts",
+        "South Africa Cultural Heritage Center in Three Anchor Bay",
+        "Panoramic City Viewpoint - Three Anchor Bay"
+      ]
+    },
+    "Three Rivers": {
+      "airports": [
+        "Three Rivers International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Three Rivers Branch)",
+        "Three Rivers Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Three Rivers"
+      ],
+      "touristSpots": [
+        "Historic Downtown Three Rivers",
+        "Three Rivers National Museum & Arts",
+        "South Africa Cultural Heritage Center in Three Rivers",
+        "Panoramic City Viewpoint - Three Rivers"
+      ]
+    },
+    "Tokai": {
+      "airports": [
+        "Tokai International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Tokai Branch)",
+        "Tokai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tokai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tokai",
+        "Tokai National Museum & Arts",
+        "South Africa Cultural Heritage Center in Tokai",
+        "Panoramic City Viewpoint - Tokai"
+      ]
+    },
+    "Tongaat": {
+      "airports": [
+        "Tongaat International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Tongaat Branch)",
+        "Tongaat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tongaat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tongaat",
+        "Tongaat National Museum & Arts",
+        "South Africa Cultural Heritage Center in Tongaat",
+        "Panoramic City Viewpoint - Tongaat"
+      ]
+    },
+    "Tzaneen": {
+      "airports": [
+        "Tzaneen Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Tzaneen Branch)",
+        "Tzaneen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tzaneen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tzaneen",
+        "Tzaneen National Museum & Arts",
+        "South Africa Cultural Heritage Center in Tzaneen",
+        "Panoramic City Viewpoint - Tzaneen"
+      ]
+    },
+    "Uitenhage": {
+      "airports": [
+        "Uitenhage International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Uitenhage Branch)",
+        "Uitenhage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uitenhage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uitenhage",
+        "Uitenhage National Museum & Arts",
+        "South Africa Cultural Heritage Center in Uitenhage",
+        "Panoramic City Viewpoint - Uitenhage"
+      ]
+    },
+    "Umbogintwini": {
+      "airports": [
+        "Umbogintwini International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Umbogintwini Branch)",
+        "Umbogintwini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umbogintwini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umbogintwini",
+        "Umbogintwini National Museum & Arts",
+        "South Africa Cultural Heritage Center in Umbogintwini",
+        "Panoramic City Viewpoint - Umbogintwini"
+      ]
+    },
+    "Umdloti": {
+      "airports": [
+        "Umdloti International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Umdloti Branch)",
+        "Umdloti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umdloti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umdloti",
+        "Umdloti National Museum & Arts",
+        "South Africa Cultural Heritage Center in Umdloti",
+        "Panoramic City Viewpoint - Umdloti"
+      ]
+    },
+    "Umhlanga": {
+      "airports": [
+        "Umhlanga International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Umhlanga Branch)",
+        "Umhlanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umhlanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umhlanga",
+        "Umhlanga National Museum & Arts",
+        "South Africa Cultural Heritage Center in Umhlanga",
+        "Panoramic City Viewpoint - Umhlanga"
+      ]
+    },
+    "Umkomaas": {
+      "airports": [
+        "Umkomaas International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Umkomaas Branch)",
+        "Umkomaas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umkomaas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umkomaas",
+        "Umkomaas National Museum & Arts",
+        "South Africa Cultural Heritage Center in Umkomaas",
+        "Panoramic City Viewpoint - Umkomaas"
+      ]
+    },
+    "Umtentweni": {
+      "airports": [
+        "Umtentweni International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Umtentweni Branch)",
+        "Umtentweni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umtentweni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umtentweni",
+        "Umtentweni National Museum & Arts",
+        "South Africa Cultural Heritage Center in Umtentweni",
+        "Panoramic City Viewpoint - Umtentweni"
+      ]
+    },
+    "Upington": {
+      "airports": [
+        "Upington Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Upington Branch)",
+        "Upington Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upington"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upington",
+        "Upington National Museum & Arts",
+        "South Africa Cultural Heritage Center in Upington",
+        "Panoramic City Viewpoint - Upington"
+      ]
+    },
+    "Vaalbank": {
+      "airports": [
+        "Vaalbank International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vaalbank Branch)",
+        "Vaalbank Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaalbank"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaalbank",
+        "Vaalbank National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vaalbank",
+        "Panoramic City Viewpoint - Vaalbank"
+      ]
+    },
+    "Vaalpark": {
+      "airports": [
+        "Vaalpark International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vaalpark Branch)",
+        "Vaalpark Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaalpark"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaalpark",
+        "Vaalpark National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vaalpark",
+        "Panoramic City Viewpoint - Vaalpark"
+      ]
+    },
+    "Vanderbijlpark": {
+      "airports": [
+        "Vanderbijlpark International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vanderbijlpark Branch)",
+        "Vanderbijlpark Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vanderbijlpark"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vanderbijlpark",
+        "Vanderbijlpark National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vanderbijlpark",
+        "Panoramic City Viewpoint - Vanderbijlpark"
+      ]
+    },
+    "Vereeniging": {
+      "airports": [
+        "Vereeniging Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vereeniging Branch)",
+        "Vereeniging Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vereeniging"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vereeniging",
+        "Vereeniging National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vereeniging",
+        "Panoramic City Viewpoint - Vereeniging"
+      ]
+    },
+    "Verulam": {
+      "airports": [
+        "Verulam International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Verulam Branch)",
+        "Verulam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Verulam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Verulam",
+        "Verulam National Museum & Arts",
+        "South Africa Cultural Heritage Center in Verulam",
+        "Panoramic City Viewpoint - Verulam"
+      ]
+    },
+    "Villiersdorp": {
+      "airports": [
+        "Villiersdorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Villiersdorp Branch)",
+        "Villiersdorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villiersdorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villiersdorp",
+        "Villiersdorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Villiersdorp",
+        "Panoramic City Viewpoint - Villiersdorp"
+      ]
+    },
+    "Virginia": {
+      "airports": [
+        "Virginia Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Virginia Branch)",
+        "Virginia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Virginia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Virginia",
+        "Virginia National Museum & Arts",
+        "South Africa Cultural Heritage Center in Virginia",
+        "Panoramic City Viewpoint - Virginia"
+      ]
+    },
+    "Vosloorus": {
+      "airports": [
+        "Vosloorus International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vosloorus Branch)",
+        "Vosloorus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vosloorus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vosloorus",
+        "Vosloorus National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vosloorus",
+        "Panoramic City Viewpoint - Vosloorus"
+      ]
+    },
+    "Vrededorp": {
+      "airports": [
+        "Vrededorp International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vrededorp Branch)",
+        "Vrededorp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrededorp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrededorp",
+        "Vrededorp National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vrededorp",
+        "Panoramic City Viewpoint - Vrededorp"
+      ]
+    },
+    "Vredenburg": {
+      "airports": [
+        "Saldanha/Vredenburg Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vredenburg Branch)",
+        "Vredenburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vredenburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vredenburg",
+        "Vredenburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vredenburg",
+        "Panoramic City Viewpoint - Vredenburg"
+      ]
+    },
+    "Vryheid": {
+      "airports": [
+        "Vryheid International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Vryheid Branch)",
+        "Vryheid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vryheid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vryheid",
+        "Vryheid National Museum & Arts",
+        "South Africa Cultural Heritage Center in Vryheid",
+        "Panoramic City Viewpoint - Vryheid"
+      ]
+    },
+    "Walkerville": {
+      "airports": [
+        "Walkerville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Walkerville Branch)",
+        "Walkerville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walkerville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walkerville",
+        "Walkerville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Walkerville",
+        "Panoramic City Viewpoint - Walkerville"
+      ]
+    },
+    "Walmer Heights": {
+      "airports": [
+        "Walmer Heights International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Walmer Heights Branch)",
+        "Walmer Heights Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walmer Heights"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walmer Heights",
+        "Walmer Heights National Museum & Arts",
+        "South Africa Cultural Heritage Center in Walmer Heights",
+        "Panoramic City Viewpoint - Walmer Heights"
+      ]
+    },
+    "Warner Beach": {
+      "airports": [
+        "Warner Beach International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Warner Beach Branch)",
+        "Warner Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Warner Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Warner Beach",
+        "Warner Beach National Museum & Arts",
+        "South Africa Cultural Heritage Center in Warner Beach",
+        "Panoramic City Viewpoint - Warner Beach"
+      ]
+    },
+    "Wartburg": {
+      "airports": [
+        "Wartburg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Wartburg Branch)",
+        "Wartburg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wartburg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wartburg",
+        "Wartburg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Wartburg",
+        "Panoramic City Viewpoint - Wartburg"
+      ]
+    },
+    "Waverley": {
+      "airports": [
+        "Waverley International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Waverley Branch)",
+        "Waverley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waverley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waverley",
+        "Waverley National Museum & Arts",
+        "South Africa Cultural Heritage Center in Waverley",
+        "Panoramic City Viewpoint - Waverley"
+      ]
+    },
+    "Welgelegen": {
+      "airports": [
+        "Welgelegen International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Welgelegen Branch)",
+        "Welgelegen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Welgelegen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Welgelegen",
+        "Welgelegen National Museum & Arts",
+        "South Africa Cultural Heritage Center in Welgelegen",
+        "Panoramic City Viewpoint - Welgelegen"
+      ]
+    },
+    "Welgemoed": {
+      "airports": [
+        "Welgemoed International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Welgemoed Branch)",
+        "Welgemoed Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Welgemoed"
+      ],
+      "touristSpots": [
+        "Historic Downtown Welgemoed",
+        "Welgemoed National Museum & Arts",
+        "South Africa Cultural Heritage Center in Welgemoed",
+        "Panoramic City Viewpoint - Welgemoed"
+      ]
+    },
+    "Welkom": {
+      "airports": [
+        "Welkom International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Welkom Branch)",
+        "Welkom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Welkom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Welkom",
+        "Welkom National Museum & Arts",
+        "South Africa Cultural Heritage Center in Welkom",
+        "Panoramic City Viewpoint - Welkom"
+      ]
+    },
+    "Wellington": {
+      "airports": [
+        "Wellington International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Wellington Branch)",
+        "Wellington Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wellington"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wellington",
+        "Wellington National Museum & Arts",
+        "South Africa Cultural Heritage Center in Wellington",
+        "Panoramic City Viewpoint - Wellington"
+      ]
+    },
+    "Weltevreden": {
+      "airports": [
+        "Weltevreden International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Weltevreden Branch)",
+        "Weltevreden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Weltevreden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Weltevreden",
+        "Weltevreden National Museum & Arts",
+        "South Africa Cultural Heritage Center in Weltevreden",
+        "Panoramic City Viewpoint - Weltevreden"
+      ]
+    },
+    "Weltevreedenpark": {
+      "airports": [
+        "Weltevreedenpark International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Weltevreedenpark Branch)",
+        "Weltevreedenpark Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Weltevreedenpark"
+      ],
+      "touristSpots": [
+        "Historic Downtown Weltevreedenpark",
+        "Weltevreedenpark National Museum & Arts",
+        "South Africa Cultural Heritage Center in Weltevreedenpark",
+        "Panoramic City Viewpoint - Weltevreedenpark"
+      ]
+    },
+    "Westonaria": {
+      "airports": [
+        "Westonaria International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Westonaria Branch)",
+        "Westonaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Westonaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Westonaria",
+        "Westonaria National Museum & Arts",
+        "South Africa Cultural Heritage Center in Westonaria",
+        "Panoramic City Viewpoint - Westonaria"
+      ]
+    },
+    "Westville": {
+      "airports": [
+        "Westville International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Westville Branch)",
+        "Westville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Westville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Westville",
+        "Westville National Museum & Arts",
+        "South Africa Cultural Heritage Center in Westville",
+        "Panoramic City Viewpoint - Westville"
+      ]
+    },
+    "White River": {
+      "airports": [
+        "White River International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (White River Branch)",
+        "White River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from White River"
+      ],
+      "touristSpots": [
+        "Historic Downtown White River",
+        "White River National Museum & Arts",
+        "South Africa Cultural Heritage Center in White River",
+        "Panoramic City Viewpoint - White River"
+      ]
+    },
+    "Wilderness": {
+      "airports": [
+        "Wilderness International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Wilderness Branch)",
+        "Wilderness Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wilderness"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wilderness",
+        "Wilderness National Museum & Arts",
+        "South Africa Cultural Heritage Center in Wilderness",
+        "Panoramic City Viewpoint - Wilderness"
+      ]
+    },
+    "Winterton": {
+      "airports": [
+        "Winterton International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Winterton Branch)",
+        "Winterton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Winterton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Winterton",
+        "Winterton National Museum & Arts",
+        "South Africa Cultural Heritage Center in Winterton",
+        "Panoramic City Viewpoint - Winterton"
+      ]
+    },
+    "Witbank": {
+      "airports": [
+        "Witbank International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Witbank Branch)",
+        "Witbank Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Witbank"
+      ],
+      "touristSpots": [
+        "Historic Downtown Witbank",
+        "Witbank National Museum & Arts",
+        "South Africa Cultural Heritage Center in Witbank",
+        "Panoramic City Viewpoint - Witbank"
+      ]
+    },
+    "Witpoortjie": {
+      "airports": [
+        "Witpoortjie International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Witpoortjie Branch)",
+        "Witpoortjie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Witpoortjie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Witpoortjie",
+        "Witpoortjie National Museum & Arts",
+        "South Africa Cultural Heritage Center in Witpoortjie",
+        "Panoramic City Viewpoint - Witpoortjie"
+      ]
+    },
+    "Wonderboom": {
+      "airports": [
+        "Wonderboom Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Wonderboom Branch)",
+        "Wonderboom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonderboom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonderboom",
+        "Wonderboom National Museum & Arts",
+        "South Africa Cultural Heritage Center in Wonderboom",
+        "Panoramic City Viewpoint - Wonderboom"
+      ]
+    },
+    "Worcester": {
+      "airports": [
+        "Worcester International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Worcester Branch)",
+        "Worcester Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Worcester"
+      ],
+      "touristSpots": [
+        "Historic Downtown Worcester",
+        "Worcester National Museum & Arts",
+        "South Africa Cultural Heritage Center in Worcester",
+        "Panoramic City Viewpoint - Worcester"
+      ]
+    },
+    "Wynberg": {
+      "airports": [
+        "Wynberg International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Wynberg Branch)",
+        "Wynberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wynberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wynberg",
+        "Wynberg National Museum & Arts",
+        "South Africa Cultural Heritage Center in Wynberg",
+        "Panoramic City Viewpoint - Wynberg"
+      ]
+    },
+    "Zeerust": {
+      "airports": [
+        "Zeerust International Airport"
+      ],
+      "borders": [
+        "South Africa Outbound Terminal (Zeerust Branch)",
+        "Zeerust Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zeerust"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zeerust",
+        "Zeerust National Museum & Arts",
+        "South Africa Cultural Heritage Center in Zeerust",
+        "Panoramic City Viewpoint - Zeerust"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "country": "Cocos (Keeling) Islands",
+  "iso2": "CC",
+  "iso3": "CCK",
+  "cities": {
+    "Bantam (settlement)": {
+      "airports": [
+        "Bantam (settlement) International Airport"
+      ],
+      "borders": [
+        "Cocos (Keeling) Islands Outbound Terminal (Bantam (settlement) Branch)",
+        "Bantam (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bantam (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bantam (settlement)",
+        "Bantam (settlement) National Museum & Arts",
+        "Cocos (Keeling) Islands Cultural Heritage Center in Bantam (settlement)",
+        "Panoramic City Viewpoint - Bantam (settlement)"
+      ]
+    },
+    "West Island (island)": {
+      "airports": [
+        "West Island (island) International Airport"
+      ],
+      "borders": [
+        "Cocos (Keeling) Islands Outbound Terminal (West Island (island) Branch)",
+        "West Island (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from West Island (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown West Island (island)",
+        "West Island (island) National Museum & Arts",
+        "Cocos (Keeling) Islands Cultural Heritage Center in West Island (island)",
+        "Panoramic City Viewpoint - West Island (island)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "country": "Namibia",
+  "iso2": "NA",
+  "iso3": "NAM",
+  "cities": {
+    "Etunda": {
+      "airports": [
+        "Etunda International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Etunda Branch)",
+        "Etunda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Etunda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Etunda",
+        "Etunda National Museum & Arts",
+        "Namibia Cultural Heritage Center in Etunda",
+        "Panoramic City Viewpoint - Etunda"
+      ]
+    },
+    "Grootfontein": {
+      "airports": [
+        "Grootfontein Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Grootfontein Branch)",
+        "Grootfontein Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grootfontein"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grootfontein",
+        "Grootfontein National Museum & Arts",
+        "Namibia Cultural Heritage Center in Grootfontein",
+        "Panoramic City Viewpoint - Grootfontein"
+      ]
+    },
+    "Katima Mulilo": {
+      "airports": [
+        "Katima Mulilo Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Katima Mulilo Branch)",
+        "Katima Mulilo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katima Mulilo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katima Mulilo",
+        "Katima Mulilo National Museum & Arts",
+        "Namibia Cultural Heritage Center in Katima Mulilo",
+        "Panoramic City Viewpoint - Katima Mulilo"
+      ]
+    },
+    "Keetmanshoop": {
+      "airports": [
+        "Keetmanshoop Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Keetmanshoop Branch)",
+        "Keetmanshoop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keetmanshoop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keetmanshoop",
+        "Keetmanshoop National Museum & Arts",
+        "Namibia Cultural Heritage Center in Keetmanshoop",
+        "Panoramic City Viewpoint - Keetmanshoop"
+      ]
+    },
+    "Mpapuka": {
+      "airports": [
+        "Mpapuka International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Mpapuka Branch)",
+        "Mpapuka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mpapuka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mpapuka",
+        "Mpapuka National Museum & Arts",
+        "Namibia Cultural Heritage Center in Mpapuka",
+        "Panoramic City Viewpoint - Mpapuka"
+      ]
+    },
+    "Olympia": {
+      "airports": [
+        "Olympia International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Olympia Branch)",
+        "Olympia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olympia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olympia",
+        "Olympia National Museum & Arts",
+        "Namibia Cultural Heritage Center in Olympia",
+        "Panoramic City Viewpoint - Olympia"
+      ]
+    },
+    "Ondangwa": {
+      "airports": [
+        "Ondangwa Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Ondangwa Branch)",
+        "Ondangwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ondangwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ondangwa",
+        "Ondangwa National Museum & Arts",
+        "Namibia Cultural Heritage Center in Ondangwa",
+        "Panoramic City Viewpoint - Ondangwa"
+      ]
+    },
+    "Ongwediva": {
+      "airports": [
+        "Ongwediva International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Ongwediva Branch)",
+        "Ongwediva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ongwediva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ongwediva",
+        "Ongwediva National Museum & Arts",
+        "Namibia Cultural Heritage Center in Ongwediva",
+        "Panoramic City Viewpoint - Ongwediva"
+      ]
+    },
+    "Oranjemund": {
+      "airports": [
+        "Oranjemund Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Oranjemund Branch)",
+        "Oranjemund Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oranjemund"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oranjemund",
+        "Oranjemund National Museum & Arts",
+        "Namibia Cultural Heritage Center in Oranjemund",
+        "Panoramic City Viewpoint - Oranjemund"
+      ]
+    },
+    "Oshakati": {
+      "airports": [
+        "Oshakati International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Oshakati Branch)",
+        "Oshakati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oshakati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oshakati",
+        "Oshakati National Museum & Arts",
+        "Namibia Cultural Heritage Center in Oshakati",
+        "Panoramic City Viewpoint - Oshakati"
+      ]
+    },
+    "Otjiwarongo": {
+      "airports": [
+        "Otjiwarongo International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Otjiwarongo Branch)",
+        "Otjiwarongo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otjiwarongo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otjiwarongo",
+        "Otjiwarongo National Museum & Arts",
+        "Namibia Cultural Heritage Center in Otjiwarongo",
+        "Panoramic City Viewpoint - Otjiwarongo"
+      ]
+    },
+    "Outapi": {
+      "airports": [
+        "Outapi International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Outapi Branch)",
+        "Outapi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Outapi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Outapi",
+        "Outapi National Museum & Arts",
+        "Namibia Cultural Heritage Center in Outapi",
+        "Panoramic City Viewpoint - Outapi"
+      ]
+    },
+    "Swakopmund": {
+      "airports": [
+        "Swakopmund International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Swakopmund Branch)",
+        "Swakopmund Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Swakopmund"
+      ],
+      "touristSpots": [
+        "Historic Downtown Swakopmund",
+        "Swakopmund National Museum & Arts",
+        "Namibia Cultural Heritage Center in Swakopmund",
+        "Panoramic City Viewpoint - Swakopmund"
+      ]
+    },
+    "Tsumeb": {
+      "airports": [
+        "Tsumeb Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Tsumeb Branch)",
+        "Tsumeb Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsumeb"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsumeb",
+        "Tsumeb National Museum & Arts",
+        "Namibia Cultural Heritage Center in Tsumeb",
+        "Panoramic City Viewpoint - Tsumeb"
+      ]
+    },
+    "Walvis Bay": {
+      "airports": [
+        "Walvis Bay International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Walvis Bay Branch)",
+        "Walvis Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walvis Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walvis Bay",
+        "Walvis Bay National Museum & Arts",
+        "Namibia Cultural Heritage Center in Walvis Bay",
+        "Panoramic City Viewpoint - Walvis Bay"
+      ]
+    },
+    "Windhoek": {
+      "airports": [
+        "Eros Airport",
+        "Hosea Kutako International Airport"
+      ],
+      "borders": [
+        "Namibia Outbound Terminal (Windhoek Branch)",
+        "Windhoek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Windhoek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Windhoek",
+        "Windhoek National Museum & Arts",
+        "Namibia Cultural Heritage Center in Windhoek",
+        "Panoramic City Viewpoint - Windhoek"
+      ]
+    }
+  }
+}

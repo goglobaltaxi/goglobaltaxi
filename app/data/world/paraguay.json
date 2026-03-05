@@ -1,0 +1,439 @@
+{
+  "country": "Paraguay",
+  "iso2": "PY",
+  "iso3": "PRY",
+  "cities": {
+    "Ayolas": {
+      "airports": [
+        "Aeropuerto Nacional Juan de Ayolas"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Ayolas Branch)",
+        "Ayolas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayolas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayolas",
+        "Ayolas National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Ayolas",
+        "Panoramic City Viewpoint - Ayolas"
+      ]
+    },
+    "Boqueron": {
+      "airports": [
+        "Boqueron International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Boqueron Branch)",
+        "Boqueron Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boqueron"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boqueron",
+        "Boqueron National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Boqueron",
+        "Panoramic City Viewpoint - Boqueron"
+      ]
+    },
+    "Chore": {
+      "airports": [
+        "Chore International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Chore Branch)",
+        "Chore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chore",
+        "Chore National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Chore",
+        "Panoramic City Viewpoint - Chore"
+      ]
+    },
+    "Ciudad del Este": {
+      "airports": [
+        "Guaraní International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Ciudad del Este Branch)",
+        "Ciudad del Este Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciudad del Este"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciudad del Este",
+        "Ciudad del Este National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Ciudad del Este",
+        "Panoramic City Viewpoint - Ciudad del Este"
+      ]
+    },
+    "Colonia Mariano Roque Alonso": {
+      "airports": [
+        "Colonia Mariano Roque Alonso International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Colonia Mariano Roque Alonso Branch)",
+        "Colonia Mariano Roque Alonso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colonia Mariano Roque Alonso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colonia Mariano Roque Alonso",
+        "Colonia Mariano Roque Alonso National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Colonia Mariano Roque Alonso",
+        "Panoramic City Viewpoint - Colonia Mariano Roque Alonso"
+      ]
+    },
+    "Coronel Oviedo": {
+      "airports": [
+        "Aeropuerto Nacional de Coronel Oviedo"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Coronel Oviedo Branch)",
+        "Coronel Oviedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coronel Oviedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coronel Oviedo",
+        "Coronel Oviedo National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Coronel Oviedo",
+        "Panoramic City Viewpoint - Coronel Oviedo"
+      ]
+    },
+    "Fernando de la Mora": {
+      "airports": [
+        "Fernando de la Mora International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Fernando de la Mora Branch)",
+        "Fernando de la Mora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fernando de la Mora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fernando de la Mora",
+        "Fernando de la Mora National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Fernando de la Mora",
+        "Panoramic City Viewpoint - Fernando de la Mora"
+      ]
+    },
+    "Fuerte Olimpo": {
+      "airports": [
+        "Fuerte Olimpo International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Fuerte Olimpo Branch)",
+        "Fuerte Olimpo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fuerte Olimpo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fuerte Olimpo",
+        "Fuerte Olimpo National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Fuerte Olimpo",
+        "Panoramic City Viewpoint - Fuerte Olimpo"
+      ]
+    },
+    "Hernandarias": {
+      "airports": [
+        "Hernandarias International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Hernandarias Branch)",
+        "Hernandarias Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hernandarias"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hernandarias",
+        "Hernandarias National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Hernandarias",
+        "Panoramic City Viewpoint - Hernandarias"
+      ]
+    },
+    "Hohenau": {
+      "airports": [
+        "Hohenau International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Hohenau Branch)",
+        "Hohenau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hohenau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hohenau",
+        "Hohenau National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Hohenau",
+        "Panoramic City Viewpoint - Hohenau"
+      ]
+    },
+    "Independencia": {
+      "airports": [
+        "Independencia International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Independencia Branch)",
+        "Independencia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Independencia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Independencia",
+        "Independencia National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Independencia",
+        "Panoramic City Viewpoint - Independencia"
+      ]
+    },
+    "La Paz": {
+      "airports": [
+        "La Paz International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (La Paz Branch)",
+        "La Paz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Paz"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Paz",
+        "La Paz National Museum & Arts",
+        "Paraguay Cultural Heritage Center in La Paz",
+        "Panoramic City Viewpoint - La Paz"
+      ]
+    },
+    "Limpio": {
+      "airports": [
+        "Limpio International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Limpio Branch)",
+        "Limpio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Limpio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Limpio",
+        "Limpio National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Limpio",
+        "Panoramic City Viewpoint - Limpio"
+      ]
+    },
+    "Loma Plata": {
+      "airports": [
+        "Loma Plata International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Loma Plata Branch)",
+        "Loma Plata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loma Plata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loma Plata",
+        "Loma Plata National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Loma Plata",
+        "Panoramic City Viewpoint - Loma Plata"
+      ]
+    },
+    "Luque": {
+      "airports": [
+        "Luque International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Luque Branch)",
+        "Luque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luque",
+        "Luque National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Luque",
+        "Panoramic City Viewpoint - Luque"
+      ]
+    },
+    "Nemby": {
+      "airports": [
+        "Nemby International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Nemby Branch)",
+        "Nemby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nemby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nemby",
+        "Nemby National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Nemby",
+        "Panoramic City Viewpoint - Nemby"
+      ]
+    },
+    "Presidente Franco": {
+      "airports": [
+        "Presidente Franco International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Presidente Franco Branch)",
+        "Presidente Franco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Presidente Franco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Presidente Franco",
+        "Presidente Franco National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Presidente Franco",
+        "Panoramic City Viewpoint - Presidente Franco"
+      ]
+    },
+    "Salto del Guaira": {
+      "airports": [
+        "Aeropuerto Nacional de Salto del Guaira"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Salto del Guaira Branch)",
+        "Salto del Guaira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salto del Guaira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salto del Guaira",
+        "Salto del Guaira National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Salto del Guaira",
+        "Panoramic City Viewpoint - Salto del Guaira"
+      ]
+    },
+    "San Alberto": {
+      "airports": [
+        "San Alberto International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (San Alberto Branch)",
+        "San Alberto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Alberto"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Alberto",
+        "San Alberto National Museum & Arts",
+        "Paraguay Cultural Heritage Center in San Alberto",
+        "Panoramic City Viewpoint - San Alberto"
+      ]
+    },
+    "San Juan Bautista": {
+      "airports": [
+        "San Juan Bautista International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (San Juan Bautista Branch)",
+        "San Juan Bautista Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan Bautista"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan Bautista",
+        "San Juan Bautista National Museum & Arts",
+        "Paraguay Cultural Heritage Center in San Juan Bautista",
+        "Panoramic City Viewpoint - San Juan Bautista"
+      ]
+    },
+    "San Lorenzo": {
+      "airports": [
+        "San Lorenzo International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (San Lorenzo Branch)",
+        "San Lorenzo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Lorenzo"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Lorenzo",
+        "San Lorenzo National Museum & Arts",
+        "Paraguay Cultural Heritage Center in San Lorenzo",
+        "Panoramic City Viewpoint - San Lorenzo"
+      ]
+    },
+    "Santa Rita": {
+      "airports": [
+        "Santa Rita International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Santa Rita Branch)",
+        "Santa Rita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rita",
+        "Santa Rita National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Santa Rita",
+        "Panoramic City Viewpoint - Santa Rita"
+      ]
+    },
+    "Santa Rosa": {
+      "airports": [
+        "Santa Rosa International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Santa Rosa Branch)",
+        "Santa Rosa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rosa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rosa",
+        "Santa Rosa National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Santa Rosa",
+        "Panoramic City Viewpoint - Santa Rosa"
+      ]
+    },
+    "Villa Elisa": {
+      "airports": [
+        "Villa Elisa International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Villa Elisa Branch)",
+        "Villa Elisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villa Elisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villa Elisa",
+        "Villa Elisa National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Villa Elisa",
+        "Panoramic City Viewpoint - Villa Elisa"
+      ]
+    },
+    "Villa Hayes": {
+      "airports": [
+        "Villa Hayes International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Villa Hayes Branch)",
+        "Villa Hayes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villa Hayes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villa Hayes",
+        "Villa Hayes National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Villa Hayes",
+        "Panoramic City Viewpoint - Villa Hayes"
+      ]
+    },
+    "Villarrica": {
+      "airports": [
+        "Villarrica International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Villarrica Branch)",
+        "Villarrica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villarrica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villarrica",
+        "Villarrica National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Villarrica",
+        "Panoramic City Viewpoint - Villarrica"
+      ]
+    },
+    "Yataity": {
+      "airports": [
+        "Yataity International Airport"
+      ],
+      "borders": [
+        "Paraguay Outbound Terminal (Yataity Branch)",
+        "Yataity Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yataity"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yataity",
+        "Yataity National Museum & Arts",
+        "Paraguay Cultural Heritage Center in Yataity",
+        "Panoramic City Viewpoint - Yataity"
+      ]
+    }
+  }
+}

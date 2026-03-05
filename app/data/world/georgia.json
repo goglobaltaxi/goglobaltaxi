@@ -1,0 +1,153 @@
+{
+  "country": "Georgia",
+  "iso2": "GE",
+  "iso3": "GEO",
+  "cities": {
+    "Gogolesubani": {
+      "airports": [
+        "Gogolesubani International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Gogolesubani Branch)",
+        "Gogolesubani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gogolesubani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gogolesubani",
+        "Gogolesubani National Museum & Arts",
+        "Georgia Cultural Heritage Center in Gogolesubani",
+        "Panoramic City Viewpoint - Gogolesubani"
+      ]
+    },
+    "Kutaisi": {
+      "airports": [
+        "David the Builder Kutaisi International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Kutaisi Branch)",
+        "Kutaisi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kutaisi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kutaisi",
+        "Kutaisi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Kutaisi",
+        "Panoramic City Viewpoint - Kutaisi"
+      ]
+    },
+    "Lentekhi": {
+      "airports": [
+        "Lentekhi International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Lentekhi Branch)",
+        "Lentekhi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lentekhi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lentekhi",
+        "Lentekhi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Lentekhi",
+        "Panoramic City Viewpoint - Lentekhi"
+      ]
+    },
+    "Qazbegi": {
+      "airports": [
+        "Qazbegi International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Qazbegi Branch)",
+        "Qazbegi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qazbegi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qazbegi",
+        "Qazbegi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Qazbegi",
+        "Panoramic City Viewpoint - Qazbegi"
+      ]
+    },
+    "Samtredia": {
+      "airports": [
+        "Samtredia International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Samtredia Branch)",
+        "Samtredia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samtredia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samtredia",
+        "Samtredia National Museum & Arts",
+        "Georgia Cultural Heritage Center in Samtredia",
+        "Panoramic City Viewpoint - Samtredia"
+      ]
+    },
+    "Sukhumi": {
+      "airports": [
+        "Vladislav Ardzinba Sukhum International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Sukhumi Branch)",
+        "Sukhumi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sukhumi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sukhumi",
+        "Sukhumi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Sukhumi",
+        "Panoramic City Viewpoint - Sukhumi"
+      ]
+    },
+    "Tbilisi": {
+      "airports": [
+        "Tbilisi Marneuli Air Base",
+        "Tbilisi Soganlug Air Base",
+        "Tbilisi International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Tbilisi Branch)",
+        "Tbilisi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tbilisi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tbilisi",
+        "Tbilisi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Tbilisi",
+        "Panoramic City Viewpoint - Tbilisi"
+      ]
+    },
+    "Zemo-Avchala": {
+      "airports": [
+        "Zemo-Avchala International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Zemo-Avchala Branch)",
+        "Zemo-Avchala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zemo-Avchala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zemo-Avchala",
+        "Zemo-Avchala National Museum & Arts",
+        "Georgia Cultural Heritage Center in Zemo-Avchala",
+        "Panoramic City Viewpoint - Zemo-Avchala"
+      ]
+    },
+    "Zugdidi": {
+      "airports": [
+        "Zugdidi International Airport"
+      ],
+      "borders": [
+        "Georgia Outbound Terminal (Zugdidi Branch)",
+        "Zugdidi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zugdidi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zugdidi",
+        "Zugdidi National Museum & Arts",
+        "Georgia Cultural Heritage Center in Zugdidi",
+        "Panoramic City Viewpoint - Zugdidi"
+      ]
+    }
+  }
+}

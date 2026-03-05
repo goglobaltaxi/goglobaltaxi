@@ -1,0 +1,903 @@
+{
+  "country": "Uganda",
+  "iso2": "UG",
+  "iso3": "UGA",
+  "cities": {
+    "Adjumani": {
+      "airports": [
+        "Adjumani International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Adjumani Branch)",
+        "Adjumani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adjumani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adjumani",
+        "Adjumani National Museum & Arts",
+        "Uganda Cultural Heritage Center in Adjumani",
+        "Panoramic City Viewpoint - Adjumani"
+      ]
+    },
+    "Apac": {
+      "airports": [
+        "Apac International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Apac Branch)",
+        "Apac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apac",
+        "Apac National Museum & Arts",
+        "Uganda Cultural Heritage Center in Apac",
+        "Panoramic City Viewpoint - Apac"
+      ]
+    },
+    "Arua": {
+      "airports": [
+        "Arua Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Arua Branch)",
+        "Arua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arua",
+        "Arua National Museum & Arts",
+        "Uganda Cultural Heritage Center in Arua",
+        "Panoramic City Viewpoint - Arua"
+      ]
+    },
+    "Bugiri": {
+      "airports": [
+        "Bugiri International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Bugiri Branch)",
+        "Bugiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bugiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bugiri",
+        "Bugiri National Museum & Arts",
+        "Uganda Cultural Heritage Center in Bugiri",
+        "Panoramic City Viewpoint - Bugiri"
+      ]
+    },
+    "Bundibugyo": {
+      "airports": [
+        "Bundibugyo International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Bundibugyo Branch)",
+        "Bundibugyo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bundibugyo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bundibugyo",
+        "Bundibugyo National Museum & Arts",
+        "Uganda Cultural Heritage Center in Bundibugyo",
+        "Panoramic City Viewpoint - Bundibugyo"
+      ]
+    },
+    "Bushenyi": {
+      "airports": [
+        "Bushenyi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Bushenyi Branch)",
+        "Bushenyi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bushenyi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bushenyi",
+        "Bushenyi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Bushenyi",
+        "Panoramic City Viewpoint - Bushenyi"
+      ]
+    },
+    "Busia": {
+      "airports": [
+        "Busia International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Busia Branch)",
+        "Busia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Busia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Busia",
+        "Busia National Museum & Arts",
+        "Uganda Cultural Heritage Center in Busia",
+        "Panoramic City Viewpoint - Busia"
+      ]
+    },
+    "Gulu": {
+      "airports": [
+        "Gulu Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Gulu Branch)",
+        "Gulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gulu",
+        "Gulu National Museum & Arts",
+        "Uganda Cultural Heritage Center in Gulu",
+        "Panoramic City Viewpoint - Gulu"
+      ]
+    },
+    "Hoima": {
+      "airports": [
+        "Hoima International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Hoima Branch)",
+        "Hoima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hoima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hoima",
+        "Hoima National Museum & Arts",
+        "Uganda Cultural Heritage Center in Hoima",
+        "Panoramic City Viewpoint - Hoima"
+      ]
+    },
+    "Iganga": {
+      "airports": [
+        "Iganga International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Iganga Branch)",
+        "Iganga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iganga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iganga",
+        "Iganga National Museum & Arts",
+        "Uganda Cultural Heritage Center in Iganga",
+        "Panoramic City Viewpoint - Iganga"
+      ]
+    },
+    "Jinja": {
+      "airports": [
+        "Jinja International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Jinja Branch)",
+        "Jinja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jinja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jinja",
+        "Jinja National Museum & Arts",
+        "Uganda Cultural Heritage Center in Jinja",
+        "Panoramic City Viewpoint - Jinja"
+      ]
+    },
+    "Kabale": {
+      "airports": [
+        "Kabale International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kabale Branch)",
+        "Kabale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabale",
+        "Kabale National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kabale",
+        "Panoramic City Viewpoint - Kabale"
+      ]
+    },
+    "Kabarole": {
+      "airports": [
+        "Kabarole International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kabarole Branch)",
+        "Kabarole Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabarole"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabarole",
+        "Kabarole National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kabarole",
+        "Panoramic City Viewpoint - Kabarole"
+      ]
+    },
+    "Kaberamaido": {
+      "airports": [
+        "Kaberamaido International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kaberamaido Branch)",
+        "Kaberamaido Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaberamaido"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaberamaido",
+        "Kaberamaido National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kaberamaido",
+        "Panoramic City Viewpoint - Kaberamaido"
+      ]
+    },
+    "Kalangala": {
+      "airports": [
+        "Kalangala International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kalangala Branch)",
+        "Kalangala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalangala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalangala",
+        "Kalangala National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kalangala",
+        "Panoramic City Viewpoint - Kalangala"
+      ]
+    },
+    "Kampala": {
+      "airports": [
+        "Kampala International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kampala Branch)",
+        "Kampala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampala",
+        "Kampala National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kampala",
+        "Panoramic City Viewpoint - Kampala"
+      ]
+    },
+    "Kamuli": {
+      "airports": [
+        "Kamuli International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kamuli Branch)",
+        "Kamuli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamuli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamuli",
+        "Kamuli National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kamuli",
+        "Panoramic City Viewpoint - Kamuli"
+      ]
+    },
+    "Kamwenge": {
+      "airports": [
+        "Kamwenge International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kamwenge Branch)",
+        "Kamwenge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamwenge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamwenge",
+        "Kamwenge National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kamwenge",
+        "Panoramic City Viewpoint - Kamwenge"
+      ]
+    },
+    "Kanungu": {
+      "airports": [
+        "Kanungu International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kanungu Branch)",
+        "Kanungu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kanungu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kanungu",
+        "Kanungu National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kanungu",
+        "Panoramic City Viewpoint - Kanungu"
+      ]
+    },
+    "Kapchorwa": {
+      "airports": [
+        "Kapchorwa International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kapchorwa Branch)",
+        "Kapchorwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kapchorwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kapchorwa",
+        "Kapchorwa National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kapchorwa",
+        "Panoramic City Viewpoint - Kapchorwa"
+      ]
+    },
+    "Kasese": {
+      "airports": [
+        "Kasese International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kasese Branch)",
+        "Kasese Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kasese"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kasese",
+        "Kasese National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kasese",
+        "Panoramic City Viewpoint - Kasese"
+      ]
+    },
+    "Katakwi": {
+      "airports": [
+        "Katakwi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Katakwi Branch)",
+        "Katakwi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katakwi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katakwi",
+        "Katakwi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Katakwi",
+        "Panoramic City Viewpoint - Katakwi"
+      ]
+    },
+    "Kayunga": {
+      "airports": [
+        "Kayunga International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kayunga Branch)",
+        "Kayunga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayunga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayunga",
+        "Kayunga National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kayunga",
+        "Panoramic City Viewpoint - Kayunga"
+      ]
+    },
+    "Kibale": {
+      "airports": [
+        "Kibale International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kibale Branch)",
+        "Kibale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kibale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kibale",
+        "Kibale National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kibale",
+        "Panoramic City Viewpoint - Kibale"
+      ]
+    },
+    "Kiboga": {
+      "airports": [
+        "Kiboga International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kiboga Branch)",
+        "Kiboga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiboga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiboga",
+        "Kiboga National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kiboga",
+        "Panoramic City Viewpoint - Kiboga"
+      ]
+    },
+    "Kisoro": {
+      "airports": [
+        "Kisoro International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kisoro Branch)",
+        "Kisoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kisoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kisoro",
+        "Kisoro National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kisoro",
+        "Panoramic City Viewpoint - Kisoro"
+      ]
+    },
+    "Kitgum": {
+      "airports": [
+        "Kitgum International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kitgum Branch)",
+        "Kitgum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kitgum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kitgum",
+        "Kitgum National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kitgum",
+        "Panoramic City Viewpoint - Kitgum"
+      ]
+    },
+    "Kotido": {
+      "airports": [
+        "Kotido International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kotido Branch)",
+        "Kotido Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kotido"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kotido",
+        "Kotido National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kotido",
+        "Panoramic City Viewpoint - Kotido"
+      ]
+    },
+    "Kumi": {
+      "airports": [
+        "Kumi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kumi Branch)",
+        "Kumi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumi",
+        "Kumi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kumi",
+        "Panoramic City Viewpoint - Kumi"
+      ]
+    },
+    "Kyenjojo": {
+      "airports": [
+        "Kyenjojo International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Kyenjojo Branch)",
+        "Kyenjojo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyenjojo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyenjojo",
+        "Kyenjojo National Museum & Arts",
+        "Uganda Cultural Heritage Center in Kyenjojo",
+        "Panoramic City Viewpoint - Kyenjojo"
+      ]
+    },
+    "Lira": {
+      "airports": [
+        "Lira International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Lira Branch)",
+        "Lira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lira",
+        "Lira National Museum & Arts",
+        "Uganda Cultural Heritage Center in Lira",
+        "Panoramic City Viewpoint - Lira"
+      ]
+    },
+    "Luwero": {
+      "airports": [
+        "Luwero International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Luwero Branch)",
+        "Luwero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luwero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luwero",
+        "Luwero National Museum & Arts",
+        "Uganda Cultural Heritage Center in Luwero",
+        "Panoramic City Viewpoint - Luwero"
+      ]
+    },
+    "Masaka": {
+      "airports": [
+        "Masaka International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Masaka Branch)",
+        "Masaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masaka",
+        "Masaka National Museum & Arts",
+        "Uganda Cultural Heritage Center in Masaka",
+        "Panoramic City Viewpoint - Masaka"
+      ]
+    },
+    "Masindi": {
+      "airports": [
+        "Masindi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Masindi Branch)",
+        "Masindi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masindi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masindi",
+        "Masindi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Masindi",
+        "Panoramic City Viewpoint - Masindi"
+      ]
+    },
+    "Mayuge": {
+      "airports": [
+        "Mayuge International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mayuge Branch)",
+        "Mayuge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mayuge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mayuge",
+        "Mayuge National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mayuge",
+        "Panoramic City Viewpoint - Mayuge"
+      ]
+    },
+    "Mbale": {
+      "airports": [
+        "Mbale International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mbale Branch)",
+        "Mbale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mbale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mbale",
+        "Mbale National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mbale",
+        "Panoramic City Viewpoint - Mbale"
+      ]
+    },
+    "Mbarara": {
+      "airports": [
+        "Mbarara International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mbarara Branch)",
+        "Mbarara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mbarara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mbarara",
+        "Mbarara National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mbarara",
+        "Panoramic City Viewpoint - Mbarara"
+      ]
+    },
+    "Moroto": {
+      "airports": [
+        "Moroto International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Moroto Branch)",
+        "Moroto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moroto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moroto",
+        "Moroto National Museum & Arts",
+        "Uganda Cultural Heritage Center in Moroto",
+        "Panoramic City Viewpoint - Moroto"
+      ]
+    },
+    "Moyo": {
+      "airports": [
+        "Moyo International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Moyo Branch)",
+        "Moyo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moyo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moyo",
+        "Moyo National Museum & Arts",
+        "Uganda Cultural Heritage Center in Moyo",
+        "Panoramic City Viewpoint - Moyo"
+      ]
+    },
+    "Mpigi": {
+      "airports": [
+        "Mpigi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mpigi Branch)",
+        "Mpigi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mpigi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mpigi",
+        "Mpigi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mpigi",
+        "Panoramic City Viewpoint - Mpigi"
+      ]
+    },
+    "Mubende": {
+      "airports": [
+        "Mubende International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mubende Branch)",
+        "Mubende Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mubende"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mubende",
+        "Mubende National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mubende",
+        "Panoramic City Viewpoint - Mubende"
+      ]
+    },
+    "Mukono": {
+      "airports": [
+        "Mukono International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Mukono Branch)",
+        "Mukono Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mukono"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mukono",
+        "Mukono National Museum & Arts",
+        "Uganda Cultural Heritage Center in Mukono",
+        "Panoramic City Viewpoint - Mukono"
+      ]
+    },
+    "Nakapiripirit": {
+      "airports": [
+        "Nakapiripirit International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Nakapiripirit Branch)",
+        "Nakapiripirit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakapiripirit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakapiripirit",
+        "Nakapiripirit National Museum & Arts",
+        "Uganda Cultural Heritage Center in Nakapiripirit",
+        "Panoramic City Viewpoint - Nakapiripirit"
+      ]
+    },
+    "Nakasongola": {
+      "airports": [
+        "Nakasongola International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Nakasongola Branch)",
+        "Nakasongola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakasongola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakasongola",
+        "Nakasongola National Museum & Arts",
+        "Uganda Cultural Heritage Center in Nakasongola",
+        "Panoramic City Viewpoint - Nakasongola"
+      ]
+    },
+    "Nebbi": {
+      "airports": [
+        "Nebbi International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Nebbi Branch)",
+        "Nebbi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nebbi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nebbi",
+        "Nebbi National Museum & Arts",
+        "Uganda Cultural Heritage Center in Nebbi",
+        "Panoramic City Viewpoint - Nebbi"
+      ]
+    },
+    "Ntungamo": {
+      "airports": [
+        "Ntungamo International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Ntungamo Branch)",
+        "Ntungamo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ntungamo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ntungamo",
+        "Ntungamo National Museum & Arts",
+        "Uganda Cultural Heritage Center in Ntungamo",
+        "Panoramic City Viewpoint - Ntungamo"
+      ]
+    },
+    "Pader": {
+      "airports": [
+        "Pader International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Pader Branch)",
+        "Pader Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pader"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pader",
+        "Pader National Museum & Arts",
+        "Uganda Cultural Heritage Center in Pader",
+        "Panoramic City Viewpoint - Pader"
+      ]
+    },
+    "Pallisa": {
+      "airports": [
+        "Pallisa International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Pallisa Branch)",
+        "Pallisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pallisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pallisa",
+        "Pallisa National Museum & Arts",
+        "Uganda Cultural Heritage Center in Pallisa",
+        "Panoramic City Viewpoint - Pallisa"
+      ]
+    },
+    "Rakai": {
+      "airports": [
+        "Rakai International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Rakai Branch)",
+        "Rakai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakai",
+        "Rakai National Museum & Arts",
+        "Uganda Cultural Heritage Center in Rakai",
+        "Panoramic City Viewpoint - Rakai"
+      ]
+    },
+    "Rukungiri": {
+      "airports": [
+        "Rukungiri International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Rukungiri Branch)",
+        "Rukungiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rukungiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rukungiri",
+        "Rukungiri National Museum & Arts",
+        "Uganda Cultural Heritage Center in Rukungiri",
+        "Panoramic City Viewpoint - Rukungiri"
+      ]
+    },
+    "Sembabule": {
+      "airports": [
+        "Sembabule International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Sembabule Branch)",
+        "Sembabule Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sembabule"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sembabule",
+        "Sembabule National Museum & Arts",
+        "Uganda Cultural Heritage Center in Sembabule",
+        "Panoramic City Viewpoint - Sembabule"
+      ]
+    },
+    "Sironko": {
+      "airports": [
+        "Sironko International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Sironko Branch)",
+        "Sironko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sironko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sironko",
+        "Sironko National Museum & Arts",
+        "Uganda Cultural Heritage Center in Sironko",
+        "Panoramic City Viewpoint - Sironko"
+      ]
+    },
+    "Soroti": {
+      "airports": [
+        "Soroti Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Soroti Branch)",
+        "Soroti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soroti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soroti",
+        "Soroti National Museum & Arts",
+        "Uganda Cultural Heritage Center in Soroti",
+        "Panoramic City Viewpoint - Soroti"
+      ]
+    },
+    "Tororo": {
+      "airports": [
+        "Tororo International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Tororo Branch)",
+        "Tororo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tororo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tororo",
+        "Tororo National Museum & Arts",
+        "Uganda Cultural Heritage Center in Tororo",
+        "Panoramic City Viewpoint - Tororo"
+      ]
+    },
+    "Wakiso": {
+      "airports": [
+        "Wakiso International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Wakiso Branch)",
+        "Wakiso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wakiso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wakiso",
+        "Wakiso National Museum & Arts",
+        "Uganda Cultural Heritage Center in Wakiso",
+        "Panoramic City Viewpoint - Wakiso"
+      ]
+    },
+    "Yumbe": {
+      "airports": [
+        "Yumbe International Airport"
+      ],
+      "borders": [
+        "Uganda Outbound Terminal (Yumbe Branch)",
+        "Yumbe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yumbe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yumbe",
+        "Yumbe National Museum & Arts",
+        "Uganda Cultural Heritage Center in Yumbe",
+        "Panoramic City Viewpoint - Yumbe"
+      ]
+    }
+  }
+}

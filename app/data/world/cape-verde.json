@@ -1,0 +1,119 @@
+{
+  "country": "Cape Verde",
+  "iso2": "CV",
+  "iso3": "CPV",
+  "cities": {
+    "Praia": {
+      "airports": [
+        "Nelson Mandela International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Praia Branch)",
+        "Praia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Praia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Praia",
+        "Praia National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Praia",
+        "Panoramic City Viewpoint - Praia"
+      ]
+    },
+    "Mindelo": {
+      "airports": [
+        "Mindelo International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Mindelo Branch)",
+        "Mindelo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mindelo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mindelo",
+        "Mindelo National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Mindelo",
+        "Panoramic City Viewpoint - Mindelo"
+      ]
+    },
+    "Cidade Velha": {
+      "airports": [
+        "Cidade Velha International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Cidade Velha Branch)",
+        "Cidade Velha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cidade Velha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cidade Velha",
+        "Cidade Velha National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Cidade Velha",
+        "Panoramic City Viewpoint - Cidade Velha"
+      ]
+    },
+    "Espargos": {
+      "airports": [
+        "Amílcar Cabral International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Espargos Branch)",
+        "Espargos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Espargos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Espargos",
+        "Espargos National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Espargos",
+        "Panoramic City Viewpoint - Espargos"
+      ]
+    },
+    "Assomada": {
+      "airports": [
+        "Assomada International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Assomada Branch)",
+        "Assomada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Assomada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Assomada",
+        "Assomada National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Assomada",
+        "Panoramic City Viewpoint - Assomada"
+      ]
+    },
+    "Santa Maria": {
+      "airports": [
+        "Santa Maria International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (Santa Maria Branch)",
+        "Santa Maria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Maria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Maria",
+        "Santa Maria National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in Santa Maria",
+        "Panoramic City Viewpoint - Santa Maria"
+      ]
+    },
+    "São Filipe": {
+      "airports": [
+        "São Filipe International Airport"
+      ],
+      "borders": [
+        "Cape Verde Outbound Terminal (São Filipe Branch)",
+        "São Filipe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from São Filipe"
+      ],
+      "touristSpots": [
+        "Historic Downtown São Filipe",
+        "São Filipe National Museum & Arts",
+        "Cape Verde Cultural Heritage Center in São Filipe",
+        "Panoramic City Viewpoint - São Filipe"
+      ]
+    }
+  }
+}

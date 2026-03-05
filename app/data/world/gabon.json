@@ -1,0 +1,87 @@
+{
+  "country": "Gabon",
+  "iso2": "GA",
+  "iso3": "GAB",
+  "cities": {
+    "Gamba": {
+      "airports": [
+        "Gamba International Airport"
+      ],
+      "borders": [
+        "Gabon Outbound Terminal (Gamba Branch)",
+        "Gamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gamba",
+        "Gamba National Museum & Arts",
+        "Gabon Cultural Heritage Center in Gamba",
+        "Panoramic City Viewpoint - Gamba"
+      ]
+    },
+    "Libreville": {
+      "airports": [
+        "Libreville Leon M'ba International Airport"
+      ],
+      "borders": [
+        "Gabon Outbound Terminal (Libreville Branch)",
+        "Libreville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Libreville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Libreville",
+        "Libreville National Museum & Arts",
+        "Gabon Cultural Heritage Center in Libreville",
+        "Panoramic City Viewpoint - Libreville"
+      ]
+    },
+    "Mamagnia": {
+      "airports": [
+        "Mamagnia International Airport"
+      ],
+      "borders": [
+        "Gabon Outbound Terminal (Mamagnia Branch)",
+        "Mamagnia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamagnia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamagnia",
+        "Mamagnia National Museum & Arts",
+        "Gabon Cultural Heritage Center in Mamagnia",
+        "Panoramic City Viewpoint - Mamagnia"
+      ]
+    },
+    "Moanda": {
+      "airports": [
+        "Moanda International Airport"
+      ],
+      "borders": [
+        "Gabon Outbound Terminal (Moanda Branch)",
+        "Moanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moanda",
+        "Moanda National Museum & Arts",
+        "Gabon Cultural Heritage Center in Moanda",
+        "Panoramic City Viewpoint - Moanda"
+      ]
+    },
+    "Port-Gentil": {
+      "airports": [
+        "Port-Gentil International Airport"
+      ],
+      "borders": [
+        "Gabon Outbound Terminal (Port-Gentil Branch)",
+        "Port-Gentil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port-Gentil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port-Gentil",
+        "Port-Gentil National Museum & Arts",
+        "Gabon Cultural Heritage Center in Port-Gentil",
+        "Panoramic City Viewpoint - Port-Gentil"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1132 @@
+[
+  {
+    "name": "Afghanistan",
+    "slug": "afghanistan",
+    "totalCities": 8
+  },
+  {
+    "name": "Albania",
+    "slug": "albania",
+    "totalCities": 6
+  },
+  {
+    "name": "Algeria",
+    "slug": "algeria",
+    "totalCities": 32
+  },
+  {
+    "name": "Andorra",
+    "slug": "andorra",
+    "totalCities": 11
+  },
+  {
+    "name": "Angola",
+    "slug": "angola",
+    "totalCities": 21
+  },
+  {
+    "name": "Anguilla",
+    "slug": "anguilla",
+    "totalCities": 14
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "slug": "antigua-and-barbuda",
+    "totalCities": 6
+  },
+  {
+    "name": "Argentina",
+    "slug": "argentina",
+    "totalCities": 578
+  },
+  {
+    "name": "Armenia",
+    "slug": "armenia",
+    "totalCities": 14
+  },
+  {
+    "name": "Aruba",
+    "slug": "aruba",
+    "totalCities": 11
+  },
+  {
+    "name": "Australia",
+    "slug": "australia",
+    "totalCities": 1956
+  },
+  {
+    "name": "Austria",
+    "slug": "austria",
+    "totalCities": 1390
+  },
+  {
+    "name": "Azerbaijan",
+    "slug": "azerbaijan",
+    "totalCities": 8
+  },
+  {
+    "name": "Bahamas",
+    "slug": "bahamas",
+    "totalCities": 7
+  },
+  {
+    "name": "Bahrain",
+    "slug": "bahrain",
+    "totalCities": 17
+  },
+  {
+    "name": "Bangladesh",
+    "slug": "bangladesh",
+    "totalCities": 63
+  },
+  {
+    "name": "Barbados",
+    "slug": "barbados",
+    "totalCities": 23
+  },
+  {
+    "name": "Belarus",
+    "slug": "belarus",
+    "totalCities": 22
+  },
+  {
+    "name": "Belgium",
+    "slug": "belgium",
+    "totalCities": 1138
+  },
+  {
+    "name": "Belize",
+    "slug": "belize",
+    "totalCities": 7
+  },
+  {
+    "name": "Benin",
+    "slug": "benin",
+    "totalCities": 12
+  },
+  {
+    "name": "Bermuda",
+    "slug": "bermuda",
+    "totalCities": 10
+  },
+  {
+    "name": "Bhutan",
+    "slug": "bhutan",
+    "totalCities": 20
+  },
+  {
+    "name": "Bolivia",
+    "slug": "bolivia",
+    "totalCities": 16
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "slug": "bosnia-and-herzegovina",
+    "totalCities": 40
+  },
+  {
+    "name": "Botswana",
+    "slug": "botswana",
+    "totalCities": 5
+  },
+  {
+    "name": "Brazil",
+    "slug": "brazil",
+    "totalCities": 2027
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "slug": "british-indian-ocean-territory",
+    "totalCities": 12
+  },
+  {
+    "name": "Brunei",
+    "slug": "brunei",
+    "totalCities": 7
+  },
+  {
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "totalCities": 220
+  },
+  {
+    "name": "Burkina Faso",
+    "slug": "burkina-faso",
+    "totalCities": 45
+  },
+  {
+    "name": "Myanmar",
+    "slug": "myanmar",
+    "totalCities": 20
+  },
+  {
+    "name": "Burundi",
+    "slug": "burundi",
+    "totalCities": 17
+  },
+  {
+    "name": "Cambodia",
+    "slug": "cambodia",
+    "totalCities": 14
+  },
+  {
+    "name": "Cameroon",
+    "slug": "cameroon",
+    "totalCities": 9
+  },
+  {
+    "name": "Canada",
+    "slug": "canada",
+    "totalCities": 2095
+  },
+  {
+    "name": "Cape Verde",
+    "slug": "cape-verde",
+    "totalCities": 7
+  },
+  {
+    "name": "Cayman Islands",
+    "slug": "cayman-islands",
+    "totalCities": 7
+  },
+  {
+    "name": "Central African Republic",
+    "slug": "central-african-republic",
+    "totalCities": 17
+  },
+  {
+    "name": "Chad",
+    "slug": "chad",
+    "totalCities": 14
+  },
+  {
+    "name": "Christmas Island",
+    "slug": "christmas-island",
+    "totalCities": 4
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "slug": "cocos-keeling-islands",
+    "totalCities": 2
+  },
+  {
+    "name": "Cook Islands",
+    "slug": "cook-islands",
+    "totalCities": 6
+  },
+  {
+    "name": "Chile",
+    "slug": "chile",
+    "totalCities": 122
+  },
+  {
+    "name": "China",
+    "slug": "china",
+    "totalCities": 1716
+  },
+  {
+    "name": "Colombia",
+    "slug": "colombia",
+    "totalCities": 111
+  },
+  {
+    "name": "Comoros",
+    "slug": "comoros",
+    "totalCities": 3
+  },
+  {
+    "name": "Congo",
+    "slug": "congo",
+    "totalCities": 5
+  },
+  {
+    "name": "Costa Rica",
+    "slug": "costa-rica",
+    "totalCities": 64
+  },
+  {
+    "name": "Croatia",
+    "slug": "croatia",
+    "totalCities": 141
+  },
+  {
+    "name": "Cuba",
+    "slug": "cuba",
+    "totalCities": 10
+  },
+  {
+    "name": "Cyprus",
+    "slug": "cyprus",
+    "totalCities": 25
+  },
+  {
+    "name": "Czech Republic",
+    "slug": "czech-republic",
+    "totalCities": 940
+  },
+  {
+    "name": "Denmark",
+    "slug": "denmark",
+    "totalCities": 567
+  },
+  {
+    "name": "Djibouti",
+    "slug": "djibouti",
+    "totalCities": 5
+  },
+  {
+    "name": "Dominica",
+    "slug": "dominica",
+    "totalCities": 10
+  },
+  {
+    "name": "Dominican Republic",
+    "slug": "dominican-republic",
+    "totalCities": 23
+  },
+  {
+    "name": "Timor-Leste",
+    "slug": "timor-leste",
+    "totalCities": 13
+  },
+  {
+    "name": "Tokelau",
+    "slug": "tokelau",
+    "totalCities": 4
+  },
+  {
+    "name": "Turks and Caicos Islands",
+    "slug": "turks-and-caicos-islands",
+    "totalCities": 34
+  },
+  {
+    "name": "Ecuador",
+    "slug": "ecuador",
+    "totalCities": 69
+  },
+  {
+    "name": "Egypt",
+    "slug": "egypt",
+    "totalCities": 39
+  },
+  {
+    "name": "El Salvador",
+    "slug": "el-salvador",
+    "totalCities": 30
+  },
+  {
+    "name": "Equatorial Guinea",
+    "slug": "equatorial-guinea",
+    "totalCities": 7
+  },
+  {
+    "name": "Eritrea",
+    "slug": "eritrea",
+    "totalCities": 6
+  },
+  {
+    "name": "Estonia",
+    "slug": "estonia",
+    "totalCities": 67
+  },
+  {
+    "name": "Ethiopia",
+    "slug": "ethiopia",
+    "totalCities": 11
+  },
+  {
+    "name": "Faroe Islands",
+    "slug": "faroe-islands",
+    "totalCities": 8
+  },
+  {
+    "name": "Falkland Islands",
+    "slug": "falkland-islands",
+    "totalCities": 65
+  },
+  {
+    "name": "Fiji",
+    "slug": "fiji",
+    "totalCities": 5
+  },
+  {
+    "name": "Finland",
+    "slug": "finland",
+    "totalCities": 471
+  },
+  {
+    "name": "France",
+    "slug": "france",
+    "totalCities": 12548
+  },
+  {
+    "name": "French Polynesia",
+    "slug": "french-polynesia",
+    "totalCities": 7
+  },
+  {
+    "name": "Gabon",
+    "slug": "gabon",
+    "totalCities": 5
+  },
+  {
+    "name": "Gambia",
+    "slug": "gambia",
+    "totalCities": 6
+  },
+  {
+    "name": "Georgia",
+    "slug": "georgia",
+    "totalCities": 9
+  },
+  {
+    "name": "Gibraltar",
+    "slug": "gibraltar",
+    "totalCities": 36
+  },
+  {
+    "name": "Germany",
+    "slug": "germany",
+    "totalCities": 7249
+  },
+  {
+    "name": "Ghana",
+    "slug": "ghana",
+    "totalCities": 16
+  },
+  {
+    "name": "Greece",
+    "slug": "greece",
+    "totalCities": 165
+  },
+  {
+    "name": "Greenland",
+    "slug": "greenland",
+    "totalCities": 17
+  },
+  {
+    "name": "Guadeloupe",
+    "slug": "guadeloupe",
+    "totalCities": 28
+  },
+  {
+    "name": "Grenada",
+    "slug": "grenada",
+    "totalCities": 7
+  },
+  {
+    "name": "Guernsey",
+    "slug": "guernsey",
+    "totalCities": 8
+  },
+  {
+    "name": "Guatemala",
+    "slug": "guatemala",
+    "totalCities": 43
+  },
+  {
+    "name": "Guam",
+    "slug": "guam",
+    "totalCities": 6
+  },
+  {
+    "name": "Guinea",
+    "slug": "guinea",
+    "totalCities": 8
+  },
+  {
+    "name": "Guinea-Bissau",
+    "slug": "guinea-bissau",
+    "totalCities": 9
+  },
+  {
+    "name": "Guyana",
+    "slug": "guyana",
+    "totalCities": 10
+  },
+  {
+    "name": "Haiti",
+    "slug": "haiti",
+    "totalCities": 10
+  },
+  {
+    "name": "Heard Island and McDonald Islands",
+    "slug": "heard-island-and-mcdonald-islands",
+    "totalCities": 0
+  },
+  {
+    "name": "Jordan",
+    "slug": "jordan",
+    "totalCities": 17
+  },
+  {
+    "name": "Honduras",
+    "slug": "honduras",
+    "totalCities": 20
+  },
+  {
+    "name": "Hong Kong",
+    "slug": "hong-kong",
+    "totalCities": 82
+  },
+  {
+    "name": "Hungary",
+    "slug": "hungary",
+    "totalCities": 739
+  },
+  {
+    "name": "Iceland",
+    "slug": "iceland",
+    "totalCities": 18
+  },
+  {
+    "name": "India",
+    "slug": "india",
+    "totalCities": 1010
+  },
+  {
+    "name": "Indonesia",
+    "slug": "indonesia",
+    "totalCities": 269
+  },
+  {
+    "name": "Iran",
+    "slug": "iran",
+    "totalCities": 233
+  },
+  {
+    "name": "Iraq",
+    "slug": "iraq",
+    "totalCities": 16
+  },
+  {
+    "name": "Ireland",
+    "slug": "ireland",
+    "totalCities": 291
+  },
+  {
+    "name": "Isle of Man",
+    "slug": "isle-of-man",
+    "totalCities": 13
+  },
+  {
+    "name": "Italy",
+    "slug": "italy",
+    "totalCities": 4395
+  },
+  {
+    "name": "Ivory Coast",
+    "slug": "ivory-coast",
+    "totalCities": 85
+  },
+  {
+    "name": "Jamaica",
+    "slug": "jamaica",
+    "totalCities": 17
+  },
+  {
+    "name": "Jersey",
+    "slug": "jersey",
+    "totalCities": 1
+  },
+  {
+    "name": "Japan",
+    "slug": "japan",
+    "totalCities": 1165
+  },
+  {
+    "name": "Kazakhstan",
+    "slug": "kazakhstan",
+    "totalCities": 42
+  },
+  {
+    "name": "Kenya",
+    "slug": "kenya",
+    "totalCities": 23
+  },
+  {
+    "name": "Kiribati",
+    "slug": "kiribati",
+    "totalCities": 0
+  },
+  {
+    "name": "North Korea",
+    "slug": "north-korea",
+    "totalCities": 13
+  },
+  {
+    "name": "Kosovo",
+    "slug": "kosovo",
+    "totalCities": 5
+  },
+  {
+    "name": "Kuwait",
+    "slug": "kuwait",
+    "totalCities": 16
+  },
+  {
+    "name": "Kyrgyzstan",
+    "slug": "kyrgyzstan",
+    "totalCities": 8
+  },
+  {
+    "name": "Laos",
+    "slug": "laos",
+    "totalCities": 18
+  },
+  {
+    "name": "Latvia",
+    "slug": "latvia",
+    "totalCities": 48
+  },
+  {
+    "name": "Lebanon",
+    "slug": "lebanon",
+    "totalCities": 18
+  },
+  {
+    "name": "Lesotho",
+    "slug": "lesotho",
+    "totalCities": 10
+  },
+  {
+    "name": "Liberia",
+    "slug": "liberia",
+    "totalCities": 15
+  },
+  {
+    "name": "Libya",
+    "slug": "libya",
+    "totalCities": 5
+  },
+  {
+    "name": "Liechtenstein",
+    "slug": "liechtenstein",
+    "totalCities": 14
+  },
+  {
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "totalCities": 116
+  },
+  {
+    "name": "Macedonia",
+    "slug": "macedonia",
+    "totalCities": 30
+  },
+  {
+    "name": "Madagascar",
+    "slug": "madagascar",
+    "totalCities": 7
+  },
+  {
+    "name": "Marshall Islands",
+    "slug": "marshall-islands",
+    "totalCities": 15
+  },
+  {
+    "name": "Macau",
+    "slug": "macau",
+    "totalCities": 28
+  },
+  {
+    "name": "Malawi",
+    "slug": "malawi",
+    "totalCities": 27
+  },
+  {
+    "name": "Malaysia",
+    "slug": "malaysia",
+    "totalCities": 274
+  },
+  {
+    "name": "Maldives",
+    "slug": "maldives",
+    "totalCities": 20
+  },
+  {
+    "name": "Mali",
+    "slug": "mali",
+    "totalCities": 9
+  },
+  {
+    "name": "Malta",
+    "slug": "malta",
+    "totalCities": 66
+  },
+  {
+    "name": "Martinique",
+    "slug": "martinique",
+    "totalCities": 18
+  },
+  {
+    "name": "Mauritania",
+    "slug": "mauritania",
+    "totalCities": 13
+  },
+  {
+    "name": "Mauritius",
+    "slug": "mauritius",
+    "totalCities": 13
+  },
+  {
+    "name": "Mayotte",
+    "slug": "mayotte",
+    "totalCities": 12
+  },
+  {
+    "name": "Mexico",
+    "slug": "mexico",
+    "totalCities": 696
+  },
+  {
+    "name": "Moldova",
+    "slug": "moldova",
+    "totalCities": 19
+  },
+  {
+    "name": "Mongolia",
+    "slug": "mongolia",
+    "totalCities": 21
+  },
+  {
+    "name": "Montenegro",
+    "slug": "montenegro",
+    "totalCities": 10
+  },
+  {
+    "name": "Monaco",
+    "slug": "monaco",
+    "totalCities": 0
+  },
+  {
+    "name": "Montserrat",
+    "slug": "montserrat",
+    "totalCities": 24
+  },
+  {
+    "name": "Morocco",
+    "slug": "morocco",
+    "totalCities": 47
+  },
+  {
+    "name": "Mozambique",
+    "slug": "mozambique",
+    "totalCities": 8
+  },
+  {
+    "name": "Namibia",
+    "slug": "namibia",
+    "totalCities": 16
+  },
+  {
+    "name": "Nauru",
+    "slug": "nauru",
+    "totalCities": 10
+  },
+  {
+    "name": "Nepal",
+    "slug": "nepal",
+    "totalCities": 6
+  },
+  {
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "totalCities": 1444
+  },
+  {
+    "name": "New Caledonia",
+    "slug": "new-caledonia",
+    "totalCities": 5
+  },
+  {
+    "name": "New Zealand",
+    "slug": "new-zealand",
+    "totalCities": 278
+  },
+  {
+    "name": "Nicaragua",
+    "slug": "nicaragua",
+    "totalCities": 13
+  },
+  {
+    "name": "Niger",
+    "slug": "niger",
+    "totalCities": 43
+  },
+  {
+    "name": "Nigeria",
+    "slug": "nigeria",
+    "totalCities": 768
+  },
+  {
+    "name": "Norway",
+    "slug": "norway",
+    "totalCities": 892
+  },
+  {
+    "name": "Niue",
+    "slug": "niue",
+    "totalCities": 14
+  },
+  {
+    "name": "Norfolk Island",
+    "slug": "norfolk-island",
+    "totalCities": 9
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "slug": "northern-mariana-islands",
+    "totalCities": 0
+  },
+  {
+    "name": "Oman",
+    "slug": "oman",
+    "totalCities": 7
+  },
+  {
+    "name": "Pakistan",
+    "slug": "pakistan",
+    "totalCities": 97
+  },
+  {
+    "name": "Pitcairn",
+    "slug": "pitcairn",
+    "totalCities": 1
+  },
+  {
+    "name": "Palau",
+    "slug": "palau",
+    "totalCities": 24
+  },
+  {
+    "name": "Panama",
+    "slug": "panama",
+    "totalCities": 72
+  },
+  {
+    "name": "Papua New Guinea",
+    "slug": "papua-new-guinea",
+    "totalCities": 27
+  },
+  {
+    "name": "Paraguay",
+    "slug": "paraguay",
+    "totalCities": 27
+  },
+  {
+    "name": "Peru",
+    "slug": "peru",
+    "totalCities": 82
+  },
+  {
+    "name": "Philippines",
+    "slug": "philippines",
+    "totalCities": 367
+  },
+  {
+    "name": "Poland",
+    "slug": "poland",
+    "totalCities": 1601
+  },
+  {
+    "name": "Portugal",
+    "slug": "portugal",
+    "totalCities": 673
+  },
+  {
+    "name": "Puerto Rico",
+    "slug": "puerto-rico",
+    "totalCities": 87
+  },
+  {
+    "name": "South Korea",
+    "slug": "south-korea",
+    "totalCities": 109
+  },
+  {
+    "name": "Lithuania",
+    "slug": "lithuania",
+    "totalCities": 23
+  },
+  {
+    "name": "Qatar",
+    "slug": "qatar",
+    "totalCities": 10
+  },
+  {
+    "name": "Romania",
+    "slug": "romania",
+    "totalCities": 521
+  },
+  {
+    "name": "Russia",
+    "slug": "russia",
+    "totalCities": 1004
+  },
+  {
+    "name": "Rwanda",
+    "slug": "rwanda",
+    "totalCities": 12
+  },
+  {
+    "name": "Réunion",
+    "slug": "réunion",
+    "totalCities": 14
+  },
+  {
+    "name": "Samoa",
+    "slug": "samoa",
+    "totalCities": 11
+  },
+  {
+    "name": "Saint Lucia",
+    "slug": "saint-lucia",
+    "totalCities": 22
+  },
+  {
+    "name": "San Marino",
+    "slug": "san-marino",
+    "totalCities": 5
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "slug": "saint-kitts-and-nevis",
+    "totalCities": 8
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "slug": "saint-pierre-and-miquelon",
+    "totalCities": 2
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "slug": "saint-vincent-and-the-grenadines",
+    "totalCities": 101
+  },
+  {
+    "name": "Saudi Arabia",
+    "slug": "saudi-arabia",
+    "totalCities": 38
+  },
+  {
+    "name": "Senegal",
+    "slug": "senegal",
+    "totalCities": 12
+  },
+  {
+    "name": "South Georgia and the South Sandwich Islands",
+    "slug": "south-georgia-and-the-south-sandwich-islands",
+    "totalCities": 10
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "slug": "sao-tome-and-principe",
+    "totalCities": 11
+  },
+  {
+    "name": "Sierra Leone",
+    "slug": "sierra-leone",
+    "totalCities": 23
+  },
+  {
+    "name": "Serbia",
+    "slug": "serbia",
+    "totalCities": 93
+  },
+  {
+    "name": "Seychelles",
+    "slug": "seychelles",
+    "totalCities": 23
+  },
+  {
+    "name": "Singapore",
+    "slug": "singapore",
+    "totalCities": 34
+  },
+  {
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "totalCities": 230
+  },
+  {
+    "name": "Slovenia",
+    "slug": "slovenia",
+    "totalCities": 152
+  },
+  {
+    "name": "Solomon Islands",
+    "slug": "solomon-islands",
+    "totalCities": 10
+  },
+  {
+    "name": "Somalia",
+    "slug": "somalia",
+    "totalCities": 18
+  },
+  {
+    "name": "South Africa",
+    "slug": "south-africa",
+    "totalCities": 325
+  },
+  {
+    "name": "Spain",
+    "slug": "spain",
+    "totalCities": 2409
+  },
+  {
+    "name": "Sri Lanka",
+    "slug": "sri-lanka",
+    "totalCities": 37
+  },
+  {
+    "name": "Sudan",
+    "slug": "sudan",
+    "totalCities": 6
+  },
+  {
+    "name": "Suriname",
+    "slug": "suriname",
+    "totalCities": 9
+  },
+  {
+    "name": "Swaziland",
+    "slug": "swaziland",
+    "totalCities": 5
+  },
+  {
+    "name": "Sweden",
+    "slug": "sweden",
+    "totalCities": 1210
+  },
+  {
+    "name": "Switzerland",
+    "slug": "switzerland",
+    "totalCities": 1290
+  },
+  {
+    "name": "Syria",
+    "slug": "syria",
+    "totalCities": 14
+  },
+  {
+    "name": "Taiwan",
+    "slug": "taiwan",
+    "totalCities": 66
+  },
+  {
+    "name": "Tanzania",
+    "slug": "tanzania",
+    "totalCities": 10
+  },
+  {
+    "name": "Thailand",
+    "slug": "thailand",
+    "totalCities": 165
+  },
+  {
+    "name": "Togo",
+    "slug": "togo",
+    "totalCities": 5
+  },
+  {
+    "name": "Tonga",
+    "slug": "tonga",
+    "totalCities": 0
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "slug": "trinidad-and-tobago",
+    "totalCities": 49
+  },
+  {
+    "name": "Tunisia",
+    "slug": "tunisia",
+    "totalCities": 12
+  },
+  {
+    "name": "Turkey",
+    "slug": "turkey",
+    "totalCities": 81
+  },
+  {
+    "name": "Turkmenistan",
+    "slug": "turkmenistan",
+    "totalCities": 5
+  },
+  {
+    "name": "Uganda",
+    "slug": "uganda",
+    "totalCities": 56
+  },
+  {
+    "name": "Ukraine",
+    "slug": "ukraine",
+    "totalCities": 227
+  },
+  {
+    "name": "United Arab Emirates",
+    "slug": "united-arab-emirates",
+    "totalCities": 10
+  },
+  {
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "totalCities": 2926
+  },
+  {
+    "name": "United States",
+    "slug": "united-states",
+    "totalCities": 13718
+  },
+  {
+    "name": "Uruguay",
+    "slug": "uruguay",
+    "totalCities": 16
+  },
+  {
+    "name": "Uzbekistan",
+    "slug": "uzbekistan",
+    "totalCities": 14
+  },
+  {
+    "name": "Vanuatu",
+    "slug": "vanuatu",
+    "totalCities": 6
+  },
+  {
+    "name": "Vatican City State (Holy See)",
+    "slug": "vatican-city-state-holy-see",
+    "totalCities": 0
+  },
+  {
+    "name": "Wallis and Futuna",
+    "slug": "wallis-and-futuna",
+    "totalCities": 36
+  },
+  {
+    "name": "Venezuela",
+    "slug": "venezuela",
+    "totalCities": 90
+  },
+  {
+    "name": "Vietnam",
+    "slug": "vietnam",
+    "totalCities": 112
+  },
+  {
+    "name": "Yemen",
+    "slug": "yemen",
+    "totalCities": 19
+  },
+  {
+    "name": "Zambia",
+    "slug": "zambia",
+    "totalCities": 9
+  },
+  {
+    "name": "Zimbabwe",
+    "slug": "zimbabwe",
+    "totalCities": 9
+  }
+]

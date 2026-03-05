@@ -1,0 +1,103 @@
+{
+  "country": "Guam",
+  "iso2": "GU",
+  "iso3": "GUM",
+  "cities": {
+    "Barrigada Village": {
+      "airports": [
+        "Barrigada Village International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Barrigada Village Branch)",
+        "Barrigada Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barrigada Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barrigada Village",
+        "Barrigada Village National Museum & Arts",
+        "Guam Cultural Heritage Center in Barrigada Village",
+        "Panoramic City Viewpoint - Barrigada Village"
+      ]
+    },
+    "Dededo Village": {
+      "airports": [
+        "Dededo Village International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Dededo Village Branch)",
+        "Dededo Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dededo Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dededo Village",
+        "Dededo Village National Museum & Arts",
+        "Guam Cultural Heritage Center in Dededo Village",
+        "Panoramic City Viewpoint - Dededo Village"
+      ]
+    },
+    "Inarajan Village": {
+      "airports": [
+        "Inarajan Village International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Inarajan Village Branch)",
+        "Inarajan Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Inarajan Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Inarajan Village",
+        "Inarajan Village National Museum & Arts",
+        "Guam Cultural Heritage Center in Inarajan Village",
+        "Panoramic City Viewpoint - Inarajan Village"
+      ]
+    },
+    "Santa Rita": {
+      "airports": [
+        "Santa Rita International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Santa Rita Branch)",
+        "Santa Rita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rita",
+        "Santa Rita National Museum & Arts",
+        "Guam Cultural Heritage Center in Santa Rita",
+        "Panoramic City Viewpoint - Santa Rita"
+      ]
+    },
+    "Tamuning-Tumon-Harmon Village": {
+      "airports": [
+        "Tamuning-Tumon-Harmon Village International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Tamuning-Tumon-Harmon Village Branch)",
+        "Tamuning-Tumon-Harmon Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamuning-Tumon-Harmon Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamuning-Tumon-Harmon Village",
+        "Tamuning-Tumon-Harmon Village National Museum & Arts",
+        "Guam Cultural Heritage Center in Tamuning-Tumon-Harmon Village",
+        "Panoramic City Viewpoint - Tamuning-Tumon-Harmon Village"
+      ]
+    },
+    "Yigo Village": {
+      "airports": [
+        "Yigo Village International Airport"
+      ],
+      "borders": [
+        "Guam Outbound Terminal (Yigo Village Branch)",
+        "Yigo Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yigo Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yigo Village",
+        "Yigo Village National Museum & Arts",
+        "Guam Cultural Heritage Center in Yigo Village",
+        "Panoramic City Viewpoint - Yigo Village"
+      ]
+    }
+  }
+}

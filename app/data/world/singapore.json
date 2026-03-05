@@ -1,0 +1,552 @@
+{
+  "country": "Singapore",
+  "iso2": "SG",
+  "iso3": "SGP",
+  "cities": {
+    "Ang Mo Kio New Town": {
+      "airports": [
+        "Ang Mo Kio New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Ang Mo Kio New Town Branch)",
+        "Ang Mo Kio New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ang Mo Kio New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ang Mo Kio New Town",
+        "Ang Mo Kio New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Ang Mo Kio New Town",
+        "Panoramic City Viewpoint - Ang Mo Kio New Town"
+      ]
+    },
+    "Ayer Raja New Town": {
+      "airports": [
+        "Ayer Raja New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Ayer Raja New Town Branch)",
+        "Ayer Raja New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayer Raja New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayer Raja New Town",
+        "Ayer Raja New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Ayer Raja New Town",
+        "Panoramic City Viewpoint - Ayer Raja New Town"
+      ]
+    },
+    "Bedok New Town": {
+      "airports": [
+        "Bedok New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Bedok New Town Branch)",
+        "Bedok New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bedok New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bedok New Town",
+        "Bedok New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Bedok New Town",
+        "Panoramic City Viewpoint - Bedok New Town"
+      ]
+    },
+    "Boon Lay": {
+      "airports": [
+        "Boon Lay International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Boon Lay Branch)",
+        "Boon Lay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boon Lay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boon Lay",
+        "Boon Lay National Museum & Arts",
+        "Singapore Cultural Heritage Center in Boon Lay",
+        "Panoramic City Viewpoint - Boon Lay"
+      ]
+    },
+    "Bukit Batok New Town": {
+      "airports": [
+        "Bukit Batok New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Bukit Batok New Town Branch)",
+        "Bukit Batok New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Batok New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Batok New Town",
+        "Bukit Batok New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Bukit Batok New Town",
+        "Panoramic City Viewpoint - Bukit Batok New Town"
+      ]
+    },
+    "Bukit Panjang New Town": {
+      "airports": [
+        "Bukit Panjang New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Bukit Panjang New Town Branch)",
+        "Bukit Panjang New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Panjang New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Panjang New Town",
+        "Bukit Panjang New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Bukit Panjang New Town",
+        "Panoramic City Viewpoint - Bukit Panjang New Town"
+      ]
+    },
+    "Bukit Timah": {
+      "airports": [
+        "Bukit Timah International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Bukit Timah Branch)",
+        "Bukit Timah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Timah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Timah",
+        "Bukit Timah National Museum & Arts",
+        "Singapore Cultural Heritage Center in Bukit Timah",
+        "Panoramic City Viewpoint - Bukit Timah"
+      ]
+    },
+    "Bukit Timah Estate": {
+      "airports": [
+        "Bukit Timah Estate International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Bukit Timah Estate Branch)",
+        "Bukit Timah Estate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Timah Estate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Timah Estate",
+        "Bukit Timah Estate National Museum & Arts",
+        "Singapore Cultural Heritage Center in Bukit Timah Estate",
+        "Panoramic City Viewpoint - Bukit Timah Estate"
+      ]
+    },
+    "Changi Village": {
+      "airports": [
+        "Changi Village International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Changi Village Branch)",
+        "Changi Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Changi Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Changi Village",
+        "Changi Village National Museum & Arts",
+        "Singapore Cultural Heritage Center in Changi Village",
+        "Panoramic City Viewpoint - Changi Village"
+      ]
+    },
+    "Choa Chu Kang New Town": {
+      "airports": [
+        "Choa Chu Kang New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Choa Chu Kang New Town Branch)",
+        "Choa Chu Kang New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choa Chu Kang New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choa Chu Kang New Town",
+        "Choa Chu Kang New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Choa Chu Kang New Town",
+        "Panoramic City Viewpoint - Choa Chu Kang New Town"
+      ]
+    },
+    "Clementi New Town": {
+      "airports": [
+        "Clementi New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Clementi New Town Branch)",
+        "Clementi New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clementi New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clementi New Town",
+        "Clementi New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Clementi New Town",
+        "Panoramic City Viewpoint - Clementi New Town"
+      ]
+    },
+    "Holland Village": {
+      "airports": [
+        "Holland Village International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Holland Village Branch)",
+        "Holland Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holland Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holland Village",
+        "Holland Village National Museum & Arts",
+        "Singapore Cultural Heritage Center in Holland Village",
+        "Panoramic City Viewpoint - Holland Village"
+      ]
+    },
+    "Hougang": {
+      "airports": [
+        "Hougang International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Hougang Branch)",
+        "Hougang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hougang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hougang",
+        "Hougang National Museum & Arts",
+        "Singapore Cultural Heritage Center in Hougang",
+        "Panoramic City Viewpoint - Hougang"
+      ]
+    },
+    "Jurong East New Town": {
+      "airports": [
+        "Jurong East New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Jurong East New Town Branch)",
+        "Jurong East New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jurong East New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jurong East New Town",
+        "Jurong East New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Jurong East New Town",
+        "Panoramic City Viewpoint - Jurong East New Town"
+      ]
+    },
+    "Jurong Town": {
+      "airports": [
+        "Jurong Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Jurong Town Branch)",
+        "Jurong Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jurong Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jurong Town",
+        "Jurong Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Jurong Town",
+        "Panoramic City Viewpoint - Jurong Town"
+      ]
+    },
+    "Jurong West New Town": {
+      "airports": [
+        "Jurong West New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Jurong West New Town Branch)",
+        "Jurong West New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jurong West New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jurong West New Town",
+        "Jurong West New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Jurong West New Town",
+        "Panoramic City Viewpoint - Jurong West New Town"
+      ]
+    },
+    "Kalang": {
+      "airports": [
+        "Kalang International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Kalang Branch)",
+        "Kalang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalang",
+        "Kalang National Museum & Arts",
+        "Singapore Cultural Heritage Center in Kalang",
+        "Panoramic City Viewpoint - Kalang"
+      ]
+    },
+    "Kampong Pasir Ris": {
+      "airports": [
+        "Kampong Pasir Ris International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Kampong Pasir Ris Branch)",
+        "Kampong Pasir Ris Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Pasir Ris"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Pasir Ris",
+        "Kampong Pasir Ris National Museum & Arts",
+        "Singapore Cultural Heritage Center in Kampong Pasir Ris",
+        "Panoramic City Viewpoint - Kampong Pasir Ris"
+      ]
+    },
+    "Kembangan": {
+      "airports": [
+        "Kembangan International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Kembangan Branch)",
+        "Kembangan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kembangan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kembangan",
+        "Kembangan National Museum & Arts",
+        "Singapore Cultural Heritage Center in Kembangan",
+        "Panoramic City Viewpoint - Kembangan"
+      ]
+    },
+    "Pandan Valley": {
+      "airports": [
+        "Pandan Valley International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Pandan Valley Branch)",
+        "Pandan Valley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pandan Valley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pandan Valley",
+        "Pandan Valley National Museum & Arts",
+        "Singapore Cultural Heritage Center in Pandan Valley",
+        "Panoramic City Viewpoint - Pandan Valley"
+      ]
+    },
+    "Pasir Panjang": {
+      "airports": [
+        "Pasir Panjang International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Pasir Panjang Branch)",
+        "Pasir Panjang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasir Panjang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasir Panjang",
+        "Pasir Panjang National Museum & Arts",
+        "Singapore Cultural Heritage Center in Pasir Panjang",
+        "Panoramic City Viewpoint - Pasir Panjang"
+      ]
+    },
+    "Punggol": {
+      "airports": [
+        "Punggol International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Punggol Branch)",
+        "Punggol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punggol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punggol",
+        "Punggol National Museum & Arts",
+        "Singapore Cultural Heritage Center in Punggol",
+        "Panoramic City Viewpoint - Punggol"
+      ]
+    },
+    "Queenstown Estate": {
+      "airports": [
+        "Queenstown Estate International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Queenstown Estate Branch)",
+        "Queenstown Estate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Queenstown Estate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Queenstown Estate",
+        "Queenstown Estate National Museum & Arts",
+        "Singapore Cultural Heritage Center in Queenstown Estate",
+        "Panoramic City Viewpoint - Queenstown Estate"
+      ]
+    },
+    "Serangoon": {
+      "airports": [
+        "Serangoon International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Serangoon Branch)",
+        "Serangoon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serangoon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serangoon",
+        "Serangoon National Museum & Arts",
+        "Singapore Cultural Heritage Center in Serangoon",
+        "Panoramic City Viewpoint - Serangoon"
+      ]
+    },
+    "Simei New Town": {
+      "airports": [
+        "Simei New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Simei New Town Branch)",
+        "Simei New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simei New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simei New Town",
+        "Simei New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Simei New Town",
+        "Panoramic City Viewpoint - Simei New Town"
+      ]
+    },
+    "Singapore": {
+      "airports": [
+        "Changi Air Base (East)",
+        "Singapore Changi Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Singapore Branch)",
+        "Singapore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Singapore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Singapore",
+        "Singapore National Museum & Arts",
+        "Singapore Cultural Heritage Center in Singapore",
+        "Panoramic City Viewpoint - Singapore"
+      ]
+    },
+    "Tai Seng": {
+      "airports": [
+        "Tai Seng International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Tai Seng Branch)",
+        "Tai Seng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Seng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Seng",
+        "Tai Seng National Museum & Arts",
+        "Singapore Cultural Heritage Center in Tai Seng",
+        "Panoramic City Viewpoint - Tai Seng"
+      ]
+    },
+    "Tampines New Town": {
+      "airports": [
+        "Tampines New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Tampines New Town Branch)",
+        "Tampines New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tampines New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tampines New Town",
+        "Tampines New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Tampines New Town",
+        "Panoramic City Viewpoint - Tampines New Town"
+      ]
+    },
+    "Tanglin Halt": {
+      "airports": [
+        "Tanglin Halt International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Tanglin Halt Branch)",
+        "Tanglin Halt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanglin Halt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanglin Halt",
+        "Tanglin Halt National Museum & Arts",
+        "Singapore Cultural Heritage Center in Tanglin Halt",
+        "Panoramic City Viewpoint - Tanglin Halt"
+      ]
+    },
+    "Tanjong Pagar": {
+      "airports": [
+        "Tanjong Pagar International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Tanjong Pagar Branch)",
+        "Tanjong Pagar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjong Pagar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjong Pagar",
+        "Tanjong Pagar National Museum & Arts",
+        "Singapore Cultural Heritage Center in Tanjong Pagar",
+        "Panoramic City Viewpoint - Tanjong Pagar"
+      ]
+    },
+    "Toa Payoh New Town": {
+      "airports": [
+        "Toa Payoh New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Toa Payoh New Town Branch)",
+        "Toa Payoh New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toa Payoh New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toa Payoh New Town",
+        "Toa Payoh New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Toa Payoh New Town",
+        "Panoramic City Viewpoint - Toa Payoh New Town"
+      ]
+    },
+    "Woodlands New Town": {
+      "airports": [
+        "Woodlands New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Woodlands New Town Branch)",
+        "Woodlands New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woodlands New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woodlands New Town",
+        "Woodlands New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Woodlands New Town",
+        "Panoramic City Viewpoint - Woodlands New Town"
+      ]
+    },
+    "Yew Tee": {
+      "airports": [
+        "Yew Tee International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Yew Tee Branch)",
+        "Yew Tee Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yew Tee"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yew Tee",
+        "Yew Tee National Museum & Arts",
+        "Singapore Cultural Heritage Center in Yew Tee",
+        "Panoramic City Viewpoint - Yew Tee"
+      ]
+    },
+    "Yishun New Town": {
+      "airports": [
+        "Yishun New Town International Airport"
+      ],
+      "borders": [
+        "Singapore Outbound Terminal (Yishun New Town Branch)",
+        "Yishun New Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yishun New Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yishun New Town",
+        "Yishun New Town National Museum & Arts",
+        "Singapore Cultural Heritage Center in Yishun New Town",
+        "Panoramic City Viewpoint - Yishun New Town"
+      ]
+    }
+  }
+}

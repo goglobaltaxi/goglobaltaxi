@@ -1,0 +1,231 @@
+{
+  "country": "Chad",
+  "iso2": "TD",
+  "iso3": "TCD",
+  "cities": {
+    "Batha": {
+      "airports": [
+        "Batha International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Batha Branch)",
+        "Batha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batha",
+        "Batha National Museum & Arts",
+        "Chad Cultural Heritage Center in Batha",
+        "Panoramic City Viewpoint - Batha"
+      ]
+    },
+    "Biltine": {
+      "airports": [
+        "Biltine International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Biltine Branch)",
+        "Biltine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Biltine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Biltine",
+        "Biltine National Museum & Arts",
+        "Chad Cultural Heritage Center in Biltine",
+        "Panoramic City Viewpoint - Biltine"
+      ]
+    },
+    "Borkou-Ennedi-Tibesti": {
+      "airports": [
+        "Borkou-Ennedi-Tibesti International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Borkou-Ennedi-Tibesti Branch)",
+        "Borkou-Ennedi-Tibesti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borkou-Ennedi-Tibesti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borkou-Ennedi-Tibesti",
+        "Borkou-Ennedi-Tibesti National Museum & Arts",
+        "Chad Cultural Heritage Center in Borkou-Ennedi-Tibesti",
+        "Panoramic City Viewpoint - Borkou-Ennedi-Tibesti"
+      ]
+    },
+    "Chari-Baguirmi": {
+      "airports": [
+        "Chari-Baguirmi International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Chari-Baguirmi Branch)",
+        "Chari-Baguirmi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chari-Baguirmi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chari-Baguirmi",
+        "Chari-Baguirmi National Museum & Arts",
+        "Chad Cultural Heritage Center in Chari-Baguirmi",
+        "Panoramic City Viewpoint - Chari-Baguirmi"
+      ]
+    },
+    "Guéra": {
+      "airports": [
+        "Guéra International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Guéra Branch)",
+        "Guéra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guéra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guéra",
+        "Guéra National Museum & Arts",
+        "Chad Cultural Heritage Center in Guéra",
+        "Panoramic City Viewpoint - Guéra"
+      ]
+    },
+    "Kanem": {
+      "airports": [
+        "Kanem International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Kanem Branch)",
+        "Kanem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kanem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kanem",
+        "Kanem National Museum & Arts",
+        "Chad Cultural Heritage Center in Kanem",
+        "Panoramic City Viewpoint - Kanem"
+      ]
+    },
+    "Lac": {
+      "airports": [
+        "Lac International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Lac Branch)",
+        "Lac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lac",
+        "Lac National Museum & Arts",
+        "Chad Cultural Heritage Center in Lac",
+        "Panoramic City Viewpoint - Lac"
+      ]
+    },
+    "Logone Occidental": {
+      "airports": [
+        "Logone Occidental International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Logone Occidental Branch)",
+        "Logone Occidental Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Logone Occidental"
+      ],
+      "touristSpots": [
+        "Historic Downtown Logone Occidental",
+        "Logone Occidental National Museum & Arts",
+        "Chad Cultural Heritage Center in Logone Occidental",
+        "Panoramic City Viewpoint - Logone Occidental"
+      ]
+    },
+    "Logone Oriental": {
+      "airports": [
+        "Logone Oriental International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Logone Oriental Branch)",
+        "Logone Oriental Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Logone Oriental"
+      ],
+      "touristSpots": [
+        "Historic Downtown Logone Oriental",
+        "Logone Oriental National Museum & Arts",
+        "Chad Cultural Heritage Center in Logone Oriental",
+        "Panoramic City Viewpoint - Logone Oriental"
+      ]
+    },
+    "Mayo-Kebbi": {
+      "airports": [
+        "Mayo-Kebbi International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Mayo-Kebbi Branch)",
+        "Mayo-Kebbi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mayo-Kebbi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mayo-Kebbi",
+        "Mayo-Kebbi National Museum & Arts",
+        "Chad Cultural Heritage Center in Mayo-Kebbi",
+        "Panoramic City Viewpoint - Mayo-Kebbi"
+      ]
+    },
+    "Moyen-Chari": {
+      "airports": [
+        "Moyen-Chari International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Moyen-Chari Branch)",
+        "Moyen-Chari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moyen-Chari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moyen-Chari",
+        "Moyen-Chari National Museum & Arts",
+        "Chad Cultural Heritage Center in Moyen-Chari",
+        "Panoramic City Viewpoint - Moyen-Chari"
+      ]
+    },
+    "Ouaddaï": {
+      "airports": [
+        "Ouaddaï International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Ouaddaï Branch)",
+        "Ouaddaï Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouaddaï"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouaddaï",
+        "Ouaddaï National Museum & Arts",
+        "Chad Cultural Heritage Center in Ouaddaï",
+        "Panoramic City Viewpoint - Ouaddaï"
+      ]
+    },
+    "Salamat": {
+      "airports": [
+        "Salamat International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Salamat Branch)",
+        "Salamat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salamat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salamat",
+        "Salamat National Museum & Arts",
+        "Chad Cultural Heritage Center in Salamat",
+        "Panoramic City Viewpoint - Salamat"
+      ]
+    },
+    "Tandjile": {
+      "airports": [
+        "Tandjile International Airport"
+      ],
+      "borders": [
+        "Chad Outbound Terminal (Tandjile Branch)",
+        "Tandjile Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tandjile"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tandjile",
+        "Tandjile National Museum & Arts",
+        "Chad Cultural Heritage Center in Tandjile",
+        "Panoramic City Viewpoint - Tandjile"
+      ]
+    }
+  }
+}

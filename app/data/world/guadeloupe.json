@@ -1,0 +1,455 @@
+{
+  "country": "Guadeloupe",
+  "iso2": "GP",
+  "iso3": "GLP",
+  "cities": {
+    "Anse-Bertrand": {
+      "airports": [
+        "Anse-Bertrand International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Anse-Bertrand Branch)",
+        "Anse-Bertrand Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse-Bertrand"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse-Bertrand",
+        "Anse-Bertrand National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Anse-Bertrand",
+        "Panoramic City Viewpoint - Anse-Bertrand"
+      ]
+    },
+    "Baie Mahault": {
+      "airports": [
+        "Baie Mahault International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Baie Mahault Branch)",
+        "Baie Mahault Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baie Mahault"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baie Mahault",
+        "Baie Mahault National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Baie Mahault",
+        "Panoramic City Viewpoint - Baie Mahault"
+      ]
+    },
+    "Baie-Mahault": {
+      "airports": [
+        "Baie-Mahault International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Baie-Mahault Branch)",
+        "Baie-Mahault Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baie-Mahault"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baie-Mahault",
+        "Baie-Mahault National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Baie-Mahault",
+        "Panoramic City Viewpoint - Baie-Mahault"
+      ]
+    },
+    "Baillif": {
+      "airports": [
+        "Baillif International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Baillif Branch)",
+        "Baillif Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baillif"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baillif",
+        "Baillif National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Baillif",
+        "Panoramic City Viewpoint - Baillif"
+      ]
+    },
+    "Basse-Terre": {
+      "airports": [
+        "Basse-Terre International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Basse-Terre Branch)",
+        "Basse-Terre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basse-Terre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basse-Terre",
+        "Basse-Terre National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Basse-Terre",
+        "Panoramic City Viewpoint - Basse-Terre"
+      ]
+    },
+    "Capesterre-Belle-Eau": {
+      "airports": [
+        "Capesterre-Belle-Eau International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Capesterre-Belle-Eau Branch)",
+        "Capesterre-Belle-Eau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Capesterre-Belle-Eau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Capesterre-Belle-Eau",
+        "Capesterre-Belle-Eau National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Capesterre-Belle-Eau",
+        "Panoramic City Viewpoint - Capesterre-Belle-Eau"
+      ]
+    },
+    "Capesterre-de-Marie-Galante": {
+      "airports": [
+        "Capesterre-de-Marie-Galante International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Capesterre-de-Marie-Galante Branch)",
+        "Capesterre-de-Marie-Galante Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Capesterre-de-Marie-Galante"
+      ],
+      "touristSpots": [
+        "Historic Downtown Capesterre-de-Marie-Galante",
+        "Capesterre-de-Marie-Galante National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Capesterre-de-Marie-Galante",
+        "Panoramic City Viewpoint - Capesterre-de-Marie-Galante"
+      ]
+    },
+    "Deshaies": {
+      "airports": [
+        "Deshaies International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Deshaies Branch)",
+        "Deshaies Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Deshaies"
+      ],
+      "touristSpots": [
+        "Historic Downtown Deshaies",
+        "Deshaies National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Deshaies",
+        "Panoramic City Viewpoint - Deshaies"
+      ]
+    },
+    "Gourbeyre": {
+      "airports": [
+        "Gourbeyre International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Gourbeyre Branch)",
+        "Gourbeyre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gourbeyre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gourbeyre",
+        "Gourbeyre National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Gourbeyre",
+        "Panoramic City Viewpoint - Gourbeyre"
+      ]
+    },
+    "Goyave": {
+      "airports": [
+        "Goyave International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Goyave Branch)",
+        "Goyave Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goyave"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goyave",
+        "Goyave National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Goyave",
+        "Panoramic City Viewpoint - Goyave"
+      ]
+    },
+    "Grand-Bourg": {
+      "airports": [
+        "Marie-Galante Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Grand-Bourg Branch)",
+        "Grand-Bourg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grand-Bourg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grand-Bourg",
+        "Grand-Bourg National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Grand-Bourg",
+        "Panoramic City Viewpoint - Grand-Bourg"
+      ]
+    },
+    "Lamentin": {
+      "airports": [
+        "Lamentin International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Lamentin Branch)",
+        "Lamentin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamentin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamentin",
+        "Lamentin National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Lamentin",
+        "Panoramic City Viewpoint - Lamentin"
+      ]
+    },
+    "Le Gosier": {
+      "airports": [
+        "Le Gosier International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Le Gosier Branch)",
+        "Le Gosier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Gosier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Gosier",
+        "Le Gosier National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Le Gosier",
+        "Panoramic City Viewpoint - Le Gosier"
+      ]
+    },
+    "Le Moule": {
+      "airports": [
+        "Le Moule International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Le Moule Branch)",
+        "Le Moule Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Moule"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Moule",
+        "Le Moule National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Le Moule",
+        "Panoramic City Viewpoint - Le Moule"
+      ]
+    },
+    "Les Abymes": {
+      "airports": [
+        "Les Abymes International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Les Abymes Branch)",
+        "Les Abymes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Les Abymes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Les Abymes",
+        "Les Abymes National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Les Abymes",
+        "Panoramic City Viewpoint - Les Abymes"
+      ]
+    },
+    "Petit-Bourg": {
+      "airports": [
+        "Petit-Bourg International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Petit-Bourg Branch)",
+        "Petit-Bourg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petit-Bourg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petit-Bourg",
+        "Petit-Bourg National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Petit-Bourg",
+        "Panoramic City Viewpoint - Petit-Bourg"
+      ]
+    },
+    "Petit-Canal": {
+      "airports": [
+        "Petit-Canal International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Petit-Canal Branch)",
+        "Petit-Canal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petit-Canal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petit-Canal",
+        "Petit-Canal National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Petit-Canal",
+        "Panoramic City Viewpoint - Petit-Canal"
+      ]
+    },
+    "Pointe-Noire": {
+      "airports": [
+        "Pointe-Noire International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Pointe-Noire Branch)",
+        "Pointe-Noire Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pointe-Noire"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pointe-Noire",
+        "Pointe-Noire National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Pointe-Noire",
+        "Panoramic City Viewpoint - Pointe-Noire"
+      ]
+    },
+    "Port-Louis": {
+      "airports": [
+        "Port-Louis International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Port-Louis Branch)",
+        "Port-Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port-Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port-Louis",
+        "Port-Louis National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Port-Louis",
+        "Panoramic City Viewpoint - Port-Louis"
+      ]
+    },
+    "Saint-Claude": {
+      "airports": [
+        "Saint-Claude International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Saint-Claude Branch)",
+        "Saint-Claude Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Claude"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Claude",
+        "Saint-Claude National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Saint-Claude",
+        "Panoramic City Viewpoint - Saint-Claude"
+      ]
+    },
+    "Saint-Francois": {
+      "airports": [
+        "Saint-Francois International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Saint-Francois Branch)",
+        "Saint-Francois Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Francois"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Francois",
+        "Saint-Francois National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Saint-Francois",
+        "Panoramic City Viewpoint - Saint-Francois"
+      ]
+    },
+    "Saint-Louis": {
+      "airports": [
+        "Saint-Louis International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Saint-Louis Branch)",
+        "Saint-Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Louis",
+        "Saint-Louis National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Saint-Louis",
+        "Panoramic City Viewpoint - Saint-Louis"
+      ]
+    },
+    "Sainte-Anne": {
+      "airports": [
+        "Sainte-Anne International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Sainte-Anne Branch)",
+        "Sainte-Anne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sainte-Anne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sainte-Anne",
+        "Sainte-Anne National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Sainte-Anne",
+        "Panoramic City Viewpoint - Sainte-Anne"
+      ]
+    },
+    "Sainte-Rose": {
+      "airports": [
+        "Sainte-Rose International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Sainte-Rose Branch)",
+        "Sainte-Rose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sainte-Rose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sainte-Rose",
+        "Sainte-Rose National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Sainte-Rose",
+        "Panoramic City Viewpoint - Sainte-Rose"
+      ]
+    },
+    "Terre-de-Bas": {
+      "airports": [
+        "Terre-de-Bas International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Terre-de-Bas Branch)",
+        "Terre-de-Bas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Terre-de-Bas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Terre-de-Bas",
+        "Terre-de-Bas National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Terre-de-Bas",
+        "Panoramic City Viewpoint - Terre-de-Bas"
+      ]
+    },
+    "Terre-de-Haut": {
+      "airports": [
+        "Terre-de-Haut International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Terre-de-Haut Branch)",
+        "Terre-de-Haut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Terre-de-Haut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Terre-de-Haut",
+        "Terre-de-Haut National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Terre-de-Haut",
+        "Panoramic City Viewpoint - Terre-de-Haut"
+      ]
+    },
+    "Trois-Rivieres": {
+      "airports": [
+        "Trois-Rivieres International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Trois-Rivieres Branch)",
+        "Trois-Rivieres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trois-Rivieres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trois-Rivieres",
+        "Trois-Rivieres National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Trois-Rivieres",
+        "Panoramic City Viewpoint - Trois-Rivieres"
+      ]
+    },
+    "Village": {
+      "airports": [
+        "Village International Airport"
+      ],
+      "borders": [
+        "Guadeloupe Outbound Terminal (Village Branch)",
+        "Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Village",
+        "Village National Museum & Arts",
+        "Guadeloupe Cultural Heritage Center in Village",
+        "Panoramic City Viewpoint - Village"
+      ]
+    }
+  }
+}

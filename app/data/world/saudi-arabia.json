@@ -1,0 +1,617 @@
+{
+  "country": "Saudi Arabia",
+  "iso2": "SA",
+  "iso3": "SAU",
+  "cities": {
+    "Abha": {
+      "airports": [
+        "Abha International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Abha Branch)",
+        "Abha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abha",
+        "Abha National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Abha",
+        "Panoramic City Viewpoint - Abha"
+      ]
+    },
+    "Abqaiq": {
+      "airports": [
+        "Abqaiq International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Abqaiq Branch)",
+        "Abqaiq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abqaiq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abqaiq",
+        "Abqaiq National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Abqaiq",
+        "Panoramic City Viewpoint - Abqaiq"
+      ]
+    },
+    "Al Bahah": {
+      "airports": [
+        "Al Bahah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Al Bahah Branch)",
+        "Al Bahah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Bahah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Bahah",
+        "Al Bahah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Al Bahah",
+        "Panoramic City Viewpoint - Al Bahah"
+      ]
+    },
+    "Al Faruq": {
+      "airports": [
+        "Al Faruq International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Al Faruq Branch)",
+        "Al Faruq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Faruq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Faruq",
+        "Al Faruq National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Al Faruq",
+        "Panoramic City Viewpoint - Al Faruq"
+      ]
+    },
+    "Al Hufuf": {
+      "airports": [
+        "Al Hufuf International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Al Hufuf Branch)",
+        "Al Hufuf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hufuf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hufuf",
+        "Al Hufuf National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Al Hufuf",
+        "Panoramic City Viewpoint - Al Hufuf"
+      ]
+    },
+    "Al Qatif": {
+      "airports": [
+        "Al Qatif International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Al Qatif Branch)",
+        "Al Qatif Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Qatif"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Qatif",
+        "Al Qatif National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Al Qatif",
+        "Panoramic City Viewpoint - Al Qatif"
+      ]
+    },
+    "Al Yamamah": {
+      "airports": [
+        "Al Yamamah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Al Yamamah Branch)",
+        "Al Yamamah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Yamamah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Yamamah",
+        "Al Yamamah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Al Yamamah",
+        "Panoramic City Viewpoint - Al Yamamah"
+      ]
+    },
+    "At Tuwal": {
+      "airports": [
+        "At Tuwal International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (At Tuwal Branch)",
+        "At Tuwal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from At Tuwal"
+      ],
+      "touristSpots": [
+        "Historic Downtown At Tuwal",
+        "At Tuwal National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in At Tuwal",
+        "Panoramic City Viewpoint - At Tuwal"
+      ]
+    },
+    "Buraidah": {
+      "airports": [
+        "Buraidah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Buraidah Branch)",
+        "Buraidah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buraidah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buraidah",
+        "Buraidah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Buraidah",
+        "Panoramic City Viewpoint - Buraidah"
+      ]
+    },
+    "Dammam": {
+      "airports": [
+        "Dammam International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Dammam Branch)",
+        "Dammam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dammam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dammam",
+        "Dammam National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Dammam",
+        "Panoramic City Viewpoint - Dammam"
+      ]
+    },
+    "Dhahran": {
+      "airports": [
+        "King Abdulaziz Air Base"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Dhahran Branch)",
+        "Dhahran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dhahran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dhahran",
+        "Dhahran National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Dhahran",
+        "Panoramic City Viewpoint - Dhahran"
+      ]
+    },
+    "Hayil": {
+      "airports": [
+        "Hayil International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Hayil Branch)",
+        "Hayil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hayil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hayil",
+        "Hayil National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Hayil",
+        "Panoramic City Viewpoint - Hayil"
+      ]
+    },
+    "Jazirah": {
+      "airports": [
+        "Jazirah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Jazirah Branch)",
+        "Jazirah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jazirah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jazirah",
+        "Jazirah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Jazirah",
+        "Panoramic City Viewpoint - Jazirah"
+      ]
+    },
+    "Jeddah": {
+      "airports": [
+        "King Faisal Naval Base",
+        "King Abdulaziz International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Jeddah Branch)",
+        "Jeddah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jeddah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jeddah",
+        "Jeddah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Jeddah",
+        "Panoramic City Viewpoint - Jeddah"
+      ]
+    },
+    "Jizan": {
+      "airports": [
+        "Jizan Regional Airport / King Abdullah bin Abdulaziz Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Jizan Branch)",
+        "Jizan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jizan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jizan",
+        "Jizan National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Jizan",
+        "Panoramic City Viewpoint - Jizan"
+      ]
+    },
+    "Jubail": {
+      "airports": [
+        "Jubail Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Jubail Branch)",
+        "Jubail Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jubail"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jubail",
+        "Jubail National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Jubail",
+        "Panoramic City Viewpoint - Jubail"
+      ]
+    },
+    "Khamis Mushait": {
+      "airports": [
+        "King Khalid Air Base"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Khamis Mushait Branch)",
+        "Khamis Mushait Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khamis Mushait"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khamis Mushait",
+        "Khamis Mushait National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Khamis Mushait",
+        "Panoramic City Viewpoint - Khamis Mushait"
+      ]
+    },
+    "Khobar": {
+      "airports": [
+        "Khobar International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Khobar Branch)",
+        "Khobar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khobar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khobar",
+        "Khobar National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Khobar",
+        "Panoramic City Viewpoint - Khobar"
+      ]
+    },
+    "Khulays": {
+      "airports": [
+        "Khulays International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Khulays Branch)",
+        "Khulays Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khulays"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khulays",
+        "Khulays National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Khulays",
+        "Panoramic City Viewpoint - Khulays"
+      ]
+    },
+    "Linah": {
+      "airports": [
+        "Linah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Linah Branch)",
+        "Linah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Linah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Linah",
+        "Linah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Linah",
+        "Panoramic City Viewpoint - Linah"
+      ]
+    },
+    "Madinat Yanbu` as Sina`iyah": {
+      "airports": [
+        "Madinat Yanbu` as Sina`iyah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Madinat Yanbu` as Sina`iyah Branch)",
+        "Madinat Yanbu` as Sina`iyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat Yanbu` as Sina`iyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat Yanbu` as Sina`iyah",
+        "Madinat Yanbu` as Sina`iyah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Madinat Yanbu` as Sina`iyah",
+        "Panoramic City Viewpoint - Madinat Yanbu` as Sina`iyah"
+      ]
+    },
+    "Mecca": {
+      "airports": [
+        "Mecca East Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Mecca Branch)",
+        "Mecca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mecca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mecca",
+        "Mecca National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Mecca",
+        "Panoramic City Viewpoint - Mecca"
+      ]
+    },
+    "Medina": {
+      "airports": [
+        "Prince Mohammad Bin Abdulaziz Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Medina Branch)",
+        "Medina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medina",
+        "Medina National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Medina",
+        "Panoramic City Viewpoint - Medina"
+      ]
+    },
+    "Mina": {
+      "airports": [
+        "Mina International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Mina Branch)",
+        "Mina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mina",
+        "Mina National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Mina",
+        "Panoramic City Viewpoint - Mina"
+      ]
+    },
+    "Najran": {
+      "airports": [
+        "Najran Domestic Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Najran Branch)",
+        "Najran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Najran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Najran",
+        "Najran National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Najran",
+        "Panoramic City Viewpoint - Najran"
+      ]
+    },
+    "Rabigh": {
+      "airports": [
+        "Rabigh International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Rabigh Branch)",
+        "Rabigh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rabigh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rabigh",
+        "Rabigh National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Rabigh",
+        "Panoramic City Viewpoint - Rabigh"
+      ]
+    },
+    "Rahimah": {
+      "airports": [
+        "Rahimah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Rahimah Branch)",
+        "Rahimah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rahimah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rahimah",
+        "Rahimah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Rahimah",
+        "Panoramic City Viewpoint - Rahimah"
+      ]
+    },
+    "Rahman": {
+      "airports": [
+        "Rahman International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Rahman Branch)",
+        "Rahman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rahman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rahman",
+        "Rahman National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Rahman",
+        "Panoramic City Viewpoint - Rahman"
+      ]
+    },
+    "Ramdah": {
+      "airports": [
+        "Ramdah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Ramdah Branch)",
+        "Ramdah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ramdah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ramdah",
+        "Ramdah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Ramdah",
+        "Panoramic City Viewpoint - Ramdah"
+      ]
+    },
+    "Ras Tanura": {
+      "airports": [
+        "Ras Tanura Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Ras Tanura Branch)",
+        "Ras Tanura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ras Tanura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ras Tanura",
+        "Ras Tanura National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Ras Tanura",
+        "Panoramic City Viewpoint - Ras Tanura"
+      ]
+    },
+    "Riyadh": {
+      "airports": [
+        "King Khalid International Airport",
+        "King Salman Air Base"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Riyadh Branch)",
+        "Riyadh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riyadh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riyadh",
+        "Riyadh National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Riyadh",
+        "Panoramic City Viewpoint - Riyadh"
+      ]
+    },
+    "Sabya": {
+      "airports": [
+        "Sabya International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Sabya Branch)",
+        "Sabya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabya",
+        "Sabya National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Sabya",
+        "Panoramic City Viewpoint - Sabya"
+      ]
+    },
+    "Safwa": {
+      "airports": [
+        "Safwa International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Safwa Branch)",
+        "Safwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Safwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Safwa",
+        "Safwa National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Safwa",
+        "Panoramic City Viewpoint - Safwa"
+      ]
+    },
+    "Sakaka": {
+      "airports": [
+        "Sakaka International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Sakaka Branch)",
+        "Sakaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sakaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sakaka",
+        "Sakaka National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Sakaka",
+        "Panoramic City Viewpoint - Sakaka"
+      ]
+    },
+    "Sambah": {
+      "airports": [
+        "Sambah International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Sambah Branch)",
+        "Sambah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sambah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sambah",
+        "Sambah National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Sambah",
+        "Panoramic City Viewpoint - Sambah"
+      ]
+    },
+    "Sayhat": {
+      "airports": [
+        "Sayhat International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Sayhat Branch)",
+        "Sayhat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sayhat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sayhat",
+        "Sayhat National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Sayhat",
+        "Panoramic City Viewpoint - Sayhat"
+      ]
+    },
+    "Tabuk": {
+      "airports": [
+        "Prince Sultan bin Abdulaziz International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Tabuk Branch)",
+        "Tabuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tabuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tabuk",
+        "Tabuk National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Tabuk",
+        "Panoramic City Viewpoint - Tabuk"
+      ]
+    },
+    "Yanbu` al Bahr": {
+      "airports": [
+        "Yanbu` al Bahr International Airport"
+      ],
+      "borders": [
+        "Saudi Arabia Outbound Terminal (Yanbu` al Bahr Branch)",
+        "Yanbu` al Bahr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yanbu` al Bahr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yanbu` al Bahr",
+        "Yanbu` al Bahr National Museum & Arts",
+        "Saudi Arabia Cultural Heritage Center in Yanbu` al Bahr",
+        "Panoramic City Viewpoint - Yanbu` al Bahr"
+      ]
+    }
+  }
+}

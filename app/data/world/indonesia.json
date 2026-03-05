@@ -1,0 +1,4315 @@
+{
+  "country": "Indonesia",
+  "iso2": "ID",
+  "iso3": "IDN",
+  "cities": {
+    "Abadi": {
+      "airports": [
+        "Abadi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Abadi Branch)",
+        "Abadi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abadi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abadi",
+        "Abadi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Abadi",
+        "Panoramic City Viewpoint - Abadi"
+      ]
+    },
+    "Adiantorop": {
+      "airports": [
+        "Adiantorop International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Adiantorop Branch)",
+        "Adiantorop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adiantorop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adiantorop",
+        "Adiantorop National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Adiantorop",
+        "Panoramic City Viewpoint - Adiantorop"
+      ]
+    },
+    "Airmadidi": {
+      "airports": [
+        "Airmadidi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Airmadidi Branch)",
+        "Airmadidi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Airmadidi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Airmadidi",
+        "Airmadidi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Airmadidi",
+        "Panoramic City Viewpoint - Airmadidi"
+      ]
+    },
+    "Ambarawa": {
+      "airports": [
+        "Ambarawa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ambarawa Branch)",
+        "Ambarawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambarawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambarawa",
+        "Ambarawa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ambarawa",
+        "Panoramic City Viewpoint - Ambarawa"
+      ]
+    },
+    "Ambon City": {
+      "airports": [
+        "Ambon City International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ambon City Branch)",
+        "Ambon City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambon City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambon City",
+        "Ambon City National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ambon City",
+        "Panoramic City Viewpoint - Ambon City"
+      ]
+    },
+    "Amlapura": {
+      "airports": [
+        "Amlapura International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Amlapura Branch)",
+        "Amlapura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amlapura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amlapura",
+        "Amlapura National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Amlapura",
+        "Panoramic City Viewpoint - Amlapura"
+      ]
+    },
+    "Anggrek": {
+      "airports": [
+        "Anggrek International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Anggrek Branch)",
+        "Anggrek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anggrek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anggrek",
+        "Anggrek National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Anggrek",
+        "Panoramic City Viewpoint - Anggrek"
+      ]
+    },
+    "Angkasa": {
+      "airports": [
+        "Angkasa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Angkasa Branch)",
+        "Angkasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Angkasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Angkasa",
+        "Angkasa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Angkasa",
+        "Panoramic City Viewpoint - Angkasa"
+      ]
+    },
+    "Area": {
+      "airports": [
+        "Area International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Area Branch)",
+        "Area Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Area"
+      ],
+      "touristSpots": [
+        "Historic Downtown Area",
+        "Area National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Area",
+        "Panoramic City Viewpoint - Area"
+      ]
+    },
+    "Badung": {
+      "airports": [
+        "Badung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Badung Branch)",
+        "Badung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Badung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Badung",
+        "Badung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Badung",
+        "Panoramic City Viewpoint - Badung"
+      ]
+    },
+    "Bali": {
+      "airports": [
+        "Bali International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bali Branch)",
+        "Bali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bali",
+        "Bali National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bali",
+        "Panoramic City Viewpoint - Bali"
+      ]
+    },
+    "Balige": {
+      "airports": [
+        "Balige International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Balige Branch)",
+        "Balige Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balige"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balige",
+        "Balige National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Balige",
+        "Panoramic City Viewpoint - Balige"
+      ]
+    },
+    "Balikpapan": {
+      "airports": [
+        "Sultan Aji Muhammad Sulaiman Sepinggan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Balikpapan Branch)",
+        "Balikpapan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balikpapan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balikpapan",
+        "Balikpapan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Balikpapan",
+        "Panoramic City Viewpoint - Balikpapan"
+      ]
+    },
+    "Banda Aceh": {
+      "airports": [
+        "Sultan Iskandar Muda International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banda Aceh Branch)",
+        "Banda Aceh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banda Aceh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banda Aceh",
+        "Banda Aceh National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banda Aceh",
+        "Panoramic City Viewpoint - Banda Aceh"
+      ]
+    },
+    "Bandar": {
+      "airports": [
+        "Bandar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bandar Branch)",
+        "Bandar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar",
+        "Bandar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bandar",
+        "Panoramic City Viewpoint - Bandar"
+      ]
+    },
+    "Bandar Lampung": {
+      "airports": [
+        "Radin Inten II International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bandar Lampung Branch)",
+        "Bandar Lampung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar Lampung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar Lampung",
+        "Bandar Lampung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bandar Lampung",
+        "Panoramic City Viewpoint - Bandar Lampung"
+      ]
+    },
+    "Bandung": {
+      "airports": [
+        "Husein Sastranegara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bandung Branch)",
+        "Bandung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandung",
+        "Bandung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bandung",
+        "Panoramic City Viewpoint - Bandung"
+      ]
+    },
+    "Bangkalan": {
+      "airports": [
+        "Bangkalan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bangkalan Branch)",
+        "Bangkalan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangkalan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangkalan",
+        "Bangkalan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bangkalan",
+        "Panoramic City Viewpoint - Bangkalan"
+      ]
+    },
+    "Bangkinang": {
+      "airports": [
+        "Bangkinang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bangkinang Branch)",
+        "Bangkinang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangkinang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangkinang",
+        "Bangkinang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bangkinang",
+        "Panoramic City Viewpoint - Bangkinang"
+      ]
+    },
+    "Bangli": {
+      "airports": [
+        "Bangli International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bangli Branch)",
+        "Bangli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangli",
+        "Bangli National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bangli",
+        "Panoramic City Viewpoint - Bangli"
+      ]
+    },
+    "Banjar": {
+      "airports": [
+        "Banjar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banjar Branch)",
+        "Banjar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banjar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banjar",
+        "Banjar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banjar",
+        "Panoramic City Viewpoint - Banjar"
+      ]
+    },
+    "Banjarbaru": {
+      "airports": [
+        "Syamsudin Noor International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banjarbaru Branch)",
+        "Banjarbaru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banjarbaru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banjarbaru",
+        "Banjarbaru National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banjarbaru",
+        "Panoramic City Viewpoint - Banjarbaru"
+      ]
+    },
+    "Banjarmasin": {
+      "airports": [
+        "Banjarmasin International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banjarmasin Branch)",
+        "Banjarmasin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banjarmasin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banjarmasin",
+        "Banjarmasin National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banjarmasin",
+        "Panoramic City Viewpoint - Banjarmasin"
+      ]
+    },
+    "Banjarnegara": {
+      "airports": [
+        "Banjarnegara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banjarnegara Branch)",
+        "Banjarnegara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banjarnegara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banjarnegara",
+        "Banjarnegara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banjarnegara",
+        "Panoramic City Viewpoint - Banjarnegara"
+      ]
+    },
+    "Bantaeng": {
+      "airports": [
+        "Bantaeng International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bantaeng Branch)",
+        "Bantaeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bantaeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bantaeng",
+        "Bantaeng National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bantaeng",
+        "Panoramic City Viewpoint - Bantaeng"
+      ]
+    },
+    "Bantan": {
+      "airports": [
+        "Bantan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bantan Branch)",
+        "Bantan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bantan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bantan",
+        "Bantan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bantan",
+        "Panoramic City Viewpoint - Bantan"
+      ]
+    },
+    "Bantul": {
+      "airports": [
+        "Bantul International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bantul Branch)",
+        "Bantul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bantul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bantul",
+        "Bantul National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bantul",
+        "Panoramic City Viewpoint - Bantul"
+      ]
+    },
+    "Banyumas": {
+      "airports": [
+        "Banyumas International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banyumas Branch)",
+        "Banyumas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banyumas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banyumas",
+        "Banyumas National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banyumas",
+        "Panoramic City Viewpoint - Banyumas"
+      ]
+    },
+    "Banyuwangi": {
+      "airports": [
+        "Banyuwangi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Banyuwangi Branch)",
+        "Banyuwangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banyuwangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banyuwangi",
+        "Banyuwangi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Banyuwangi",
+        "Panoramic City Viewpoint - Banyuwangi"
+      ]
+    },
+    "Baratjaya": {
+      "airports": [
+        "Baratjaya International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Baratjaya Branch)",
+        "Baratjaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baratjaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baratjaya",
+        "Baratjaya National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Baratjaya",
+        "Panoramic City Viewpoint - Baratjaya"
+      ]
+    },
+    "Batang": {
+      "airports": [
+        "Batang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Batang Branch)",
+        "Batang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batang",
+        "Batang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Batang",
+        "Panoramic City Viewpoint - Batang"
+      ]
+    },
+    "Batu": {
+      "airports": [
+        "Batu International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Batu Branch)",
+        "Batu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu",
+        "Batu National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Batu",
+        "Panoramic City Viewpoint - Batu"
+      ]
+    },
+    "Baturaja": {
+      "airports": [
+        "Baturaja International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Baturaja Branch)",
+        "Baturaja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baturaja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baturaja",
+        "Baturaja National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Baturaja",
+        "Panoramic City Viewpoint - Baturaja"
+      ]
+    },
+    "Baubau": {
+      "airports": [
+        "Baubau International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Baubau Branch)",
+        "Baubau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baubau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baubau",
+        "Baubau National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Baubau",
+        "Panoramic City Viewpoint - Baubau"
+      ]
+    },
+    "Bekasi": {
+      "airports": [
+        "Bekasi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bekasi Branch)",
+        "Bekasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bekasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bekasi",
+        "Bekasi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bekasi",
+        "Panoramic City Viewpoint - Bekasi"
+      ]
+    },
+    "Bengkalis": {
+      "airports": [
+        "Bengkalis International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bengkalis Branch)",
+        "Bengkalis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bengkalis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bengkalis",
+        "Bengkalis National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bengkalis",
+        "Panoramic City Viewpoint - Bengkalis"
+      ]
+    },
+    "Bengkulu": {
+      "airports": [
+        "Fatmawati Soekarno Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bengkulu Branch)",
+        "Bengkulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bengkulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bengkulu",
+        "Bengkulu National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bengkulu",
+        "Panoramic City Viewpoint - Bengkulu"
+      ]
+    },
+    "Bima": {
+      "airports": [
+        "Sultan Muhammad Salahuddin Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bima Branch)",
+        "Bima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bima",
+        "Bima National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bima",
+        "Panoramic City Viewpoint - Bima"
+      ]
+    },
+    "Binjai": {
+      "airports": [
+        "Binjai International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Binjai Branch)",
+        "Binjai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binjai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binjai",
+        "Binjai National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Binjai",
+        "Panoramic City Viewpoint - Binjai"
+      ]
+    },
+    "Bitung": {
+      "airports": [
+        "Bitung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bitung Branch)",
+        "Bitung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bitung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bitung",
+        "Bitung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bitung",
+        "Panoramic City Viewpoint - Bitung"
+      ]
+    },
+    "Blitar": {
+      "airports": [
+        "Blitar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Blitar Branch)",
+        "Blitar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blitar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blitar",
+        "Blitar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Blitar",
+        "Panoramic City Viewpoint - Blitar"
+      ]
+    },
+    "Blora": {
+      "airports": [
+        "Blora International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Blora Branch)",
+        "Blora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blora",
+        "Blora National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Blora",
+        "Panoramic City Viewpoint - Blora"
+      ]
+    },
+    "Bogor": {
+      "airports": [
+        "Bogor International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bogor Branch)",
+        "Bogor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bogor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bogor",
+        "Bogor National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bogor",
+        "Panoramic City Viewpoint - Bogor"
+      ]
+    },
+    "Bojonegoro": {
+      "airports": [
+        "Bojonegoro International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bojonegoro Branch)",
+        "Bojonegoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bojonegoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bojonegoro",
+        "Bojonegoro National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bojonegoro",
+        "Panoramic City Viewpoint - Bojonegoro"
+      ]
+    },
+    "Bondowoso": {
+      "airports": [
+        "Bondowoso International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bondowoso Branch)",
+        "Bondowoso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bondowoso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bondowoso",
+        "Bondowoso National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bondowoso",
+        "Panoramic City Viewpoint - Bondowoso"
+      ]
+    },
+    "Bontang": {
+      "airports": [
+        "Bontang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bontang Branch)",
+        "Bontang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bontang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bontang",
+        "Bontang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bontang",
+        "Panoramic City Viewpoint - Bontang"
+      ]
+    },
+    "Boyolali": {
+      "airports": [
+        "Boyolali International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Boyolali Branch)",
+        "Boyolali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boyolali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boyolali",
+        "Boyolali National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Boyolali",
+        "Panoramic City Viewpoint - Boyolali"
+      ]
+    },
+    "Bukit Tinggi": {
+      "airports": [
+        "Bukit Tinggi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bukit Tinggi Branch)",
+        "Bukit Tinggi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Tinggi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Tinggi",
+        "Bukit Tinggi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bukit Tinggi",
+        "Panoramic City Viewpoint - Bukit Tinggi"
+      ]
+    },
+    "Bulukumba": {
+      "airports": [
+        "Bulukumba International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Bulukumba Branch)",
+        "Bulukumba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bulukumba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bulukumba",
+        "Bulukumba National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Bulukumba",
+        "Panoramic City Viewpoint - Bulukumba"
+      ]
+    },
+    "Buntok": {
+      "airports": [
+        "Buntok International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Buntok Branch)",
+        "Buntok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buntok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buntok",
+        "Buntok National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Buntok",
+        "Panoramic City Viewpoint - Buntok"
+      ]
+    },
+    "Cakrawala": {
+      "airports": [
+        "Cakrawala International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cakrawala Branch)",
+        "Cakrawala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cakrawala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cakrawala",
+        "Cakrawala National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cakrawala",
+        "Panoramic City Viewpoint - Cakrawala"
+      ]
+    },
+    "Cempaka": {
+      "airports": [
+        "Cempaka International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cempaka Branch)",
+        "Cempaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cempaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cempaka",
+        "Cempaka National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cempaka",
+        "Panoramic City Viewpoint - Cempaka"
+      ]
+    },
+    "Cengkareng": {
+      "airports": [
+        "Cengkareng International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cengkareng Branch)",
+        "Cengkareng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cengkareng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cengkareng",
+        "Cengkareng National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cengkareng",
+        "Panoramic City Viewpoint - Cengkareng"
+      ]
+    },
+    "Ciamis": {
+      "airports": [
+        "Ciamis International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ciamis Branch)",
+        "Ciamis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciamis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciamis",
+        "Ciamis National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ciamis",
+        "Panoramic City Viewpoint - Ciamis"
+      ]
+    },
+    "Cianjur": {
+      "airports": [
+        "Cianjur International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cianjur Branch)",
+        "Cianjur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cianjur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cianjur",
+        "Cianjur National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cianjur",
+        "Panoramic City Viewpoint - Cianjur"
+      ]
+    },
+    "Cibitung": {
+      "airports": [
+        "Cibitung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cibitung Branch)",
+        "Cibitung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cibitung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cibitung",
+        "Cibitung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cibitung",
+        "Panoramic City Viewpoint - Cibitung"
+      ]
+    },
+    "Cibubur": {
+      "airports": [
+        "Cibubur International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cibubur Branch)",
+        "Cibubur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cibubur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cibubur",
+        "Cibubur National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cibubur",
+        "Panoramic City Viewpoint - Cibubur"
+      ]
+    },
+    "Cihampelas": {
+      "airports": [
+        "Cihampelas International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cihampelas Branch)",
+        "Cihampelas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cihampelas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cihampelas",
+        "Cihampelas National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cihampelas",
+        "Panoramic City Viewpoint - Cihampelas"
+      ]
+    },
+    "Cikarang": {
+      "airports": [
+        "Cikarang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cikarang Branch)",
+        "Cikarang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cikarang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cikarang",
+        "Cikarang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cikarang",
+        "Panoramic City Viewpoint - Cikarang"
+      ]
+    },
+    "Cikini": {
+      "airports": [
+        "Cikini International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cikini Branch)",
+        "Cikini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cikini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cikini",
+        "Cikini National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cikini",
+        "Panoramic City Viewpoint - Cikini"
+      ]
+    },
+    "Cilacap": {
+      "airports": [
+        "Tunggul Wulung Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cilacap Branch)",
+        "Cilacap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cilacap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cilacap",
+        "Cilacap National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cilacap",
+        "Panoramic City Viewpoint - Cilacap"
+      ]
+    },
+    "Cilegon": {
+      "airports": [
+        "Cilegon International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cilegon Branch)",
+        "Cilegon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cilegon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cilegon",
+        "Cilegon National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cilegon",
+        "Panoramic City Viewpoint - Cilegon"
+      ]
+    },
+    "Cilincing": {
+      "airports": [
+        "Cilincing International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cilincing Branch)",
+        "Cilincing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cilincing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cilincing",
+        "Cilincing National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cilincing",
+        "Panoramic City Viewpoint - Cilincing"
+      ]
+    },
+    "Cimahi": {
+      "airports": [
+        "Cimahi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cimahi Branch)",
+        "Cimahi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cimahi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cimahi",
+        "Cimahi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cimahi",
+        "Panoramic City Viewpoint - Cimahi"
+      ]
+    },
+    "Cimanggis": {
+      "airports": [
+        "Cimanggis International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cimanggis Branch)",
+        "Cimanggis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cimanggis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cimanggis",
+        "Cimanggis National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cimanggis",
+        "Panoramic City Viewpoint - Cimanggis"
+      ]
+    },
+    "Cipinanglatihan": {
+      "airports": [
+        "Cipinanglatihan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cipinanglatihan Branch)",
+        "Cipinanglatihan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cipinanglatihan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cipinanglatihan",
+        "Cipinanglatihan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cipinanglatihan",
+        "Panoramic City Viewpoint - Cipinanglatihan"
+      ]
+    },
+    "Ciputat": {
+      "airports": [
+        "Ciputat International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ciputat Branch)",
+        "Ciputat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciputat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciputat",
+        "Ciputat National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ciputat",
+        "Panoramic City Viewpoint - Ciputat"
+      ]
+    },
+    "Cirebon": {
+      "airports": [
+        "Cirebon International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Cirebon Branch)",
+        "Cirebon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cirebon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cirebon",
+        "Cirebon National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Cirebon",
+        "Panoramic City Viewpoint - Cirebon"
+      ]
+    },
+    "Citeureup": {
+      "airports": [
+        "Citeureup International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Citeureup Branch)",
+        "Citeureup Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Citeureup"
+      ],
+      "touristSpots": [
+        "Historic Downtown Citeureup",
+        "Citeureup National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Citeureup",
+        "Panoramic City Viewpoint - Citeureup"
+      ]
+    },
+    "Darmaga": {
+      "airports": [
+        "Darmaga International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Darmaga Branch)",
+        "Darmaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darmaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darmaga",
+        "Darmaga National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Darmaga",
+        "Panoramic City Viewpoint - Darmaga"
+      ]
+    },
+    "Darussalam": {
+      "airports": [
+        "Darussalam International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Darussalam Branch)",
+        "Darussalam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darussalam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darussalam",
+        "Darussalam National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Darussalam",
+        "Panoramic City Viewpoint - Darussalam"
+      ]
+    },
+    "Demak": {
+      "airports": [
+        "Demak International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Demak Branch)",
+        "Demak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Demak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Demak",
+        "Demak National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Demak",
+        "Panoramic City Viewpoint - Demak"
+      ]
+    },
+    "Denpasar": {
+      "airports": [
+        "Denpasar I Gusti Ngurah Rai International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Denpasar Branch)",
+        "Denpasar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Denpasar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Denpasar",
+        "Denpasar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Denpasar",
+        "Panoramic City Viewpoint - Denpasar"
+      ]
+    },
+    "Depok": {
+      "airports": [
+        "Depok International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Depok Branch)",
+        "Depok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Depok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Depok",
+        "Depok National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Depok",
+        "Panoramic City Viewpoint - Depok"
+      ]
+    },
+    "Depok Jaya": {
+      "airports": [
+        "Depok Jaya International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Depok Jaya Branch)",
+        "Depok Jaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Depok Jaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Depok Jaya",
+        "Depok Jaya National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Depok Jaya",
+        "Panoramic City Viewpoint - Depok Jaya"
+      ]
+    },
+    "Dumai": {
+      "airports": [
+        "Pinang Kampai Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Dumai Branch)",
+        "Dumai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dumai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dumai",
+        "Dumai National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Dumai",
+        "Panoramic City Viewpoint - Dumai"
+      ]
+    },
+    "Duren": {
+      "airports": [
+        "Duren International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Duren Branch)",
+        "Duren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duren",
+        "Duren National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Duren",
+        "Panoramic City Viewpoint - Duren"
+      ]
+    },
+    "Duri": {
+      "airports": [
+        "Duri International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Duri Branch)",
+        "Duri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duri",
+        "Duri National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Duri",
+        "Panoramic City Viewpoint - Duri"
+      ]
+    },
+    "Gandul": {
+      "airports": [
+        "Gandul International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gandul Branch)",
+        "Gandul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gandul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gandul",
+        "Gandul National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gandul",
+        "Panoramic City Viewpoint - Gandul"
+      ]
+    },
+    "Garut": {
+      "airports": [
+        "Garut International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Garut Branch)",
+        "Garut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Garut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Garut",
+        "Garut National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Garut",
+        "Panoramic City Viewpoint - Garut"
+      ]
+    },
+    "Gedung": {
+      "airports": [
+        "Gedung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gedung Branch)",
+        "Gedung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gedung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gedung",
+        "Gedung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gedung",
+        "Panoramic City Viewpoint - Gedung"
+      ]
+    },
+    "Gianyar": {
+      "airports": [
+        "Gianyar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gianyar Branch)",
+        "Gianyar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gianyar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gianyar",
+        "Gianyar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gianyar",
+        "Panoramic City Viewpoint - Gianyar"
+      ]
+    },
+    "Gorontalo": {
+      "airports": [
+        "Gorontalo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gorontalo Branch)",
+        "Gorontalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorontalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorontalo",
+        "Gorontalo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gorontalo",
+        "Panoramic City Viewpoint - Gorontalo"
+      ]
+    },
+    "Gresik": {
+      "airports": [
+        "Gresik International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gresik Branch)",
+        "Gresik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gresik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gresik",
+        "Gresik National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gresik",
+        "Panoramic City Viewpoint - Gresik"
+      ]
+    },
+    "Guntung": {
+      "airports": [
+        "Guntung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Guntung Branch)",
+        "Guntung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guntung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guntung",
+        "Guntung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Guntung",
+        "Panoramic City Viewpoint - Guntung"
+      ]
+    },
+    "Gunungsitoli": {
+      "airports": [
+        "Binaka Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Gunungsitoli Branch)",
+        "Gunungsitoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gunungsitoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gunungsitoli",
+        "Gunungsitoli National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Gunungsitoli",
+        "Panoramic City Viewpoint - Gunungsitoli"
+      ]
+    },
+    "Holis": {
+      "airports": [
+        "Holis International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Holis Branch)",
+        "Holis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holis",
+        "Holis National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Holis",
+        "Panoramic City Viewpoint - Holis"
+      ]
+    },
+    "Indo": {
+      "airports": [
+        "Indo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Indo Branch)",
+        "Indo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Indo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Indo",
+        "Indo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Indo",
+        "Panoramic City Viewpoint - Indo"
+      ]
+    },
+    "Indramayu": {
+      "airports": [
+        "Indramayu International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Indramayu Branch)",
+        "Indramayu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Indramayu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Indramayu",
+        "Indramayu National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Indramayu",
+        "Panoramic City Viewpoint - Indramayu"
+      ]
+    },
+    "Jagakarsa": {
+      "airports": [
+        "Jagakarsa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jagakarsa Branch)",
+        "Jagakarsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jagakarsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jagakarsa",
+        "Jagakarsa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jagakarsa",
+        "Panoramic City Viewpoint - Jagakarsa"
+      ]
+    },
+    "Jakarta": {
+      "airports": [
+        "Halim Perdanakusuma International Airport",
+        "Soekarno-Hatta International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jakarta Branch)",
+        "Jakarta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jakarta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jakarta",
+        "Jakarta National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jakarta",
+        "Panoramic City Viewpoint - Jakarta"
+      ]
+    },
+    "Jambi City": {
+      "airports": [
+        "Jambi City International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jambi City Branch)",
+        "Jambi City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jambi City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jambi City",
+        "Jambi City National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jambi City",
+        "Panoramic City Viewpoint - Jambi City"
+      ]
+    },
+    "Jayapura": {
+      "airports": [
+        "Jayapura International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jayapura Branch)",
+        "Jayapura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jayapura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jayapura",
+        "Jayapura National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jayapura",
+        "Panoramic City Viewpoint - Jayapura"
+      ]
+    },
+    "Jember": {
+      "airports": [
+        "Jember International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jember Branch)",
+        "Jember Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jember"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jember",
+        "Jember National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jember",
+        "Panoramic City Viewpoint - Jember"
+      ]
+    },
+    "Jepara": {
+      "airports": [
+        "Jepara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jepara Branch)",
+        "Jepara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jepara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jepara",
+        "Jepara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jepara",
+        "Panoramic City Viewpoint - Jepara"
+      ]
+    },
+    "Jimbaran": {
+      "airports": [
+        "Jimbaran International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jimbaran Branch)",
+        "Jimbaran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jimbaran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jimbaran",
+        "Jimbaran National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jimbaran",
+        "Panoramic City Viewpoint - Jimbaran"
+      ]
+    },
+    "Jombang": {
+      "airports": [
+        "Jombang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Jombang Branch)",
+        "Jombang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jombang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jombang",
+        "Jombang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Jombang",
+        "Panoramic City Viewpoint - Jombang"
+      ]
+    },
+    "Kabanjahe": {
+      "airports": [
+        "Kabanjahe International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kabanjahe Branch)",
+        "Kabanjahe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabanjahe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabanjahe",
+        "Kabanjahe National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kabanjahe",
+        "Panoramic City Viewpoint - Kabanjahe"
+      ]
+    },
+    "Kalideres": {
+      "airports": [
+        "Kalideres International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kalideres Branch)",
+        "Kalideres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalideres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalideres",
+        "Kalideres National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kalideres",
+        "Panoramic City Viewpoint - Kalideres"
+      ]
+    },
+    "Kalimantan": {
+      "airports": [
+        "Kalimantan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kalimantan Branch)",
+        "Kalimantan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalimantan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalimantan",
+        "Kalimantan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kalimantan",
+        "Panoramic City Viewpoint - Kalimantan"
+      ]
+    },
+    "Kandangan": {
+      "airports": [
+        "Kandangan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kandangan Branch)",
+        "Kandangan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kandangan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandangan",
+        "Kandangan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kandangan",
+        "Panoramic City Viewpoint - Kandangan"
+      ]
+    },
+    "Karanganyar": {
+      "airports": [
+        "Karanganyar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Karanganyar Branch)",
+        "Karanganyar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karanganyar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karanganyar",
+        "Karanganyar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Karanganyar",
+        "Panoramic City Viewpoint - Karanganyar"
+      ]
+    },
+    "Karawang": {
+      "airports": [
+        "Karawang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Karawang Branch)",
+        "Karawang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karawang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karawang",
+        "Karawang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Karawang",
+        "Panoramic City Viewpoint - Karawang"
+      ]
+    },
+    "Kartasura": {
+      "airports": [
+        "Kartasura International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kartasura Branch)",
+        "Kartasura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kartasura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kartasura",
+        "Kartasura National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kartasura",
+        "Panoramic City Viewpoint - Kartasura"
+      ]
+    },
+    "Kebayoran Baru": {
+      "airports": [
+        "Kebayoran Baru International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kebayoran Baru Branch)",
+        "Kebayoran Baru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kebayoran Baru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kebayoran Baru",
+        "Kebayoran Baru National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kebayoran Baru",
+        "Panoramic City Viewpoint - Kebayoran Baru"
+      ]
+    },
+    "Kebayoran Lama Selatan": {
+      "airports": [
+        "Kebayoran Lama Selatan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kebayoran Lama Selatan Branch)",
+        "Kebayoran Lama Selatan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kebayoran Lama Selatan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kebayoran Lama Selatan",
+        "Kebayoran Lama Selatan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kebayoran Lama Selatan",
+        "Panoramic City Viewpoint - Kebayoran Lama Selatan"
+      ]
+    },
+    "Kebumen": {
+      "airports": [
+        "Kebumen International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kebumen Branch)",
+        "Kebumen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kebumen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kebumen",
+        "Kebumen National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kebumen",
+        "Panoramic City Viewpoint - Kebumen"
+      ]
+    },
+    "Kediri": {
+      "airports": [
+        "Dhoho International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kediri Branch)",
+        "Kediri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kediri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kediri",
+        "Kediri National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kediri",
+        "Panoramic City Viewpoint - Kediri"
+      ]
+    },
+    "Kelapa Dua": {
+      "airports": [
+        "Kelapa Dua International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kelapa Dua Branch)",
+        "Kelapa Dua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kelapa Dua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kelapa Dua",
+        "Kelapa Dua National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kelapa Dua",
+        "Panoramic City Viewpoint - Kelapa Dua"
+      ]
+    },
+    "Kemang": {
+      "airports": [
+        "Kemang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kemang Branch)",
+        "Kemang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kemang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kemang",
+        "Kemang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kemang",
+        "Panoramic City Viewpoint - Kemang"
+      ]
+    },
+    "Kendal": {
+      "airports": [
+        "Kendal International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kendal Branch)",
+        "Kendal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kendal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kendal",
+        "Kendal National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kendal",
+        "Panoramic City Viewpoint - Kendal"
+      ]
+    },
+    "Kepanjen": {
+      "airports": [
+        "Kepanjen International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kepanjen Branch)",
+        "Kepanjen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kepanjen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kepanjen",
+        "Kepanjen National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kepanjen",
+        "Panoramic City Viewpoint - Kepanjen"
+      ]
+    },
+    "Kerinci": {
+      "airports": [
+        "Kerinci International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kerinci Branch)",
+        "Kerinci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerinci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerinci",
+        "Kerinci National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kerinci",
+        "Panoramic City Viewpoint - Kerinci"
+      ]
+    },
+    "Kerobokan": {
+      "airports": [
+        "Kerobokan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kerobokan Branch)",
+        "Kerobokan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerobokan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerobokan",
+        "Kerobokan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kerobokan",
+        "Panoramic City Viewpoint - Kerobokan"
+      ]
+    },
+    "Klaten": {
+      "airports": [
+        "Klaten International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Klaten Branch)",
+        "Klaten Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klaten"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klaten",
+        "Klaten National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Klaten",
+        "Panoramic City Viewpoint - Klaten"
+      ]
+    },
+    "Kopeng": {
+      "airports": [
+        "Kopeng International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kopeng Branch)",
+        "Kopeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kopeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kopeng",
+        "Kopeng National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kopeng",
+        "Panoramic City Viewpoint - Kopeng"
+      ]
+    },
+    "Kota": {
+      "airports": [
+        "Kota International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kota Branch)",
+        "Kota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota",
+        "Kota National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kota",
+        "Panoramic City Viewpoint - Kota"
+      ]
+    },
+    "Kudus": {
+      "airports": [
+        "Kudus International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kudus Branch)",
+        "Kudus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kudus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kudus",
+        "Kudus National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kudus",
+        "Panoramic City Viewpoint - Kudus"
+      ]
+    },
+    "Kulon": {
+      "airports": [
+        "Kulon International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kulon Branch)",
+        "Kulon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kulon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kulon",
+        "Kulon National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kulon",
+        "Panoramic City Viewpoint - Kulon"
+      ]
+    },
+    "Kuningan": {
+      "airports": [
+        "Kuningan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kuningan Branch)",
+        "Kuningan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuningan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuningan",
+        "Kuningan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kuningan",
+        "Panoramic City Viewpoint - Kuningan"
+      ]
+    },
+    "Kupang": {
+      "airports": [
+        "El Tari Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kupang Branch)",
+        "Kupang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kupang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kupang",
+        "Kupang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kupang",
+        "Panoramic City Viewpoint - Kupang"
+      ]
+    },
+    "Kuta": {
+      "airports": [
+        "Kuta International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Kuta Branch)",
+        "Kuta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuta",
+        "Kuta National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Kuta",
+        "Panoramic City Viewpoint - Kuta"
+      ]
+    },
+    "Lamongan": {
+      "airports": [
+        "Lamongan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lamongan Branch)",
+        "Lamongan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamongan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamongan",
+        "Lamongan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lamongan",
+        "Panoramic City Viewpoint - Lamongan"
+      ]
+    },
+    "Lampeong": {
+      "airports": [
+        "Lampeong International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lampeong Branch)",
+        "Lampeong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lampeong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lampeong",
+        "Lampeong National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lampeong",
+        "Panoramic City Viewpoint - Lampeong"
+      ]
+    },
+    "Langsa": {
+      "airports": [
+        "Langsa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Langsa Branch)",
+        "Langsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Langsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Langsa",
+        "Langsa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Langsa",
+        "Panoramic City Viewpoint - Langsa"
+      ]
+    },
+    "Lapan": {
+      "airports": [
+        "Lapan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lapan Branch)",
+        "Lapan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lapan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lapan",
+        "Lapan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lapan",
+        "Panoramic City Viewpoint - Lapan"
+      ]
+    },
+    "Lawang": {
+      "airports": [
+        "Lawang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lawang Branch)",
+        "Lawang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lawang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lawang",
+        "Lawang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lawang",
+        "Panoramic City Viewpoint - Lawang"
+      ]
+    },
+    "Lestari": {
+      "airports": [
+        "Lestari International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lestari Branch)",
+        "Lestari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lestari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lestari",
+        "Lestari National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lestari",
+        "Panoramic City Viewpoint - Lestari"
+      ]
+    },
+    "Lhokseumawe": {
+      "airports": [
+        "Lhokseumawe International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lhokseumawe Branch)",
+        "Lhokseumawe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lhokseumawe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lhokseumawe",
+        "Lhokseumawe National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lhokseumawe",
+        "Panoramic City Viewpoint - Lhokseumawe"
+      ]
+    },
+    "Lubuk Pakam": {
+      "airports": [
+        "Lubuk Pakam International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lubuk Pakam Branch)",
+        "Lubuk Pakam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubuk Pakam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubuk Pakam",
+        "Lubuk Pakam National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lubuk Pakam",
+        "Panoramic City Viewpoint - Lubuk Pakam"
+      ]
+    },
+    "Lumajang": {
+      "airports": [
+        "Lumajang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Lumajang Branch)",
+        "Lumajang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lumajang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lumajang",
+        "Lumajang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Lumajang",
+        "Panoramic City Viewpoint - Lumajang"
+      ]
+    },
+    "Madiun": {
+      "airports": [
+        "Madiun International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Madiun Branch)",
+        "Madiun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madiun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madiun",
+        "Madiun National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Madiun",
+        "Panoramic City Viewpoint - Madiun"
+      ]
+    },
+    "Magelang": {
+      "airports": [
+        "Magelang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Magelang Branch)",
+        "Magelang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magelang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magelang",
+        "Magelang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Magelang",
+        "Panoramic City Viewpoint - Magelang"
+      ]
+    },
+    "Magetan": {
+      "airports": [
+        "Magetan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Magetan Branch)",
+        "Magetan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magetan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magetan",
+        "Magetan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Magetan",
+        "Panoramic City Viewpoint - Magetan"
+      ]
+    },
+    "Mail": {
+      "airports": [
+        "Mail International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mail Branch)",
+        "Mail Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mail"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mail",
+        "Mail National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mail",
+        "Panoramic City Viewpoint - Mail"
+      ]
+    },
+    "Majalengka": {
+      "airports": [
+        "Majalengka International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Majalengka Branch)",
+        "Majalengka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Majalengka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Majalengka",
+        "Majalengka National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Majalengka",
+        "Panoramic City Viewpoint - Majalengka"
+      ]
+    },
+    "Makassar": {
+      "airports": [
+        "Sultan Hasanuddin International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Makassar Branch)",
+        "Makassar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makassar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makassar",
+        "Makassar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Makassar",
+        "Panoramic City Viewpoint - Makassar"
+      ]
+    },
+    "Malang": {
+      "airports": [
+        "Abdul Rachman Saleh Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Malang Branch)",
+        "Malang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malang",
+        "Malang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Malang",
+        "Panoramic City Viewpoint - Malang"
+      ]
+    },
+    "Mamuju": {
+      "airports": [
+        "Mamuju International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mamuju Branch)",
+        "Mamuju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamuju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamuju",
+        "Mamuju National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mamuju",
+        "Panoramic City Viewpoint - Mamuju"
+      ]
+    },
+    "Manado": {
+      "airports": [
+        "Sam Ratulangi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Manado Branch)",
+        "Manado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manado",
+        "Manado National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Manado",
+        "Panoramic City Viewpoint - Manado"
+      ]
+    },
+    "Maros": {
+      "airports": [
+        "Maros International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Maros Branch)",
+        "Maros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maros",
+        "Maros National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Maros",
+        "Panoramic City Viewpoint - Maros"
+      ]
+    },
+    "Mataram": {
+      "airports": [
+        "Mataram International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mataram Branch)",
+        "Mataram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mataram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mataram",
+        "Mataram National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mataram",
+        "Panoramic City Viewpoint - Mataram"
+      ]
+    },
+    "Medan": {
+      "airports": [
+        "Soewondo Air Force Base"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Medan Branch)",
+        "Medan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medan",
+        "Medan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Medan",
+        "Panoramic City Viewpoint - Medan"
+      ]
+    },
+    "Mega": {
+      "airports": [
+        "Mega International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mega Branch)",
+        "Mega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mega",
+        "Mega National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mega",
+        "Panoramic City Viewpoint - Mega"
+      ]
+    },
+    "Menara": {
+      "airports": [
+        "Menara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Menara Branch)",
+        "Menara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menara",
+        "Menara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Menara",
+        "Panoramic City Viewpoint - Menara"
+      ]
+    },
+    "Menteng": {
+      "airports": [
+        "Menteng International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Menteng Branch)",
+        "Menteng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menteng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menteng",
+        "Menteng National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Menteng",
+        "Panoramic City Viewpoint - Menteng"
+      ]
+    },
+    "Mojoagung": {
+      "airports": [
+        "Mojoagung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mojoagung Branch)",
+        "Mojoagung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mojoagung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mojoagung",
+        "Mojoagung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mojoagung",
+        "Panoramic City Viewpoint - Mojoagung"
+      ]
+    },
+    "Mojokerto": {
+      "airports": [
+        "Mojokerto International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Mojokerto Branch)",
+        "Mojokerto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mojokerto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mojokerto",
+        "Mojokerto National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Mojokerto",
+        "Panoramic City Viewpoint - Mojokerto"
+      ]
+    },
+    "Muntilan": {
+      "airports": [
+        "Muntilan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Muntilan Branch)",
+        "Muntilan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muntilan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muntilan",
+        "Muntilan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Muntilan",
+        "Panoramic City Viewpoint - Muntilan"
+      ]
+    },
+    "Negara": {
+      "airports": [
+        "Husein Sastranegara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Negara Branch)",
+        "Negara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Negara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Negara",
+        "Negara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Negara",
+        "Panoramic City Viewpoint - Negara"
+      ]
+    },
+    "Negeribesar": {
+      "airports": [
+        "Negeribesar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Negeribesar Branch)",
+        "Negeribesar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Negeribesar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Negeribesar",
+        "Negeribesar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Negeribesar",
+        "Panoramic City Viewpoint - Negeribesar"
+      ]
+    },
+    "Nganjuk": {
+      "airports": [
+        "Nganjuk International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Nganjuk Branch)",
+        "Nganjuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nganjuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nganjuk",
+        "Nganjuk National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Nganjuk",
+        "Panoramic City Viewpoint - Nganjuk"
+      ]
+    },
+    "Ngawi": {
+      "airports": [
+        "Ngawi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ngawi Branch)",
+        "Ngawi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngawi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngawi",
+        "Ngawi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ngawi",
+        "Panoramic City Viewpoint - Ngawi"
+      ]
+    },
+    "Nusa": {
+      "airports": [
+        "Nusa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Nusa Branch)",
+        "Nusa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nusa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nusa",
+        "Nusa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Nusa",
+        "Panoramic City Viewpoint - Nusa"
+      ]
+    },
+    "Nusa Dua": {
+      "airports": [
+        "Nusa Dua International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Nusa Dua Branch)",
+        "Nusa Dua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nusa Dua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nusa Dua",
+        "Nusa Dua National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Nusa Dua",
+        "Panoramic City Viewpoint - Nusa Dua"
+      ]
+    },
+    "Nusantara": {
+      "airports": [
+        "Nusantara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Nusantara Branch)",
+        "Nusantara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nusantara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nusantara",
+        "Nusantara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Nusantara",
+        "Panoramic City Viewpoint - Nusantara"
+      ]
+    },
+    "Pacitan": {
+      "airports": [
+        "Pacitan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pacitan Branch)",
+        "Pacitan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pacitan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pacitan",
+        "Pacitan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pacitan",
+        "Panoramic City Viewpoint - Pacitan"
+      ]
+    },
+    "Padang": {
+      "airports": [
+        "Tabing Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Padang Branch)",
+        "Padang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Padang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Padang",
+        "Padang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Padang",
+        "Panoramic City Viewpoint - Padang"
+      ]
+    },
+    "Palaihari": {
+      "airports": [
+        "Palaihari International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Palaihari Branch)",
+        "Palaihari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palaihari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palaihari",
+        "Palaihari National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Palaihari",
+        "Panoramic City Viewpoint - Palaihari"
+      ]
+    },
+    "Palangka": {
+      "airports": [
+        "Palangka International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Palangka Branch)",
+        "Palangka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palangka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palangka",
+        "Palangka National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Palangka",
+        "Panoramic City Viewpoint - Palangka"
+      ]
+    },
+    "Palangkaraya": {
+      "airports": [
+        "Tjilik Riwut Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Palangkaraya Branch)",
+        "Palangkaraya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palangkaraya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palangkaraya",
+        "Palangkaraya National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Palangkaraya",
+        "Panoramic City Viewpoint - Palangkaraya"
+      ]
+    },
+    "Palembang": {
+      "airports": [
+        "Sultan Mahmud Badaruddin II Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Palembang Branch)",
+        "Palembang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palembang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palembang",
+        "Palembang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Palembang",
+        "Panoramic City Viewpoint - Palembang"
+      ]
+    },
+    "Palu": {
+      "airports": [
+        "Mutiara - SIS Al-Jufrie Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Palu Branch)",
+        "Palu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palu",
+        "Palu National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Palu",
+        "Panoramic City Viewpoint - Palu"
+      ]
+    },
+    "Pamekasan": {
+      "airports": [
+        "Pamekasan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pamekasan Branch)",
+        "Pamekasan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pamekasan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pamekasan",
+        "Pamekasan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pamekasan",
+        "Panoramic City Viewpoint - Pamekasan"
+      ]
+    },
+    "Pamulang": {
+      "airports": [
+        "Pamulang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pamulang Branch)",
+        "Pamulang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pamulang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pamulang",
+        "Pamulang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pamulang",
+        "Panoramic City Viewpoint - Pamulang"
+      ]
+    },
+    "Panasuan": {
+      "airports": [
+        "Panasuan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Panasuan Branch)",
+        "Panasuan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panasuan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panasuan",
+        "Panasuan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Panasuan",
+        "Panoramic City Viewpoint - Panasuan"
+      ]
+    },
+    "Pandeglang": {
+      "airports": [
+        "Pandeglang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pandeglang Branch)",
+        "Pandeglang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pandeglang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pandeglang",
+        "Pandeglang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pandeglang",
+        "Panoramic City Viewpoint - Pandeglang"
+      ]
+    },
+    "Pangaturan": {
+      "airports": [
+        "Pangaturan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pangaturan Branch)",
+        "Pangaturan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pangaturan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pangaturan",
+        "Pangaturan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pangaturan",
+        "Panoramic City Viewpoint - Pangaturan"
+      ]
+    },
+    "Parakan": {
+      "airports": [
+        "Parakan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Parakan Branch)",
+        "Parakan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parakan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parakan",
+        "Parakan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Parakan",
+        "Panoramic City Viewpoint - Parakan"
+      ]
+    },
+    "Pare": {
+      "airports": [
+        "Pare International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pare Branch)",
+        "Pare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pare",
+        "Pare National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pare",
+        "Panoramic City Viewpoint - Pare"
+      ]
+    },
+    "Parman": {
+      "airports": [
+        "Parman International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Parman Branch)",
+        "Parman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parman",
+        "Parman National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Parman",
+        "Panoramic City Viewpoint - Parman"
+      ]
+    },
+    "Pasuruan": {
+      "airports": [
+        "Pasuruan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pasuruan Branch)",
+        "Pasuruan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasuruan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasuruan",
+        "Pasuruan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pasuruan",
+        "Panoramic City Viewpoint - Pasuruan"
+      ]
+    },
+    "Patam": {
+      "airports": [
+        "Patam International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Patam Branch)",
+        "Patam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Patam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Patam",
+        "Patam National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Patam",
+        "Panoramic City Viewpoint - Patam"
+      ]
+    },
+    "Pati": {
+      "airports": [
+        "Depati Amir Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pati Branch)",
+        "Pati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pati",
+        "Pati National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pati",
+        "Panoramic City Viewpoint - Pati"
+      ]
+    },
+    "Payakumbuh": {
+      "airports": [
+        "Payakumbuh International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Payakumbuh Branch)",
+        "Payakumbuh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Payakumbuh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Payakumbuh",
+        "Payakumbuh National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Payakumbuh",
+        "Panoramic City Viewpoint - Payakumbuh"
+      ]
+    },
+    "Pekalongan": {
+      "airports": [
+        "Pekalongan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pekalongan Branch)",
+        "Pekalongan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pekalongan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pekalongan",
+        "Pekalongan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pekalongan",
+        "Panoramic City Viewpoint - Pekalongan"
+      ]
+    },
+    "Pekan": {
+      "airports": [
+        "Pekan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pekan Branch)",
+        "Pekan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pekan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pekan",
+        "Pekan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pekan",
+        "Panoramic City Viewpoint - Pekan"
+      ]
+    },
+    "Pekanbaru": {
+      "airports": [
+        "Sultan Syarif Kasim II International Airport / Roesmin Nurjadin AFB"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pekanbaru Branch)",
+        "Pekanbaru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pekanbaru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pekanbaru",
+        "Pekanbaru National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pekanbaru",
+        "Panoramic City Viewpoint - Pekanbaru"
+      ]
+    },
+    "Pemalang": {
+      "airports": [
+        "Pemalang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pemalang Branch)",
+        "Pemalang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pemalang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pemalang",
+        "Pemalang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pemalang",
+        "Panoramic City Viewpoint - Pemalang"
+      ]
+    },
+    "Pematangsiantar": {
+      "airports": [
+        "Pematangsiantar International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pematangsiantar Branch)",
+        "Pematangsiantar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pematangsiantar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pematangsiantar",
+        "Pematangsiantar National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pematangsiantar",
+        "Panoramic City Viewpoint - Pematangsiantar"
+      ]
+    },
+    "Polerejo": {
+      "airports": [
+        "Polerejo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Polerejo Branch)",
+        "Polerejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polerejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polerejo",
+        "Polerejo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Polerejo",
+        "Panoramic City Viewpoint - Polerejo"
+      ]
+    },
+    "Pondok": {
+      "airports": [
+        "Pondok International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pondok Branch)",
+        "Pondok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pondok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pondok",
+        "Pondok National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pondok",
+        "Panoramic City Viewpoint - Pondok"
+      ]
+    },
+    "Ponorogo": {
+      "airports": [
+        "Ponorogo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ponorogo Branch)",
+        "Ponorogo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ponorogo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ponorogo",
+        "Ponorogo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ponorogo",
+        "Panoramic City Viewpoint - Ponorogo"
+      ]
+    },
+    "Pontianak": {
+      "airports": [
+        "Supadio International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pontianak Branch)",
+        "Pontianak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pontianak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pontianak",
+        "Pontianak National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pontianak",
+        "Panoramic City Viewpoint - Pontianak"
+      ]
+    },
+    "Porsea": {
+      "airports": [
+        "Porsea International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Porsea Branch)",
+        "Porsea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porsea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porsea",
+        "Porsea National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Porsea",
+        "Panoramic City Viewpoint - Porsea"
+      ]
+    },
+    "Poso": {
+      "airports": [
+        "Poso International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Poso Branch)",
+        "Poso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poso",
+        "Poso National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Poso",
+        "Panoramic City Viewpoint - Poso"
+      ]
+    },
+    "Probolinggo": {
+      "airports": [
+        "Probolinggo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Probolinggo Branch)",
+        "Probolinggo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Probolinggo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Probolinggo",
+        "Probolinggo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Probolinggo",
+        "Panoramic City Viewpoint - Probolinggo"
+      ]
+    },
+    "Purbalingga": {
+      "airports": [
+        "Purbalingga International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Purbalingga Branch)",
+        "Purbalingga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purbalingga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purbalingga",
+        "Purbalingga National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Purbalingga",
+        "Panoramic City Viewpoint - Purbalingga"
+      ]
+    },
+    "Purwakarta": {
+      "airports": [
+        "Purwakarta International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Purwakarta Branch)",
+        "Purwakarta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purwakarta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purwakarta",
+        "Purwakarta National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Purwakarta",
+        "Panoramic City Viewpoint - Purwakarta"
+      ]
+    },
+    "Purwodadi Grobogan": {
+      "airports": [
+        "Purwodadi Grobogan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Purwodadi Grobogan Branch)",
+        "Purwodadi Grobogan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purwodadi Grobogan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purwodadi Grobogan",
+        "Purwodadi Grobogan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Purwodadi Grobogan",
+        "Panoramic City Viewpoint - Purwodadi Grobogan"
+      ]
+    },
+    "Purwokerto": {
+      "airports": [
+        "Purwokerto International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Purwokerto Branch)",
+        "Purwokerto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purwokerto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purwokerto",
+        "Purwokerto National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Purwokerto",
+        "Panoramic City Viewpoint - Purwokerto"
+      ]
+    },
+    "Purworejo": {
+      "airports": [
+        "Purworejo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Purworejo Branch)",
+        "Purworejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purworejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purworejo",
+        "Purworejo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Purworejo",
+        "Panoramic City Viewpoint - Purworejo"
+      ]
+    },
+    "Pusat": {
+      "airports": [
+        "Pusat International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Pusat Branch)",
+        "Pusat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pusat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pusat",
+        "Pusat National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Pusat",
+        "Panoramic City Viewpoint - Pusat"
+      ]
+    },
+    "Riau": {
+      "airports": [
+        "Riau International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Riau Branch)",
+        "Riau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riau",
+        "Riau National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Riau",
+        "Panoramic City Viewpoint - Riau"
+      ]
+    },
+    "Salatiga": {
+      "airports": [
+        "Salatiga International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Salatiga Branch)",
+        "Salatiga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salatiga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salatiga",
+        "Salatiga National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Salatiga",
+        "Panoramic City Viewpoint - Salatiga"
+      ]
+    },
+    "Samarinda": {
+      "airports": [
+        "Aji Pangeran Tumenggung Pranoto International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Samarinda Branch)",
+        "Samarinda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samarinda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samarinda",
+        "Samarinda National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Samarinda",
+        "Panoramic City Viewpoint - Samarinda"
+      ]
+    },
+    "Sampang": {
+      "airports": [
+        "Sampang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sampang Branch)",
+        "Sampang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sampang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sampang",
+        "Sampang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sampang",
+        "Panoramic City Viewpoint - Sampang"
+      ]
+    },
+    "Sampit": {
+      "airports": [
+        "Sampit International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sampit Branch)",
+        "Sampit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sampit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sampit",
+        "Sampit National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sampit",
+        "Panoramic City Viewpoint - Sampit"
+      ]
+    },
+    "Sangereng": {
+      "airports": [
+        "Sangereng International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sangereng Branch)",
+        "Sangereng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sangereng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sangereng",
+        "Sangereng National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sangereng",
+        "Panoramic City Viewpoint - Sangereng"
+      ]
+    },
+    "Sanur": {
+      "airports": [
+        "Sanur International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sanur Branch)",
+        "Sanur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanur",
+        "Sanur National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sanur",
+        "Panoramic City Viewpoint - Sanur"
+      ]
+    },
+    "Sejahtera": {
+      "airports": [
+        "Sejahtera International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sejahtera Branch)",
+        "Sejahtera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sejahtera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sejahtera",
+        "Sejahtera National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sejahtera",
+        "Panoramic City Viewpoint - Sejahtera"
+      ]
+    },
+    "Sekupang": {
+      "airports": [
+        "Sekupang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sekupang Branch)",
+        "Sekupang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sekupang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sekupang",
+        "Sekupang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sekupang",
+        "Panoramic City Viewpoint - Sekupang"
+      ]
+    },
+    "Selatan": {
+      "airports": [
+        "Selatan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Selatan Branch)",
+        "Selatan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selatan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selatan",
+        "Selatan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Selatan",
+        "Panoramic City Viewpoint - Selatan"
+      ]
+    },
+    "Selong": {
+      "airports": [
+        "Selong International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Selong Branch)",
+        "Selong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selong",
+        "Selong National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Selong",
+        "Panoramic City Viewpoint - Selong"
+      ]
+    },
+    "Semarang": {
+      "airports": [
+        "Jenderal Ahmad Yani Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Semarang Branch)",
+        "Semarang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semarang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semarang",
+        "Semarang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Semarang",
+        "Panoramic City Viewpoint - Semarang"
+      ]
+    },
+    "Sengkang": {
+      "airports": [
+        "Sengkang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sengkang Branch)",
+        "Sengkang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sengkang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sengkang",
+        "Sengkang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sengkang",
+        "Panoramic City Viewpoint - Sengkang"
+      ]
+    },
+    "Sentul": {
+      "airports": [
+        "Sentul International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sentul Branch)",
+        "Sentul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sentul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sentul",
+        "Sentul National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sentul",
+        "Panoramic City Viewpoint - Sentul"
+      ]
+    },
+    "Serang": {
+      "airports": [
+        "Serang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Serang Branch)",
+        "Serang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serang",
+        "Serang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Serang",
+        "Panoramic City Viewpoint - Serang"
+      ]
+    },
+    "Serdang": {
+      "airports": [
+        "Serdang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Serdang Branch)",
+        "Serdang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serdang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serdang",
+        "Serdang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Serdang",
+        "Panoramic City Viewpoint - Serdang"
+      ]
+    },
+    "Serpong": {
+      "airports": [
+        "Serpong International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Serpong Branch)",
+        "Serpong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serpong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serpong",
+        "Serpong National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Serpong",
+        "Panoramic City Viewpoint - Serpong"
+      ]
+    },
+    "Sidoarjo": {
+      "airports": [
+        "Sidoarjo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sidoarjo Branch)",
+        "Sidoarjo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sidoarjo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sidoarjo",
+        "Sidoarjo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sidoarjo",
+        "Panoramic City Viewpoint - Sidoarjo"
+      ]
+    },
+    "Sigli": {
+      "airports": [
+        "Sigli International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sigli Branch)",
+        "Sigli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sigli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sigli",
+        "Sigli National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sigli",
+        "Panoramic City Viewpoint - Sigli"
+      ]
+    },
+    "Sijunjung": {
+      "airports": [
+        "Sijunjung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sijunjung Branch)",
+        "Sijunjung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sijunjung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sijunjung",
+        "Sijunjung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sijunjung",
+        "Panoramic City Viewpoint - Sijunjung"
+      ]
+    },
+    "Simpang": {
+      "airports": [
+        "Simpang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Simpang Branch)",
+        "Simpang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simpang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simpang",
+        "Simpang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Simpang",
+        "Panoramic City Viewpoint - Simpang"
+      ]
+    },
+    "Singaraja": {
+      "airports": [
+        "Singaraja International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Singaraja Branch)",
+        "Singaraja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Singaraja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Singaraja",
+        "Singaraja National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Singaraja",
+        "Panoramic City Viewpoint - Singaraja"
+      ]
+    },
+    "Singkawang": {
+      "airports": [
+        "Singkawang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Singkawang Branch)",
+        "Singkawang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Singkawang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Singkawang",
+        "Singkawang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Singkawang",
+        "Panoramic City Viewpoint - Singkawang"
+      ]
+    },
+    "Situbondo": {
+      "airports": [
+        "Situbondo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Situbondo Branch)",
+        "Situbondo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Situbondo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Situbondo",
+        "Situbondo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Situbondo",
+        "Panoramic City Viewpoint - Situbondo"
+      ]
+    },
+    "Sleman": {
+      "airports": [
+        "Sleman International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sleman Branch)",
+        "Sleman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sleman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sleman",
+        "Sleman National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sleman",
+        "Panoramic City Viewpoint - Sleman"
+      ]
+    },
+    "Soasio": {
+      "airports": [
+        "Soasio International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Soasio Branch)",
+        "Soasio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soasio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soasio",
+        "Soasio National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Soasio",
+        "Panoramic City Viewpoint - Soasio"
+      ]
+    },
+    "Soe": {
+      "airports": [
+        "Soekarno-Hatta International Airport",
+        "Soewondo Air Force Base",
+        "Fatmawati Soekarno Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Soe Branch)",
+        "Soe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soe",
+        "Soe National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Soe",
+        "Panoramic City Viewpoint - Soe"
+      ]
+    },
+    "Soho": {
+      "airports": [
+        "Soho International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Soho Branch)",
+        "Soho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soho",
+        "Soho National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Soho",
+        "Panoramic City Viewpoint - Soho"
+      ]
+    },
+    "Solo": {
+      "airports": [
+        "Solo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Solo Branch)",
+        "Solo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Solo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Solo",
+        "Solo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Solo",
+        "Panoramic City Viewpoint - Solo"
+      ]
+    },
+    "Sragen": {
+      "airports": [
+        "Sragen International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sragen Branch)",
+        "Sragen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sragen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sragen",
+        "Sragen National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sragen",
+        "Panoramic City Viewpoint - Sragen"
+      ]
+    },
+    "Stabat": {
+      "airports": [
+        "Stabat International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Stabat Branch)",
+        "Stabat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stabat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stabat",
+        "Stabat National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Stabat",
+        "Panoramic City Viewpoint - Stabat"
+      ]
+    },
+    "Subang": {
+      "airports": [
+        "Subang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Subang Branch)",
+        "Subang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Subang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Subang",
+        "Subang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Subang",
+        "Panoramic City Viewpoint - Subang"
+      ]
+    },
+    "Sukabumi": {
+      "airports": [
+        "Sukabumi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sukabumi Branch)",
+        "Sukabumi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sukabumi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sukabumi",
+        "Sukabumi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sukabumi",
+        "Panoramic City Viewpoint - Sukabumi"
+      ]
+    },
+    "Sukoharjo": {
+      "airports": [
+        "Sukoharjo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sukoharjo Branch)",
+        "Sukoharjo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sukoharjo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sukoharjo",
+        "Sukoharjo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sukoharjo",
+        "Panoramic City Viewpoint - Sukoharjo"
+      ]
+    },
+    "Sumedang": {
+      "airports": [
+        "Sumedang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sumedang Branch)",
+        "Sumedang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sumedang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sumedang",
+        "Sumedang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sumedang",
+        "Panoramic City Viewpoint - Sumedang"
+      ]
+    },
+    "Sungailiat": {
+      "airports": [
+        "Sungailiat International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sungailiat Branch)",
+        "Sungailiat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungailiat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungailiat",
+        "Sungailiat National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sungailiat",
+        "Panoramic City Viewpoint - Sungailiat"
+      ]
+    },
+    "Sunggal": {
+      "airports": [
+        "Sunggal International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sunggal Branch)",
+        "Sunggal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sunggal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sunggal",
+        "Sunggal National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sunggal",
+        "Panoramic City Viewpoint - Sunggal"
+      ]
+    },
+    "Sungguminasa": {
+      "airports": [
+        "Sungguminasa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Sungguminasa Branch)",
+        "Sungguminasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungguminasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungguminasa",
+        "Sungguminasa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Sungguminasa",
+        "Panoramic City Viewpoint - Sungguminasa"
+      ]
+    },
+    "Surabaya": {
+      "airports": [
+        "Juanda International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Surabaya Branch)",
+        "Surabaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surabaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surabaya",
+        "Surabaya National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Surabaya",
+        "Panoramic City Viewpoint - Surabaya"
+      ]
+    },
+    "Surabayan": {
+      "airports": [
+        "Surabayan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Surabayan Branch)",
+        "Surabayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surabayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surabayan",
+        "Surabayan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Surabayan",
+        "Panoramic City Viewpoint - Surabayan"
+      ]
+    },
+    "Surakarta": {
+      "airports": [
+        "Adisumarmo Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Surakarta Branch)",
+        "Surakarta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surakarta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surakarta",
+        "Surakarta National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Surakarta",
+        "Panoramic City Viewpoint - Surakarta"
+      ]
+    },
+    "Tabanan": {
+      "airports": [
+        "Tabanan International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tabanan Branch)",
+        "Tabanan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tabanan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tabanan",
+        "Tabanan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tabanan",
+        "Panoramic City Viewpoint - Tabanan"
+      ]
+    },
+    "Tangsel": {
+      "airports": [
+        "Tangsel International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tangsel Branch)",
+        "Tangsel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tangsel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tangsel",
+        "Tangsel National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tangsel",
+        "Panoramic City Viewpoint - Tangsel"
+      ]
+    },
+    "Tanjung": {
+      "airports": [
+        "Tanjung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tanjung Branch)",
+        "Tanjung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjung",
+        "Tanjung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tanjung",
+        "Panoramic City Viewpoint - Tanjung"
+      ]
+    },
+    "Tanjung Balai": {
+      "airports": [
+        "Tanjung Balai International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tanjung Balai Branch)",
+        "Tanjung Balai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjung Balai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjung Balai",
+        "Tanjung Balai National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tanjung Balai",
+        "Panoramic City Viewpoint - Tanjung Balai"
+      ]
+    },
+    "Tanjungpinang": {
+      "airports": [
+        "Tanjungpinang International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tanjungpinang Branch)",
+        "Tanjungpinang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjungpinang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjungpinang",
+        "Tanjungpinang National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tanjungpinang",
+        "Panoramic City Viewpoint - Tanjungpinang"
+      ]
+    },
+    "Tarakan": {
+      "airports": [
+        "Juwata International Airport / Suharnoko Harbani AFB"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tarakan Branch)",
+        "Tarakan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarakan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarakan",
+        "Tarakan National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tarakan",
+        "Panoramic City Viewpoint - Tarakan"
+      ]
+    },
+    "Tasikmalaya": {
+      "airports": [
+        "Tasikmalaya International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tasikmalaya Branch)",
+        "Tasikmalaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tasikmalaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tasikmalaya",
+        "Tasikmalaya National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tasikmalaya",
+        "Panoramic City Viewpoint - Tasikmalaya"
+      ]
+    },
+    "Tebingtinggi": {
+      "airports": [
+        "Tebingtinggi International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tebingtinggi Branch)",
+        "Tebingtinggi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tebingtinggi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tebingtinggi",
+        "Tebingtinggi National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tebingtinggi",
+        "Panoramic City Viewpoint - Tebingtinggi"
+      ]
+    },
+    "Tegal": {
+      "airports": [
+        "Tegal International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tegal Branch)",
+        "Tegal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tegal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tegal",
+        "Tegal National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tegal",
+        "Panoramic City Viewpoint - Tegal"
+      ]
+    },
+    "Temanggung": {
+      "airports": [
+        "Temanggung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Temanggung Branch)",
+        "Temanggung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temanggung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temanggung",
+        "Temanggung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Temanggung",
+        "Panoramic City Viewpoint - Temanggung"
+      ]
+    },
+    "Tembagapura": {
+      "airports": [
+        "Tembagapura International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tembagapura Branch)",
+        "Tembagapura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tembagapura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tembagapura",
+        "Tembagapura National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tembagapura",
+        "Panoramic City Viewpoint - Tembagapura"
+      ]
+    },
+    "Tengah": {
+      "airports": [
+        "Tengah International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tengah Branch)",
+        "Tengah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tengah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tengah",
+        "Tengah National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tengah",
+        "Panoramic City Viewpoint - Tengah"
+      ]
+    },
+    "Tenggara": {
+      "airports": [
+        "Tenggara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tenggara Branch)",
+        "Tenggara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tenggara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tenggara",
+        "Tenggara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tenggara",
+        "Panoramic City Viewpoint - Tenggara"
+      ]
+    },
+    "Tenggarong": {
+      "airports": [
+        "Tenggarong International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tenggarong Branch)",
+        "Tenggarong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tenggarong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tenggarong",
+        "Tenggarong National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tenggarong",
+        "Panoramic City Viewpoint - Tenggarong"
+      ]
+    },
+    "Tigaraksa": {
+      "airports": [
+        "Tigaraksa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tigaraksa Branch)",
+        "Tigaraksa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tigaraksa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tigaraksa",
+        "Tigaraksa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tigaraksa",
+        "Panoramic City Viewpoint - Tigaraksa"
+      ]
+    },
+    "Tigarasa": {
+      "airports": [
+        "Tigarasa International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tigarasa Branch)",
+        "Tigarasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tigarasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tigarasa",
+        "Tigarasa National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tigarasa",
+        "Panoramic City Viewpoint - Tigarasa"
+      ]
+    },
+    "Timur": {
+      "airports": [
+        "Pattimura International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Timur Branch)",
+        "Timur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Timur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Timur",
+        "Timur National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Timur",
+        "Panoramic City Viewpoint - Timur"
+      ]
+    },
+    "Tipar Timur": {
+      "airports": [
+        "Tipar Timur International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tipar Timur Branch)",
+        "Tipar Timur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tipar Timur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tipar Timur",
+        "Tipar Timur National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tipar Timur",
+        "Panoramic City Viewpoint - Tipar Timur"
+      ]
+    },
+    "Tirtagangga": {
+      "airports": [
+        "Tirtagangga International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tirtagangga Branch)",
+        "Tirtagangga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tirtagangga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tirtagangga",
+        "Tirtagangga National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tirtagangga",
+        "Panoramic City Viewpoint - Tirtagangga"
+      ]
+    },
+    "Tomohon": {
+      "airports": [
+        "Tomohon International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tomohon Branch)",
+        "Tomohon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tomohon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tomohon",
+        "Tomohon National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tomohon",
+        "Panoramic City Viewpoint - Tomohon"
+      ]
+    },
+    "Tondano": {
+      "airports": [
+        "Tondano International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tondano Branch)",
+        "Tondano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tondano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tondano",
+        "Tondano National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tondano",
+        "Panoramic City Viewpoint - Tondano"
+      ]
+    },
+    "Trenggalek": {
+      "airports": [
+        "Trenggalek International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Trenggalek Branch)",
+        "Trenggalek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trenggalek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trenggalek",
+        "Trenggalek National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Trenggalek",
+        "Panoramic City Viewpoint - Trenggalek"
+      ]
+    },
+    "Tuban": {
+      "airports": [
+        "Tuban International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tuban Branch)",
+        "Tuban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuban",
+        "Tuban National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tuban",
+        "Panoramic City Viewpoint - Tuban"
+      ]
+    },
+    "Tulungagung": {
+      "airports": [
+        "Tulungagung International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Tulungagung Branch)",
+        "Tulungagung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tulungagung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tulungagung",
+        "Tulungagung National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Tulungagung",
+        "Panoramic City Viewpoint - Tulungagung"
+      ]
+    },
+    "Ubud": {
+      "airports": [
+        "Ubud International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ubud Branch)",
+        "Ubud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ubud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ubud",
+        "Ubud National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ubud",
+        "Panoramic City Viewpoint - Ubud"
+      ]
+    },
+    "Udayana": {
+      "airports": [
+        "Udayana International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Udayana Branch)",
+        "Udayana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Udayana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Udayana",
+        "Udayana National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Udayana",
+        "Panoramic City Viewpoint - Udayana"
+      ]
+    },
+    "Ungaran": {
+      "airports": [
+        "Ungaran International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Ungaran Branch)",
+        "Ungaran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ungaran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ungaran",
+        "Ungaran National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Ungaran",
+        "Panoramic City Viewpoint - Ungaran"
+      ]
+    },
+    "Utama": {
+      "airports": [
+        "Utama International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Utama Branch)",
+        "Utama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Utama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Utama",
+        "Utama National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Utama",
+        "Panoramic City Viewpoint - Utama"
+      ]
+    },
+    "Utara": {
+      "airports": [
+        "Utara International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Utara Branch)",
+        "Utara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Utara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Utara",
+        "Utara National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Utara",
+        "Panoramic City Viewpoint - Utara"
+      ]
+    },
+    "Veteran": {
+      "airports": [
+        "Veteran International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Veteran Branch)",
+        "Veteran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veteran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veteran",
+        "Veteran National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Veteran",
+        "Panoramic City Viewpoint - Veteran"
+      ]
+    },
+    "Wilayah": {
+      "airports": [
+        "Wilayah International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Wilayah Branch)",
+        "Wilayah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wilayah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wilayah",
+        "Wilayah National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Wilayah",
+        "Panoramic City Viewpoint - Wilayah"
+      ]
+    },
+    "Wonogiri": {
+      "airports": [
+        "Wonogiri International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Wonogiri Branch)",
+        "Wonogiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonogiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonogiri",
+        "Wonogiri National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Wonogiri",
+        "Panoramic City Viewpoint - Wonogiri"
+      ]
+    },
+    "Wonosari": {
+      "airports": [
+        "Wonosari International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Wonosari Branch)",
+        "Wonosari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonosari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonosari",
+        "Wonosari National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Wonosari",
+        "Panoramic City Viewpoint - Wonosari"
+      ]
+    },
+    "Wonosobo": {
+      "airports": [
+        "Wonosobo International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Wonosobo Branch)",
+        "Wonosobo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wonosobo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wonosobo",
+        "Wonosobo National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Wonosobo",
+        "Panoramic City Viewpoint - Wonosobo"
+      ]
+    },
+    "Yogyakarta": {
+      "airports": [
+        "Yogyakarta International Airport",
+        "Adisutjipto International Airport"
+      ],
+      "borders": [
+        "Indonesia Outbound Terminal (Yogyakarta Branch)",
+        "Yogyakarta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yogyakarta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yogyakarta",
+        "Yogyakarta National Museum & Arts",
+        "Indonesia Cultural Heritage Center in Yogyakarta",
+        "Panoramic City Viewpoint - Yogyakarta"
+      ]
+    }
+  }
+}

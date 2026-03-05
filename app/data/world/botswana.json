@@ -1,0 +1,87 @@
+{
+  "country": "Botswana",
+  "iso2": "BW",
+  "iso3": "BWA",
+  "cities": {
+    "Francistown": {
+      "airports": [
+        "Phillip Gaonwe Matante International Airport"
+      ],
+      "borders": [
+        "Botswana Outbound Terminal (Francistown Branch)",
+        "Francistown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Francistown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Francistown",
+        "Francistown National Museum & Arts",
+        "Botswana Cultural Heritage Center in Francistown",
+        "Panoramic City Viewpoint - Francistown"
+      ]
+    },
+    "Gaborone": {
+      "airports": [
+        "Sir Seretse Khama International Airport"
+      ],
+      "borders": [
+        "Botswana Outbound Terminal (Gaborone Branch)",
+        "Gaborone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaborone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaborone",
+        "Gaborone National Museum & Arts",
+        "Botswana Cultural Heritage Center in Gaborone",
+        "Panoramic City Viewpoint - Gaborone"
+      ]
+    },
+    "Orapa": {
+      "airports": [
+        "Orapa International Airport"
+      ],
+      "borders": [
+        "Botswana Outbound Terminal (Orapa Branch)",
+        "Orapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orapa",
+        "Orapa National Museum & Arts",
+        "Botswana Cultural Heritage Center in Orapa",
+        "Panoramic City Viewpoint - Orapa"
+      ]
+    },
+    "Serowe": {
+      "airports": [
+        "Serowe International Airport"
+      ],
+      "borders": [
+        "Botswana Outbound Terminal (Serowe Branch)",
+        "Serowe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serowe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serowe",
+        "Serowe National Museum & Arts",
+        "Botswana Cultural Heritage Center in Serowe",
+        "Panoramic City Viewpoint - Serowe"
+      ]
+    },
+    "Village": {
+      "airports": [
+        "Village International Airport"
+      ],
+      "borders": [
+        "Botswana Outbound Terminal (Village Branch)",
+        "Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Village",
+        "Village National Museum & Arts",
+        "Botswana Cultural Heritage Center in Village",
+        "Panoramic City Viewpoint - Village"
+      ]
+    }
+  }
+}

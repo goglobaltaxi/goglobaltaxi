@@ -1,0 +1,311 @@
+{
+  "country": "Yemen",
+  "iso2": "YE",
+  "iso3": "YEM",
+  "cities": {
+    "Abyan": {
+      "airports": [
+        "Abyan International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Abyan Branch)",
+        "Abyan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abyan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abyan",
+        "Abyan National Museum & Arts",
+        "Yemen Cultural Heritage Center in Abyan",
+        "Panoramic City Viewpoint - Abyan"
+      ]
+    },
+    "'Adan": {
+      "airports": [
+        "'Adan International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal ('Adan Branch)",
+        "'Adan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from 'Adan"
+      ],
+      "touristSpots": [
+        "Historic Downtown 'Adan",
+        "'Adan National Museum & Arts",
+        "Yemen Cultural Heritage Center in 'Adan",
+        "Panoramic City Viewpoint - 'Adan"
+      ]
+    },
+    "Ad Dali'": {
+      "airports": [
+        "Ad Dali' International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Ad Dali' Branch)",
+        "Ad Dali' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ad Dali'"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ad Dali'",
+        "Ad Dali' National Museum & Arts",
+        "Yemen Cultural Heritage Center in Ad Dali'",
+        "Panoramic City Viewpoint - Ad Dali'"
+      ]
+    },
+    "Al Bayda'": {
+      "airports": [
+        "Al Bayda' International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Al Bayda' Branch)",
+        "Al Bayda' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Bayda'"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Bayda'",
+        "Al Bayda' National Museum & Arts",
+        "Yemen Cultural Heritage Center in Al Bayda'",
+        "Panoramic City Viewpoint - Al Bayda'"
+      ]
+    },
+    "Al Hudaydah": {
+      "airports": [
+        "Al Hudaydah International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Al Hudaydah Branch)",
+        "Al Hudaydah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hudaydah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hudaydah",
+        "Al Hudaydah National Museum & Arts",
+        "Yemen Cultural Heritage Center in Al Hudaydah",
+        "Panoramic City Viewpoint - Al Hudaydah"
+      ]
+    },
+    "Al Jawf": {
+      "airports": [
+        "Al Jawf International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Al Jawf Branch)",
+        "Al Jawf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Jawf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Jawf",
+        "Al Jawf National Museum & Arts",
+        "Yemen Cultural Heritage Center in Al Jawf",
+        "Panoramic City Viewpoint - Al Jawf"
+      ]
+    },
+    "Al Mahrah": {
+      "airports": [
+        "Al Mahrah International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Al Mahrah Branch)",
+        "Al Mahrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Mahrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Mahrah",
+        "Al Mahrah National Museum & Arts",
+        "Yemen Cultural Heritage Center in Al Mahrah",
+        "Panoramic City Viewpoint - Al Mahrah"
+      ]
+    },
+    "Al Mahwit": {
+      "airports": [
+        "Al Mahwit International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Al Mahwit Branch)",
+        "Al Mahwit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Mahwit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Mahwit",
+        "Al Mahwit National Museum & Arts",
+        "Yemen Cultural Heritage Center in Al Mahwit",
+        "Panoramic City Viewpoint - Al Mahwit"
+      ]
+    },
+    "'Amran": {
+      "airports": [
+        "'Amran International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal ('Amran Branch)",
+        "'Amran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from 'Amran"
+      ],
+      "touristSpots": [
+        "Historic Downtown 'Amran",
+        "'Amran National Museum & Arts",
+        "Yemen Cultural Heritage Center in 'Amran",
+        "Panoramic City Viewpoint - 'Amran"
+      ]
+    },
+    "Dhamar": {
+      "airports": [
+        "Dhamar International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Dhamar Branch)",
+        "Dhamar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dhamar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dhamar",
+        "Dhamar National Museum & Arts",
+        "Yemen Cultural Heritage Center in Dhamar",
+        "Panoramic City Viewpoint - Dhamar"
+      ]
+    },
+    "Hadramawt": {
+      "airports": [
+        "Hadramawt International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Hadramawt Branch)",
+        "Hadramawt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hadramawt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hadramawt",
+        "Hadramawt National Museum & Arts",
+        "Yemen Cultural Heritage Center in Hadramawt",
+        "Panoramic City Viewpoint - Hadramawt"
+      ]
+    },
+    "Hajjah": {
+      "airports": [
+        "Hajjah International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Hajjah Branch)",
+        "Hajjah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hajjah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hajjah",
+        "Hajjah National Museum & Arts",
+        "Yemen Cultural Heritage Center in Hajjah",
+        "Panoramic City Viewpoint - Hajjah"
+      ]
+    },
+    "Ibb": {
+      "airports": [
+        "Ibb International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Ibb Branch)",
+        "Ibb Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ibb"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ibb",
+        "Ibb National Museum & Arts",
+        "Yemen Cultural Heritage Center in Ibb",
+        "Panoramic City Viewpoint - Ibb"
+      ]
+    },
+    "Lahij": {
+      "airports": [
+        "Lahij International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Lahij Branch)",
+        "Lahij Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahij"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahij",
+        "Lahij National Museum & Arts",
+        "Yemen Cultural Heritage Center in Lahij",
+        "Panoramic City Viewpoint - Lahij"
+      ]
+    },
+    "Ma'rib": {
+      "airports": [
+        "Ma'rib International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Ma'rib Branch)",
+        "Ma'rib Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma'rib"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma'rib",
+        "Ma'rib National Museum & Arts",
+        "Yemen Cultural Heritage Center in Ma'rib",
+        "Panoramic City Viewpoint - Ma'rib"
+      ]
+    },
+    "Sa'dah": {
+      "airports": [
+        "Sa'dah International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Sa'dah Branch)",
+        "Sa'dah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sa'dah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sa'dah",
+        "Sa'dah National Museum & Arts",
+        "Yemen Cultural Heritage Center in Sa'dah",
+        "Panoramic City Viewpoint - Sa'dah"
+      ]
+    },
+    "San'a'": {
+      "airports": [
+        "San'a' International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (San'a' Branch)",
+        "San'a' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San'a'"
+      ],
+      "touristSpots": [
+        "Historic Downtown San'a'",
+        "San'a' National Museum & Arts",
+        "Yemen Cultural Heritage Center in San'a'",
+        "Panoramic City Viewpoint - San'a'"
+      ]
+    },
+    "Shabwah": {
+      "airports": [
+        "Shabwah International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Shabwah Branch)",
+        "Shabwah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shabwah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shabwah",
+        "Shabwah National Museum & Arts",
+        "Yemen Cultural Heritage Center in Shabwah",
+        "Panoramic City Viewpoint - Shabwah"
+      ]
+    },
+    "Ta'izz": {
+      "airports": [
+        "Ta'izz International Airport"
+      ],
+      "borders": [
+        "Yemen Outbound Terminal (Ta'izz Branch)",
+        "Ta'izz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ta'izz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ta'izz",
+        "Ta'izz National Museum & Arts",
+        "Yemen Cultural Heritage Center in Ta'izz",
+        "Panoramic City Viewpoint - Ta'izz"
+      ]
+    }
+  }
+}

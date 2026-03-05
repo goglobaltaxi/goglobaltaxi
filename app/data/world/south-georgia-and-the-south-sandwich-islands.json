@@ -1,0 +1,167 @@
+{
+  "country": "South Georgia and the South Sandwich Islands",
+  "iso2": "GS",
+  "iso3": "SGS",
+  "cities": {
+    "Corbeta Uruguay base (settlement)": {
+      "airports": [
+        "Corbeta Uruguay base (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Corbeta Uruguay base (settlement) Branch)",
+        "Corbeta Uruguay base (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corbeta Uruguay base (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corbeta Uruguay base (settlement)",
+        "Corbeta Uruguay base (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Corbeta Uruguay base (settlement)",
+        "Panoramic City Viewpoint - Corbeta Uruguay base (settlement)"
+      ]
+    },
+    "Godthul (settlement)": {
+      "airports": [
+        "Godthul (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Godthul (settlement) Branch)",
+        "Godthul (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Godthul (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Godthul (settlement)",
+        "Godthul (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Godthul (settlement)",
+        "Panoramic City Viewpoint - Godthul (settlement)"
+      ]
+    },
+    "Grytviken (settlement)": {
+      "airports": [
+        "Grytviken (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Grytviken (settlement) Branch)",
+        "Grytviken (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grytviken (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grytviken (settlement)",
+        "Grytviken (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Grytviken (settlement)",
+        "Panoramic City Viewpoint - Grytviken (settlement)"
+      ]
+    },
+    "Husvik (settlement)": {
+      "airports": [
+        "Husvik (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Husvik (settlement) Branch)",
+        "Husvik (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Husvik (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Husvik (settlement)",
+        "Husvik (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Husvik (settlement)",
+        "Panoramic City Viewpoint - Husvik (settlement)"
+      ]
+    },
+    "King Edward Point (settlement)": {
+      "airports": [
+        "King Edward Point (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (King Edward Point (settlement) Branch)",
+        "King Edward Point (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from King Edward Point (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown King Edward Point (settlement)",
+        "King Edward Point (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in King Edward Point (settlement)",
+        "Panoramic City Viewpoint - King Edward Point (settlement)"
+      ]
+    },
+    "Leith Harbour (settlement)": {
+      "airports": [
+        "Leith Harbour (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Leith Harbour (settlement) Branch)",
+        "Leith Harbour (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leith Harbour (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leith Harbour (settlement)",
+        "Leith Harbour (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Leith Harbour (settlement)",
+        "Panoramic City Viewpoint - Leith Harbour (settlement)"
+      ]
+    },
+    "Ocean Harbour (settlement)": {
+      "airports": [
+        "Ocean Harbour (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Ocean Harbour (settlement) Branch)",
+        "Ocean Harbour (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ocean Harbour (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ocean Harbour (settlement)",
+        "Ocean Harbour (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Ocean Harbour (settlement)",
+        "Panoramic City Viewpoint - Ocean Harbour (settlement)"
+      ]
+    },
+    "Prince Olav Harbour (settlement)": {
+      "airports": [
+        "Prince Olav Harbour (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Prince Olav Harbour (settlement) Branch)",
+        "Prince Olav Harbour (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prince Olav Harbour (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prince Olav Harbour (settlement)",
+        "Prince Olav Harbour (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Prince Olav Harbour (settlement)",
+        "Panoramic City Viewpoint - Prince Olav Harbour (settlement)"
+      ]
+    },
+    "Rosita Harbour (settlement)": {
+      "airports": [
+        "Rosita Harbour (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Rosita Harbour (settlement) Branch)",
+        "Rosita Harbour (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosita Harbour (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosita Harbour (settlement)",
+        "Rosita Harbour (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Rosita Harbour (settlement)",
+        "Panoramic City Viewpoint - Rosita Harbour (settlement)"
+      ]
+    },
+    "Stromness (settlement)": {
+      "airports": [
+        "Stromness (settlement) International Airport"
+      ],
+      "borders": [
+        "South Georgia and the South Sandwich Islands Outbound Terminal (Stromness (settlement) Branch)",
+        "Stromness (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stromness (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stromness (settlement)",
+        "Stromness (settlement) National Museum & Arts",
+        "South Georgia and the South Sandwich Islands Cultural Heritage Center in Stromness (settlement)",
+        "Panoramic City Viewpoint - Stromness (settlement)"
+      ]
+    }
+  }
+}

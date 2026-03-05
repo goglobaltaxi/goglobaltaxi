@@ -1,0 +1,87 @@
+{
+  "country": "Kosovo",
+  "iso2": "XK",
+  "iso3": "XKX",
+  "cities": {
+    "Dunavo": {
+      "airports": [
+        "Dunavo International Airport"
+      ],
+      "borders": [
+        "Kosovo Outbound Terminal (Dunavo Branch)",
+        "Dunavo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dunavo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dunavo",
+        "Dunavo National Museum & Arts",
+        "Kosovo Cultural Heritage Center in Dunavo",
+        "Panoramic City Viewpoint - Dunavo"
+      ]
+    },
+    "Ferizaj": {
+      "airports": [
+        "Ferizaj International Airport"
+      ],
+      "borders": [
+        "Kosovo Outbound Terminal (Ferizaj Branch)",
+        "Ferizaj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ferizaj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ferizaj",
+        "Ferizaj National Museum & Arts",
+        "Kosovo Cultural Heritage Center in Ferizaj",
+        "Panoramic City Viewpoint - Ferizaj"
+      ]
+    },
+    "Mitrovica": {
+      "airports": [
+        "Mitrovica International Airport"
+      ],
+      "borders": [
+        "Kosovo Outbound Terminal (Mitrovica Branch)",
+        "Mitrovica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mitrovica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mitrovica",
+        "Mitrovica National Museum & Arts",
+        "Kosovo Cultural Heritage Center in Mitrovica",
+        "Panoramic City Viewpoint - Mitrovica"
+      ]
+    },
+    "Pristina": {
+      "airports": [
+        "Pristina International Airport"
+      ],
+      "borders": [
+        "Kosovo Outbound Terminal (Pristina Branch)",
+        "Pristina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pristina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pristina",
+        "Pristina National Museum & Arts",
+        "Kosovo Cultural Heritage Center in Pristina",
+        "Panoramic City Viewpoint - Pristina"
+      ]
+    },
+    "Prizren": {
+      "airports": [
+        "Prizren International Airport"
+      ],
+      "borders": [
+        "Kosovo Outbound Terminal (Prizren Branch)",
+        "Prizren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prizren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prizren",
+        "Prizren National Museum & Arts",
+        "Kosovo Cultural Heritage Center in Prizren",
+        "Panoramic City Viewpoint - Prizren"
+      ]
+    }
+  }
+}

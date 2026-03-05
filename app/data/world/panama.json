@@ -1,0 +1,1159 @@
+{
+  "country": "Panama",
+  "iso2": "PA",
+  "iso3": "PAN",
+  "cities": {
+    "Aguadulce": {
+      "airports": [
+        "Aguadulce International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Aguadulce Branch)",
+        "Aguadulce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguadulce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguadulce",
+        "Aguadulce National Museum & Arts",
+        "Panama Cultural Heritage Center in Aguadulce",
+        "Panoramic City Viewpoint - Aguadulce"
+      ]
+    },
+    "Albrook": {
+      "airports": [
+        "Marcos A. Gelabert International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Albrook Branch)",
+        "Albrook Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Albrook"
+      ],
+      "touristSpots": [
+        "Historic Downtown Albrook",
+        "Albrook National Museum & Arts",
+        "Panama Cultural Heritage Center in Albrook",
+        "Panoramic City Viewpoint - Albrook"
+      ]
+    },
+    "Ancon": {
+      "airports": [
+        "Ancon International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Ancon Branch)",
+        "Ancon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ancon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ancon",
+        "Ancon National Museum & Arts",
+        "Panama Cultural Heritage Center in Ancon",
+        "Panoramic City Viewpoint - Ancon"
+      ]
+    },
+    "Arosemena": {
+      "airports": [
+        "Arosemena International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Arosemena Branch)",
+        "Arosemena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arosemena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arosemena",
+        "Arosemena National Museum & Arts",
+        "Panama Cultural Heritage Center in Arosemena",
+        "Panoramic City Viewpoint - Arosemena"
+      ]
+    },
+    "Arraijan": {
+      "airports": [
+        "Arraijan International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Arraijan Branch)",
+        "Arraijan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arraijan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arraijan",
+        "Arraijan National Museum & Arts",
+        "Panama Cultural Heritage Center in Arraijan",
+        "Panoramic City Viewpoint - Arraijan"
+      ]
+    },
+    "Balboa": {
+      "airports": [
+        "Balboa International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Balboa Branch)",
+        "Balboa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balboa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balboa",
+        "Balboa National Museum & Arts",
+        "Panama Cultural Heritage Center in Balboa",
+        "Panoramic City Viewpoint - Balboa"
+      ]
+    },
+    "Bella Vista": {
+      "airports": [
+        "Bella Vista International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Bella Vista Branch)",
+        "Bella Vista Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bella Vista"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bella Vista",
+        "Bella Vista National Museum & Arts",
+        "Panama Cultural Heritage Center in Bella Vista",
+        "Panoramic City Viewpoint - Bella Vista"
+      ]
+    },
+    "Bocas del Toro": {
+      "airports": [
+        "Bocas del Toro Isla Colón International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Bocas del Toro Branch)",
+        "Bocas del Toro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bocas del Toro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bocas del Toro",
+        "Bocas del Toro National Museum & Arts",
+        "Panama Cultural Heritage Center in Bocas del Toro",
+        "Panoramic City Viewpoint - Bocas del Toro"
+      ]
+    },
+    "Boquete": {
+      "airports": [
+        "Boquete International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Boquete Branch)",
+        "Boquete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boquete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boquete",
+        "Boquete National Museum & Arts",
+        "Panama Cultural Heritage Center in Boquete",
+        "Panoramic City Viewpoint - Boquete"
+      ]
+    },
+    "Bugaba": {
+      "airports": [
+        "Bugaba International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Bugaba Branch)",
+        "Bugaba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bugaba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bugaba",
+        "Bugaba National Museum & Arts",
+        "Panama Cultural Heritage Center in Bugaba",
+        "Panoramic City Viewpoint - Bugaba"
+      ]
+    },
+    "Calidonia": {
+      "airports": [
+        "Calidonia International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Calidonia Branch)",
+        "Calidonia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calidonia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calidonia",
+        "Calidonia National Museum & Arts",
+        "Panama Cultural Heritage Center in Calidonia",
+        "Panoramic City Viewpoint - Calidonia"
+      ]
+    },
+    "Campo Alegre": {
+      "airports": [
+        "Campo Alegre International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Campo Alegre Branch)",
+        "Campo Alegre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Campo Alegre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Campo Alegre",
+        "Campo Alegre National Museum & Arts",
+        "Panama Cultural Heritage Center in Campo Alegre",
+        "Panoramic City Viewpoint - Campo Alegre"
+      ]
+    },
+    "Cerro Viento": {
+      "airports": [
+        "Cerro Viento International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Cerro Viento Branch)",
+        "Cerro Viento Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerro Viento"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerro Viento",
+        "Cerro Viento National Museum & Arts",
+        "Panama Cultural Heritage Center in Cerro Viento",
+        "Panoramic City Viewpoint - Cerro Viento"
+      ]
+    },
+    "Chigore": {
+      "airports": [
+        "Chigore International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Chigore Branch)",
+        "Chigore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chigore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chigore",
+        "Chigore National Museum & Arts",
+        "Panama Cultural Heritage Center in Chigore",
+        "Panoramic City Viewpoint - Chigore"
+      ]
+    },
+    "Chiriqui": {
+      "airports": [
+        "Chiriqui International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Chiriqui Branch)",
+        "Chiriqui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiriqui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiriqui",
+        "Chiriqui National Museum & Arts",
+        "Panama Cultural Heritage Center in Chiriqui",
+        "Panoramic City Viewpoint - Chiriqui"
+      ]
+    },
+    "Cocle": {
+      "airports": [
+        "Cocle International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Cocle Branch)",
+        "Cocle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cocle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cocle",
+        "Cocle National Museum & Arts",
+        "Panama Cultural Heritage Center in Cocle",
+        "Panoramic City Viewpoint - Cocle"
+      ]
+    },
+    "Corozal": {
+      "airports": [
+        "Corozal International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Corozal Branch)",
+        "Corozal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corozal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corozal",
+        "Corozal National Museum & Arts",
+        "Panama Cultural Heritage Center in Corozal",
+        "Panoramic City Viewpoint - Corozal"
+      ]
+    },
+    "Cristobal": {
+      "airports": [
+        "Cristobal International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Cristobal Branch)",
+        "Cristobal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cristobal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cristobal",
+        "Cristobal National Museum & Arts",
+        "Panama Cultural Heritage Center in Cristobal",
+        "Panoramic City Viewpoint - Cristobal"
+      ]
+    },
+    "Curundame": {
+      "airports": [
+        "Curundame International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Curundame Branch)",
+        "Curundame Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Curundame"
+      ],
+      "touristSpots": [
+        "Historic Downtown Curundame",
+        "Curundame National Museum & Arts",
+        "Panama Cultural Heritage Center in Curundame",
+        "Panoramic City Viewpoint - Curundame"
+      ]
+    },
+    "Curundu": {
+      "airports": [
+        "Curundu International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Curundu Branch)",
+        "Curundu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Curundu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Curundu",
+        "Curundu National Museum & Arts",
+        "Panama Cultural Heritage Center in Curundu",
+        "Panoramic City Viewpoint - Curundu"
+      ]
+    },
+    "David": {
+      "airports": [
+        "Enrique Malek International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (David Branch)",
+        "David Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from David"
+      ],
+      "touristSpots": [
+        "Historic Downtown David",
+        "David National Museum & Arts",
+        "Panama Cultural Heritage Center in David",
+        "Panoramic City Viewpoint - David"
+      ]
+    },
+    "El Arado": {
+      "airports": [
+        "El Arado International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (El Arado Branch)",
+        "El Arado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Arado"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Arado",
+        "El Arado National Museum & Arts",
+        "Panama Cultural Heritage Center in El Arado",
+        "Panoramic City Viewpoint - El Arado"
+      ]
+    },
+    "El Cangrejo": {
+      "airports": [
+        "El Cangrejo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (El Cangrejo Branch)",
+        "El Cangrejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Cangrejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Cangrejo",
+        "El Cangrejo National Museum & Arts",
+        "Panama Cultural Heritage Center in El Cangrejo",
+        "Panoramic City Viewpoint - El Cangrejo"
+      ]
+    },
+    "El Lago": {
+      "airports": [
+        "El Lago International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (El Lago Branch)",
+        "El Lago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Lago"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Lago",
+        "El Lago National Museum & Arts",
+        "Panama Cultural Heritage Center in El Lago",
+        "Panoramic City Viewpoint - El Lago"
+      ]
+    },
+    "Elena": {
+      "airports": [
+        "Elena International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Elena Branch)",
+        "Elena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elena",
+        "Elena National Museum & Arts",
+        "Panama Cultural Heritage Center in Elena",
+        "Panoramic City Viewpoint - Elena"
+      ]
+    },
+    "Entre Rios": {
+      "airports": [
+        "Entre Rios International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Entre Rios Branch)",
+        "Entre Rios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Entre Rios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Entre Rios",
+        "Entre Rios National Museum & Arts",
+        "Panama Cultural Heritage Center in Entre Rios",
+        "Panoramic City Viewpoint - Entre Rios"
+      ]
+    },
+    "Finca Blanco Numero Uno": {
+      "airports": [
+        "Finca Blanco Numero Uno International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Finca Blanco Numero Uno Branch)",
+        "Finca Blanco Numero Uno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Finca Blanco Numero Uno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Finca Blanco Numero Uno",
+        "Finca Blanco Numero Uno National Museum & Arts",
+        "Panama Cultural Heritage Center in Finca Blanco Numero Uno",
+        "Panoramic City Viewpoint - Finca Blanco Numero Uno"
+      ]
+    },
+    "Fuerte Amador": {
+      "airports": [
+        "Fuerte Amador International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Fuerte Amador Branch)",
+        "Fuerte Amador Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fuerte Amador"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fuerte Amador",
+        "Fuerte Amador National Museum & Arts",
+        "Panama Cultural Heritage Center in Fuerte Amador",
+        "Panoramic City Viewpoint - Fuerte Amador"
+      ]
+    },
+    "Guadalupe": {
+      "airports": [
+        "Guadalupe International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Guadalupe Branch)",
+        "Guadalupe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guadalupe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guadalupe",
+        "Guadalupe National Museum & Arts",
+        "Panama Cultural Heritage Center in Guadalupe",
+        "Panoramic City Viewpoint - Guadalupe"
+      ]
+    },
+    "Jimenez": {
+      "airports": [
+        "Enrique Adolfo Jimenez Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Jimenez Branch)",
+        "Jimenez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jimenez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jimenez",
+        "Jimenez National Museum & Arts",
+        "Panama Cultural Heritage Center in Jimenez",
+        "Panoramic City Viewpoint - Jimenez"
+      ]
+    },
+    "Juan Diaz": {
+      "airports": [
+        "Juan Diaz International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Juan Diaz Branch)",
+        "Juan Diaz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juan Diaz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juan Diaz",
+        "Juan Diaz National Museum & Arts",
+        "Panama Cultural Heritage Center in Juan Diaz",
+        "Panoramic City Viewpoint - Juan Diaz"
+      ]
+    },
+    "Juan Franco": {
+      "airports": [
+        "Juan Franco International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Juan Franco Branch)",
+        "Juan Franco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juan Franco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juan Franco",
+        "Juan Franco National Museum & Arts",
+        "Panama Cultural Heritage Center in Juan Franco",
+        "Panoramic City Viewpoint - Juan Franco"
+      ]
+    },
+    "Kuba": {
+      "airports": [
+        "Kuba International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Kuba Branch)",
+        "Kuba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuba",
+        "Kuba National Museum & Arts",
+        "Panama Cultural Heritage Center in Kuba",
+        "Panoramic City Viewpoint - Kuba"
+      ]
+    },
+    "La Chorrera": {
+      "airports": [
+        "La Chorrera International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (La Chorrera Branch)",
+        "La Chorrera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Chorrera"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Chorrera",
+        "La Chorrera National Museum & Arts",
+        "Panama Cultural Heritage Center in La Chorrera",
+        "Panoramic City Viewpoint - La Chorrera"
+      ]
+    },
+    "La Exposicion": {
+      "airports": [
+        "La Exposicion International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (La Exposicion Branch)",
+        "La Exposicion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Exposicion"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Exposicion",
+        "La Exposicion National Museum & Arts",
+        "Panama Cultural Heritage Center in La Exposicion",
+        "Panoramic City Viewpoint - La Exposicion"
+      ]
+    },
+    "La Loma": {
+      "airports": [
+        "La Loma International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (La Loma Branch)",
+        "La Loma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Loma"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Loma",
+        "La Loma National Museum & Arts",
+        "Panama Cultural Heritage Center in La Loma",
+        "Panoramic City Viewpoint - La Loma"
+      ]
+    },
+    "Las Mercedes": {
+      "airports": [
+        "Las Mercedes International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Las Mercedes Branch)",
+        "Las Mercedes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Mercedes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Mercedes",
+        "Las Mercedes National Museum & Arts",
+        "Panama Cultural Heritage Center in Las Mercedes",
+        "Panoramic City Viewpoint - Las Mercedes"
+      ]
+    },
+    "Las Sabanas": {
+      "airports": [
+        "Las Sabanas International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Las Sabanas Branch)",
+        "Las Sabanas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Sabanas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Sabanas",
+        "Las Sabanas National Museum & Arts",
+        "Panama Cultural Heritage Center in Las Sabanas",
+        "Panoramic City Viewpoint - Las Sabanas"
+      ]
+    },
+    "Las Tablas": {
+      "airports": [
+        "Las Tablas International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Las Tablas Branch)",
+        "Las Tablas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Tablas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Tablas",
+        "Las Tablas National Museum & Arts",
+        "Panama Cultural Heritage Center in Las Tablas",
+        "Panoramic City Viewpoint - Las Tablas"
+      ]
+    },
+    "Llano Tugri": {
+      "airports": [
+        "Llano Tugri International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Llano Tugri Branch)",
+        "Llano Tugri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Llano Tugri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Llano Tugri",
+        "Llano Tugri National Museum & Arts",
+        "Panama Cultural Heritage Center in Llano Tugri",
+        "Panoramic City Viewpoint - Llano Tugri"
+      ]
+    },
+    "Los Angeles": {
+      "airports": [
+        "Los Angeles International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Los Angeles Branch)",
+        "Los Angeles Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Angeles"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Angeles",
+        "Los Angeles National Museum & Arts",
+        "Panama Cultural Heritage Center in Los Angeles",
+        "Panoramic City Viewpoint - Los Angeles"
+      ]
+    },
+    "Muerto": {
+      "airports": [
+        "Muerto International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Muerto Branch)",
+        "Muerto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muerto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muerto",
+        "Muerto National Museum & Arts",
+        "Panama Cultural Heritage Center in Muerto",
+        "Panoramic City Viewpoint - Muerto"
+      ]
+    },
+    "Mulatupo": {
+      "airports": [
+        "Mulatupo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Mulatupo Branch)",
+        "Mulatupo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mulatupo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mulatupo",
+        "Mulatupo National Museum & Arts",
+        "Panama Cultural Heritage Center in Mulatupo",
+        "Panoramic City Viewpoint - Mulatupo"
+      ]
+    },
+    "Paitilla": {
+      "airports": [
+        "Paitilla International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Paitilla Branch)",
+        "Paitilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paitilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paitilla",
+        "Paitilla National Museum & Arts",
+        "Panama Cultural Heritage Center in Paitilla",
+        "Panoramic City Viewpoint - Paitilla"
+      ]
+    },
+    "Panama City": {
+      "airports": [
+        "Panama City International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Panama City Branch)",
+        "Panama City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panama City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panama City",
+        "Panama City National Museum & Arts",
+        "Panama Cultural Heritage Center in Panama City",
+        "Panoramic City Viewpoint - Panama City"
+      ]
+    },
+    "Parque Lefevre": {
+      "airports": [
+        "Parque Lefevre International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Parque Lefevre Branch)",
+        "Parque Lefevre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parque Lefevre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parque Lefevre",
+        "Parque Lefevre National Museum & Arts",
+        "Panama Cultural Heritage Center in Parque Lefevre",
+        "Panoramic City Viewpoint - Parque Lefevre"
+      ]
+    },
+    "Peru": {
+      "airports": [
+        "Peru International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Peru Branch)",
+        "Peru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peru",
+        "Peru National Museum & Arts",
+        "Panama Cultural Heritage Center in Peru",
+        "Panoramic City Viewpoint - Peru"
+      ]
+    },
+    "Playa Blanca": {
+      "airports": [
+        "Playa Blanca International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Playa Blanca Branch)",
+        "Playa Blanca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Playa Blanca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Playa Blanca",
+        "Playa Blanca National Museum & Arts",
+        "Panama Cultural Heritage Center in Playa Blanca",
+        "Panoramic City Viewpoint - Playa Blanca"
+      ]
+    },
+    "Plaza": {
+      "airports": [
+        "Plaza International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Plaza Branch)",
+        "Plaza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plaza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plaza",
+        "Plaza National Museum & Arts",
+        "Panama Cultural Heritage Center in Plaza",
+        "Panoramic City Viewpoint - Plaza"
+      ]
+    },
+    "Portobelo": {
+      "airports": [
+        "Portobelo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Portobelo Branch)",
+        "Portobelo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Portobelo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Portobelo",
+        "Portobelo National Museum & Arts",
+        "Panama Cultural Heritage Center in Portobelo",
+        "Panoramic City Viewpoint - Portobelo"
+      ]
+    },
+    "Pueblo Nuevo": {
+      "airports": [
+        "Pueblo Nuevo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Pueblo Nuevo Branch)",
+        "Pueblo Nuevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pueblo Nuevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pueblo Nuevo",
+        "Pueblo Nuevo National Museum & Arts",
+        "Panama Cultural Heritage Center in Pueblo Nuevo",
+        "Panoramic City Viewpoint - Pueblo Nuevo"
+      ]
+    },
+    "Quebrada de Camilo": {
+      "airports": [
+        "Quebrada de Camilo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Quebrada de Camilo Branch)",
+        "Quebrada de Camilo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quebrada de Camilo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quebrada de Camilo",
+        "Quebrada de Camilo National Museum & Arts",
+        "Panama Cultural Heritage Center in Quebrada de Camilo",
+        "Panoramic City Viewpoint - Quebrada de Camilo"
+      ]
+    },
+    "Rio Abajo": {
+      "airports": [
+        "Rio Abajo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Rio Abajo Branch)",
+        "Rio Abajo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rio Abajo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rio Abajo",
+        "Rio Abajo National Museum & Arts",
+        "Panama Cultural Heritage Center in Rio Abajo",
+        "Panoramic City Viewpoint - Rio Abajo"
+      ]
+    },
+    "Sabalo": {
+      "airports": [
+        "Sabalo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Sabalo Branch)",
+        "Sabalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabalo",
+        "Sabalo National Museum & Arts",
+        "Panama Cultural Heritage Center in Sabalo",
+        "Panoramic City Viewpoint - Sabalo"
+      ]
+    },
+    "Sacramento": {
+      "airports": [
+        "Sacramento International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Sacramento Branch)",
+        "Sacramento Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sacramento"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sacramento",
+        "Sacramento National Museum & Arts",
+        "Panama Cultural Heritage Center in Sacramento",
+        "Panoramic City Viewpoint - Sacramento"
+      ]
+    },
+    "San Cristobal": {
+      "airports": [
+        "San Cristobal International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (San Cristobal Branch)",
+        "San Cristobal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Cristobal"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Cristobal",
+        "San Cristobal National Museum & Arts",
+        "Panama Cultural Heritage Center in San Cristobal",
+        "Panoramic City Viewpoint - San Cristobal"
+      ]
+    },
+    "San Felipe": {
+      "airports": [
+        "San Felipe International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (San Felipe Branch)",
+        "San Felipe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Felipe"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Felipe",
+        "San Felipe National Museum & Arts",
+        "Panama Cultural Heritage Center in San Felipe",
+        "Panoramic City Viewpoint - San Felipe"
+      ]
+    },
+    "San Francisco": {
+      "airports": [
+        "San Francisco International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (San Francisco Branch)",
+        "San Francisco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Francisco"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Francisco",
+        "San Francisco National Museum & Arts",
+        "Panama Cultural Heritage Center in San Francisco",
+        "Panoramic City Viewpoint - San Francisco"
+      ]
+    },
+    "San Miguelito": {
+      "airports": [
+        "San Miguelito International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (San Miguelito Branch)",
+        "San Miguelito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Miguelito"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Miguelito",
+        "San Miguelito National Museum & Arts",
+        "Panama Cultural Heritage Center in San Miguelito",
+        "Panoramic City Viewpoint - San Miguelito"
+      ]
+    },
+    "Santa Ana": {
+      "airports": [
+        "Santa Ana International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santa Ana Branch)",
+        "Santa Ana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Ana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Ana",
+        "Santa Ana National Museum & Arts",
+        "Panama Cultural Heritage Center in Santa Ana",
+        "Panoramic City Viewpoint - Santa Ana"
+      ]
+    },
+    "Santa Catalina": {
+      "airports": [
+        "Santa Catalina International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santa Catalina Branch)",
+        "Santa Catalina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Catalina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Catalina",
+        "Santa Catalina National Museum & Arts",
+        "Panama Cultural Heritage Center in Santa Catalina",
+        "Panoramic City Viewpoint - Santa Catalina"
+      ]
+    },
+    "Santa Clara": {
+      "airports": [
+        "Santa Clara International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santa Clara Branch)",
+        "Santa Clara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Clara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Clara",
+        "Santa Clara National Museum & Arts",
+        "Panama Cultural Heritage Center in Santa Clara",
+        "Panoramic City Viewpoint - Santa Clara"
+      ]
+    },
+    "Santa Isabel": {
+      "airports": [
+        "Santa Isabel International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santa Isabel Branch)",
+        "Santa Isabel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Isabel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Isabel",
+        "Santa Isabel National Museum & Arts",
+        "Panama Cultural Heritage Center in Santa Isabel",
+        "Panoramic City Viewpoint - Santa Isabel"
+      ]
+    },
+    "Santiago": {
+      "airports": [
+        "Ruben Cantu Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santiago Branch)",
+        "Santiago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago",
+        "Santiago National Museum & Arts",
+        "Panama Cultural Heritage Center in Santiago",
+        "Panoramic City Viewpoint - Santiago"
+      ]
+    },
+    "Santo Domingo": {
+      "airports": [
+        "Santo Domingo International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Santo Domingo Branch)",
+        "Santo Domingo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Domingo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Domingo",
+        "Santo Domingo National Museum & Arts",
+        "Panama Cultural Heritage Center in Santo Domingo",
+        "Panoramic City Viewpoint - Santo Domingo"
+      ]
+    },
+    "Tocumen": {
+      "airports": [
+        "Tocumen International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Tocumen Branch)",
+        "Tocumen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tocumen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tocumen",
+        "Tocumen National Museum & Arts",
+        "Panama Cultural Heritage Center in Tocumen",
+        "Panoramic City Viewpoint - Tocumen"
+      ]
+    },
+    "Torre": {
+      "airports": [
+        "Torre International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Torre Branch)",
+        "Torre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torre",
+        "Torre National Museum & Arts",
+        "Panama Cultural Heritage Center in Torre",
+        "Panoramic City Viewpoint - Torre"
+      ]
+    },
+    "Torres Bluff": {
+      "airports": [
+        "Torres Bluff International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Torres Bluff Branch)",
+        "Torres Bluff Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torres Bluff"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torres Bluff",
+        "Torres Bluff National Museum & Arts",
+        "Panama Cultural Heritage Center in Torres Bluff",
+        "Panoramic City Viewpoint - Torres Bluff"
+      ]
+    },
+    "Veraguas": {
+      "airports": [
+        "Veraguas International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Veraguas Branch)",
+        "Veraguas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veraguas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veraguas",
+        "Veraguas National Museum & Arts",
+        "Panama Cultural Heritage Center in Veraguas",
+        "Panoramic City Viewpoint - Veraguas"
+      ]
+    },
+    "Victoria": {
+      "airports": [
+        "Victoria International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Victoria Branch)",
+        "Victoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victoria",
+        "Victoria National Museum & Arts",
+        "Panama Cultural Heritage Center in Victoria",
+        "Panoramic City Viewpoint - Victoria"
+      ]
+    },
+    "Vista Alegre": {
+      "airports": [
+        "Vista Alegre International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Vista Alegre Branch)",
+        "Vista Alegre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vista Alegre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vista Alegre",
+        "Vista Alegre National Museum & Arts",
+        "Panama Cultural Heritage Center in Vista Alegre",
+        "Panoramic City Viewpoint - Vista Alegre"
+      ]
+    },
+    "Vista Hermosa": {
+      "airports": [
+        "Vista Hermosa International Airport"
+      ],
+      "borders": [
+        "Panama Outbound Terminal (Vista Hermosa Branch)",
+        "Vista Hermosa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vista Hermosa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vista Hermosa",
+        "Vista Hermosa National Museum & Arts",
+        "Panama Cultural Heritage Center in Vista Hermosa",
+        "Panoramic City Viewpoint - Vista Hermosa"
+      ]
+    }
+  }
+}

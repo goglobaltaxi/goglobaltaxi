@@ -1,0 +1,103 @@
+{
+  "country": "Antigua and Barbuda",
+  "iso2": "AG",
+  "iso3": "ATG",
+  "cities": {
+    "All Saints": {
+      "airports": [
+        "All Saints International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (All Saints Branch)",
+        "All Saints Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from All Saints"
+      ],
+      "touristSpots": [
+        "Historic Downtown All Saints",
+        "All Saints National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in All Saints",
+        "Panoramic City Viewpoint - All Saints"
+      ]
+    },
+    "Cassada Gardens": {
+      "airports": [
+        "Cassada Gardens International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (Cassada Gardens Branch)",
+        "Cassada Gardens Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cassada Gardens"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cassada Gardens",
+        "Cassada Gardens National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in Cassada Gardens",
+        "Panoramic City Viewpoint - Cassada Gardens"
+      ]
+    },
+    "Codrington": {
+      "airports": [
+        "Burton-Nibbs International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (Codrington Branch)",
+        "Codrington Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Codrington"
+      ],
+      "touristSpots": [
+        "Historic Downtown Codrington",
+        "Codrington National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in Codrington",
+        "Panoramic City Viewpoint - Codrington"
+      ]
+    },
+    "Old Road": {
+      "airports": [
+        "Old Road International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (Old Road Branch)",
+        "Old Road Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Old Road"
+      ],
+      "touristSpots": [
+        "Historic Downtown Old Road",
+        "Old Road National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in Old Road",
+        "Panoramic City Viewpoint - Old Road"
+      ]
+    },
+    "Parham": {
+      "airports": [
+        "Parham International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (Parham Branch)",
+        "Parham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parham",
+        "Parham National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in Parham",
+        "Panoramic City Viewpoint - Parham"
+      ]
+    },
+    "Woods": {
+      "airports": [
+        "Woods International Airport"
+      ],
+      "borders": [
+        "Antigua and Barbuda Outbound Terminal (Woods Branch)",
+        "Woods Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woods"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woods",
+        "Woods National Museum & Arts",
+        "Antigua and Barbuda Cultural Heritage Center in Woods",
+        "Panoramic City Viewpoint - Woods"
+      ]
+    }
+  }
+}

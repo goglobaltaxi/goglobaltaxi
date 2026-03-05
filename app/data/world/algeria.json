@@ -1,0 +1,520 @@
+{
+  "country": "Algeria",
+  "iso2": "DZ",
+  "iso3": "DZA",
+  "cities": {
+    "Algiers": {
+      "airports": [
+        "Houari Boumediene Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Algiers Branch)",
+        "Algiers Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Algiers"
+      ],
+      "touristSpots": [
+        "Historic Downtown Algiers",
+        "Algiers National Museum & Arts",
+        "Algeria Cultural Heritage Center in Algiers",
+        "Panoramic City Viewpoint - Algiers"
+      ]
+    },
+    "Annaba": {
+      "airports": [
+        "Annaba Rabah Bitat Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Annaba Branch)",
+        "Annaba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Annaba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Annaba",
+        "Annaba National Museum & Arts",
+        "Algeria Cultural Heritage Center in Annaba",
+        "Panoramic City Viewpoint - Annaba"
+      ]
+    },
+    "Azazga": {
+      "airports": [
+        "Azazga International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Azazga Branch)",
+        "Azazga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Azazga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Azazga",
+        "Azazga National Museum & Arts",
+        "Algeria Cultural Heritage Center in Azazga",
+        "Panoramic City Viewpoint - Azazga"
+      ]
+    },
+    "Batna City": {
+      "airports": [
+        "Batna City International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Batna City Branch)",
+        "Batna City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batna City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batna City",
+        "Batna City National Museum & Arts",
+        "Algeria Cultural Heritage Center in Batna City",
+        "Panoramic City Viewpoint - Batna City"
+      ]
+    },
+    "Blida": {
+      "airports": [
+        "Blida Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Blida Branch)",
+        "Blida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blida",
+        "Blida National Museum & Arts",
+        "Algeria Cultural Heritage Center in Blida",
+        "Panoramic City Viewpoint - Blida"
+      ]
+    },
+    "Bordj": {
+      "airports": [
+        "Bordj International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Bordj Branch)",
+        "Bordj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bordj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bordj",
+        "Bordj National Museum & Arts",
+        "Algeria Cultural Heritage Center in Bordj",
+        "Panoramic City Viewpoint - Bordj"
+      ]
+    },
+    "Bordj Bou Arreridj": {
+      "airports": [
+        "Bordj Bou Arreridj International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Bordj Bou Arreridj Branch)",
+        "Bordj Bou Arreridj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bordj Bou Arreridj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bordj Bou Arreridj",
+        "Bordj Bou Arreridj National Museum & Arts",
+        "Algeria Cultural Heritage Center in Bordj Bou Arreridj",
+        "Panoramic City Viewpoint - Bordj Bou Arreridj"
+      ]
+    },
+    "Bougara": {
+      "airports": [
+        "Bougara International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Bougara Branch)",
+        "Bougara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bougara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bougara",
+        "Bougara National Museum & Arts",
+        "Algeria Cultural Heritage Center in Bougara",
+        "Panoramic City Viewpoint - Bougara"
+      ]
+    },
+    "Cheraga": {
+      "airports": [
+        "Cheraga International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Cheraga Branch)",
+        "Cheraga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheraga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheraga",
+        "Cheraga National Museum & Arts",
+        "Algeria Cultural Heritage Center in Cheraga",
+        "Panoramic City Viewpoint - Cheraga"
+      ]
+    },
+    "Chlef": {
+      "airports": [
+        "Chlef Aboubakr Belkaid International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Chlef Branch)",
+        "Chlef Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chlef"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chlef",
+        "Chlef National Museum & Arts",
+        "Algeria Cultural Heritage Center in Chlef",
+        "Panoramic City Viewpoint - Chlef"
+      ]
+    },
+    "Constantine": {
+      "airports": [
+        "Mohamed Boudiaf International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Constantine Branch)",
+        "Constantine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Constantine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Constantine",
+        "Constantine National Museum & Arts",
+        "Algeria Cultural Heritage Center in Constantine",
+        "Panoramic City Viewpoint - Constantine"
+      ]
+    },
+    "Djelfa": {
+      "airports": [
+        "Djelfa International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Djelfa Branch)",
+        "Djelfa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Djelfa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Djelfa",
+        "Djelfa National Museum & Arts",
+        "Algeria Cultural Heritage Center in Djelfa",
+        "Panoramic City Viewpoint - Djelfa"
+      ]
+    },
+    "Draria": {
+      "airports": [
+        "Draria International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Draria Branch)",
+        "Draria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Draria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Draria",
+        "Draria National Museum & Arts",
+        "Algeria Cultural Heritage Center in Draria",
+        "Panoramic City Viewpoint - Draria"
+      ]
+    },
+    "El Tarf": {
+      "airports": [
+        "El Tarf International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (El Tarf Branch)",
+        "El Tarf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Tarf"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Tarf",
+        "El Tarf National Museum & Arts",
+        "Algeria Cultural Heritage Center in El Tarf",
+        "Panoramic City Viewpoint - El Tarf"
+      ]
+    },
+    "Hussein Dey": {
+      "airports": [
+        "Hussein Dey International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Hussein Dey Branch)",
+        "Hussein Dey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hussein Dey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hussein Dey",
+        "Hussein Dey National Museum & Arts",
+        "Algeria Cultural Heritage Center in Hussein Dey",
+        "Panoramic City Viewpoint - Hussein Dey"
+      ]
+    },
+    "Illizi": {
+      "airports": [
+        "Illizi Takhamalt Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Illizi Branch)",
+        "Illizi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Illizi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Illizi",
+        "Illizi National Museum & Arts",
+        "Algeria Cultural Heritage Center in Illizi",
+        "Panoramic City Viewpoint - Illizi"
+      ]
+    },
+    "Jijel": {
+      "airports": [
+        "Jijel Ferhat Abbas Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Jijel Branch)",
+        "Jijel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jijel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jijel",
+        "Jijel National Museum & Arts",
+        "Algeria Cultural Heritage Center in Jijel",
+        "Panoramic City Viewpoint - Jijel"
+      ]
+    },
+    "Kouba": {
+      "airports": [
+        "Kouba International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Kouba Branch)",
+        "Kouba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kouba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kouba",
+        "Kouba National Museum & Arts",
+        "Algeria Cultural Heritage Center in Kouba",
+        "Panoramic City Viewpoint - Kouba"
+      ]
+    },
+    "Laghouat": {
+      "airports": [
+        "Laghouat - Molay Ahmed Medeghri Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Laghouat Branch)",
+        "Laghouat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laghouat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laghouat",
+        "Laghouat National Museum & Arts",
+        "Algeria Cultural Heritage Center in Laghouat",
+        "Panoramic City Viewpoint - Laghouat"
+      ]
+    },
+    "Oran": {
+      "airports": [
+        "Oran Tafraoui Airport",
+        "Oran Es-Sénia (Ahmed Ben Bella) International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Oran Branch)",
+        "Oran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oran",
+        "Oran National Museum & Arts",
+        "Algeria Cultural Heritage Center in Oran",
+        "Panoramic City Viewpoint - Oran"
+      ]
+    },
+    "Ouargla": {
+      "airports": [
+        "Ain Beida Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Ouargla Branch)",
+        "Ouargla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouargla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouargla",
+        "Ouargla National Museum & Arts",
+        "Algeria Cultural Heritage Center in Ouargla",
+        "Panoramic City Viewpoint - Ouargla"
+      ]
+    },
+    "Oued Smar": {
+      "airports": [
+        "Oued Smar International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Oued Smar Branch)",
+        "Oued Smar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oued Smar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oued Smar",
+        "Oued Smar National Museum & Arts",
+        "Algeria Cultural Heritage Center in Oued Smar",
+        "Panoramic City Viewpoint - Oued Smar"
+      ]
+    },
+    "Relizane": {
+      "airports": [
+        "Relizane Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Relizane Branch)",
+        "Relizane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Relizane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Relizane",
+        "Relizane National Museum & Arts",
+        "Algeria Cultural Heritage Center in Relizane",
+        "Panoramic City Viewpoint - Relizane"
+      ]
+    },
+    "Rouiba": {
+      "airports": [
+        "Rouiba International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Rouiba Branch)",
+        "Rouiba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rouiba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rouiba",
+        "Rouiba National Museum & Arts",
+        "Algeria Cultural Heritage Center in Rouiba",
+        "Panoramic City Viewpoint - Rouiba"
+      ]
+    },
+    "Saida": {
+      "airports": [
+        "Saida International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Saida Branch)",
+        "Saida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saida",
+        "Saida National Museum & Arts",
+        "Algeria Cultural Heritage Center in Saida",
+        "Panoramic City Viewpoint - Saida"
+      ]
+    },
+    "Souk Ahras": {
+      "airports": [
+        "Souk Ahras International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Souk Ahras Branch)",
+        "Souk Ahras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Souk Ahras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Souk Ahras",
+        "Souk Ahras National Museum & Arts",
+        "Algeria Cultural Heritage Center in Souk Ahras",
+        "Panoramic City Viewpoint - Souk Ahras"
+      ]
+    },
+    "Tamanghasset": {
+      "airports": [
+        "Tamanghasset International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tamanghasset Branch)",
+        "Tamanghasset Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamanghasset"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamanghasset",
+        "Tamanghasset National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tamanghasset",
+        "Panoramic City Viewpoint - Tamanghasset"
+      ]
+    },
+    "Tiaret": {
+      "airports": [
+        "Abdelhafid Boussouf Bou Chekif Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tiaret Branch)",
+        "Tiaret Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiaret"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiaret",
+        "Tiaret National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tiaret",
+        "Panoramic City Viewpoint - Tiaret"
+      ]
+    },
+    "Tissemsilt": {
+      "airports": [
+        "Tissemsilt International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tissemsilt Branch)",
+        "Tissemsilt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tissemsilt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tissemsilt",
+        "Tissemsilt National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tissemsilt",
+        "Panoramic City Viewpoint - Tissemsilt"
+      ]
+    },
+    "Tizi": {
+      "airports": [
+        "Tizi International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tizi Branch)",
+        "Tizi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tizi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tizi",
+        "Tizi National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tizi",
+        "Panoramic City Viewpoint - Tizi"
+      ]
+    },
+    "Tizi Ouzou": {
+      "airports": [
+        "Tizi Ouzou International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tizi Ouzou Branch)",
+        "Tizi Ouzou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tizi Ouzou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tizi Ouzou",
+        "Tizi Ouzou National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tizi Ouzou",
+        "Panoramic City Viewpoint - Tizi Ouzou"
+      ]
+    },
+    "Tlemcen": {
+      "airports": [
+        "Tlemcen International Airport"
+      ],
+      "borders": [
+        "Algeria Outbound Terminal (Tlemcen Branch)",
+        "Tlemcen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tlemcen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tlemcen",
+        "Tlemcen National Museum & Arts",
+        "Algeria Cultural Heritage Center in Tlemcen",
+        "Panoramic City Viewpoint - Tlemcen"
+      ]
+    }
+  }
+}

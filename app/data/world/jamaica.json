@@ -1,0 +1,279 @@
+{
+  "country": "Jamaica",
+  "iso2": "JM",
+  "iso3": "JAM",
+  "cities": {
+    "Black River": {
+      "airports": [
+        "Black River International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Black River Branch)",
+        "Black River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Black River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Black River",
+        "Black River National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Black River",
+        "Panoramic City Viewpoint - Black River"
+      ]
+    },
+    "Browns Town": {
+      "airports": [
+        "Browns Town International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Browns Town Branch)",
+        "Browns Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Browns Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Browns Town",
+        "Browns Town National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Browns Town",
+        "Panoramic City Viewpoint - Browns Town"
+      ]
+    },
+    "Gordon Town": {
+      "airports": [
+        "Gordon Town International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Gordon Town Branch)",
+        "Gordon Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gordon Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gordon Town",
+        "Gordon Town National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Gordon Town",
+        "Panoramic City Viewpoint - Gordon Town"
+      ]
+    },
+    "Gregory Park": {
+      "airports": [
+        "Gregory Park International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Gregory Park Branch)",
+        "Gregory Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gregory Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gregory Park",
+        "Gregory Park National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Gregory Park",
+        "Panoramic City Viewpoint - Gregory Park"
+      ]
+    },
+    "Kingston": {
+      "airports": [
+        "Norman Manley International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Kingston Branch)",
+        "Kingston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kingston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kingston",
+        "Kingston National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Kingston",
+        "Panoramic City Viewpoint - Kingston"
+      ]
+    },
+    "Mandeville": {
+      "airports": [
+        "Mandeville International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Mandeville Branch)",
+        "Mandeville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandeville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandeville",
+        "Mandeville National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Mandeville",
+        "Panoramic City Viewpoint - Mandeville"
+      ]
+    },
+    "May Pen": {
+      "airports": [
+        "May Pen International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (May Pen Branch)",
+        "May Pen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from May Pen"
+      ],
+      "touristSpots": [
+        "Historic Downtown May Pen",
+        "May Pen National Museum & Arts",
+        "Jamaica Cultural Heritage Center in May Pen",
+        "Panoramic City Viewpoint - May Pen"
+      ]
+    },
+    "Moneague": {
+      "airports": [
+        "Moneague International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Moneague Branch)",
+        "Moneague Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moneague"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moneague",
+        "Moneague National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Moneague",
+        "Panoramic City Viewpoint - Moneague"
+      ]
+    },
+    "Montego Bay": {
+      "airports": [
+        "Sangster International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Montego Bay Branch)",
+        "Montego Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montego Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montego Bay",
+        "Montego Bay National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Montego Bay",
+        "Panoramic City Viewpoint - Montego Bay"
+      ]
+    },
+    "Negril": {
+      "airports": [
+        "Negril International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Negril Branch)",
+        "Negril Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Negril"
+      ],
+      "touristSpots": [
+        "Historic Downtown Negril",
+        "Negril National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Negril",
+        "Panoramic City Viewpoint - Negril"
+      ]
+    },
+    "Ocho Rios": {
+      "airports": [
+        "Ocho Rios International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Ocho Rios Branch)",
+        "Ocho Rios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ocho Rios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ocho Rios",
+        "Ocho Rios National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Ocho Rios",
+        "Panoramic City Viewpoint - Ocho Rios"
+      ]
+    },
+    "Old Harbour": {
+      "airports": [
+        "Old Harbour International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Old Harbour Branch)",
+        "Old Harbour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Old Harbour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Old Harbour",
+        "Old Harbour National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Old Harbour",
+        "Panoramic City Viewpoint - Old Harbour"
+      ]
+    },
+    "Port Maria": {
+      "airports": [
+        "Port Maria International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Port Maria Branch)",
+        "Port Maria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Maria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Maria",
+        "Port Maria National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Port Maria",
+        "Panoramic City Viewpoint - Port Maria"
+      ]
+    },
+    "Portland Cottage": {
+      "airports": [
+        "Portland Cottage International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Portland Cottage Branch)",
+        "Portland Cottage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Portland Cottage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Portland Cottage",
+        "Portland Cottage National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Portland Cottage",
+        "Panoramic City Viewpoint - Portland Cottage"
+      ]
+    },
+    "Portmore": {
+      "airports": [
+        "Portmore International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Portmore Branch)",
+        "Portmore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Portmore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Portmore",
+        "Portmore National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Portmore",
+        "Panoramic City Viewpoint - Portmore"
+      ]
+    },
+    "Runaway Bay": {
+      "airports": [
+        "Runaway Bay International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Runaway Bay Branch)",
+        "Runaway Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Runaway Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Runaway Bay",
+        "Runaway Bay National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Runaway Bay",
+        "Panoramic City Viewpoint - Runaway Bay"
+      ]
+    },
+    "Spanish Town": {
+      "airports": [
+        "Spanish Town International Airport"
+      ],
+      "borders": [
+        "Jamaica Outbound Terminal (Spanish Town Branch)",
+        "Spanish Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spanish Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spanish Town",
+        "Spanish Town National Museum & Arts",
+        "Jamaica Cultural Heritage Center in Spanish Town",
+        "Panoramic City Viewpoint - Spanish Town"
+      ]
+    }
+  }
+}

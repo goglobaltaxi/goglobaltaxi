@@ -1,0 +1,279 @@
+{
+  "country": "Bahrain",
+  "iso2": "BH",
+  "iso3": "BHR",
+  "cities": {
+    "Al Budayyi`": {
+      "airports": [
+        "Al Budayyi` International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Budayyi` Branch)",
+        "Al Budayyi` Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Budayyi`"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Budayyi`",
+        "Al Budayyi` National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Budayyi`",
+        "Panoramic City Viewpoint - Al Budayyi`"
+      ]
+    },
+    "Al Hadd": {
+      "airports": [
+        "Al Hadd International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Hadd Branch)",
+        "Al Hadd Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hadd"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hadd",
+        "Al Hadd National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Hadd",
+        "Panoramic City Viewpoint - Al Hadd"
+      ]
+    },
+    "Al Hamalah": {
+      "airports": [
+        "Al Hamalah International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Hamalah Branch)",
+        "Al Hamalah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hamalah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hamalah",
+        "Al Hamalah National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Hamalah",
+        "Panoramic City Viewpoint - Al Hamalah"
+      ]
+    },
+    "Al Janabiyah": {
+      "airports": [
+        "Al Janabiyah International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Janabiyah Branch)",
+        "Al Janabiyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Janabiyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Janabiyah",
+        "Al Janabiyah National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Janabiyah",
+        "Panoramic City Viewpoint - Al Janabiyah"
+      ]
+    },
+    "Al Markh": {
+      "airports": [
+        "Al Markh International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Markh Branch)",
+        "Al Markh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Markh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Markh",
+        "Al Markh National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Markh",
+        "Panoramic City Viewpoint - Al Markh"
+      ]
+    },
+    "Al Muharraq": {
+      "airports": [
+        "Al Muharraq International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Al Muharraq Branch)",
+        "Al Muharraq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Muharraq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Muharraq",
+        "Al Muharraq National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Al Muharraq",
+        "Panoramic City Viewpoint - Al Muharraq"
+      ]
+    },
+    "Bani Jamrah": {
+      "airports": [
+        "Bani Jamrah International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Bani Jamrah Branch)",
+        "Bani Jamrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bani Jamrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bani Jamrah",
+        "Bani Jamrah National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Bani Jamrah",
+        "Panoramic City Viewpoint - Bani Jamrah"
+      ]
+    },
+    "Barbar": {
+      "airports": [
+        "Barbar International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Barbar Branch)",
+        "Barbar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barbar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barbar",
+        "Barbar National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Barbar",
+        "Panoramic City Viewpoint - Barbar"
+      ]
+    },
+    "Jurdab": {
+      "airports": [
+        "Jurdab International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Jurdab Branch)",
+        "Jurdab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jurdab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jurdab",
+        "Jurdab National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Jurdab",
+        "Panoramic City Viewpoint - Jurdab"
+      ]
+    },
+    "Madinat `Isa": {
+      "airports": [
+        "Madinat `Isa International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Madinat `Isa Branch)",
+        "Madinat `Isa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat `Isa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat `Isa",
+        "Madinat `Isa National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Madinat `Isa",
+        "Panoramic City Viewpoint - Madinat `Isa"
+      ]
+    },
+    "Madinat Hamad": {
+      "airports": [
+        "Madinat Hamad International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Madinat Hamad Branch)",
+        "Madinat Hamad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat Hamad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat Hamad",
+        "Madinat Hamad National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Madinat Hamad",
+        "Panoramic City Viewpoint - Madinat Hamad"
+      ]
+    },
+    "Manama": {
+      "airports": [
+        "Bahrain International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Manama Branch)",
+        "Manama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manama",
+        "Manama National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Manama",
+        "Panoramic City Viewpoint - Manama"
+      ]
+    },
+    "Oil City": {
+      "airports": [
+        "Oil City International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Oil City Branch)",
+        "Oil City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oil City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oil City",
+        "Oil City National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Oil City",
+        "Panoramic City Viewpoint - Oil City"
+      ]
+    },
+    "Sanabis": {
+      "airports": [
+        "Sanabis International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Sanabis Branch)",
+        "Sanabis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanabis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanabis",
+        "Sanabis National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Sanabis",
+        "Panoramic City Viewpoint - Sanabis"
+      ]
+    },
+    "Sanad": {
+      "airports": [
+        "Sanad International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Sanad Branch)",
+        "Sanad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanad",
+        "Sanad National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Sanad",
+        "Panoramic City Viewpoint - Sanad"
+      ]
+    },
+    "Sitrah": {
+      "airports": [
+        "Sheik Isa Air Base"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Sitrah Branch)",
+        "Sitrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sitrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sitrah",
+        "Sitrah National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Sitrah",
+        "Panoramic City Viewpoint - Sitrah"
+      ]
+    },
+    "Tubli": {
+      "airports": [
+        "Tubli International Airport"
+      ],
+      "borders": [
+        "Bahrain Outbound Terminal (Tubli Branch)",
+        "Tubli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tubli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tubli",
+        "Tubli National Museum & Arts",
+        "Bahrain Cultural Heritage Center in Tubli",
+        "Panoramic City Viewpoint - Tubli"
+      ]
+    }
+  }
+}

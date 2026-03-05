@@ -1,0 +1,487 @@
+{
+  "country": "El Salvador",
+  "iso2": "SV",
+  "iso3": "SLV",
+  "cities": {
+    "Ahuachapan": {
+      "airports": [
+        "Ahuachapan International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Ahuachapan Branch)",
+        "Ahuachapan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahuachapan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahuachapan",
+        "Ahuachapan National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Ahuachapan",
+        "Panoramic City Viewpoint - Ahuachapan"
+      ]
+    },
+    "Antiguo Cuscatlan": {
+      "airports": [
+        "Antiguo Cuscatlan International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Antiguo Cuscatlan Branch)",
+        "Antiguo Cuscatlan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antiguo Cuscatlan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antiguo Cuscatlan",
+        "Antiguo Cuscatlan National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Antiguo Cuscatlan",
+        "Panoramic City Viewpoint - Antiguo Cuscatlan"
+      ]
+    },
+    "Apaneca": {
+      "airports": [
+        "Apaneca International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Apaneca Branch)",
+        "Apaneca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apaneca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apaneca",
+        "Apaneca National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Apaneca",
+        "Panoramic City Viewpoint - Apaneca"
+      ]
+    },
+    "Apopa": {
+      "airports": [
+        "Apopa International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Apopa Branch)",
+        "Apopa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apopa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apopa",
+        "Apopa National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Apopa",
+        "Panoramic City Viewpoint - Apopa"
+      ]
+    },
+    "Ayutuxtepeque": {
+      "airports": [
+        "Ayutuxtepeque International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Ayutuxtepeque Branch)",
+        "Ayutuxtepeque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayutuxtepeque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayutuxtepeque",
+        "Ayutuxtepeque National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Ayutuxtepeque",
+        "Panoramic City Viewpoint - Ayutuxtepeque"
+      ]
+    },
+    "Botoncillal El Botoncillo": {
+      "airports": [
+        "Botoncillal El Botoncillo International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Botoncillal El Botoncillo Branch)",
+        "Botoncillal El Botoncillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Botoncillal El Botoncillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Botoncillal El Botoncillo",
+        "Botoncillal El Botoncillo National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Botoncillal El Botoncillo",
+        "Panoramic City Viewpoint - Botoncillal El Botoncillo"
+      ]
+    },
+    "Coatepeque": {
+      "airports": [
+        "Coatepeque International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Coatepeque Branch)",
+        "Coatepeque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coatepeque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coatepeque",
+        "Coatepeque National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Coatepeque",
+        "Panoramic City Viewpoint - Coatepeque"
+      ]
+    },
+    "Colon": {
+      "airports": [
+        "Colon International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Colon Branch)",
+        "Colon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colon",
+        "Colon National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Colon",
+        "Panoramic City Viewpoint - Colon"
+      ]
+    },
+    "Colonia Escalon": {
+      "airports": [
+        "Colonia Escalon International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Colonia Escalon Branch)",
+        "Colonia Escalon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colonia Escalon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colonia Escalon",
+        "Colonia Escalon National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Colonia Escalon",
+        "Panoramic City Viewpoint - Colonia Escalon"
+      ]
+    },
+    "Cuscatancingo": {
+      "airports": [
+        "Cuscatancingo International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Cuscatancingo Branch)",
+        "Cuscatancingo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cuscatancingo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cuscatancingo",
+        "Cuscatancingo National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Cuscatancingo",
+        "Panoramic City Viewpoint - Cuscatancingo"
+      ]
+    },
+    "Delgado": {
+      "airports": [
+        "Delgado International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Delgado Branch)",
+        "Delgado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delgado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delgado",
+        "Delgado National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Delgado",
+        "Panoramic City Viewpoint - Delgado"
+      ]
+    },
+    "Gigante": {
+      "airports": [
+        "Gigante International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Gigante Branch)",
+        "Gigante Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gigante"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gigante",
+        "Gigante National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Gigante",
+        "Panoramic City Viewpoint - Gigante"
+      ]
+    },
+    "Guazapa": {
+      "airports": [
+        "Guazapa International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Guazapa Branch)",
+        "Guazapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guazapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guazapa",
+        "Guazapa National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Guazapa",
+        "Panoramic City Viewpoint - Guazapa"
+      ]
+    },
+    "Ilopango": {
+      "airports": [
+        "Ilopango International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Ilopango Branch)",
+        "Ilopango Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilopango"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilopango",
+        "Ilopango National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Ilopango",
+        "Panoramic City Viewpoint - Ilopango"
+      ]
+    },
+    "La Libertad": {
+      "airports": [
+        "La Libertad International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (La Libertad Branch)",
+        "La Libertad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Libertad"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Libertad",
+        "La Libertad National Museum & Arts",
+        "El Salvador Cultural Heritage Center in La Libertad",
+        "Panoramic City Viewpoint - La Libertad"
+      ]
+    },
+    "Lourdes": {
+      "airports": [
+        "Lourdes International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Lourdes Branch)",
+        "Lourdes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lourdes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lourdes",
+        "Lourdes National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Lourdes",
+        "Panoramic City Viewpoint - Lourdes"
+      ]
+    },
+    "Mejicanos": {
+      "airports": [
+        "Mejicanos International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Mejicanos Branch)",
+        "Mejicanos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mejicanos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mejicanos",
+        "Mejicanos National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Mejicanos",
+        "Panoramic City Viewpoint - Mejicanos"
+      ]
+    },
+    "Nuevo Cuscatlan": {
+      "airports": [
+        "Nuevo Cuscatlan International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Nuevo Cuscatlan Branch)",
+        "Nuevo Cuscatlan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nuevo Cuscatlan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nuevo Cuscatlan",
+        "Nuevo Cuscatlan National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Nuevo Cuscatlan",
+        "Panoramic City Viewpoint - Nuevo Cuscatlan"
+      ]
+    },
+    "Ozatlan": {
+      "airports": [
+        "Ozatlan International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Ozatlan Branch)",
+        "Ozatlan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ozatlan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ozatlan",
+        "Ozatlan National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Ozatlan",
+        "Panoramic City Viewpoint - Ozatlan"
+      ]
+    },
+    "San Jose Villanueva": {
+      "airports": [
+        "San Jose Villanueva International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (San Jose Villanueva Branch)",
+        "San Jose Villanueva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose Villanueva"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose Villanueva",
+        "San Jose Villanueva National Museum & Arts",
+        "El Salvador Cultural Heritage Center in San Jose Villanueva",
+        "Panoramic City Viewpoint - San Jose Villanueva"
+      ]
+    },
+    "San Marcos": {
+      "airports": [
+        "San Marcos International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (San Marcos Branch)",
+        "San Marcos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Marcos"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Marcos",
+        "San Marcos National Museum & Arts",
+        "El Salvador Cultural Heritage Center in San Marcos",
+        "Panoramic City Viewpoint - San Marcos"
+      ]
+    },
+    "San Miguel": {
+      "airports": [
+        "San Miguel International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (San Miguel Branch)",
+        "San Miguel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Miguel"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Miguel",
+        "San Miguel National Museum & Arts",
+        "El Salvador Cultural Heritage Center in San Miguel",
+        "Panoramic City Viewpoint - San Miguel"
+      ]
+    },
+    "San Salvador": {
+      "airports": [
+        "Ilopango International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (San Salvador Branch)",
+        "San Salvador Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Salvador"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Salvador",
+        "San Salvador National Museum & Arts",
+        "El Salvador Cultural Heritage Center in San Salvador",
+        "Panoramic City Viewpoint - San Salvador"
+      ]
+    },
+    "Santa Ana": {
+      "airports": [
+        "Santa Ana International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Santa Ana Branch)",
+        "Santa Ana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Ana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Ana",
+        "Santa Ana National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Santa Ana",
+        "Panoramic City Viewpoint - Santa Ana"
+      ]
+    },
+    "Santa Tecla": {
+      "airports": [
+        "Santa Tecla International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Santa Tecla Branch)",
+        "Santa Tecla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Tecla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Tecla",
+        "Santa Tecla National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Santa Tecla",
+        "Panoramic City Viewpoint - Santa Tecla"
+      ]
+    },
+    "Santiago Texacuangos": {
+      "airports": [
+        "Santiago Texacuangos International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Santiago Texacuangos Branch)",
+        "Santiago Texacuangos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago Texacuangos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago Texacuangos",
+        "Santiago Texacuangos National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Santiago Texacuangos",
+        "Panoramic City Viewpoint - Santiago Texacuangos"
+      ]
+    },
+    "Sonsonate": {
+      "airports": [
+        "Sonsonate International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Sonsonate Branch)",
+        "Sonsonate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sonsonate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sonsonate",
+        "Sonsonate National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Sonsonate",
+        "Panoramic City Viewpoint - Sonsonate"
+      ]
+    },
+    "Soyapango": {
+      "airports": [
+        "Soyapango International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Soyapango Branch)",
+        "Soyapango Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soyapango"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soyapango",
+        "Soyapango National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Soyapango",
+        "Panoramic City Viewpoint - Soyapango"
+      ]
+    },
+    "Usulutan": {
+      "airports": [
+        "Usulutan International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Usulutan Branch)",
+        "Usulutan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Usulutan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Usulutan",
+        "Usulutan National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Usulutan",
+        "Panoramic City Viewpoint - Usulutan"
+      ]
+    },
+    "Zaragoza": {
+      "airports": [
+        "Zaragoza International Airport"
+      ],
+      "borders": [
+        "El Salvador Outbound Terminal (Zaragoza Branch)",
+        "Zaragoza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zaragoza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zaragoza",
+        "Zaragoza National Museum & Arts",
+        "El Salvador Cultural Heritage Center in Zaragoza",
+        "Panoramic City Viewpoint - Zaragoza"
+      ]
+    }
+  }
+}

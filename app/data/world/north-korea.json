@@ -1,0 +1,215 @@
+{
+  "country": "North Korea",
+  "iso2": "KP",
+  "iso3": "PRK",
+  "cities": {
+    "Chagang": {
+      "airports": [
+        "Chagang International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Chagang Branch)",
+        "Chagang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chagang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chagang",
+        "Chagang National Museum & Arts",
+        "North Korea Cultural Heritage Center in Chagang",
+        "Panoramic City Viewpoint - Chagang"
+      ]
+    },
+    "North Hamgyong": {
+      "airports": [
+        "North Hamgyong International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (North Hamgyong Branch)",
+        "North Hamgyong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Hamgyong"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Hamgyong",
+        "North Hamgyong National Museum & Arts",
+        "North Korea Cultural Heritage Center in North Hamgyong",
+        "Panoramic City Viewpoint - North Hamgyong"
+      ]
+    },
+    "South Hamgyong": {
+      "airports": [
+        "South Hamgyong International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (South Hamgyong Branch)",
+        "South Hamgyong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South Hamgyong"
+      ],
+      "touristSpots": [
+        "Historic Downtown South Hamgyong",
+        "South Hamgyong National Museum & Arts",
+        "North Korea Cultural Heritage Center in South Hamgyong",
+        "Panoramic City Viewpoint - South Hamgyong"
+      ]
+    },
+    "North Hwanghae": {
+      "airports": [
+        "North Hwanghae International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (North Hwanghae Branch)",
+        "North Hwanghae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Hwanghae"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Hwanghae",
+        "North Hwanghae National Museum & Arts",
+        "North Korea Cultural Heritage Center in North Hwanghae",
+        "Panoramic City Viewpoint - North Hwanghae"
+      ]
+    },
+    "South Hwanghae": {
+      "airports": [
+        "South Hwanghae International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (South Hwanghae Branch)",
+        "South Hwanghae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South Hwanghae"
+      ],
+      "touristSpots": [
+        "Historic Downtown South Hwanghae",
+        "South Hwanghae National Museum & Arts",
+        "North Korea Cultural Heritage Center in South Hwanghae",
+        "Panoramic City Viewpoint - South Hwanghae"
+      ]
+    },
+    "Kangwon": {
+      "airports": [
+        "Kangwon International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Kangwon Branch)",
+        "Kangwon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kangwon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kangwon",
+        "Kangwon National Museum & Arts",
+        "North Korea Cultural Heritage Center in Kangwon",
+        "Panoramic City Viewpoint - Kangwon"
+      ]
+    },
+    "North P'yongan": {
+      "airports": [
+        "North P'yongan International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (North P'yongan Branch)",
+        "North P'yongan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North P'yongan"
+      ],
+      "touristSpots": [
+        "Historic Downtown North P'yongan",
+        "North P'yongan National Museum & Arts",
+        "North Korea Cultural Heritage Center in North P'yongan",
+        "Panoramic City Viewpoint - North P'yongan"
+      ]
+    },
+    "South P'yongan": {
+      "airports": [
+        "South P'yongan International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (South P'yongan Branch)",
+        "South P'yongan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from South P'yongan"
+      ],
+      "touristSpots": [
+        "Historic Downtown South P'yongan",
+        "South P'yongan National Museum & Arts",
+        "North Korea Cultural Heritage Center in South P'yongan",
+        "Panoramic City Viewpoint - South P'yongan"
+      ]
+    },
+    "Yanggang": {
+      "airports": [
+        "Yanggang International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Yanggang Branch)",
+        "Yanggang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yanggang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yanggang",
+        "Yanggang National Museum & Arts",
+        "North Korea Cultural Heritage Center in Yanggang",
+        "Panoramic City Viewpoint - Yanggang"
+      ]
+    },
+    "Kaesong": {
+      "airports": [
+        "Kaesong International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Kaesong Branch)",
+        "Kaesong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaesong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaesong",
+        "Kaesong National Museum & Arts",
+        "North Korea Cultural Heritage Center in Kaesong",
+        "Panoramic City Viewpoint - Kaesong"
+      ]
+    },
+    "Najin": {
+      "airports": [
+        "Najin International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Najin Branch)",
+        "Najin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Najin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Najin",
+        "Najin National Museum & Arts",
+        "North Korea Cultural Heritage Center in Najin",
+        "Panoramic City Viewpoint - Najin"
+      ]
+    },
+    "Namp'o": {
+      "airports": [
+        "Namp'o International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Namp'o Branch)",
+        "Namp'o Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namp'o"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namp'o",
+        "Namp'o National Museum & Arts",
+        "North Korea Cultural Heritage Center in Namp'o",
+        "Panoramic City Viewpoint - Namp'o"
+      ]
+    },
+    "Pyongyang": {
+      "airports": [
+        "Pyongyang Sunan International Airport"
+      ],
+      "borders": [
+        "North Korea Outbound Terminal (Pyongyang Branch)",
+        "Pyongyang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pyongyang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pyongyang",
+        "Pyongyang National Museum & Arts",
+        "North Korea Cultural Heritage Center in Pyongyang",
+        "Panoramic City Viewpoint - Pyongyang"
+      ]
+    }
+  }
+}

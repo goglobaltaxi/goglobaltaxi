@@ -1,0 +1,103 @@
+{
+  "country": "Eritrea",
+  "iso2": "ER",
+  "iso3": "ERI",
+  "cities": {
+    "Anseba": {
+      "airports": [
+        "Anseba International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Anseba Branch)",
+        "Anseba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anseba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anseba",
+        "Anseba National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Anseba",
+        "Panoramic City Viewpoint - Anseba"
+      ]
+    },
+    "Debub": {
+      "airports": [
+        "Debub International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Debub Branch)",
+        "Debub Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debub"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debub",
+        "Debub National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Debub",
+        "Panoramic City Viewpoint - Debub"
+      ]
+    },
+    "Debubawi K'eyih Bahri": {
+      "airports": [
+        "Debubawi K'eyih Bahri International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Debubawi K'eyih Bahri Branch)",
+        "Debubawi K'eyih Bahri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debubawi K'eyih Bahri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debubawi K'eyih Bahri",
+        "Debubawi K'eyih Bahri National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Debubawi K'eyih Bahri",
+        "Panoramic City Viewpoint - Debubawi K'eyih Bahri"
+      ]
+    },
+    "Gash Barka": {
+      "airports": [
+        "Gash Barka International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Gash Barka Branch)",
+        "Gash Barka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gash Barka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gash Barka",
+        "Gash Barka National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Gash Barka",
+        "Panoramic City Viewpoint - Gash Barka"
+      ]
+    },
+    "Ma'akel": {
+      "airports": [
+        "Ma'akel International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Ma'akel Branch)",
+        "Ma'akel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma'akel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma'akel",
+        "Ma'akel National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Ma'akel",
+        "Panoramic City Viewpoint - Ma'akel"
+      ]
+    },
+    "Semenawi Keyih Bahri": {
+      "airports": [
+        "Semenawi Keyih Bahri International Airport"
+      ],
+      "borders": [
+        "Eritrea Outbound Terminal (Semenawi Keyih Bahri Branch)",
+        "Semenawi Keyih Bahri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semenawi Keyih Bahri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semenawi Keyih Bahri",
+        "Semenawi Keyih Bahri National Museum & Arts",
+        "Eritrea Cultural Heritage Center in Semenawi Keyih Bahri",
+        "Panoramic City Viewpoint - Semenawi Keyih Bahri"
+      ]
+    }
+  }
+}

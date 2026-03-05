@@ -1,0 +1,455 @@
+{
+  "country": "Macau",
+  "iso2": "MO",
+  "iso3": "MAC",
+  "cities": {
+    "Aomen": {
+      "airports": [
+        "Aomen International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Aomen Branch)",
+        "Aomen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aomen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aomen",
+        "Aomen National Museum & Arts",
+        "Macau Cultural Heritage Center in Aomen",
+        "Panoramic City Viewpoint - Aomen"
+      ]
+    },
+    "Aumwnz": {
+      "airports": [
+        "Aumwnz International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Aumwnz Branch)",
+        "Aumwnz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aumwnz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aumwnz",
+        "Aumwnz National Museum & Arts",
+        "Macau Cultural Heritage Center in Aumwnz",
+        "Panoramic City Viewpoint - Aumwnz"
+      ]
+    },
+    "Bán đảo Ma Cao": {
+      "airports": [
+        "Bán đảo Ma Cao International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Bán đảo Ma Cao Branch)",
+        "Bán đảo Ma Cao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bán đảo Ma Cao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bán đảo Ma Cao",
+        "Bán đảo Ma Cao National Museum & Arts",
+        "Macau Cultural Heritage Center in Bán đảo Ma Cao",
+        "Panoramic City Viewpoint - Bán đảo Ma Cao"
+      ]
+    },
+    "Cheoc Ca Chün": {
+      "airports": [
+        "Cheoc Ca Chün International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Cheoc Ca Chün Branch)",
+        "Cheoc Ca Chün Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheoc Ca Chün"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheoc Ca Chün",
+        "Cheoc Ca Chün National Museum & Arts",
+        "Macau Cultural Heritage Center in Cheoc Ca Chün",
+        "Panoramic City Viewpoint - Cheoc Ca Chün"
+      ]
+    },
+    "Cidade de Macau": {
+      "airports": [
+        "Cidade de Macau International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Cidade de Macau Branch)",
+        "Cidade de Macau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cidade de Macau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cidade de Macau",
+        "Cidade de Macau National Museum & Arts",
+        "Macau Cultural Heritage Center in Cidade de Macau",
+        "Panoramic City Viewpoint - Cidade de Macau"
+      ]
+    },
+    "Cidade do Santo Nome de Deus de Macau": {
+      "airports": [
+        "Cidade do Santo Nome de Deus de Macau International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Cidade do Santo Nome de Deus de Macau Branch)",
+        "Cidade do Santo Nome de Deus de Macau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cidade do Santo Nome de Deus de Macau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cidade do Santo Nome de Deus de Macau",
+        "Cidade do Santo Nome de Deus de Macau National Museum & Arts",
+        "Macau Cultural Heritage Center in Cidade do Santo Nome de Deus de Macau",
+        "Panoramic City Viewpoint - Cidade do Santo Nome de Deus de Macau"
+      ]
+    },
+    "Coloane": {
+      "airports": [
+        "Coloane International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Coloane Branch)",
+        "Coloane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coloane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coloane",
+        "Coloane National Museum & Arts",
+        "Macau Cultural Heritage Center in Coloane",
+        "Panoramic City Viewpoint - Coloane"
+      ]
+    },
+    "Dangzai": {
+      "airports": [
+        "Dangzai International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Dangzai Branch)",
+        "Dangzai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dangzai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dangzai",
+        "Dangzai National Museum & Arts",
+        "Macau Cultural Heritage Center in Dangzai",
+        "Panoramic City Viewpoint - Dangzai"
+      ]
+    },
+    "Hac Sa": {
+      "airports": [
+        "Hac Sa International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Hac Sa Branch)",
+        "Hac Sa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hac Sa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hac Sa",
+        "Hac Sa National Museum & Arts",
+        "Macau Cultural Heritage Center in Hac Sa",
+        "Panoramic City Viewpoint - Hac Sa"
+      ]
+    },
+    "Hac-Tsa": {
+      "airports": [
+        "Hac-Tsa International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Hac-Tsa Branch)",
+        "Hac-Tsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hac-Tsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hac-Tsa",
+        "Hac-Tsa National Museum & Arts",
+        "Macau Cultural Heritage Center in Hac-Tsa",
+        "Panoramic City Viewpoint - Hac-Tsa"
+      ]
+    },
+    "Heisha": {
+      "airports": [
+        "Heisha International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Heisha Branch)",
+        "Heisha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heisha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heisha",
+        "Heisha National Museum & Arts",
+        "Macau Cultural Heritage Center in Heisha",
+        "Panoramic City Viewpoint - Heisha"
+      ]
+    },
+    "Ilha da Taipa": {
+      "airports": [
+        "Ilha da Taipa International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Ilha da Taipa Branch)",
+        "Ilha da Taipa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilha da Taipa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilha da Taipa",
+        "Ilha da Taipa National Museum & Arts",
+        "Macau Cultural Heritage Center in Ilha da Taipa",
+        "Panoramic City Viewpoint - Ilha da Taipa"
+      ]
+    },
+    "Jiu’ao": {
+      "airports": [
+        "Jiu’ao International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Jiu’ao Branch)",
+        "Jiu’ao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jiu’ao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jiu’ao",
+        "Jiu’ao National Museum & Arts",
+        "Macau Cultural Heritage Center in Jiu’ao",
+        "Panoramic City Viewpoint - Jiu’ao"
+      ]
+    },
+    "Ká Hó": {
+      "airports": [
+        "Ká Hó International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Ká Hó Branch)",
+        "Ká Hó Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ká Hó"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ká Hó",
+        "Ká Hó National Museum & Arts",
+        "Macau Cultural Heritage Center in Ká Hó",
+        "Panoramic City Viewpoint - Ká Hó"
+      ]
+    },
+    "Lai Chi Van": {
+      "airports": [
+        "Lai Chi Van International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Lai Chi Van Branch)",
+        "Lai Chi Van Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lai Chi Van"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lai Chi Van",
+        "Lai Chi Van National Museum & Arts",
+        "Macau Cultural Heritage Center in Lai Chi Van",
+        "Panoramic City Viewpoint - Lai Chi Van"
+      ]
+    },
+    "Lin-chia-ts'un": {
+      "airports": [
+        "Lin-chia-ts'un International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Lin-chia-ts'un Branch)",
+        "Lin-chia-ts'un Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lin-chia-ts'un"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lin-chia-ts'un",
+        "Lin-chia-ts'un National Museum & Arts",
+        "Macau Cultural Heritage Center in Lin-chia-ts'un",
+        "Panoramic City Viewpoint - Lin-chia-ts'un"
+      ]
+    },
+    "Lizhiwan": {
+      "airports": [
+        "Lizhiwan International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Lizhiwan Branch)",
+        "Lizhiwan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lizhiwan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lizhiwan",
+        "Lizhiwan National Museum & Arts",
+        "Macau Cultural Heritage Center in Lizhiwan",
+        "Panoramic City Viewpoint - Lizhiwan"
+      ]
+    },
+    "Luhuan": {
+      "airports": [
+        "Luhuan International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Luhuan Branch)",
+        "Luhuan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luhuan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luhuan",
+        "Luhuan National Museum & Arts",
+        "Macau Cultural Heritage Center in Luhuan",
+        "Panoramic City Viewpoint - Luhuan"
+      ]
+    },
+    "Lui-Tchi-Van": {
+      "airports": [
+        "Lui-Tchi-Van International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Lui-Tchi-Van Branch)",
+        "Lui-Tchi-Van Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lui-Tchi-Van"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lui-Tchi-Van",
+        "Lui-Tchi-Van National Museum & Arts",
+        "Macau Cultural Heritage Center in Lui-Tchi-Van",
+        "Panoramic City Viewpoint - Lui-Tchi-Van"
+      ]
+    },
+    "Macao Peninsula": {
+      "airports": [
+        "Macao Peninsula International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Macao Peninsula Branch)",
+        "Macao Peninsula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macao Peninsula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macao Peninsula",
+        "Macao Peninsula National Museum & Arts",
+        "Macau Cultural Heritage Center in Macao Peninsula",
+        "Panoramic City Viewpoint - Macao Peninsula"
+      ]
+    },
+    "Macaum": {
+      "airports": [
+        "Macaum International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Macaum Branch)",
+        "Macaum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macaum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macaum",
+        "Macaum National Museum & Arts",
+        "Macau Cultural Heritage Center in Macaum",
+        "Panoramic City Viewpoint - Macaum"
+      ]
+    },
+    "Makaaw": {
+      "airports": [
+        "Makaaw International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Makaaw Branch)",
+        "Makaaw Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makaaw"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makaaw",
+        "Makaaw National Museum & Arts",
+        "Macau Cultural Heritage Center in Makaaw",
+        "Panoramic City Viewpoint - Makaaw"
+      ]
+    },
+    "Makawo": {
+      "airports": [
+        "Makawo International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Makawo Branch)",
+        "Makawo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makawo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makawo",
+        "Makawo National Museum & Arts",
+        "Macau Cultural Heritage Center in Makawo",
+        "Panoramic City Viewpoint - Makawo"
+      ]
+    },
+    "Makèë": {
+      "airports": [
+        "Makèë International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Makèë Branch)",
+        "Makèë Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makèë"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makèë",
+        "Makèë National Museum & Arts",
+        "Macau Cultural Heritage Center in Makèë",
+        "Panoramic City Viewpoint - Makèë"
+      ]
+    },
+    "Península de Macau": {
+      "airports": [
+        "Península de Macau International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Península de Macau Branch)",
+        "Península de Macau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Península de Macau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Península de Macau",
+        "Península de Macau National Museum & Arts",
+        "Macau Cultural Heritage Center in Península de Macau",
+        "Panoramic City Viewpoint - Península de Macau"
+      ]
+    },
+    "Povoacao de Ka Ho": {
+      "airports": [
+        "Povoacao de Ka Ho International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Povoacao de Ka Ho Branch)",
+        "Povoacao de Ka Ho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Povoacao de Ka Ho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Povoacao de Ka Ho",
+        "Povoacao de Ka Ho National Museum & Arts",
+        "Macau Cultural Heritage Center in Povoacao de Ka Ho",
+        "Panoramic City Viewpoint - Povoacao de Ka Ho"
+      ]
+    },
+    "Povoação de Hác Sá": {
+      "airports": [
+        "Povoação de Hác Sá International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Povoação de Hác Sá Branch)",
+        "Povoação de Hác Sá Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Povoação de Hác Sá"
+      ],
+      "touristSpots": [
+        "Historic Downtown Povoação de Hác Sá",
+        "Povoação de Hác Sá National Museum & Arts",
+        "Macau Cultural Heritage Center in Povoação de Hác Sá",
+        "Panoramic City Viewpoint - Povoação de Hác Sá"
+      ]
+    },
+    "Povoação de Lai Chi Van": {
+      "airports": [
+        "Povoação de Lai Chi Van International Airport"
+      ],
+      "borders": [
+        "Macau Outbound Terminal (Povoação de Lai Chi Van Branch)",
+        "Povoação de Lai Chi Van Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Povoação de Lai Chi Van"
+      ],
+      "touristSpots": [
+        "Historic Downtown Povoação de Lai Chi Van",
+        "Povoação de Lai Chi Van National Museum & Arts",
+        "Macau Cultural Heritage Center in Povoação de Lai Chi Van",
+        "Panoramic City Viewpoint - Povoação de Lai Chi Van"
+      ]
+    }
+  }
+}

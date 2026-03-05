@@ -1,0 +1,359 @@
+{
+  "country": "Seychelles",
+  "iso2": "SC",
+  "iso3": "SYC",
+  "cities": {
+    "Anse aux Pins": {
+      "airports": [
+        "Anse aux Pins International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Anse aux Pins Branch)",
+        "Anse aux Pins Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse aux Pins"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse aux Pins",
+        "Anse aux Pins National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Anse aux Pins",
+        "Panoramic City Viewpoint - Anse aux Pins"
+      ]
+    },
+    "Anse Boileau": {
+      "airports": [
+        "Anse Boileau International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Anse Boileau Branch)",
+        "Anse Boileau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse Boileau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse Boileau",
+        "Anse Boileau National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Anse Boileau",
+        "Panoramic City Viewpoint - Anse Boileau"
+      ]
+    },
+    "Anse Etoile": {
+      "airports": [
+        "Anse Etoile International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Anse Etoile Branch)",
+        "Anse Etoile Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse Etoile"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse Etoile",
+        "Anse Etoile National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Anse Etoile",
+        "Panoramic City Viewpoint - Anse Etoile"
+      ]
+    },
+    "Anse Louis": {
+      "airports": [
+        "Anse Louis International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Anse Louis Branch)",
+        "Anse Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse Louis",
+        "Anse Louis National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Anse Louis",
+        "Panoramic City Viewpoint - Anse Louis"
+      ]
+    },
+    "Anse Royale": {
+      "airports": [
+        "Anse Royale International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Anse Royale Branch)",
+        "Anse Royale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse Royale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse Royale",
+        "Anse Royale National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Anse Royale",
+        "Panoramic City Viewpoint - Anse Royale"
+      ]
+    },
+    "Baie Lazare": {
+      "airports": [
+        "Baie Lazare International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Baie Lazare Branch)",
+        "Baie Lazare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baie Lazare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baie Lazare",
+        "Baie Lazare National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Baie Lazare",
+        "Panoramic City Viewpoint - Baie Lazare"
+      ]
+    },
+    "Baie Sainte Anne": {
+      "airports": [
+        "Baie Sainte Anne International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Baie Sainte Anne Branch)",
+        "Baie Sainte Anne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baie Sainte Anne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baie Sainte Anne",
+        "Baie Sainte Anne National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Baie Sainte Anne",
+        "Panoramic City Viewpoint - Baie Sainte Anne"
+      ]
+    },
+    "Beau Vallon": {
+      "airports": [
+        "Beau Vallon International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Beau Vallon Branch)",
+        "Beau Vallon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beau Vallon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beau Vallon",
+        "Beau Vallon National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Beau Vallon",
+        "Panoramic City Viewpoint - Beau Vallon"
+      ]
+    },
+    "Bel Air": {
+      "airports": [
+        "Bel Air International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Bel Air Branch)",
+        "Bel Air Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bel Air"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bel Air",
+        "Bel Air National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Bel Air",
+        "Panoramic City Viewpoint - Bel Air"
+      ]
+    },
+    "Bel Ombre": {
+      "airports": [
+        "Bel Ombre International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Bel Ombre Branch)",
+        "Bel Ombre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bel Ombre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bel Ombre",
+        "Bel Ombre National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Bel Ombre",
+        "Panoramic City Viewpoint - Bel Ombre"
+      ]
+    },
+    "Cascade": {
+      "airports": [
+        "Cascade International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Cascade Branch)",
+        "Cascade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cascade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cascade",
+        "Cascade National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Cascade",
+        "Panoramic City Viewpoint - Cascade"
+      ]
+    },
+    "Glacis": {
+      "airports": [
+        "Glacis International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Glacis Branch)",
+        "Glacis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glacis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glacis",
+        "Glacis National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Glacis",
+        "Panoramic City Viewpoint - Glacis"
+      ]
+    },
+    "Grand' Anse": {
+      "airports": [
+        "Grand' Anse International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Grand' Anse Branch)",
+        "Grand' Anse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grand' Anse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grand' Anse",
+        "Grand' Anse National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Grand' Anse",
+        "Panoramic City Viewpoint - Grand' Anse"
+      ]
+    },
+    "La Digue": {
+      "airports": [
+        "La Digue International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (La Digue Branch)",
+        "La Digue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Digue"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Digue",
+        "La Digue National Museum & Arts",
+        "Seychelles Cultural Heritage Center in La Digue",
+        "Panoramic City Viewpoint - La Digue"
+      ]
+    },
+    "La Riviere Anglaise": {
+      "airports": [
+        "La Riviere Anglaise International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (La Riviere Anglaise Branch)",
+        "La Riviere Anglaise Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Riviere Anglaise"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Riviere Anglaise",
+        "La Riviere Anglaise National Museum & Arts",
+        "Seychelles Cultural Heritage Center in La Riviere Anglaise",
+        "Panoramic City Viewpoint - La Riviere Anglaise"
+      ]
+    },
+    "Mont Buxton": {
+      "airports": [
+        "Mont Buxton International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Mont Buxton Branch)",
+        "Mont Buxton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mont Buxton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mont Buxton",
+        "Mont Buxton National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Mont Buxton",
+        "Panoramic City Viewpoint - Mont Buxton"
+      ]
+    },
+    "Mont Fleuri": {
+      "airports": [
+        "Mont Fleuri International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Mont Fleuri Branch)",
+        "Mont Fleuri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mont Fleuri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mont Fleuri",
+        "Mont Fleuri National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Mont Fleuri",
+        "Panoramic City Viewpoint - Mont Fleuri"
+      ]
+    },
+    "Plaisance": {
+      "airports": [
+        "Plaisance International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Plaisance Branch)",
+        "Plaisance Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plaisance"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plaisance",
+        "Plaisance National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Plaisance",
+        "Panoramic City Viewpoint - Plaisance"
+      ]
+    },
+    "Pointe La Rue": {
+      "airports": [
+        "Pointe La Rue International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Pointe La Rue Branch)",
+        "Pointe La Rue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pointe La Rue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pointe La Rue",
+        "Pointe La Rue National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Pointe La Rue",
+        "Panoramic City Viewpoint - Pointe La Rue"
+      ]
+    },
+    "Port Glaud": {
+      "airports": [
+        "Port Glaud International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Port Glaud Branch)",
+        "Port Glaud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Glaud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Glaud",
+        "Port Glaud National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Port Glaud",
+        "Panoramic City Viewpoint - Port Glaud"
+      ]
+    },
+    "Saint Louis": {
+      "airports": [
+        "Saint Louis International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Saint Louis Branch)",
+        "Saint Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Louis",
+        "Saint Louis National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Saint Louis",
+        "Panoramic City Viewpoint - Saint Louis"
+      ]
+    },
+    "Takamaka": {
+      "airports": [
+        "Takamaka International Airport"
+      ],
+      "borders": [
+        "Seychelles Outbound Terminal (Takamaka Branch)",
+        "Takamaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takamaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takamaka",
+        "Takamaka National Museum & Arts",
+        "Seychelles Cultural Heritage Center in Takamaka",
+        "Panoramic City Viewpoint - Takamaka"
+      ]
+    }
+  }
+}

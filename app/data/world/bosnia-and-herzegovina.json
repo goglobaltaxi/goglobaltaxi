@@ -1,0 +1,647 @@
+{
+  "country": "Bosnia and Herzegovina",
+  "iso2": "BA",
+  "iso3": "BIH",
+  "cities": {
+    "Banja": {
+      "airports": [
+        "Banja Luka International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Banja Branch)",
+        "Banja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banja",
+        "Banja National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Banja",
+        "Panoramic City Viewpoint - Banja"
+      ]
+    },
+    "Banja Luka": {
+      "airports": [
+        "Banja Luka International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Banja Luka Branch)",
+        "Banja Luka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banja Luka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banja Luka",
+        "Banja Luka National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Banja Luka",
+        "Panoramic City Viewpoint - Banja Luka"
+      ]
+    },
+    "Bijeljina": {
+      "airports": [
+        "Bijeljina International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Bijeljina Branch)",
+        "Bijeljina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bijeljina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bijeljina",
+        "Bijeljina National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Bijeljina",
+        "Panoramic City Viewpoint - Bijeljina"
+      ]
+    },
+    "Bosanska Dubica": {
+      "airports": [
+        "Bosanska Dubica International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Bosanska Dubica Branch)",
+        "Bosanska Dubica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bosanska Dubica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bosanska Dubica",
+        "Bosanska Dubica National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Bosanska Dubica",
+        "Panoramic City Viewpoint - Bosanska Dubica"
+      ]
+    },
+    "Bosanska Krupa": {
+      "airports": [
+        "Bosanska Krupa International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Bosanska Krupa Branch)",
+        "Bosanska Krupa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bosanska Krupa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bosanska Krupa",
+        "Bosanska Krupa National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Bosanska Krupa",
+        "Panoramic City Viewpoint - Bosanska Krupa"
+      ]
+    },
+    "Brcko": {
+      "airports": [
+        "Brcko International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Brcko Branch)",
+        "Brcko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brcko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brcko",
+        "Brcko National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Brcko",
+        "Panoramic City Viewpoint - Brcko"
+      ]
+    },
+    "Breza": {
+      "airports": [
+        "Breza International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Breza Branch)",
+        "Breza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Breza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Breza",
+        "Breza National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Breza",
+        "Panoramic City Viewpoint - Breza"
+      ]
+    },
+    "Bugojno": {
+      "airports": [
+        "Bugojno International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Bugojno Branch)",
+        "Bugojno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bugojno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bugojno",
+        "Bugojno National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Bugojno",
+        "Panoramic City Viewpoint - Bugojno"
+      ]
+    },
+    "Cazin": {
+      "airports": [
+        "Cazin International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Cazin Branch)",
+        "Cazin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cazin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cazin",
+        "Cazin National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Cazin",
+        "Panoramic City Viewpoint - Cazin"
+      ]
+    },
+    "Core": {
+      "airports": [
+        "Core International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Core Branch)",
+        "Core Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Core"
+      ],
+      "touristSpots": [
+        "Historic Downtown Core",
+        "Core National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Core",
+        "Panoramic City Viewpoint - Core"
+      ]
+    },
+    "Doboj": {
+      "airports": [
+        "Doboj International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Doboj Branch)",
+        "Doboj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Doboj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Doboj",
+        "Doboj National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Doboj",
+        "Panoramic City Viewpoint - Doboj"
+      ]
+    },
+    "Donja Mahala": {
+      "airports": [
+        "Donja Mahala International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Donja Mahala Branch)",
+        "Donja Mahala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donja Mahala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donja Mahala",
+        "Donja Mahala National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Donja Mahala",
+        "Panoramic City Viewpoint - Donja Mahala"
+      ]
+    },
+    "Gracanica": {
+      "airports": [
+        "Gracanica International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Gracanica Branch)",
+        "Gracanica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gracanica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gracanica",
+        "Gracanica National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Gracanica",
+        "Panoramic City Viewpoint - Gracanica"
+      ]
+    },
+    "Ilidza": {
+      "airports": [
+        "Ilidza International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Ilidza Branch)",
+        "Ilidza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilidza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilidza",
+        "Ilidza National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Ilidza",
+        "Panoramic City Viewpoint - Ilidza"
+      ]
+    },
+    "Jajce": {
+      "airports": [
+        "Jajce International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Jajce Branch)",
+        "Jajce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jajce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jajce",
+        "Jajce National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Jajce",
+        "Panoramic City Viewpoint - Jajce"
+      ]
+    },
+    "Jelah": {
+      "airports": [
+        "Jelah International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Jelah Branch)",
+        "Jelah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jelah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jelah",
+        "Jelah National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Jelah",
+        "Panoramic City Viewpoint - Jelah"
+      ]
+    },
+    "Kiseljak": {
+      "airports": [
+        "Kiseljak International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Kiseljak Branch)",
+        "Kiseljak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiseljak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiseljak",
+        "Kiseljak National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Kiseljak",
+        "Panoramic City Viewpoint - Kiseljak"
+      ]
+    },
+    "Livno": {
+      "airports": [
+        "Livno International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Livno Branch)",
+        "Livno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Livno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Livno",
+        "Livno National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Livno",
+        "Panoramic City Viewpoint - Livno"
+      ]
+    },
+    "Ljubuski": {
+      "airports": [
+        "Ljubuski International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Ljubuski Branch)",
+        "Ljubuski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ljubuski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ljubuski",
+        "Ljubuski National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Ljubuski",
+        "Panoramic City Viewpoint - Ljubuski"
+      ]
+    },
+    "Lopare": {
+      "airports": [
+        "Lopare International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Lopare Branch)",
+        "Lopare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lopare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lopare",
+        "Lopare National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Lopare",
+        "Panoramic City Viewpoint - Lopare"
+      ]
+    },
+    "Lukavac": {
+      "airports": [
+        "Lukavac International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Lukavac Branch)",
+        "Lukavac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lukavac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lukavac",
+        "Lukavac National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Lukavac",
+        "Panoramic City Viewpoint - Lukavac"
+      ]
+    },
+    "Modrica": {
+      "airports": [
+        "Modrica International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Modrica Branch)",
+        "Modrica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Modrica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Modrica",
+        "Modrica National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Modrica",
+        "Panoramic City Viewpoint - Modrica"
+      ]
+    },
+    "Mostar": {
+      "airports": [
+        "Mostar International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Mostar Branch)",
+        "Mostar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mostar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mostar",
+        "Mostar National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Mostar",
+        "Panoramic City Viewpoint - Mostar"
+      ]
+    },
+    "Novi Travnik": {
+      "airports": [
+        "Novi Travnik International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Novi Travnik Branch)",
+        "Novi Travnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Travnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Travnik",
+        "Novi Travnik National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Novi Travnik",
+        "Panoramic City Viewpoint - Novi Travnik"
+      ]
+    },
+    "Odzak": {
+      "airports": [
+        "Odzak International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Odzak Branch)",
+        "Odzak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Odzak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Odzak",
+        "Odzak National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Odzak",
+        "Panoramic City Viewpoint - Odzak"
+      ]
+    },
+    "Prijedor": {
+      "airports": [
+        "Prijedor International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Prijedor Branch)",
+        "Prijedor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prijedor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prijedor",
+        "Prijedor National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Prijedor",
+        "Panoramic City Viewpoint - Prijedor"
+      ]
+    },
+    "Sanski Most": {
+      "airports": [
+        "Sanski Most International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Sanski Most Branch)",
+        "Sanski Most Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanski Most"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanski Most",
+        "Sanski Most National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Sanski Most",
+        "Panoramic City Viewpoint - Sanski Most"
+      ]
+    },
+    "Sarajevo": {
+      "airports": [
+        "Sarajevo International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Sarajevo Branch)",
+        "Sarajevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sarajevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sarajevo",
+        "Sarajevo National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Sarajevo",
+        "Panoramic City Viewpoint - Sarajevo"
+      ]
+    },
+    "Siroki Brijeg": {
+      "airports": [
+        "Siroki Brijeg International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Siroki Brijeg Branch)",
+        "Siroki Brijeg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siroki Brijeg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siroki Brijeg",
+        "Siroki Brijeg National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Siroki Brijeg",
+        "Panoramic City Viewpoint - Siroki Brijeg"
+      ]
+    },
+    "Srpska": {
+      "airports": [
+        "Srpska International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Srpska Branch)",
+        "Srpska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Srpska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Srpska",
+        "Srpska National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Srpska",
+        "Panoramic City Viewpoint - Srpska"
+      ]
+    },
+    "Stup": {
+      "airports": [
+        "Stup International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Stup Branch)",
+        "Stup Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stup"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stup",
+        "Stup National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Stup",
+        "Panoramic City Viewpoint - Stup"
+      ]
+    },
+    "Tesanj": {
+      "airports": [
+        "Tesanj International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Tesanj Branch)",
+        "Tesanj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tesanj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tesanj",
+        "Tesanj National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Tesanj",
+        "Panoramic City Viewpoint - Tesanj"
+      ]
+    },
+    "Travnik": {
+      "airports": [
+        "Travnik International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Travnik Branch)",
+        "Travnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Travnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Travnik",
+        "Travnik National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Travnik",
+        "Panoramic City Viewpoint - Travnik"
+      ]
+    },
+    "Tuzla": {
+      "airports": [
+        "Tuzla International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Tuzla Branch)",
+        "Tuzla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuzla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuzla",
+        "Tuzla National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Tuzla",
+        "Panoramic City Viewpoint - Tuzla"
+      ]
+    },
+    "Visoko": {
+      "airports": [
+        "Visoko International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Visoko Branch)",
+        "Visoko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Visoko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Visoko",
+        "Visoko National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Visoko",
+        "Panoramic City Viewpoint - Visoko"
+      ]
+    },
+    "Vitez": {
+      "airports": [
+        "Vitez International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Vitez Branch)",
+        "Vitez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vitez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vitez",
+        "Vitez National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Vitez",
+        "Panoramic City Viewpoint - Vitez"
+      ]
+    },
+    "Vogosca": {
+      "airports": [
+        "Vogosca International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Vogosca Branch)",
+        "Vogosca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vogosca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vogosca",
+        "Vogosca National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Vogosca",
+        "Panoramic City Viewpoint - Vogosca"
+      ]
+    },
+    "Zenica": {
+      "airports": [
+        "Zenica International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Zenica Branch)",
+        "Zenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zenica",
+        "Zenica National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Zenica",
+        "Panoramic City Viewpoint - Zenica"
+      ]
+    },
+    "Zepce": {
+      "airports": [
+        "Zepce International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Zepce Branch)",
+        "Zepce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zepce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zepce",
+        "Zepce National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Zepce",
+        "Panoramic City Viewpoint - Zepce"
+      ]
+    },
+    "Zivinice": {
+      "airports": [
+        "Zivinice International Airport"
+      ],
+      "borders": [
+        "Bosnia and Herzegovina Outbound Terminal (Zivinice Branch)",
+        "Zivinice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zivinice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zivinice",
+        "Zivinice National Museum & Arts",
+        "Bosnia and Herzegovina Cultural Heritage Center in Zivinice",
+        "Panoramic City Viewpoint - Zivinice"
+      ]
+    }
+  }
+}

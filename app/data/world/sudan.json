@@ -1,0 +1,103 @@
+{
+  "country": "Sudan",
+  "iso2": "SD",
+  "iso3": "SDN",
+  "cities": {
+    "Kassala": {
+      "airports": [
+        "Kassala Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Kassala Branch)",
+        "Kassala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kassala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kassala",
+        "Kassala National Museum & Arts",
+        "Sudan Cultural Heritage Center in Kassala",
+        "Panoramic City Viewpoint - Kassala"
+      ]
+    },
+    "Khartoum": {
+      "airports": [
+        "Khartoum International Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Khartoum Branch)",
+        "Khartoum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khartoum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khartoum",
+        "Khartoum National Museum & Arts",
+        "Sudan Cultural Heritage Center in Khartoum",
+        "Panoramic City Viewpoint - Khartoum"
+      ]
+    },
+    "Nyala": {
+      "airports": [
+        "Nyala Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Nyala Branch)",
+        "Nyala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nyala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nyala",
+        "Nyala National Museum & Arts",
+        "Sudan Cultural Heritage Center in Nyala",
+        "Panoramic City Viewpoint - Nyala"
+      ]
+    },
+    "Shendi": {
+      "airports": [
+        "Shendi International Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Shendi Branch)",
+        "Shendi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shendi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shendi",
+        "Shendi National Museum & Arts",
+        "Sudan Cultural Heritage Center in Shendi",
+        "Panoramic City Viewpoint - Shendi"
+      ]
+    },
+    "Thabit": {
+      "airports": [
+        "Thabit International Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Thabit Branch)",
+        "Thabit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thabit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thabit",
+        "Thabit National Museum & Arts",
+        "Sudan Cultural Heritage Center in Thabit",
+        "Panoramic City Viewpoint - Thabit"
+      ]
+    },
+    "Umm Durman": {
+      "airports": [
+        "Umm Durman International Airport"
+      ],
+      "borders": [
+        "Sudan Outbound Terminal (Umm Durman Branch)",
+        "Umm Durman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umm Durman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umm Durman",
+        "Umm Durman National Museum & Arts",
+        "Sudan Cultural Heritage Center in Umm Durman",
+        "Panoramic City Viewpoint - Umm Durman"
+      ]
+    }
+  }
+}

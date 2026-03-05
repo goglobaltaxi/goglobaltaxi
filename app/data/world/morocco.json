@@ -1,0 +1,759 @@
+{
+  "country": "Morocco",
+  "iso2": "MA",
+  "iso3": "MAR",
+  "cities": {
+    "Afourer": {
+      "airports": [
+        "Afourer International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Afourer Branch)",
+        "Afourer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Afourer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Afourer",
+        "Afourer National Museum & Arts",
+        "Morocco Cultural Heritage Center in Afourer",
+        "Panoramic City Viewpoint - Afourer"
+      ]
+    },
+    "Agadir": {
+      "airports": [
+        "Agadir International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Agadir Branch)",
+        "Agadir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agadir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agadir",
+        "Agadir National Museum & Arts",
+        "Morocco Cultural Heritage Center in Agadir",
+        "Panoramic City Viewpoint - Agadir"
+      ]
+    },
+    "Ait Melloul": {
+      "airports": [
+        "Ait Melloul International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Ait Melloul Branch)",
+        "Ait Melloul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ait Melloul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ait Melloul",
+        "Ait Melloul National Museum & Arts",
+        "Morocco Cultural Heritage Center in Ait Melloul",
+        "Panoramic City Viewpoint - Ait Melloul"
+      ]
+    },
+    "Al Hoceima": {
+      "airports": [
+        "Cherif Al Idrissi Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Al Hoceima Branch)",
+        "Al Hoceima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hoceima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hoceima",
+        "Al Hoceima National Museum & Arts",
+        "Morocco Cultural Heritage Center in Al Hoceima",
+        "Panoramic City Viewpoint - Al Hoceima"
+      ]
+    },
+    "Assa": {
+      "airports": [
+        "Bassatine Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Assa Branch)",
+        "Assa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Assa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Assa",
+        "Assa National Museum & Arts",
+        "Morocco Cultural Heritage Center in Assa",
+        "Panoramic City Viewpoint - Assa"
+      ]
+    },
+    "Benguerir": {
+      "airports": [
+        "Benguerir International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Benguerir Branch)",
+        "Benguerir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benguerir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benguerir",
+        "Benguerir National Museum & Arts",
+        "Morocco Cultural Heritage Center in Benguerir",
+        "Panoramic City Viewpoint - Benguerir"
+      ]
+    },
+    "Beni Mellal": {
+      "airports": [
+        "Beni Mellal Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Beni Mellal Branch)",
+        "Beni Mellal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beni Mellal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beni Mellal",
+        "Beni Mellal National Museum & Arts",
+        "Morocco Cultural Heritage Center in Beni Mellal",
+        "Panoramic City Viewpoint - Beni Mellal"
+      ]
+    },
+    "Berrechid": {
+      "airports": [
+        "Berrechid International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Berrechid Branch)",
+        "Berrechid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berrechid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berrechid",
+        "Berrechid National Museum & Arts",
+        "Morocco Cultural Heritage Center in Berrechid",
+        "Panoramic City Viewpoint - Berrechid"
+      ]
+    },
+    "Casablanca": {
+      "airports": [
+        "Mohammed V International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Casablanca Branch)",
+        "Casablanca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Casablanca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Casablanca",
+        "Casablanca National Museum & Arts",
+        "Morocco Cultural Heritage Center in Casablanca",
+        "Panoramic City Viewpoint - Casablanca"
+      ]
+    },
+    "Deroua": {
+      "airports": [
+        "Deroua International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Deroua Branch)",
+        "Deroua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Deroua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Deroua",
+        "Deroua National Museum & Arts",
+        "Morocco Cultural Heritage Center in Deroua",
+        "Panoramic City Viewpoint - Deroua"
+      ]
+    },
+    "El Gara": {
+      "airports": [
+        "El Gara International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (El Gara Branch)",
+        "El Gara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Gara"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Gara",
+        "El Gara National Museum & Arts",
+        "Morocco Cultural Heritage Center in El Gara",
+        "Panoramic City Viewpoint - El Gara"
+      ]
+    },
+    "El Hajeb": {
+      "airports": [
+        "El Hajeb International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (El Hajeb Branch)",
+        "El Hajeb Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Hajeb"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Hajeb",
+        "El Hajeb National Museum & Arts",
+        "Morocco Cultural Heritage Center in El Hajeb",
+        "Panoramic City Viewpoint - El Hajeb"
+      ]
+    },
+    "El Jadida": {
+      "airports": [
+        "El Jadida International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (El Jadida Branch)",
+        "El Jadida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Jadida"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Jadida",
+        "El Jadida National Museum & Arts",
+        "Morocco Cultural Heritage Center in El Jadida",
+        "Panoramic City Viewpoint - El Jadida"
+      ]
+    },
+    "Erfoud": {
+      "airports": [
+        "Erfoud International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Erfoud Branch)",
+        "Erfoud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erfoud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erfoud",
+        "Erfoud National Museum & Arts",
+        "Morocco Cultural Heritage Center in Erfoud",
+        "Panoramic City Viewpoint - Erfoud"
+      ]
+    },
+    "Fes": {
+      "airports": [
+        "Fes Saïss International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Fes Branch)",
+        "Fes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fes",
+        "Fes National Museum & Arts",
+        "Morocco Cultural Heritage Center in Fes",
+        "Panoramic City Viewpoint - Fes"
+      ]
+    },
+    "Fkih Ben Salah": {
+      "airports": [
+        "Fkih Ben Salah International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Fkih Ben Salah Branch)",
+        "Fkih Ben Salah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fkih Ben Salah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fkih Ben Salah",
+        "Fkih Ben Salah National Museum & Arts",
+        "Morocco Cultural Heritage Center in Fkih Ben Salah",
+        "Panoramic City Viewpoint - Fkih Ben Salah"
+      ]
+    },
+    "Kenitra": {
+      "airports": [
+        "Kenitra Air Base"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Kenitra Branch)",
+        "Kenitra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kenitra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kenitra",
+        "Kenitra National Museum & Arts",
+        "Morocco Cultural Heritage Center in Kenitra",
+        "Panoramic City Viewpoint - Kenitra"
+      ]
+    },
+    "Khemisset": {
+      "airports": [
+        "Khemisset International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Khemisset Branch)",
+        "Khemisset Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khemisset"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khemisset",
+        "Khemisset National Museum & Arts",
+        "Morocco Cultural Heritage Center in Khemisset",
+        "Panoramic City Viewpoint - Khemisset"
+      ]
+    },
+    "Khouribga": {
+      "airports": [
+        "Khouribga International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Khouribga Branch)",
+        "Khouribga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khouribga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khouribga",
+        "Khouribga National Museum & Arts",
+        "Morocco Cultural Heritage Center in Khouribga",
+        "Panoramic City Viewpoint - Khouribga"
+      ]
+    },
+    "Ksar el Kebir": {
+      "airports": [
+        "Ksar el Kebir International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Ksar el Kebir Branch)",
+        "Ksar el Kebir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ksar el Kebir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ksar el Kebir",
+        "Ksar el Kebir National Museum & Arts",
+        "Morocco Cultural Heritage Center in Ksar el Kebir",
+        "Panoramic City Viewpoint - Ksar el Kebir"
+      ]
+    },
+    "Larache": {
+      "airports": [
+        "Larache International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Larache Branch)",
+        "Larache Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Larache"
+      ],
+      "touristSpots": [
+        "Historic Downtown Larache",
+        "Larache National Museum & Arts",
+        "Morocco Cultural Heritage Center in Larache",
+        "Panoramic City Viewpoint - Larache"
+      ]
+    },
+    "Mansour": {
+      "airports": [
+        "Mansour International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Mansour Branch)",
+        "Mansour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mansour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mansour",
+        "Mansour National Museum & Arts",
+        "Morocco Cultural Heritage Center in Mansour",
+        "Panoramic City Viewpoint - Mansour"
+      ]
+    },
+    "Marrakesh": {
+      "airports": [
+        "Marrakesh Menara Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Marrakesh Branch)",
+        "Marrakesh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marrakesh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marrakesh",
+        "Marrakesh National Museum & Arts",
+        "Morocco Cultural Heritage Center in Marrakesh",
+        "Panoramic City Viewpoint - Marrakesh"
+      ]
+    },
+    "Mehediyah": {
+      "airports": [
+        "Mehediyah International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Mehediyah Branch)",
+        "Mehediyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mehediyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mehediyah",
+        "Mehediyah National Museum & Arts",
+        "Morocco Cultural Heritage Center in Mehediyah",
+        "Panoramic City Viewpoint - Mehediyah"
+      ]
+    },
+    "Meknes": {
+      "airports": [
+        "Bassatine Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Meknes Branch)",
+        "Meknes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meknes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meknes",
+        "Meknes National Museum & Arts",
+        "Morocco Cultural Heritage Center in Meknes",
+        "Panoramic City Viewpoint - Meknes"
+      ]
+    },
+    "Mohammedia": {
+      "airports": [
+        "Mohammedia International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Mohammedia Branch)",
+        "Mohammedia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mohammedia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mohammedia",
+        "Mohammedia National Museum & Arts",
+        "Morocco Cultural Heritage Center in Mohammedia",
+        "Panoramic City Viewpoint - Mohammedia"
+      ]
+    },
+    "Nador": {
+      "airports": [
+        "Nador Al Aaroui International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Nador Branch)",
+        "Nador Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nador"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nador",
+        "Nador National Museum & Arts",
+        "Morocco Cultural Heritage Center in Nador",
+        "Panoramic City Viewpoint - Nador"
+      ]
+    },
+    "Ouazzane": {
+      "airports": [
+        "Ouazzane International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Ouazzane Branch)",
+        "Ouazzane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouazzane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouazzane",
+        "Ouazzane National Museum & Arts",
+        "Morocco Cultural Heritage Center in Ouazzane",
+        "Panoramic City Viewpoint - Ouazzane"
+      ]
+    },
+    "Oued Zem": {
+      "airports": [
+        "Oued Zem International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Oued Zem Branch)",
+        "Oued Zem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oued Zem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oued Zem",
+        "Oued Zem National Museum & Arts",
+        "Morocco Cultural Heritage Center in Oued Zem",
+        "Panoramic City Viewpoint - Oued Zem"
+      ]
+    },
+    "Oujda": {
+      "airports": [
+        "Oujda Angads Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Oujda Branch)",
+        "Oujda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oujda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oujda",
+        "Oujda National Museum & Arts",
+        "Morocco Cultural Heritage Center in Oujda",
+        "Panoramic City Viewpoint - Oujda"
+      ]
+    },
+    "Oulad Teima": {
+      "airports": [
+        "Oulad Teima International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Oulad Teima Branch)",
+        "Oulad Teima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oulad Teima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oulad Teima",
+        "Oulad Teima National Museum & Arts",
+        "Morocco Cultural Heritage Center in Oulad Teima",
+        "Panoramic City Viewpoint - Oulad Teima"
+      ]
+    },
+    "Rabat": {
+      "airports": [
+        "Rabat-Salé Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Rabat Branch)",
+        "Rabat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rabat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rabat",
+        "Rabat National Museum & Arts",
+        "Morocco Cultural Heritage Center in Rabat",
+        "Panoramic City Viewpoint - Rabat"
+      ]
+    },
+    "Safi": {
+      "airports": [
+        "Safi International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Safi Branch)",
+        "Safi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Safi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Safi",
+        "Safi National Museum & Arts",
+        "Morocco Cultural Heritage Center in Safi",
+        "Panoramic City Viewpoint - Safi"
+      ]
+    },
+    "Sefrou": {
+      "airports": [
+        "Sefrou International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Sefrou Branch)",
+        "Sefrou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sefrou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sefrou",
+        "Sefrou National Museum & Arts",
+        "Morocco Cultural Heritage Center in Sefrou",
+        "Panoramic City Viewpoint - Sefrou"
+      ]
+    },
+    "Settat": {
+      "airports": [
+        "Settat International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Settat Branch)",
+        "Settat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Settat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Settat",
+        "Settat National Museum & Arts",
+        "Morocco Cultural Heritage Center in Settat",
+        "Panoramic City Viewpoint - Settat"
+      ]
+    },
+    "Sidi Bennour": {
+      "airports": [
+        "Sidi Bennour International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Sidi Bennour Branch)",
+        "Sidi Bennour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sidi Bennour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sidi Bennour",
+        "Sidi Bennour National Museum & Arts",
+        "Morocco Cultural Heritage Center in Sidi Bennour",
+        "Panoramic City Viewpoint - Sidi Bennour"
+      ]
+    },
+    "Sidi Slimane": {
+      "airports": [
+        "Sidi Slimane International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Sidi Slimane Branch)",
+        "Sidi Slimane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sidi Slimane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sidi Slimane",
+        "Sidi Slimane National Museum & Arts",
+        "Morocco Cultural Heritage Center in Sidi Slimane",
+        "Panoramic City Viewpoint - Sidi Slimane"
+      ]
+    },
+    "Skhirat": {
+      "airports": [
+        "Skhirat International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Skhirat Branch)",
+        "Skhirat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skhirat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skhirat",
+        "Skhirat National Museum & Arts",
+        "Morocco Cultural Heritage Center in Skhirat",
+        "Panoramic City Viewpoint - Skhirat"
+      ]
+    },
+    "Tahala": {
+      "airports": [
+        "Tahala International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tahala Branch)",
+        "Tahala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tahala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tahala",
+        "Tahala National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tahala",
+        "Panoramic City Viewpoint - Tahala"
+      ]
+    },
+    "Tan-Tan": {
+      "airports": [
+        "Tan-Tan International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tan-Tan Branch)",
+        "Tan-Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tan-Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tan-Tan",
+        "Tan-Tan National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tan-Tan",
+        "Panoramic City Viewpoint - Tan-Tan"
+      ]
+    },
+    "Tangier": {
+      "airports": [
+        "Tangier Ibn Battuta Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tangier Branch)",
+        "Tangier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tangier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tangier",
+        "Tangier National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tangier",
+        "Panoramic City Viewpoint - Tangier"
+      ]
+    },
+    "Tarfaya": {
+      "airports": [
+        "Tarfaya International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tarfaya Branch)",
+        "Tarfaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarfaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarfaya",
+        "Tarfaya National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tarfaya",
+        "Panoramic City Viewpoint - Tarfaya"
+      ]
+    },
+    "Taza": {
+      "airports": [
+        "Taza International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Taza Branch)",
+        "Taza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taza",
+        "Taza National Museum & Arts",
+        "Morocco Cultural Heritage Center in Taza",
+        "Panoramic City Viewpoint - Taza"
+      ]
+    },
+    "Temara": {
+      "airports": [
+        "Temara International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Temara Branch)",
+        "Temara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temara",
+        "Temara National Museum & Arts",
+        "Morocco Cultural Heritage Center in Temara",
+        "Panoramic City Viewpoint - Temara"
+      ]
+    },
+    "Tiflet": {
+      "airports": [
+        "Tiflet International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tiflet Branch)",
+        "Tiflet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiflet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiflet",
+        "Tiflet National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tiflet",
+        "Panoramic City Viewpoint - Tiflet"
+      ]
+    },
+    "Tiznit": {
+      "airports": [
+        "Tiznit International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Tiznit Branch)",
+        "Tiznit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiznit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiznit",
+        "Tiznit National Museum & Arts",
+        "Morocco Cultural Heritage Center in Tiznit",
+        "Panoramic City Viewpoint - Tiznit"
+      ]
+    },
+    "Touissite": {
+      "airports": [
+        "Touissite International Airport"
+      ],
+      "borders": [
+        "Morocco Outbound Terminal (Touissite Branch)",
+        "Touissite Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Touissite"
+      ],
+      "touristSpots": [
+        "Historic Downtown Touissite",
+        "Touissite National Museum & Arts",
+        "Morocco Cultural Heritage Center in Touissite",
+        "Panoramic City Viewpoint - Touissite"
+      ]
+    }
+  }
+}

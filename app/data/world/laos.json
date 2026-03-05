@@ -1,0 +1,279 @@
+{
+  "country": "Laos",
+  "iso2": "LA",
+  "iso3": "LAO",
+  "cities": {
+    "Attapu": {
+      "airports": [
+        "Attapu International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Attapu Branch)",
+        "Attapu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Attapu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Attapu",
+        "Attapu National Museum & Arts",
+        "Laos Cultural Heritage Center in Attapu",
+        "Panoramic City Viewpoint - Attapu"
+      ]
+    },
+    "Bokeo": {
+      "airports": [
+        "Bokeo International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Bokeo Branch)",
+        "Bokeo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bokeo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bokeo",
+        "Bokeo National Museum & Arts",
+        "Laos Cultural Heritage Center in Bokeo",
+        "Panoramic City Viewpoint - Bokeo"
+      ]
+    },
+    "Bolikhamxai": {
+      "airports": [
+        "Bolikhamxai International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Bolikhamxai Branch)",
+        "Bolikhamxai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolikhamxai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolikhamxai",
+        "Bolikhamxai National Museum & Arts",
+        "Laos Cultural Heritage Center in Bolikhamxai",
+        "Panoramic City Viewpoint - Bolikhamxai"
+      ]
+    },
+    "Champasak": {
+      "airports": [
+        "Champasak International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Champasak Branch)",
+        "Champasak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Champasak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Champasak",
+        "Champasak National Museum & Arts",
+        "Laos Cultural Heritage Center in Champasak",
+        "Panoramic City Viewpoint - Champasak"
+      ]
+    },
+    "Houaphan": {
+      "airports": [
+        "Houaphan International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Houaphan Branch)",
+        "Houaphan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Houaphan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Houaphan",
+        "Houaphan National Museum & Arts",
+        "Laos Cultural Heritage Center in Houaphan",
+        "Panoramic City Viewpoint - Houaphan"
+      ]
+    },
+    "Khammouan": {
+      "airports": [
+        "Khammouan International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Khammouan Branch)",
+        "Khammouan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khammouan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khammouan",
+        "Khammouan National Museum & Arts",
+        "Laos Cultural Heritage Center in Khammouan",
+        "Panoramic City Viewpoint - Khammouan"
+      ]
+    },
+    "Louangnamtha": {
+      "airports": [
+        "Louangnamtha International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Louangnamtha Branch)",
+        "Louangnamtha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Louangnamtha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Louangnamtha",
+        "Louangnamtha National Museum & Arts",
+        "Laos Cultural Heritage Center in Louangnamtha",
+        "Panoramic City Viewpoint - Louangnamtha"
+      ]
+    },
+    "Louangphrabang": {
+      "airports": [
+        "Louangphrabang International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Louangphrabang Branch)",
+        "Louangphrabang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Louangphrabang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Louangphrabang",
+        "Louangphrabang National Museum & Arts",
+        "Laos Cultural Heritage Center in Louangphrabang",
+        "Panoramic City Viewpoint - Louangphrabang"
+      ]
+    },
+    "Oudomxai": {
+      "airports": [
+        "Oudomxai International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Oudomxai Branch)",
+        "Oudomxai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oudomxai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oudomxai",
+        "Oudomxai National Museum & Arts",
+        "Laos Cultural Heritage Center in Oudomxai",
+        "Panoramic City Viewpoint - Oudomxai"
+      ]
+    },
+    "Phongsali": {
+      "airports": [
+        "Phongsali International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Phongsali Branch)",
+        "Phongsali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phongsali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phongsali",
+        "Phongsali National Museum & Arts",
+        "Laos Cultural Heritage Center in Phongsali",
+        "Panoramic City Viewpoint - Phongsali"
+      ]
+    },
+    "Salavan": {
+      "airports": [
+        "Salavan International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Salavan Branch)",
+        "Salavan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salavan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salavan",
+        "Salavan National Museum & Arts",
+        "Laos Cultural Heritage Center in Salavan",
+        "Panoramic City Viewpoint - Salavan"
+      ]
+    },
+    "Savannakhet": {
+      "airports": [
+        "Savannakhet Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Savannakhet Branch)",
+        "Savannakhet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Savannakhet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Savannakhet",
+        "Savannakhet National Museum & Arts",
+        "Laos Cultural Heritage Center in Savannakhet",
+        "Panoramic City Viewpoint - Savannakhet"
+      ]
+    },
+    "Viangchan": {
+      "airports": [
+        "Viangchan International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Viangchan Branch)",
+        "Viangchan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Viangchan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Viangchan",
+        "Viangchan National Museum & Arts",
+        "Laos Cultural Heritage Center in Viangchan",
+        "Panoramic City Viewpoint - Viangchan"
+      ]
+    },
+    "Xaignabouli": {
+      "airports": [
+        "Xaignabouli International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Xaignabouli Branch)",
+        "Xaignabouli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xaignabouli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xaignabouli",
+        "Xaignabouli National Museum & Arts",
+        "Laos Cultural Heritage Center in Xaignabouli",
+        "Panoramic City Viewpoint - Xaignabouli"
+      ]
+    },
+    "Xaisomboun": {
+      "airports": [
+        "Xaisomboun International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Xaisomboun Branch)",
+        "Xaisomboun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xaisomboun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xaisomboun",
+        "Xaisomboun National Museum & Arts",
+        "Laos Cultural Heritage Center in Xaisomboun",
+        "Panoramic City Viewpoint - Xaisomboun"
+      ]
+    },
+    "Xekong": {
+      "airports": [
+        "Xekong International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Xekong Branch)",
+        "Xekong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xekong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xekong",
+        "Xekong National Museum & Arts",
+        "Laos Cultural Heritage Center in Xekong",
+        "Panoramic City Viewpoint - Xekong"
+      ]
+    },
+    "Xiangkhoang": {
+      "airports": [
+        "Xiangkhoang International Airport"
+      ],
+      "borders": [
+        "Laos Outbound Terminal (Xiangkhoang Branch)",
+        "Xiangkhoang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xiangkhoang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xiangkhoang",
+        "Xiangkhoang National Museum & Arts",
+        "Laos Cultural Heritage Center in Xiangkhoang",
+        "Panoramic City Viewpoint - Xiangkhoang"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "country": "Andorra",
+  "iso2": "AD",
+  "iso3": "AND",
+  "cities": {
+    "Andorra la Vella": {
+      "airports": [
+        "Andorra la Vella International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Andorra la Vella Branch)",
+        "Andorra la Vella Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Andorra la Vella"
+      ],
+      "touristSpots": [
+        "Historic Downtown Andorra la Vella",
+        "Andorra la Vella National Museum & Arts",
+        "Andorra Cultural Heritage Center in Andorra la Vella",
+        "Panoramic City Viewpoint - Andorra la Vella"
+      ]
+    },
+    "Canillo": {
+      "airports": [
+        "Canillo International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Canillo Branch)",
+        "Canillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canillo",
+        "Canillo National Museum & Arts",
+        "Andorra Cultural Heritage Center in Canillo",
+        "Panoramic City Viewpoint - Canillo"
+      ]
+    },
+    "Encamp": {
+      "airports": [
+        "Encamp International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Encamp Branch)",
+        "Encamp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Encamp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Encamp",
+        "Encamp National Museum & Arts",
+        "Andorra Cultural Heritage Center in Encamp",
+        "Panoramic City Viewpoint - Encamp"
+      ]
+    },
+    "Engordany": {
+      "airports": [
+        "Engordany International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Engordany Branch)",
+        "Engordany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Engordany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Engordany",
+        "Engordany National Museum & Arts",
+        "Andorra Cultural Heritage Center in Engordany",
+        "Panoramic City Viewpoint - Engordany"
+      ]
+    },
+    "Escaldes-Engordany": {
+      "airports": [
+        "Escaldes-Engordany International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Escaldes-Engordany Branch)",
+        "Escaldes-Engordany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Escaldes-Engordany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Escaldes-Engordany",
+        "Escaldes-Engordany National Museum & Arts",
+        "Andorra Cultural Heritage Center in Escaldes-Engordany",
+        "Panoramic City Viewpoint - Escaldes-Engordany"
+      ]
+    },
+    "La Massana": {
+      "airports": [
+        "La Massana International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (La Massana Branch)",
+        "La Massana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Massana"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Massana",
+        "La Massana National Museum & Arts",
+        "Andorra Cultural Heritage Center in La Massana",
+        "Panoramic City Viewpoint - La Massana"
+      ]
+    },
+    "Llorts": {
+      "airports": [
+        "Llorts International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Llorts Branch)",
+        "Llorts Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Llorts"
+      ],
+      "touristSpots": [
+        "Historic Downtown Llorts",
+        "Llorts National Museum & Arts",
+        "Andorra Cultural Heritage Center in Llorts",
+        "Panoramic City Viewpoint - Llorts"
+      ]
+    },
+    "Ordino": {
+      "airports": [
+        "Ordino International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Ordino Branch)",
+        "Ordino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ordino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ordino",
+        "Ordino National Museum & Arts",
+        "Andorra Cultural Heritage Center in Ordino",
+        "Panoramic City Viewpoint - Ordino"
+      ]
+    },
+    "Santa Coloma": {
+      "airports": [
+        "Santa Coloma International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Santa Coloma Branch)",
+        "Santa Coloma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Coloma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Coloma",
+        "Santa Coloma National Museum & Arts",
+        "Andorra Cultural Heritage Center in Santa Coloma",
+        "Panoramic City Viewpoint - Santa Coloma"
+      ]
+    },
+    "Sispony": {
+      "airports": [
+        "Sispony International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Sispony Branch)",
+        "Sispony Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sispony"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sispony",
+        "Sispony National Museum & Arts",
+        "Andorra Cultural Heritage Center in Sispony",
+        "Panoramic City Viewpoint - Sispony"
+      ]
+    },
+    "Soldeu": {
+      "airports": [
+        "Soldeu International Airport"
+      ],
+      "borders": [
+        "Andorra Outbound Terminal (Soldeu Branch)",
+        "Soldeu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soldeu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soldeu",
+        "Soldeu National Museum & Arts",
+        "Andorra Cultural Heritage Center in Soldeu",
+        "Panoramic City Viewpoint - Soldeu"
+      ]
+    }
+  }
+}

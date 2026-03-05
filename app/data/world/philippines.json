@@ -1,0 +1,5882 @@
+{
+  "country": "Philippines",
+  "iso2": "PH",
+  "iso3": "PHL",
+  "cities": {
+    "Abucay": {
+      "airports": [
+        "Abucay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Abucay Branch)",
+        "Abucay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abucay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abucay",
+        "Abucay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Abucay",
+        "Panoramic City Viewpoint - Abucay"
+      ]
+    },
+    "Acacia": {
+      "airports": [
+        "Acacia International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Acacia Branch)",
+        "Acacia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Acacia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Acacia",
+        "Acacia National Museum & Arts",
+        "Philippines Cultural Heritage Center in Acacia",
+        "Panoramic City Viewpoint - Acacia"
+      ]
+    },
+    "Aguilar": {
+      "airports": [
+        "Aguilar International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Aguilar Branch)",
+        "Aguilar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguilar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguilar",
+        "Aguilar National Museum & Arts",
+        "Philippines Cultural Heritage Center in Aguilar",
+        "Panoramic City Viewpoint - Aguilar"
+      ]
+    },
+    "Agusan Pequeno": {
+      "airports": [
+        "Agusan Pequeno International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Agusan Pequeno Branch)",
+        "Agusan Pequeno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agusan Pequeno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agusan Pequeno",
+        "Agusan Pequeno National Museum & Arts",
+        "Philippines Cultural Heritage Center in Agusan Pequeno",
+        "Panoramic City Viewpoint - Agusan Pequeno"
+      ]
+    },
+    "Alabang": {
+      "airports": [
+        "Alabang International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Alabang Branch)",
+        "Alabang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alabang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alabang",
+        "Alabang National Museum & Arts",
+        "Philippines Cultural Heritage Center in Alabang",
+        "Panoramic City Viewpoint - Alabang"
+      ]
+    },
+    "Alaminos": {
+      "airports": [
+        "Alaminos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Alaminos Branch)",
+        "Alaminos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alaminos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alaminos",
+        "Alaminos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Alaminos",
+        "Panoramic City Viewpoint - Alaminos"
+      ]
+    },
+    "Alcala": {
+      "airports": [
+        "Alcala International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Alcala Branch)",
+        "Alcala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alcala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alcala",
+        "Alcala National Museum & Arts",
+        "Philippines Cultural Heritage Center in Alcala",
+        "Panoramic City Viewpoint - Alcala"
+      ]
+    },
+    "Alfonso": {
+      "airports": [
+        "Alfonso International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Alfonso Branch)",
+        "Alfonso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alfonso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alfonso",
+        "Alfonso National Museum & Arts",
+        "Philippines Cultural Heritage Center in Alfonso",
+        "Panoramic City Viewpoint - Alfonso"
+      ]
+    },
+    "Alitagtag": {
+      "airports": [
+        "Alitagtag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Alitagtag Branch)",
+        "Alitagtag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alitagtag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alitagtag",
+        "Alitagtag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Alitagtag",
+        "Panoramic City Viewpoint - Alitagtag"
+      ]
+    },
+    "Amadeo": {
+      "airports": [
+        "Amadeo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Amadeo Branch)",
+        "Amadeo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amadeo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amadeo",
+        "Amadeo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Amadeo",
+        "Panoramic City Viewpoint - Amadeo"
+      ]
+    },
+    "Angat": {
+      "airports": [
+        "Angat International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Angat Branch)",
+        "Angat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Angat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Angat",
+        "Angat National Museum & Arts",
+        "Philippines Cultural Heritage Center in Angat",
+        "Panoramic City Viewpoint - Angat"
+      ]
+    },
+    "Angeles City": {
+      "airports": [
+        "Angeles City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Angeles City Branch)",
+        "Angeles City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Angeles City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Angeles City",
+        "Angeles City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Angeles City",
+        "Panoramic City Viewpoint - Angeles City"
+      ]
+    },
+    "Angono": {
+      "airports": [
+        "Angono International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Angono Branch)",
+        "Angono Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Angono"
+      ],
+      "touristSpots": [
+        "Historic Downtown Angono",
+        "Angono National Museum & Arts",
+        "Philippines Cultural Heritage Center in Angono",
+        "Panoramic City Viewpoint - Angono"
+      ]
+    },
+    "Antipolo": {
+      "airports": [
+        "Antipolo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Antipolo Branch)",
+        "Antipolo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antipolo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antipolo",
+        "Antipolo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Antipolo",
+        "Panoramic City Viewpoint - Antipolo"
+      ]
+    },
+    "Apalit": {
+      "airports": [
+        "Apalit International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Apalit Branch)",
+        "Apalit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apalit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apalit",
+        "Apalit National Museum & Arts",
+        "Philippines Cultural Heritage Center in Apalit",
+        "Panoramic City Viewpoint - Apalit"
+      ]
+    },
+    "Aquino": {
+      "airports": [
+        "Ninoy Aquino International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Aquino Branch)",
+        "Aquino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aquino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aquino",
+        "Aquino National Museum & Arts",
+        "Philippines Cultural Heritage Center in Aquino",
+        "Panoramic City Viewpoint - Aquino"
+      ]
+    },
+    "Arayat": {
+      "airports": [
+        "Arayat International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Arayat Branch)",
+        "Arayat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arayat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arayat",
+        "Arayat National Museum & Arts",
+        "Philippines Cultural Heritage Center in Arayat",
+        "Panoramic City Viewpoint - Arayat"
+      ]
+    },
+    "Asia": {
+      "airports": [
+        "Asia International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Asia Branch)",
+        "Asia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Asia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Asia",
+        "Asia National Museum & Arts",
+        "Philippines Cultural Heritage Center in Asia",
+        "Panoramic City Viewpoint - Asia"
+      ]
+    },
+    "Aurora": {
+      "airports": [
+        "Aurora International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Aurora Branch)",
+        "Aurora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aurora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aurora",
+        "Aurora National Museum & Arts",
+        "Philippines Cultural Heritage Center in Aurora",
+        "Panoramic City Viewpoint - Aurora"
+      ]
+    },
+    "Ayala": {
+      "airports": [
+        "Ayala International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ayala Branch)",
+        "Ayala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayala",
+        "Ayala National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ayala",
+        "Panoramic City Viewpoint - Ayala"
+      ]
+    },
+    "Baao": {
+      "airports": [
+        "Baao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Baao Branch)",
+        "Baao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baao",
+        "Baao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Baao",
+        "Panoramic City Viewpoint - Baao"
+      ]
+    },
+    "Baclaran": {
+      "airports": [
+        "Baclaran International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Baclaran Branch)",
+        "Baclaran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baclaran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baclaran",
+        "Baclaran National Museum & Arts",
+        "Philippines Cultural Heritage Center in Baclaran",
+        "Panoramic City Viewpoint - Baclaran"
+      ]
+    },
+    "Bacolod City": {
+      "airports": [
+        "Bacolod-Silay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bacolod City Branch)",
+        "Bacolod City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bacolod City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bacolod City",
+        "Bacolod City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bacolod City",
+        "Panoramic City Viewpoint - Bacolod City"
+      ]
+    },
+    "Bacoor": {
+      "airports": [
+        "Bacoor International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bacoor Branch)",
+        "Bacoor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bacoor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bacoor",
+        "Bacoor National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bacoor",
+        "Panoramic City Viewpoint - Bacoor"
+      ]
+    },
+    "Bagac": {
+      "airports": [
+        "Bagac International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bagac Branch)",
+        "Bagac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagac",
+        "Bagac National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bagac",
+        "Panoramic City Viewpoint - Bagac"
+      ]
+    },
+    "Bago City": {
+      "airports": [
+        "Bago City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bago City Branch)",
+        "Bago City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bago City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bago City",
+        "Bago City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bago City",
+        "Panoramic City Viewpoint - Bago City"
+      ]
+    },
+    "Bagong Nayon": {
+      "airports": [
+        "Bagong Nayon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bagong Nayon Branch)",
+        "Bagong Nayon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagong Nayon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagong Nayon",
+        "Bagong Nayon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bagong Nayon",
+        "Panoramic City Viewpoint - Bagong Nayon"
+      ]
+    },
+    "Baguio City": {
+      "airports": [
+        "Baguio City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Baguio City Branch)",
+        "Baguio City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baguio City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baguio City",
+        "Baguio City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Baguio City",
+        "Panoramic City Viewpoint - Baguio City"
+      ]
+    },
+    "Bagumbayan": {
+      "airports": [
+        "Bagumbayan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bagumbayan Branch)",
+        "Bagumbayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagumbayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagumbayan",
+        "Bagumbayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bagumbayan",
+        "Panoramic City Viewpoint - Bagumbayan"
+      ]
+    },
+    "Balabag": {
+      "airports": [
+        "Balabag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balabag Branch)",
+        "Balabag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balabag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balabag",
+        "Balabag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balabag",
+        "Panoramic City Viewpoint - Balabag"
+      ]
+    },
+    "Balagtas": {
+      "airports": [
+        "Balagtas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balagtas Branch)",
+        "Balagtas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balagtas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balagtas",
+        "Balagtas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balagtas",
+        "Panoramic City Viewpoint - Balagtas"
+      ]
+    },
+    "Balamban": {
+      "airports": [
+        "Balamban International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balamban Branch)",
+        "Balamban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balamban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balamban",
+        "Balamban National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balamban",
+        "Panoramic City Viewpoint - Balamban"
+      ]
+    },
+    "Balanga": {
+      "airports": [
+        "Balanga International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balanga Branch)",
+        "Balanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balanga",
+        "Balanga National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balanga",
+        "Panoramic City Viewpoint - Balanga"
+      ]
+    },
+    "Balayan": {
+      "airports": [
+        "Balayan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balayan Branch)",
+        "Balayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balayan",
+        "Balayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balayan",
+        "Panoramic City Viewpoint - Balayan"
+      ]
+    },
+    "Baliuag": {
+      "airports": [
+        "Baliuag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Baliuag Branch)",
+        "Baliuag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baliuag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baliuag",
+        "Baliuag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Baliuag",
+        "Panoramic City Viewpoint - Baliuag"
+      ]
+    },
+    "Balungao": {
+      "airports": [
+        "Balungao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Balungao Branch)",
+        "Balungao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balungao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balungao",
+        "Balungao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Balungao",
+        "Panoramic City Viewpoint - Balungao"
+      ]
+    },
+    "Barbar": {
+      "airports": [
+        "Barbar International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Barbar Branch)",
+        "Barbar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barbar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barbar",
+        "Barbar National Museum & Arts",
+        "Philippines Cultural Heritage Center in Barbar",
+        "Panoramic City Viewpoint - Barbar"
+      ]
+    },
+    "Bataan": {
+      "airports": [
+        "Bataan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bataan Branch)",
+        "Bataan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bataan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bataan",
+        "Bataan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bataan",
+        "Panoramic City Viewpoint - Bataan"
+      ]
+    },
+    "Batangas": {
+      "airports": [
+        "Batangas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Batangas Branch)",
+        "Batangas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batangas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batangas",
+        "Batangas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Batangas",
+        "Panoramic City Viewpoint - Batangas"
+      ]
+    },
+    "Bates": {
+      "airports": [
+        "Bates International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bates Branch)",
+        "Bates Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bates"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bates",
+        "Bates National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bates",
+        "Panoramic City Viewpoint - Bates"
+      ]
+    },
+    "Batis": {
+      "airports": [
+        "Batis International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Batis Branch)",
+        "Batis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batis",
+        "Batis National Museum & Arts",
+        "Philippines Cultural Heritage Center in Batis",
+        "Panoramic City Viewpoint - Batis"
+      ]
+    },
+    "Bauan": {
+      "airports": [
+        "Bauan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bauan Branch)",
+        "Bauan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bauan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bauan",
+        "Bauan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bauan",
+        "Panoramic City Viewpoint - Bauan"
+      ]
+    },
+    "Bautista": {
+      "airports": [
+        "Puerto Princesa International Airport / PAF Antonio Bautista Air Base"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bautista Branch)",
+        "Bautista Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bautista"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bautista",
+        "Bautista National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bautista",
+        "Panoramic City Viewpoint - Bautista"
+      ]
+    },
+    "Bay": {
+      "airports": [
+        "Subic Bay International Airport / Naval Air Station Cubi Point",
+        "Itbayat Jorge Abad Airport",
+        "Calbayog Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bay Branch)",
+        "Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bay",
+        "Bay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bay",
+        "Panoramic City Viewpoint - Bay"
+      ]
+    },
+    "Bayan": {
+      "airports": [
+        "Bayan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bayan Branch)",
+        "Bayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayan",
+        "Bayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bayan",
+        "Panoramic City Viewpoint - Bayan"
+      ]
+    },
+    "Bayawan": {
+      "airports": [
+        "Bayawan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bayawan Branch)",
+        "Bayawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayawan",
+        "Bayawan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bayawan",
+        "Panoramic City Viewpoint - Bayawan"
+      ]
+    },
+    "Binan": {
+      "airports": [
+        "Binan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Binan Branch)",
+        "Binan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binan",
+        "Binan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Binan",
+        "Panoramic City Viewpoint - Binan"
+      ]
+    },
+    "Binangonan": {
+      "airports": [
+        "Binangonan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Binangonan Branch)",
+        "Binangonan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binangonan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binangonan",
+        "Binangonan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Binangonan",
+        "Panoramic City Viewpoint - Binangonan"
+      ]
+    },
+    "Binondo": {
+      "airports": [
+        "Binondo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Binondo Branch)",
+        "Binondo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binondo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binondo",
+        "Binondo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Binondo",
+        "Panoramic City Viewpoint - Binondo"
+      ]
+    },
+    "Blumentritt": {
+      "airports": [
+        "Blumentritt International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Blumentritt Branch)",
+        "Blumentritt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blumentritt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blumentritt",
+        "Blumentritt National Museum & Arts",
+        "Philippines Cultural Heritage Center in Blumentritt",
+        "Panoramic City Viewpoint - Blumentritt"
+      ]
+    },
+    "Boac": {
+      "airports": [
+        "Boac International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Boac Branch)",
+        "Boac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boac",
+        "Boac National Museum & Arts",
+        "Philippines Cultural Heritage Center in Boac",
+        "Panoramic City Viewpoint - Boac"
+      ]
+    },
+    "Bocaue": {
+      "airports": [
+        "Bocaue International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bocaue Branch)",
+        "Bocaue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bocaue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bocaue",
+        "Bocaue National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bocaue",
+        "Panoramic City Viewpoint - Bocaue"
+      ]
+    },
+    "Bonifacio": {
+      "airports": [
+        "Bonifacio International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bonifacio Branch)",
+        "Bonifacio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bonifacio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bonifacio",
+        "Bonifacio National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bonifacio",
+        "Panoramic City Viewpoint - Bonifacio"
+      ]
+    },
+    "Bool": {
+      "airports": [
+        "Bool International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bool Branch)",
+        "Bool Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bool"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bool",
+        "Bool National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bool",
+        "Panoramic City Viewpoint - Bool"
+      ]
+    },
+    "Bukidnon": {
+      "airports": [
+        "Bukidnon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bukidnon Branch)",
+        "Bukidnon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukidnon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukidnon",
+        "Bukidnon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bukidnon",
+        "Panoramic City Viewpoint - Bukidnon"
+      ]
+    },
+    "Bulacan": {
+      "airports": [
+        "Bulacan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bulacan Branch)",
+        "Bulacan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bulacan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bulacan",
+        "Bulacan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bulacan",
+        "Panoramic City Viewpoint - Bulacan"
+      ]
+    },
+    "Burgos": {
+      "airports": [
+        "Burgos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Burgos Branch)",
+        "Burgos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burgos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burgos",
+        "Burgos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Burgos",
+        "Panoramic City Viewpoint - Burgos"
+      ]
+    },
+    "Bustos": {
+      "airports": [
+        "Bustos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Bustos Branch)",
+        "Bustos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bustos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bustos",
+        "Bustos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Bustos",
+        "Panoramic City Viewpoint - Bustos"
+      ]
+    },
+    "Buting": {
+      "airports": [
+        "Buting International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Buting Branch)",
+        "Buting Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buting"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buting",
+        "Buting National Museum & Arts",
+        "Philippines Cultural Heritage Center in Buting",
+        "Panoramic City Viewpoint - Buting"
+      ]
+    },
+    "Butuan": {
+      "airports": [
+        "Bancasi Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Butuan Branch)",
+        "Butuan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Butuan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Butuan",
+        "Butuan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Butuan",
+        "Panoramic City Viewpoint - Butuan"
+      ]
+    },
+    "Cabanatuan City": {
+      "airports": [
+        "Cabanatuan City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cabanatuan City Branch)",
+        "Cabanatuan City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabanatuan City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabanatuan City",
+        "Cabanatuan City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cabanatuan City",
+        "Panoramic City Viewpoint - Cabanatuan City"
+      ]
+    },
+    "Cabatuan": {
+      "airports": [
+        "Iloilo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cabatuan Branch)",
+        "Cabatuan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabatuan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabatuan",
+        "Cabatuan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cabatuan",
+        "Panoramic City Viewpoint - Cabatuan"
+      ]
+    },
+    "Cabugao": {
+      "airports": [
+        "Cabugao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cabugao Branch)",
+        "Cabugao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabugao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabugao",
+        "Cabugao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cabugao",
+        "Panoramic City Viewpoint - Cabugao"
+      ]
+    },
+    "Cabuyao": {
+      "airports": [
+        "Cabuyao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cabuyao Branch)",
+        "Cabuyao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabuyao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabuyao",
+        "Cabuyao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cabuyao",
+        "Panoramic City Viewpoint - Cabuyao"
+      ]
+    },
+    "Cafe": {
+      "airports": [
+        "Cafe International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cafe Branch)",
+        "Cafe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cafe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cafe",
+        "Cafe National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cafe",
+        "Panoramic City Viewpoint - Cafe"
+      ]
+    },
+    "Cagayan": {
+      "airports": [
+        "Cagayan North International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cagayan Branch)",
+        "Cagayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cagayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cagayan",
+        "Cagayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cagayan",
+        "Panoramic City Viewpoint - Cagayan"
+      ]
+    },
+    "Cagayan de Oro": {
+      "airports": [
+        "Cagayan de Oro International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cagayan de Oro Branch)",
+        "Cagayan de Oro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cagayan de Oro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cagayan de Oro",
+        "Cagayan de Oro National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cagayan de Oro",
+        "Panoramic City Viewpoint - Cagayan de Oro"
+      ]
+    },
+    "Cainta": {
+      "airports": [
+        "Cainta International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cainta Branch)",
+        "Cainta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cainta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cainta",
+        "Cainta National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cainta",
+        "Panoramic City Viewpoint - Cainta"
+      ]
+    },
+    "Calaca": {
+      "airports": [
+        "Calaca International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calaca Branch)",
+        "Calaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calaca",
+        "Calaca National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calaca",
+        "Panoramic City Viewpoint - Calaca"
+      ]
+    },
+    "Calamba": {
+      "airports": [
+        "Calamba International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calamba Branch)",
+        "Calamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calamba",
+        "Calamba National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calamba",
+        "Panoramic City Viewpoint - Calamba"
+      ]
+    },
+    "Calamba City": {
+      "airports": [
+        "Calamba City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calamba City Branch)",
+        "Calamba City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calamba City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calamba City",
+        "Calamba City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calamba City",
+        "Panoramic City Viewpoint - Calamba City"
+      ]
+    },
+    "Calapan": {
+      "airports": [
+        "Calapan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calapan Branch)",
+        "Calapan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calapan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calapan",
+        "Calapan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calapan",
+        "Panoramic City Viewpoint - Calapan"
+      ]
+    },
+    "Calasiao": {
+      "airports": [
+        "Calasiao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calasiao Branch)",
+        "Calasiao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calasiao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calasiao",
+        "Calasiao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calasiao",
+        "Panoramic City Viewpoint - Calasiao"
+      ]
+    },
+    "Calbayog City": {
+      "airports": [
+        "Calbayog Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calbayog City Branch)",
+        "Calbayog City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calbayog City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calbayog City",
+        "Calbayog City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calbayog City",
+        "Panoramic City Viewpoint - Calbayog City"
+      ]
+    },
+    "Calinan": {
+      "airports": [
+        "Calinan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Calinan Branch)",
+        "Calinan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calinan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calinan",
+        "Calinan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Calinan",
+        "Panoramic City Viewpoint - Calinan"
+      ]
+    },
+    "Caloocan": {
+      "airports": [
+        "Caloocan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Caloocan Branch)",
+        "Caloocan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caloocan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caloocan",
+        "Caloocan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Caloocan",
+        "Panoramic City Viewpoint - Caloocan"
+      ]
+    },
+    "Caloocan City": {
+      "airports": [
+        "Caloocan City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Caloocan City Branch)",
+        "Caloocan City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caloocan City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caloocan City",
+        "Caloocan City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Caloocan City",
+        "Panoramic City Viewpoint - Caloocan City"
+      ]
+    },
+    "Campus": {
+      "airports": [
+        "Campus International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Campus Branch)",
+        "Campus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Campus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Campus",
+        "Campus National Museum & Arts",
+        "Philippines Cultural Heritage Center in Campus",
+        "Panoramic City Viewpoint - Campus"
+      ]
+    },
+    "Candelaria": {
+      "airports": [
+        "Candelaria International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Candelaria Branch)",
+        "Candelaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Candelaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Candelaria",
+        "Candelaria National Museum & Arts",
+        "Philippines Cultural Heritage Center in Candelaria",
+        "Panoramic City Viewpoint - Candelaria"
+      ]
+    },
+    "Candon": {
+      "airports": [
+        "Candon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Candon Branch)",
+        "Candon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Candon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Candon",
+        "Candon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Candon",
+        "Panoramic City Viewpoint - Candon"
+      ]
+    },
+    "Canlubang": {
+      "airports": [
+        "Canlubang International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Canlubang Branch)",
+        "Canlubang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canlubang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canlubang",
+        "Canlubang National Museum & Arts",
+        "Philippines Cultural Heritage Center in Canlubang",
+        "Panoramic City Viewpoint - Canlubang"
+      ]
+    },
+    "Capitol": {
+      "airports": [
+        "Capitol International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Capitol Branch)",
+        "Capitol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Capitol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Capitol",
+        "Capitol National Museum & Arts",
+        "Philippines Cultural Heritage Center in Capitol",
+        "Panoramic City Viewpoint - Capitol"
+      ]
+    },
+    "Cardona": {
+      "airports": [
+        "Cardona International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cardona Branch)",
+        "Cardona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cardona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cardona",
+        "Cardona National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cardona",
+        "Panoramic City Viewpoint - Cardona"
+      ]
+    },
+    "Carlatan": {
+      "airports": [
+        "Carlatan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Carlatan Branch)",
+        "Carlatan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carlatan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carlatan",
+        "Carlatan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Carlatan",
+        "Panoramic City Viewpoint - Carlatan"
+      ]
+    },
+    "Carlos": {
+      "airports": [
+        "Carlos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Carlos Branch)",
+        "Carlos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carlos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carlos",
+        "Carlos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Carlos",
+        "Panoramic City Viewpoint - Carlos"
+      ]
+    },
+    "Carmona": {
+      "airports": [
+        "Carmona International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Carmona Branch)",
+        "Carmona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carmona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carmona",
+        "Carmona National Museum & Arts",
+        "Philippines Cultural Heritage Center in Carmona",
+        "Panoramic City Viewpoint - Carmona"
+      ]
+    },
+    "Carolinas": {
+      "airports": [
+        "Carolinas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Carolinas Branch)",
+        "Carolinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carolinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carolinas",
+        "Carolinas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Carolinas",
+        "Panoramic City Viewpoint - Carolinas"
+      ]
+    },
+    "Cauayan": {
+      "airports": [
+        "Cauayan Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cauayan Branch)",
+        "Cauayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cauayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cauayan",
+        "Cauayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cauayan",
+        "Panoramic City Viewpoint - Cauayan"
+      ]
+    },
+    "Cavinti": {
+      "airports": [
+        "Cavinti International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cavinti Branch)",
+        "Cavinti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cavinti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cavinti",
+        "Cavinti National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cavinti",
+        "Panoramic City Viewpoint - Cavinti"
+      ]
+    },
+    "Cavite City": {
+      "airports": [
+        "Cavite City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cavite City Branch)",
+        "Cavite City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cavite City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cavite City",
+        "Cavite City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cavite City",
+        "Panoramic City Viewpoint - Cavite City"
+      ]
+    },
+    "Cebu City": {
+      "airports": [
+        "Cebu City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cebu City Branch)",
+        "Cebu City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cebu City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cebu City",
+        "Cebu City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cebu City",
+        "Panoramic City Viewpoint - Cebu City"
+      ]
+    },
+    "Central": {
+      "airports": [
+        "Central Mindanao Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Central Branch)",
+        "Central Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Central"
+      ],
+      "touristSpots": [
+        "Historic Downtown Central",
+        "Central National Museum & Arts",
+        "Philippines Cultural Heritage Center in Central",
+        "Panoramic City Viewpoint - Central"
+      ]
+    },
+    "Centre": {
+      "airports": [
+        "Centre International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Centre Branch)",
+        "Centre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centre",
+        "Centre National Museum & Arts",
+        "Philippines Cultural Heritage Center in Centre",
+        "Panoramic City Viewpoint - Centre"
+      ]
+    },
+    "Centro": {
+      "airports": [
+        "Centro International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Centro Branch)",
+        "Centro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Centro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Centro",
+        "Centro National Museum & Arts",
+        "Philippines Cultural Heritage Center in Centro",
+        "Panoramic City Viewpoint - Centro"
+      ]
+    },
+    "China": {
+      "airports": [
+        "China International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (China Branch)",
+        "China Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from China"
+      ],
+      "touristSpots": [
+        "Historic Downtown China",
+        "China National Museum & Arts",
+        "Philippines Cultural Heritage Center in China",
+        "Panoramic City Viewpoint - China"
+      ]
+    },
+    "Cinco": {
+      "airports": [
+        "Cinco International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cinco Branch)",
+        "Cinco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cinco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cinco",
+        "Cinco National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cinco",
+        "Panoramic City Viewpoint - Cinco"
+      ]
+    },
+    "City of Batac": {
+      "airports": [
+        "City of Batac International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (City of Batac Branch)",
+        "City of Batac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from City of Batac"
+      ],
+      "touristSpots": [
+        "Historic Downtown City of Batac",
+        "City of Batac National Museum & Arts",
+        "Philippines Cultural Heritage Center in City of Batac",
+        "Panoramic City Viewpoint - City of Batac"
+      ]
+    },
+    "Cogan": {
+      "airports": [
+        "Cogan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cogan Branch)",
+        "Cogan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cogan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cogan",
+        "Cogan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cogan",
+        "Panoramic City Viewpoint - Cogan"
+      ]
+    },
+    "Concepcion": {
+      "airports": [
+        "Concepcion International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Concepcion Branch)",
+        "Concepcion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Concepcion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Concepcion",
+        "Concepcion National Museum & Arts",
+        "Philippines Cultural Heritage Center in Concepcion",
+        "Panoramic City Viewpoint - Concepcion"
+      ]
+    },
+    "Cotabato City": {
+      "airports": [
+        "Cotabato City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cotabato City Branch)",
+        "Cotabato City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cotabato City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cotabato City",
+        "Cotabato City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cotabato City",
+        "Panoramic City Viewpoint - Cotabato City"
+      ]
+    },
+    "Cruz": {
+      "airports": [
+        "Cruz International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cruz Branch)",
+        "Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cruz",
+        "Cruz National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cruz",
+        "Panoramic City Viewpoint - Cruz"
+      ]
+    },
+    "Cubao": {
+      "airports": [
+        "Cubao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Cubao Branch)",
+        "Cubao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cubao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cubao",
+        "Cubao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Cubao",
+        "Panoramic City Viewpoint - Cubao"
+      ]
+    },
+    "Dagupan": {
+      "airports": [
+        "Dagupan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dagupan Branch)",
+        "Dagupan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dagupan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dagupan",
+        "Dagupan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dagupan",
+        "Panoramic City Viewpoint - Dagupan"
+      ]
+    },
+    "Danao": {
+      "airports": [
+        "Central Mindanao Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Danao Branch)",
+        "Danao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Danao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Danao",
+        "Danao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Danao",
+        "Panoramic City Viewpoint - Danao"
+      ]
+    },
+    "Dapitan": {
+      "airports": [
+        "Dapitan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dapitan Branch)",
+        "Dapitan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dapitan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dapitan",
+        "Dapitan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dapitan",
+        "Panoramic City Viewpoint - Dapitan"
+      ]
+    },
+    "Daraga": {
+      "airports": [
+        "Daraga International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Daraga Branch)",
+        "Daraga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daraga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daraga",
+        "Daraga National Museum & Arts",
+        "Philippines Cultural Heritage Center in Daraga",
+        "Panoramic City Viewpoint - Daraga"
+      ]
+    },
+    "Dasmarinas": {
+      "airports": [
+        "Dasmarinas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dasmarinas Branch)",
+        "Dasmarinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dasmarinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dasmarinas",
+        "Dasmarinas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dasmarinas",
+        "Panoramic City Viewpoint - Dasmarinas"
+      ]
+    },
+    "Davao City": {
+      "airports": [
+        "Davao City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Davao City Branch)",
+        "Davao City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Davao City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Davao City",
+        "Davao City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Davao City",
+        "Panoramic City Viewpoint - Davao City"
+      ]
+    },
+    "Del Monte": {
+      "airports": [
+        "Del Monte International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Del Monte Branch)",
+        "Del Monte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Del Monte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Del Monte",
+        "Del Monte National Museum & Arts",
+        "Philippines Cultural Heritage Center in Del Monte",
+        "Panoramic City Viewpoint - Del Monte"
+      ]
+    },
+    "Del Pilar": {
+      "airports": [
+        "Del Pilar International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Del Pilar Branch)",
+        "Del Pilar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Del Pilar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Del Pilar",
+        "Del Pilar National Museum & Arts",
+        "Philippines Cultural Heritage Center in Del Pilar",
+        "Panoramic City Viewpoint - Del Pilar"
+      ]
+    },
+    "Digos": {
+      "airports": [
+        "Digos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Digos Branch)",
+        "Digos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Digos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Digos",
+        "Digos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Digos",
+        "Panoramic City Viewpoint - Digos"
+      ]
+    },
+    "Diliman Primero": {
+      "airports": [
+        "Diliman Primero International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Diliman Primero Branch)",
+        "Diliman Primero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diliman Primero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diliman Primero",
+        "Diliman Primero National Museum & Arts",
+        "Philippines Cultural Heritage Center in Diliman Primero",
+        "Panoramic City Viewpoint - Diliman Primero"
+      ]
+    },
+    "Dinas": {
+      "airports": [
+        "Dinas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dinas Branch)",
+        "Dinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dinas",
+        "Dinas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dinas",
+        "Panoramic City Viewpoint - Dinas"
+      ]
+    },
+    "Dingras": {
+      "airports": [
+        "Dingras International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dingras Branch)",
+        "Dingras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dingras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dingras",
+        "Dingras National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dingras",
+        "Panoramic City Viewpoint - Dingras"
+      ]
+    },
+    "Dipolog City": {
+      "airports": [
+        "Dipolog City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dipolog City Branch)",
+        "Dipolog City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dipolog City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dipolog City",
+        "Dipolog City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dipolog City",
+        "Panoramic City Viewpoint - Dipolog City"
+      ]
+    },
+    "Dolores": {
+      "airports": [
+        "Dolores International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dolores Branch)",
+        "Dolores Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolores"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolores",
+        "Dolores National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dolores",
+        "Panoramic City Viewpoint - Dolores"
+      ]
+    },
+    "Domingo": {
+      "airports": [
+        "Domingo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Domingo Branch)",
+        "Domingo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Domingo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Domingo",
+        "Domingo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Domingo",
+        "Panoramic City Viewpoint - Domingo"
+      ]
+    },
+    "Don Bosco Executive Village": {
+      "airports": [
+        "Don Bosco Executive Village International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Don Bosco Executive Village Branch)",
+        "Don Bosco Executive Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Don Bosco Executive Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Don Bosco Executive Village",
+        "Don Bosco Executive Village National Museum & Arts",
+        "Philippines Cultural Heritage Center in Don Bosco Executive Village",
+        "Panoramic City Viewpoint - Don Bosco Executive Village"
+      ]
+    },
+    "Don Jose": {
+      "airports": [
+        "Don Jose International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Don Jose Branch)",
+        "Don Jose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Don Jose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Don Jose",
+        "Don Jose National Museum & Arts",
+        "Philippines Cultural Heritage Center in Don Jose",
+        "Panoramic City Viewpoint - Don Jose"
+      ]
+    },
+    "Dumaguete": {
+      "airports": [
+        "Dumaguete International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Dumaguete Branch)",
+        "Dumaguete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dumaguete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dumaguete",
+        "Dumaguete National Museum & Arts",
+        "Philippines Cultural Heritage Center in Dumaguete",
+        "Panoramic City Viewpoint - Dumaguete"
+      ]
+    },
+    "Fairview": {
+      "airports": [
+        "Fairview International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Fairview Branch)",
+        "Fairview Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fairview"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fairview",
+        "Fairview National Museum & Arts",
+        "Philippines Cultural Heritage Center in Fairview",
+        "Panoramic City Viewpoint - Fairview"
+      ]
+    },
+    "Feliciano": {
+      "airports": [
+        "Feliciano International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Feliciano Branch)",
+        "Feliciano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Feliciano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Feliciano",
+        "Feliciano National Museum & Arts",
+        "Philippines Cultural Heritage Center in Feliciano",
+        "Panoramic City Viewpoint - Feliciano"
+      ]
+    },
+    "Fernandez": {
+      "airports": [
+        "Fernandez International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Fernandez Branch)",
+        "Fernandez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fernandez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fernandez",
+        "Fernandez National Museum & Arts",
+        "Philippines Cultural Heritage Center in Fernandez",
+        "Panoramic City Viewpoint - Fernandez"
+      ]
+    },
+    "Fernando": {
+      "airports": [
+        "San Fernando Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Fernando Branch)",
+        "Fernando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fernando"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fernando",
+        "Fernando National Museum & Arts",
+        "Philippines Cultural Heritage Center in Fernando",
+        "Panoramic City Viewpoint - Fernando"
+      ]
+    },
+    "Fortuna": {
+      "airports": [
+        "Fortuna International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Fortuna Branch)",
+        "Fortuna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fortuna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fortuna",
+        "Fortuna National Museum & Arts",
+        "Philippines Cultural Heritage Center in Fortuna",
+        "Panoramic City Viewpoint - Fortuna"
+      ]
+    },
+    "Gallego": {
+      "airports": [
+        "Gallego International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Gallego Branch)",
+        "Gallego Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gallego"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gallego",
+        "Gallego National Museum & Arts",
+        "Philippines Cultural Heritage Center in Gallego",
+        "Panoramic City Viewpoint - Gallego"
+      ]
+    },
+    "General": {
+      "airports": [
+        "General Santos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (General Branch)",
+        "General Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from General"
+      ],
+      "touristSpots": [
+        "Historic Downtown General",
+        "General National Museum & Arts",
+        "Philippines Cultural Heritage Center in General",
+        "Panoramic City Viewpoint - General"
+      ]
+    },
+    "General Santos": {
+      "airports": [
+        "General Santos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (General Santos Branch)",
+        "General Santos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from General Santos"
+      ],
+      "touristSpots": [
+        "Historic Downtown General Santos",
+        "General Santos National Museum & Arts",
+        "Philippines Cultural Heritage Center in General Santos",
+        "Panoramic City Viewpoint - General Santos"
+      ]
+    },
+    "General Trias": {
+      "airports": [
+        "General Trias International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (General Trias Branch)",
+        "General Trias Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from General Trias"
+      ],
+      "touristSpots": [
+        "Historic Downtown General Trias",
+        "General Trias National Museum & Arts",
+        "Philippines Cultural Heritage Center in General Trias",
+        "Panoramic City Viewpoint - General Trias"
+      ]
+    },
+    "Gitagum": {
+      "airports": [
+        "Gitagum International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Gitagum Branch)",
+        "Gitagum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gitagum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gitagum",
+        "Gitagum National Museum & Arts",
+        "Philippines Cultural Heritage Center in Gitagum",
+        "Panoramic City Viewpoint - Gitagum"
+      ]
+    },
+    "Gloria": {
+      "airports": [
+        "Gloria International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Gloria Branch)",
+        "Gloria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gloria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gloria",
+        "Gloria National Museum & Arts",
+        "Philippines Cultural Heritage Center in Gloria",
+        "Panoramic City Viewpoint - Gloria"
+      ]
+    },
+    "Guagua": {
+      "airports": [
+        "Guagua International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Guagua Branch)",
+        "Guagua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guagua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guagua",
+        "Guagua National Museum & Arts",
+        "Philippines Cultural Heritage Center in Guagua",
+        "Panoramic City Viewpoint - Guagua"
+      ]
+    },
+    "Hagonoy": {
+      "airports": [
+        "Hagonoy International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Hagonoy Branch)",
+        "Hagonoy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hagonoy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hagonoy",
+        "Hagonoy National Museum & Arts",
+        "Philippines Cultural Heritage Center in Hagonoy",
+        "Panoramic City Viewpoint - Hagonoy"
+      ]
+    },
+    "Hilongos": {
+      "airports": [
+        "Hilongos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Hilongos Branch)",
+        "Hilongos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hilongos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hilongos",
+        "Hilongos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Hilongos",
+        "Panoramic City Viewpoint - Hilongos"
+      ]
+    },
+    "Himamaylan": {
+      "airports": [
+        "Himamaylan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Himamaylan Branch)",
+        "Himamaylan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Himamaylan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Himamaylan",
+        "Himamaylan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Himamaylan",
+        "Panoramic City Viewpoint - Himamaylan"
+      ]
+    },
+    "Ilagan": {
+      "airports": [
+        "Ilagan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ilagan Branch)",
+        "Ilagan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilagan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilagan",
+        "Ilagan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ilagan",
+        "Panoramic City Viewpoint - Ilagan"
+      ]
+    },
+    "Iligan": {
+      "airports": [
+        "Iligan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Iligan Branch)",
+        "Iligan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iligan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iligan",
+        "Iligan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Iligan",
+        "Panoramic City Viewpoint - Iligan"
+      ]
+    },
+    "Ilog": {
+      "airports": [
+        "Ilog International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ilog Branch)",
+        "Ilog Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilog"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilog",
+        "Ilog National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ilog",
+        "Panoramic City Viewpoint - Ilog"
+      ]
+    },
+    "Iloilo City": {
+      "airports": [
+        "Iloilo City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Iloilo City Branch)",
+        "Iloilo City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iloilo City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iloilo City",
+        "Iloilo City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Iloilo City",
+        "Panoramic City Viewpoint - Iloilo City"
+      ]
+    },
+    "Imus": {
+      "airports": [
+        "Imus International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Imus Branch)",
+        "Imus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imus",
+        "Imus National Museum & Arts",
+        "Philippines Cultural Heritage Center in Imus",
+        "Panoramic City Viewpoint - Imus"
+      ]
+    },
+    "Interior": {
+      "airports": [
+        "Interior International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Interior Branch)",
+        "Interior Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Interior"
+      ],
+      "touristSpots": [
+        "Historic Downtown Interior",
+        "Interior National Museum & Arts",
+        "Philippines Cultural Heritage Center in Interior",
+        "Panoramic City Viewpoint - Interior"
+      ]
+    },
+    "Iriga City": {
+      "airports": [
+        "Iriga City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Iriga City Branch)",
+        "Iriga City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iriga City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iriga City",
+        "Iriga City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Iriga City",
+        "Panoramic City Viewpoint - Iriga City"
+      ]
+    },
+    "Isabela": {
+      "airports": [
+        "Isabela International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Isabela Branch)",
+        "Isabela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isabela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isabela",
+        "Isabela National Museum & Arts",
+        "Philippines Cultural Heritage Center in Isabela",
+        "Panoramic City Viewpoint - Isabela"
+      ]
+    },
+    "Island Park": {
+      "airports": [
+        "Island Park International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Island Park Branch)",
+        "Island Park Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Island Park"
+      ],
+      "touristSpots": [
+        "Historic Downtown Island Park",
+        "Island Park National Museum & Arts",
+        "Philippines Cultural Heritage Center in Island Park",
+        "Panoramic City Viewpoint - Island Park"
+      ]
+    },
+    "Jagna": {
+      "airports": [
+        "Jagna International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Jagna Branch)",
+        "Jagna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jagna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jagna",
+        "Jagna National Museum & Arts",
+        "Philippines Cultural Heritage Center in Jagna",
+        "Panoramic City Viewpoint - Jagna"
+      ]
+    },
+    "Kalibo": {
+      "airports": [
+        "Kalibo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Kalibo Branch)",
+        "Kalibo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalibo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalibo",
+        "Kalibo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Kalibo",
+        "Panoramic City Viewpoint - Kalibo"
+      ]
+    },
+    "Kapatagan": {
+      "airports": [
+        "Kapatagan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Kapatagan Branch)",
+        "Kapatagan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kapatagan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kapatagan",
+        "Kapatagan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Kapatagan",
+        "Panoramic City Viewpoint - Kapatagan"
+      ]
+    },
+    "Kawit": {
+      "airports": [
+        "Kawit International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Kawit Branch)",
+        "Kawit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kawit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kawit",
+        "Kawit National Museum & Arts",
+        "Philippines Cultural Heritage Center in Kawit",
+        "Panoramic City Viewpoint - Kawit"
+      ]
+    },
+    "Kidapawan": {
+      "airports": [
+        "Kidapawan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Kidapawan Branch)",
+        "Kidapawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kidapawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kidapawan",
+        "Kidapawan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Kidapawan",
+        "Panoramic City Viewpoint - Kidapawan"
+      ]
+    },
+    "Koronadal": {
+      "airports": [
+        "Koronadal International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Koronadal Branch)",
+        "Koronadal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koronadal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koronadal",
+        "Koronadal National Museum & Arts",
+        "Philippines Cultural Heritage Center in Koronadal",
+        "Panoramic City Viewpoint - Koronadal"
+      ]
+    },
+    "La Salette": {
+      "airports": [
+        "La Salette International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (La Salette Branch)",
+        "La Salette Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Salette"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Salette",
+        "La Salette National Museum & Arts",
+        "Philippines Cultural Heritage Center in La Salette",
+        "Panoramic City Viewpoint - La Salette"
+      ]
+    },
+    "La Trinidad": {
+      "airports": [
+        "La Trinidad International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (La Trinidad Branch)",
+        "La Trinidad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Trinidad"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Trinidad",
+        "La Trinidad National Museum & Arts",
+        "Philippines Cultural Heritage Center in La Trinidad",
+        "Panoramic City Viewpoint - La Trinidad"
+      ]
+    },
+    "La Union": {
+      "airports": [
+        "La Union International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (La Union Branch)",
+        "La Union Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Union"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Union",
+        "La Union National Museum & Arts",
+        "Philippines Cultural Heritage Center in La Union",
+        "Panoramic City Viewpoint - La Union"
+      ]
+    },
+    "Laguerta": {
+      "airports": [
+        "Laguerta International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Laguerta Branch)",
+        "Laguerta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laguerta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laguerta",
+        "Laguerta National Museum & Arts",
+        "Philippines Cultural Heritage Center in Laguerta",
+        "Panoramic City Viewpoint - Laguerta"
+      ]
+    },
+    "Laguna": {
+      "airports": [
+        "Laguna International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Laguna Branch)",
+        "Laguna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laguna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laguna",
+        "Laguna National Museum & Arts",
+        "Philippines Cultural Heritage Center in Laguna",
+        "Panoramic City Viewpoint - Laguna"
+      ]
+    },
+    "Lahug": {
+      "airports": [
+        "Lahug International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lahug Branch)",
+        "Lahug Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahug"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahug",
+        "Lahug National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lahug",
+        "Panoramic City Viewpoint - Lahug"
+      ]
+    },
+    "Lamitan": {
+      "airports": [
+        "Lamitan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lamitan Branch)",
+        "Lamitan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamitan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamitan",
+        "Lamitan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lamitan",
+        "Panoramic City Viewpoint - Lamitan"
+      ]
+    },
+    "Laoag": {
+      "airports": [
+        "Laoag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Laoag Branch)",
+        "Laoag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laoag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laoag",
+        "Laoag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Laoag",
+        "Panoramic City Viewpoint - Laoag"
+      ]
+    },
+    "Lapu-Lapu City": {
+      "airports": [
+        "Lapu-Lapu City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lapu-Lapu City Branch)",
+        "Lapu-Lapu City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lapu-Lapu City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lapu-Lapu City",
+        "Lapu-Lapu City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lapu-Lapu City",
+        "Panoramic City Viewpoint - Lapu-Lapu City"
+      ]
+    },
+    "Las Pinas": {
+      "airports": [
+        "Las Pinas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Las Pinas Branch)",
+        "Las Pinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Las Pinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Las Pinas",
+        "Las Pinas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Las Pinas",
+        "Panoramic City Viewpoint - Las Pinas"
+      ]
+    },
+    "Lawis": {
+      "airports": [
+        "Lawis International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lawis Branch)",
+        "Lawis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lawis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lawis",
+        "Lawis National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lawis",
+        "Panoramic City Viewpoint - Lawis"
+      ]
+    },
+    "Legaspi": {
+      "airports": [
+        "Legaspi International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Legaspi Branch)",
+        "Legaspi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Legaspi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Legaspi",
+        "Legaspi National Museum & Arts",
+        "Philippines Cultural Heritage Center in Legaspi",
+        "Panoramic City Viewpoint - Legaspi"
+      ]
+    },
+    "Leon": {
+      "airports": [
+        "Leon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Leon Branch)",
+        "Leon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leon",
+        "Leon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Leon",
+        "Panoramic City Viewpoint - Leon"
+      ]
+    },
+    "Leyte": {
+      "airports": [
+        "Leyte International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Leyte Branch)",
+        "Leyte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leyte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leyte",
+        "Leyte National Museum & Arts",
+        "Philippines Cultural Heritage Center in Leyte",
+        "Panoramic City Viewpoint - Leyte"
+      ]
+    },
+    "Liberty": {
+      "airports": [
+        "Liberty International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Liberty Branch)",
+        "Liberty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liberty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liberty",
+        "Liberty National Museum & Arts",
+        "Philippines Cultural Heritage Center in Liberty",
+        "Panoramic City Viewpoint - Liberty"
+      ]
+    },
+    "Libis": {
+      "airports": [
+        "Libis International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Libis Branch)",
+        "Libis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Libis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Libis",
+        "Libis National Museum & Arts",
+        "Philippines Cultural Heritage Center in Libis",
+        "Panoramic City Viewpoint - Libis"
+      ]
+    },
+    "Lilio": {
+      "airports": [
+        "Lilio International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lilio Branch)",
+        "Lilio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lilio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lilio",
+        "Lilio National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lilio",
+        "Panoramic City Viewpoint - Lilio"
+      ]
+    },
+    "Limay": {
+      "airports": [
+        "Limay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Limay Branch)",
+        "Limay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Limay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Limay",
+        "Limay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Limay",
+        "Panoramic City Viewpoint - Limay"
+      ]
+    },
+    "Lipa City": {
+      "airports": [
+        "Lipa City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lipa City Branch)",
+        "Lipa City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lipa City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lipa City",
+        "Lipa City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lipa City",
+        "Panoramic City Viewpoint - Lipa City"
+      ]
+    },
+    "Llanera": {
+      "airports": [
+        "Llanera International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Llanera Branch)",
+        "Llanera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Llanera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Llanera",
+        "Llanera National Museum & Arts",
+        "Philippines Cultural Heritage Center in Llanera",
+        "Panoramic City Viewpoint - Llanera"
+      ]
+    },
+    "Looc": {
+      "airports": [
+        "Looc International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Looc Branch)",
+        "Looc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Looc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Looc",
+        "Looc National Museum & Arts",
+        "Philippines Cultural Heritage Center in Looc",
+        "Panoramic City Viewpoint - Looc"
+      ]
+    },
+    "Los Banos": {
+      "airports": [
+        "Los Banos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Los Banos Branch)",
+        "Los Banos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Banos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Banos",
+        "Los Banos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Los Banos",
+        "Panoramic City Viewpoint - Los Banos"
+      ]
+    },
+    "Los Martires": {
+      "airports": [
+        "Los Martires International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Los Martires Branch)",
+        "Los Martires Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Martires"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Martires",
+        "Los Martires National Museum & Arts",
+        "Philippines Cultural Heritage Center in Los Martires",
+        "Panoramic City Viewpoint - Los Martires"
+      ]
+    },
+    "Lourdes": {
+      "airports": [
+        "Lourdes International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lourdes Branch)",
+        "Lourdes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lourdes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lourdes",
+        "Lourdes National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lourdes",
+        "Panoramic City Viewpoint - Lourdes"
+      ]
+    },
+    "Lucena City": {
+      "airports": [
+        "Lucena City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Lucena City Branch)",
+        "Lucena City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lucena City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lucena City",
+        "Lucena City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Lucena City",
+        "Panoramic City Viewpoint - Lucena City"
+      ]
+    },
+    "Luna": {
+      "airports": [
+        "Luna International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Luna Branch)",
+        "Luna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luna",
+        "Luna National Museum & Arts",
+        "Philippines Cultural Heritage Center in Luna",
+        "Panoramic City Viewpoint - Luna"
+      ]
+    },
+    "Luzon": {
+      "airports": [
+        "Luzon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Luzon Branch)",
+        "Luzon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luzon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luzon",
+        "Luzon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Luzon",
+        "Panoramic City Viewpoint - Luzon"
+      ]
+    },
+    "Mabalacat": {
+      "airports": [
+        "Clark International Airport / Clark Air Base"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mabalacat Branch)",
+        "Mabalacat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mabalacat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mabalacat",
+        "Mabalacat National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mabalacat",
+        "Panoramic City Viewpoint - Mabalacat"
+      ]
+    },
+    "Mabini": {
+      "airports": [
+        "Mabini International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mabini Branch)",
+        "Mabini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mabini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mabini",
+        "Mabini National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mabini",
+        "Panoramic City Viewpoint - Mabini"
+      ]
+    },
+    "Macabebe": {
+      "airports": [
+        "Macabebe International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Macabebe Branch)",
+        "Macabebe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macabebe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macabebe",
+        "Macabebe National Museum & Arts",
+        "Philippines Cultural Heritage Center in Macabebe",
+        "Panoramic City Viewpoint - Macabebe"
+      ]
+    },
+    "Magsaysay": {
+      "airports": [
+        "Magsaysay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Magsaysay Branch)",
+        "Magsaysay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magsaysay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magsaysay",
+        "Magsaysay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Magsaysay",
+        "Panoramic City Viewpoint - Magsaysay"
+      ]
+    },
+    "Makati City": {
+      "airports": [
+        "Makati City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Makati City Branch)",
+        "Makati City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makati City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makati City",
+        "Makati City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Makati City",
+        "Panoramic City Viewpoint - Makati City"
+      ]
+    },
+    "Malabon": {
+      "airports": [
+        "Malabon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Malabon Branch)",
+        "Malabon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malabon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malabon",
+        "Malabon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Malabon",
+        "Panoramic City Viewpoint - Malabon"
+      ]
+    },
+    "Malasiqui": {
+      "airports": [
+        "Malasiqui International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Malasiqui Branch)",
+        "Malasiqui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malasiqui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malasiqui",
+        "Malasiqui National Museum & Arts",
+        "Philippines Cultural Heritage Center in Malasiqui",
+        "Panoramic City Viewpoint - Malasiqui"
+      ]
+    },
+    "Malate": {
+      "airports": [
+        "Malate International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Malate Branch)",
+        "Malate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malate",
+        "Malate National Museum & Arts",
+        "Philippines Cultural Heritage Center in Malate",
+        "Panoramic City Viewpoint - Malate"
+      ]
+    },
+    "Malolos": {
+      "airports": [
+        "Malolos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Malolos Branch)",
+        "Malolos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malolos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malolos",
+        "Malolos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Malolos",
+        "Panoramic City Viewpoint - Malolos"
+      ]
+    },
+    "Malvar": {
+      "airports": [
+        "Malvar International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Malvar Branch)",
+        "Malvar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malvar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malvar",
+        "Malvar National Museum & Arts",
+        "Philippines Cultural Heritage Center in Malvar",
+        "Panoramic City Viewpoint - Malvar"
+      ]
+    },
+    "Mamungan": {
+      "airports": [
+        "Mamungan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mamungan Branch)",
+        "Mamungan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamungan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamungan",
+        "Mamungan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mamungan",
+        "Panoramic City Viewpoint - Mamungan"
+      ]
+    },
+    "Manaoag": {
+      "airports": [
+        "Manaoag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Manaoag Branch)",
+        "Manaoag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manaoag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manaoag",
+        "Manaoag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Manaoag",
+        "Panoramic City Viewpoint - Manaoag"
+      ]
+    },
+    "Mandaluyong City": {
+      "airports": [
+        "Mandaluyong City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mandaluyong City Branch)",
+        "Mandaluyong City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandaluyong City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandaluyong City",
+        "Mandaluyong City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mandaluyong City",
+        "Panoramic City Viewpoint - Mandaluyong City"
+      ]
+    },
+    "Mandaue City": {
+      "airports": [
+        "Mandaue City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mandaue City Branch)",
+        "Mandaue City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandaue City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandaue City",
+        "Mandaue City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mandaue City",
+        "Panoramic City Viewpoint - Mandaue City"
+      ]
+    },
+    "Mangaldan": {
+      "airports": [
+        "Mangaldan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mangaldan Branch)",
+        "Mangaldan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangaldan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangaldan",
+        "Mangaldan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mangaldan",
+        "Panoramic City Viewpoint - Mangaldan"
+      ]
+    },
+    "Mangrove": {
+      "airports": [
+        "Mangrove International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mangrove Branch)",
+        "Mangrove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangrove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangrove",
+        "Mangrove National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mangrove",
+        "Panoramic City Viewpoint - Mangrove"
+      ]
+    },
+    "Manila": {
+      "airports": [
+        "Manila International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Manila Branch)",
+        "Manila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manila",
+        "Manila National Museum & Arts",
+        "Philippines Cultural Heritage Center in Manila",
+        "Panoramic City Viewpoint - Manila"
+      ]
+    },
+    "Mapua": {
+      "airports": [
+        "Mapua International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mapua Branch)",
+        "Mapua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mapua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mapua",
+        "Mapua National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mapua",
+        "Panoramic City Viewpoint - Mapua"
+      ]
+    },
+    "Maquiling": {
+      "airports": [
+        "Maquiling International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Maquiling Branch)",
+        "Maquiling Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maquiling"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maquiling",
+        "Maquiling National Museum & Arts",
+        "Philippines Cultural Heritage Center in Maquiling",
+        "Panoramic City Viewpoint - Maquiling"
+      ]
+    },
+    "Marcos": {
+      "airports": [
+        "Marcos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Marcos Branch)",
+        "Marcos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marcos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marcos",
+        "Marcos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Marcos",
+        "Panoramic City Viewpoint - Marcos"
+      ]
+    },
+    "Maria": {
+      "airports": [
+        "Maria International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Maria Branch)",
+        "Maria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maria",
+        "Maria National Museum & Arts",
+        "Philippines Cultural Heritage Center in Maria",
+        "Panoramic City Viewpoint - Maria"
+      ]
+    },
+    "Marikina City": {
+      "airports": [
+        "Marikina City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Marikina City Branch)",
+        "Marikina City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marikina City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marikina City",
+        "Marikina City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Marikina City",
+        "Panoramic City Viewpoint - Marikina City"
+      ]
+    },
+    "Marilag": {
+      "airports": [
+        "Marilag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Marilag Branch)",
+        "Marilag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marilag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marilag",
+        "Marilag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Marilag",
+        "Panoramic City Viewpoint - Marilag"
+      ]
+    },
+    "Marilao": {
+      "airports": [
+        "Marilao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Marilao Branch)",
+        "Marilao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marilao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marilao",
+        "Marilao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Marilao",
+        "Panoramic City Viewpoint - Marilao"
+      ]
+    },
+    "Marina": {
+      "airports": [
+        "Marina International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Marina Branch)",
+        "Marina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marina",
+        "Marina National Museum & Arts",
+        "Philippines Cultural Heritage Center in Marina",
+        "Panoramic City Viewpoint - Marina"
+      ]
+    },
+    "Mariveles": {
+      "airports": [
+        "Mariveles International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mariveles Branch)",
+        "Mariveles Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mariveles"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mariveles",
+        "Mariveles National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mariveles",
+        "Panoramic City Viewpoint - Mariveles"
+      ]
+    },
+    "Masbate": {
+      "airports": [
+        "Moises R. Espinosa Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Masbate Branch)",
+        "Masbate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masbate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masbate",
+        "Masbate National Museum & Arts",
+        "Philippines Cultural Heritage Center in Masbate",
+        "Panoramic City Viewpoint - Masbate"
+      ]
+    },
+    "Matalam": {
+      "airports": [
+        "Matalam International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Matalam Branch)",
+        "Matalam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matalam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matalam",
+        "Matalam National Museum & Arts",
+        "Philippines Cultural Heritage Center in Matalam",
+        "Panoramic City Viewpoint - Matalam"
+      ]
+    },
+    "Matandang Balara": {
+      "airports": [
+        "Matandang Balara International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Matandang Balara Branch)",
+        "Matandang Balara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matandang Balara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matandang Balara",
+        "Matandang Balara National Museum & Arts",
+        "Philippines Cultural Heritage Center in Matandang Balara",
+        "Panoramic City Viewpoint - Matandang Balara"
+      ]
+    },
+    "Mauban": {
+      "airports": [
+        "Mauban International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mauban Branch)",
+        "Mauban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mauban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mauban",
+        "Mauban National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mauban",
+        "Panoramic City Viewpoint - Mauban"
+      ]
+    },
+    "Mawab": {
+      "airports": [
+        "Mawab International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mawab Branch)",
+        "Mawab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mawab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mawab",
+        "Mawab National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mawab",
+        "Panoramic City Viewpoint - Mawab"
+      ]
+    },
+    "Merville Subdivision": {
+      "airports": [
+        "Merville Subdivision International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Merville Subdivision Branch)",
+        "Merville Subdivision Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merville Subdivision"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merville Subdivision",
+        "Merville Subdivision National Museum & Arts",
+        "Philippines Cultural Heritage Center in Merville Subdivision",
+        "Panoramic City Viewpoint - Merville Subdivision"
+      ]
+    },
+    "Meycauayan": {
+      "airports": [
+        "Meycauayan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Meycauayan Branch)",
+        "Meycauayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meycauayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meycauayan",
+        "Meycauayan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Meycauayan",
+        "Panoramic City Viewpoint - Meycauayan"
+      ]
+    },
+    "Miagao": {
+      "airports": [
+        "Miagao International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Miagao Branch)",
+        "Miagao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miagao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miagao",
+        "Miagao National Museum & Arts",
+        "Philippines Cultural Heritage Center in Miagao",
+        "Panoramic City Viewpoint - Miagao"
+      ]
+    },
+    "Minalin": {
+      "airports": [
+        "Minalin International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Minalin Branch)",
+        "Minalin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minalin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minalin",
+        "Minalin National Museum & Arts",
+        "Philippines Cultural Heritage Center in Minalin",
+        "Panoramic City Viewpoint - Minalin"
+      ]
+    },
+    "Mindanaw": {
+      "airports": [
+        "Mindanaw International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Mindanaw Branch)",
+        "Mindanaw Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mindanaw"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mindanaw",
+        "Mindanaw National Museum & Arts",
+        "Philippines Cultural Heritage Center in Mindanaw",
+        "Panoramic City Viewpoint - Mindanaw"
+      ]
+    },
+    "Minglanilla": {
+      "airports": [
+        "Minglanilla International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Minglanilla Branch)",
+        "Minglanilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minglanilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minglanilla",
+        "Minglanilla National Museum & Arts",
+        "Philippines Cultural Heritage Center in Minglanilla",
+        "Panoramic City Viewpoint - Minglanilla"
+      ]
+    },
+    "Misamis": {
+      "airports": [
+        "Misamis International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Misamis Branch)",
+        "Misamis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Misamis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Misamis",
+        "Misamis National Museum & Arts",
+        "Philippines Cultural Heritage Center in Misamis",
+        "Panoramic City Viewpoint - Misamis"
+      ]
+    },
+    "Molave": {
+      "airports": [
+        "Molave International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Molave Branch)",
+        "Molave Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Molave"
+      ],
+      "touristSpots": [
+        "Historic Downtown Molave",
+        "Molave National Museum & Arts",
+        "Philippines Cultural Heritage Center in Molave",
+        "Panoramic City Viewpoint - Molave"
+      ]
+    },
+    "Munoz East": {
+      "airports": [
+        "Munoz East International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Munoz East Branch)",
+        "Munoz East Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Munoz East"
+      ],
+      "touristSpots": [
+        "Historic Downtown Munoz East",
+        "Munoz East National Museum & Arts",
+        "Philippines Cultural Heritage Center in Munoz East",
+        "Panoramic City Viewpoint - Munoz East"
+      ]
+    },
+    "Muntinlupa": {
+      "airports": [
+        "Muntinlupa International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Muntinlupa Branch)",
+        "Muntinlupa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muntinlupa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muntinlupa",
+        "Muntinlupa National Museum & Arts",
+        "Philippines Cultural Heritage Center in Muntinlupa",
+        "Panoramic City Viewpoint - Muntinlupa"
+      ]
+    },
+    "Naga": {
+      "airports": [
+        "Naga Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Naga Branch)",
+        "Naga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naga",
+        "Naga National Museum & Arts",
+        "Philippines Cultural Heritage Center in Naga",
+        "Panoramic City Viewpoint - Naga"
+      ]
+    },
+    "Naga City": {
+      "airports": [
+        "Naga City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Naga City Branch)",
+        "Naga City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naga City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naga City",
+        "Naga City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Naga City",
+        "Panoramic City Viewpoint - Naga City"
+      ]
+    },
+    "Naguilian": {
+      "airports": [
+        "Naguilian International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Naguilian Branch)",
+        "Naguilian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naguilian"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naguilian",
+        "Naguilian National Museum & Arts",
+        "Philippines Cultural Heritage Center in Naguilian",
+        "Panoramic City Viewpoint - Naguilian"
+      ]
+    },
+    "Navotas": {
+      "airports": [
+        "Navotas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Navotas Branch)",
+        "Navotas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Navotas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Navotas",
+        "Navotas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Navotas",
+        "Panoramic City Viewpoint - Navotas"
+      ]
+    },
+    "New Manila": {
+      "airports": [
+        "New Manila International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (New Manila Branch)",
+        "New Manila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Manila"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Manila",
+        "New Manila National Museum & Arts",
+        "Philippines Cultural Heritage Center in New Manila",
+        "Panoramic City Viewpoint - New Manila"
+      ]
+    },
+    "Norte": {
+      "airports": [
+        "Norte International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Norte Branch)",
+        "Norte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Norte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Norte",
+        "Norte National Museum & Arts",
+        "Philippines Cultural Heritage Center in Norte",
+        "Panoramic City Viewpoint - Norte"
+      ]
+    },
+    "Novaliches": {
+      "airports": [
+        "Novaliches International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Novaliches Branch)",
+        "Novaliches Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novaliches"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novaliches",
+        "Novaliches National Museum & Arts",
+        "Philippines Cultural Heritage Center in Novaliches",
+        "Panoramic City Viewpoint - Novaliches"
+      ]
+    },
+    "Nueva": {
+      "airports": [
+        "Nueva International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Nueva Branch)",
+        "Nueva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nueva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nueva",
+        "Nueva National Museum & Arts",
+        "Philippines Cultural Heritage Center in Nueva",
+        "Panoramic City Viewpoint - Nueva"
+      ]
+    },
+    "Oara": {
+      "airports": [
+        "Oara International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Oara Branch)",
+        "Oara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oara",
+        "Oara National Museum & Arts",
+        "Philippines Cultural Heritage Center in Oara",
+        "Panoramic City Viewpoint - Oara"
+      ]
+    },
+    "Obando": {
+      "airports": [
+        "Obando International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Obando Branch)",
+        "Obando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Obando"
+      ],
+      "touristSpots": [
+        "Historic Downtown Obando",
+        "Obando National Museum & Arts",
+        "Philippines Cultural Heritage Center in Obando",
+        "Panoramic City Viewpoint - Obando"
+      ]
+    },
+    "Occidental": {
+      "airports": [
+        "Occidental International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Occidental Branch)",
+        "Occidental Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Occidental"
+      ],
+      "touristSpots": [
+        "Historic Downtown Occidental",
+        "Occidental National Museum & Arts",
+        "Philippines Cultural Heritage Center in Occidental",
+        "Panoramic City Viewpoint - Occidental"
+      ]
+    },
+    "Olongapo City": {
+      "airports": [
+        "Olongapo City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Olongapo City Branch)",
+        "Olongapo City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olongapo City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olongapo City",
+        "Olongapo City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Olongapo City",
+        "Panoramic City Viewpoint - Olongapo City"
+      ]
+    },
+    "Orani": {
+      "airports": [
+        "Orani International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Orani Branch)",
+        "Orani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orani",
+        "Orani National Museum & Arts",
+        "Philippines Cultural Heritage Center in Orani",
+        "Panoramic City Viewpoint - Orani"
+      ]
+    },
+    "Orion": {
+      "airports": [
+        "Orion International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Orion Branch)",
+        "Orion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orion",
+        "Orion National Museum & Arts",
+        "Philippines Cultural Heritage Center in Orion",
+        "Panoramic City Viewpoint - Orion"
+      ]
+    },
+    "Osmena": {
+      "airports": [
+        "Osmena International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Osmena Branch)",
+        "Osmena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osmena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osmena",
+        "Osmena National Museum & Arts",
+        "Philippines Cultural Heritage Center in Osmena",
+        "Panoramic City Viewpoint - Osmena"
+      ]
+    },
+    "Ozamiz City": {
+      "airports": [
+        "Ozamiz City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ozamiz City Branch)",
+        "Ozamiz City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ozamiz City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ozamiz City",
+        "Ozamiz City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ozamiz City",
+        "Panoramic City Viewpoint - Ozamiz City"
+      ]
+    },
+    "Pacita": {
+      "airports": [
+        "Pacita International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pacita Branch)",
+        "Pacita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pacita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pacita",
+        "Pacita National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pacita",
+        "Panoramic City Viewpoint - Pacita"
+      ]
+    },
+    "Padre Garcia": {
+      "airports": [
+        "Padre Garcia International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Padre Garcia Branch)",
+        "Padre Garcia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Padre Garcia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Padre Garcia",
+        "Padre Garcia National Museum & Arts",
+        "Philippines Cultural Heritage Center in Padre Garcia",
+        "Panoramic City Viewpoint - Padre Garcia"
+      ]
+    },
+    "Paete": {
+      "airports": [
+        "Paete International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Paete Branch)",
+        "Paete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paete",
+        "Paete National Museum & Arts",
+        "Philippines Cultural Heritage Center in Paete",
+        "Panoramic City Viewpoint - Paete"
+      ]
+    },
+    "Pagadian": {
+      "airports": [
+        "Pagadian Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pagadian Branch)",
+        "Pagadian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pagadian"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pagadian",
+        "Pagadian National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pagadian",
+        "Panoramic City Viewpoint - Pagadian"
+      ]
+    },
+    "Pagasinan": {
+      "airports": [
+        "Pagasinan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pagasinan Branch)",
+        "Pagasinan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pagasinan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pagasinan",
+        "Pagasinan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pagasinan",
+        "Panoramic City Viewpoint - Pagasinan"
+      ]
+    },
+    "Pagsanjan": {
+      "airports": [
+        "Pagsanjan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pagsanjan Branch)",
+        "Pagsanjan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pagsanjan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pagsanjan",
+        "Pagsanjan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pagsanjan",
+        "Panoramic City Viewpoint - Pagsanjan"
+      ]
+    },
+    "Palma Gil": {
+      "airports": [
+        "Palma Gil International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Palma Gil Branch)",
+        "Palma Gil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palma Gil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palma Gil",
+        "Palma Gil National Museum & Arts",
+        "Philippines Cultural Heritage Center in Palma Gil",
+        "Panoramic City Viewpoint - Palma Gil"
+      ]
+    },
+    "Palo": {
+      "airports": [
+        "Palo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Palo Branch)",
+        "Palo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palo",
+        "Palo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Palo",
+        "Panoramic City Viewpoint - Palo"
+      ]
+    },
+    "Pampanga": {
+      "airports": [
+        "Pampanga International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pampanga Branch)",
+        "Pampanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pampanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pampanga",
+        "Pampanga National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pampanga",
+        "Panoramic City Viewpoint - Pampanga"
+      ]
+    },
+    "Panabo": {
+      "airports": [
+        "Panabo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Panabo Branch)",
+        "Panabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panabo",
+        "Panabo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Panabo",
+        "Panoramic City Viewpoint - Panabo"
+      ]
+    },
+    "Pandi": {
+      "airports": [
+        "Pandi International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pandi Branch)",
+        "Pandi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pandi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pandi",
+        "Pandi National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pandi",
+        "Panoramic City Viewpoint - Pandi"
+      ]
+    },
+    "Pangil": {
+      "airports": [
+        "Pangil International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pangil Branch)",
+        "Pangil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pangil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pangil",
+        "Pangil National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pangil",
+        "Panoramic City Viewpoint - Pangil"
+      ]
+    },
+    "Paniqui": {
+      "airports": [
+        "Paniqui International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Paniqui Branch)",
+        "Paniqui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paniqui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paniqui",
+        "Paniqui National Museum & Arts",
+        "Philippines Cultural Heritage Center in Paniqui",
+        "Panoramic City Viewpoint - Paniqui"
+      ]
+    },
+    "Paranaque City": {
+      "airports": [
+        "Paranaque City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Paranaque City Branch)",
+        "Paranaque City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paranaque City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paranaque City",
+        "Paranaque City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Paranaque City",
+        "Panoramic City Viewpoint - Paranaque City"
+      ]
+    },
+    "Pardo": {
+      "airports": [
+        "Pardo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pardo Branch)",
+        "Pardo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pardo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pardo",
+        "Pardo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pardo",
+        "Panoramic City Viewpoint - Pardo"
+      ]
+    },
+    "Pasay": {
+      "airports": [
+        "Pasay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pasay Branch)",
+        "Pasay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasay",
+        "Pasay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pasay",
+        "Panoramic City Viewpoint - Pasay"
+      ]
+    },
+    "Pasig": {
+      "airports": [
+        "Pasig International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pasig Branch)",
+        "Pasig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasig",
+        "Pasig National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pasig",
+        "Panoramic City Viewpoint - Pasig"
+      ]
+    },
+    "Pasong Tamo": {
+      "airports": [
+        "Pasong Tamo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pasong Tamo Branch)",
+        "Pasong Tamo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasong Tamo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasong Tamo",
+        "Pasong Tamo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pasong Tamo",
+        "Panoramic City Viewpoint - Pasong Tamo"
+      ]
+    },
+    "Pateros": {
+      "airports": [
+        "Pateros International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pateros Branch)",
+        "Pateros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pateros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pateros",
+        "Pateros National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pateros",
+        "Panoramic City Viewpoint - Pateros"
+      ]
+    },
+    "Paul": {
+      "airports": [
+        "Paul International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Paul Branch)",
+        "Paul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paul",
+        "Paul National Museum & Arts",
+        "Philippines Cultural Heritage Center in Paul",
+        "Panoramic City Viewpoint - Paul"
+      ]
+    },
+    "Philippine": {
+      "airports": [
+        "Philippine International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Philippine Branch)",
+        "Philippine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Philippine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Philippine",
+        "Philippine National Museum & Arts",
+        "Philippines Cultural Heritage Center in Philippine",
+        "Panoramic City Viewpoint - Philippine"
+      ]
+    },
+    "Pias": {
+      "airports": [
+        "Pias International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pias Branch)",
+        "Pias Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pias"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pias",
+        "Pias National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pias",
+        "Panoramic City Viewpoint - Pias"
+      ]
+    },
+    "Pikit": {
+      "airports": [
+        "Pikit International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pikit Branch)",
+        "Pikit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pikit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pikit",
+        "Pikit National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pikit",
+        "Panoramic City Viewpoint - Pikit"
+      ]
+    },
+    "Pinaglabanan": {
+      "airports": [
+        "Pinaglabanan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pinaglabanan Branch)",
+        "Pinaglabanan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pinaglabanan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pinaglabanan",
+        "Pinaglabanan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pinaglabanan",
+        "Panoramic City Viewpoint - Pinaglabanan"
+      ]
+    },
+    "Plaridel": {
+      "airports": [
+        "Plaridel International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Plaridel Branch)",
+        "Plaridel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plaridel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plaridel",
+        "Plaridel National Museum & Arts",
+        "Philippines Cultural Heritage Center in Plaridel",
+        "Panoramic City Viewpoint - Plaridel"
+      ]
+    },
+    "Plaza": {
+      "airports": [
+        "Plaza International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Plaza Branch)",
+        "Plaza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Plaza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Plaza",
+        "Plaza National Museum & Arts",
+        "Philippines Cultural Heritage Center in Plaza",
+        "Panoramic City Viewpoint - Plaza"
+      ]
+    },
+    "Poblacion": {
+      "airports": [
+        "Poblacion International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Poblacion Branch)",
+        "Poblacion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poblacion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poblacion",
+        "Poblacion National Museum & Arts",
+        "Philippines Cultural Heritage Center in Poblacion",
+        "Panoramic City Viewpoint - Poblacion"
+      ]
+    },
+    "Poblacion, San Felipe": {
+      "airports": [
+        "Poblacion, San Felipe International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Poblacion, San Felipe Branch)",
+        "Poblacion, San Felipe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poblacion, San Felipe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poblacion, San Felipe",
+        "Poblacion, San Felipe National Museum & Arts",
+        "Philippines Cultural Heritage Center in Poblacion, San Felipe",
+        "Panoramic City Viewpoint - Poblacion, San Felipe"
+      ]
+    },
+    "Princesa": {
+      "airports": [
+        "Puerto Princesa International Airport / PAF Antonio Bautista Air Base"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Princesa Branch)",
+        "Princesa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Princesa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Princesa",
+        "Princesa National Museum & Arts",
+        "Philippines Cultural Heritage Center in Princesa",
+        "Panoramic City Viewpoint - Princesa"
+      ]
+    },
+    "Province of Cebu": {
+      "airports": [
+        "Province of Cebu International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Province of Cebu Branch)",
+        "Province of Cebu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Province of Cebu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Province of Cebu",
+        "Province of Cebu National Museum & Arts",
+        "Philippines Cultural Heritage Center in Province of Cebu",
+        "Panoramic City Viewpoint - Province of Cebu"
+      ]
+    },
+    "Province of Laguna": {
+      "airports": [
+        "Province of Laguna International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Province of Laguna Branch)",
+        "Province of Laguna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Province of Laguna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Province of Laguna",
+        "Province of Laguna National Museum & Arts",
+        "Philippines Cultural Heritage Center in Province of Laguna",
+        "Panoramic City Viewpoint - Province of Laguna"
+      ]
+    },
+    "Province of Pampanga": {
+      "airports": [
+        "Province of Pampanga International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Province of Pampanga Branch)",
+        "Province of Pampanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Province of Pampanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Province of Pampanga",
+        "Province of Pampanga National Museum & Arts",
+        "Philippines Cultural Heritage Center in Province of Pampanga",
+        "Panoramic City Viewpoint - Province of Pampanga"
+      ]
+    },
+    "Province of Pangasinan": {
+      "airports": [
+        "Province of Pangasinan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Province of Pangasinan Branch)",
+        "Province of Pangasinan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Province of Pangasinan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Province of Pangasinan",
+        "Province of Pangasinan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Province of Pangasinan",
+        "Panoramic City Viewpoint - Province of Pangasinan"
+      ]
+    },
+    "Puerto Princesa City": {
+      "airports": [
+        "Puerto Princesa City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Puerto Princesa City Branch)",
+        "Puerto Princesa City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Princesa City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Princesa City",
+        "Puerto Princesa City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Puerto Princesa City",
+        "Panoramic City Viewpoint - Puerto Princesa City"
+      ]
+    },
+    "Pulilan": {
+      "airports": [
+        "Pulilan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Pulilan Branch)",
+        "Pulilan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pulilan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pulilan",
+        "Pulilan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Pulilan",
+        "Panoramic City Viewpoint - Pulilan"
+      ]
+    },
+    "Putatan": {
+      "airports": [
+        "Putatan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Putatan Branch)",
+        "Putatan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Putatan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Putatan",
+        "Putatan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Putatan",
+        "Panoramic City Viewpoint - Putatan"
+      ]
+    },
+    "Quezon": {
+      "airports": [
+        "Quezon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Quezon Branch)",
+        "Quezon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quezon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quezon",
+        "Quezon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Quezon",
+        "Panoramic City Viewpoint - Quezon"
+      ]
+    },
+    "Quezon City": {
+      "airports": [
+        "Quezon City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Quezon City Branch)",
+        "Quezon City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quezon City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quezon City",
+        "Quezon City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Quezon City",
+        "Panoramic City Viewpoint - Quezon City"
+      ]
+    },
+    "Ramon": {
+      "airports": [
+        "Ramon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ramon Branch)",
+        "Ramon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ramon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ramon",
+        "Ramon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ramon",
+        "Panoramic City Viewpoint - Ramon"
+      ]
+    },
+    "Real": {
+      "airports": [
+        "Real International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Real Branch)",
+        "Real Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Real"
+      ],
+      "touristSpots": [
+        "Historic Downtown Real",
+        "Real National Museum & Arts",
+        "Philippines Cultural Heritage Center in Real",
+        "Panoramic City Viewpoint - Real"
+      ]
+    },
+    "Rizal": {
+      "airports": [
+        "Rizal International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Rizal Branch)",
+        "Rizal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rizal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rizal",
+        "Rizal National Museum & Arts",
+        "Philippines Cultural Heritage Center in Rizal",
+        "Panoramic City Viewpoint - Rizal"
+      ]
+    },
+    "Rodriguez": {
+      "airports": [
+        "Rodriguez International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Rodriguez Branch)",
+        "Rodriguez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rodriguez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rodriguez",
+        "Rodriguez National Museum & Arts",
+        "Philippines Cultural Heritage Center in Rodriguez",
+        "Panoramic City Viewpoint - Rodriguez"
+      ]
+    },
+    "Roosevelt": {
+      "airports": [
+        "Roosevelt International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Roosevelt Branch)",
+        "Roosevelt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roosevelt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roosevelt",
+        "Roosevelt National Museum & Arts",
+        "Philippines Cultural Heritage Center in Roosevelt",
+        "Panoramic City Viewpoint - Roosevelt"
+      ]
+    },
+    "Roque": {
+      "airports": [
+        "Roque International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Roque Branch)",
+        "Roque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roque",
+        "Roque National Museum & Arts",
+        "Philippines Cultural Heritage Center in Roque",
+        "Panoramic City Viewpoint - Roque"
+      ]
+    },
+    "Rosales": {
+      "airports": [
+        "Rosales International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Rosales Branch)",
+        "Rosales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosales",
+        "Rosales National Museum & Arts",
+        "Philippines Cultural Heritage Center in Rosales",
+        "Panoramic City Viewpoint - Rosales"
+      ]
+    },
+    "Rosario West": {
+      "airports": [
+        "Rosario West International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Rosario West Branch)",
+        "Rosario West Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosario West"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosario West",
+        "Rosario West National Museum & Arts",
+        "Philippines Cultural Heritage Center in Rosario West",
+        "Panoramic City Viewpoint - Rosario West"
+      ]
+    },
+    "Roxas City": {
+      "airports": [
+        "Roxas Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Roxas City Branch)",
+        "Roxas City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roxas City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roxas City",
+        "Roxas City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Roxas City",
+        "Panoramic City Viewpoint - Roxas City"
+      ]
+    },
+    "Salcedo": {
+      "airports": [
+        "Salcedo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Salcedo Branch)",
+        "Salcedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salcedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salcedo",
+        "Salcedo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Salcedo",
+        "Panoramic City Viewpoint - Salcedo"
+      ]
+    },
+    "Salinas": {
+      "airports": [
+        "Salinas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Salinas Branch)",
+        "Salinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salinas",
+        "Salinas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Salinas",
+        "Panoramic City Viewpoint - Salinas"
+      ]
+    },
+    "Salle": {
+      "airports": [
+        "Salle International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Salle Branch)",
+        "Salle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salle",
+        "Salle National Museum & Arts",
+        "Philippines Cultural Heritage Center in Salle",
+        "Panoramic City Viewpoint - Salle"
+      ]
+    },
+    "Samal": {
+      "airports": [
+        "Samal International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Samal Branch)",
+        "Samal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samal",
+        "Samal National Museum & Arts",
+        "Philippines Cultural Heritage Center in Samal",
+        "Panoramic City Viewpoint - Samal"
+      ]
+    },
+    "Sampaloc": {
+      "airports": [
+        "Sampaloc International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sampaloc Branch)",
+        "Sampaloc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sampaloc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sampaloc",
+        "Sampaloc National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sampaloc",
+        "Panoramic City Viewpoint - Sampaloc"
+      ]
+    },
+    "San Agustin": {
+      "airports": [
+        "San Agustin International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Agustin Branch)",
+        "San Agustin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Agustin"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Agustin",
+        "San Agustin National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Agustin",
+        "Panoramic City Viewpoint - San Agustin"
+      ]
+    },
+    "San Andres": {
+      "airports": [
+        "San Andres International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Andres Branch)",
+        "San Andres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Andres"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Andres",
+        "San Andres National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Andres",
+        "Panoramic City Viewpoint - San Andres"
+      ]
+    },
+    "San Antonio": {
+      "airports": [
+        "San Antonio International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Antonio Branch)",
+        "San Antonio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Antonio"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Antonio",
+        "San Antonio National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Antonio",
+        "Panoramic City Viewpoint - San Antonio"
+      ]
+    },
+    "San Carlos City": {
+      "airports": [
+        "San Carlos City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Carlos City Branch)",
+        "San Carlos City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Carlos City"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Carlos City",
+        "San Carlos City National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Carlos City",
+        "Panoramic City Viewpoint - San Carlos City"
+      ]
+    },
+    "San Fabian": {
+      "airports": [
+        "San Fabian International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Fabian Branch)",
+        "San Fabian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Fabian"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Fabian",
+        "San Fabian National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Fabian",
+        "Panoramic City Viewpoint - San Fabian"
+      ]
+    },
+    "San Fernando": {
+      "airports": [
+        "San Fernando Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Fernando Branch)",
+        "San Fernando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Fernando"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Fernando",
+        "San Fernando National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Fernando",
+        "Panoramic City Viewpoint - San Fernando"
+      ]
+    },
+    "San Francisco": {
+      "airports": [
+        "San Francisco International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Francisco Branch)",
+        "San Francisco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Francisco"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Francisco",
+        "San Francisco National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Francisco",
+        "Panoramic City Viewpoint - San Francisco"
+      ]
+    },
+    "San Jose": {
+      "airports": [
+        "San Jose Airport",
+        "Evelio Javier Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Jose Branch)",
+        "San Jose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose",
+        "San Jose National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Jose",
+        "Panoramic City Viewpoint - San Jose"
+      ]
+    },
+    "San Jose del Monte": {
+      "airports": [
+        "San Jose del Monte International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Jose del Monte Branch)",
+        "San Jose del Monte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose del Monte"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose del Monte",
+        "San Jose del Monte National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Jose del Monte",
+        "Panoramic City Viewpoint - San Jose del Monte"
+      ]
+    },
+    "San Juan": {
+      "airports": [
+        "San Juan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Juan Branch)",
+        "San Juan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan",
+        "San Juan National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Juan",
+        "Panoramic City Viewpoint - San Juan"
+      ]
+    },
+    "San Mateo": {
+      "airports": [
+        "San Mateo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Mateo Branch)",
+        "San Mateo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Mateo"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Mateo",
+        "San Mateo National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Mateo",
+        "Panoramic City Viewpoint - San Mateo"
+      ]
+    },
+    "San Miguel": {
+      "airports": [
+        "San Miguel International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Miguel Branch)",
+        "San Miguel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Miguel"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Miguel",
+        "San Miguel National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Miguel",
+        "Panoramic City Viewpoint - San Miguel"
+      ]
+    },
+    "San Pablo City": {
+      "airports": [
+        "San Pablo City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Pablo City Branch)",
+        "San Pablo City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pablo City"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pablo City",
+        "San Pablo City National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Pablo City",
+        "Panoramic City Viewpoint - San Pablo City"
+      ]
+    },
+    "San Pedro": {
+      "airports": [
+        "San Pedro International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Pedro Branch)",
+        "San Pedro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pedro"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pedro",
+        "San Pedro National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Pedro",
+        "Panoramic City Viewpoint - San Pedro"
+      ]
+    },
+    "San Vicente": {
+      "airports": [
+        "San Vicente International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (San Vicente Branch)",
+        "San Vicente Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Vicente"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Vicente",
+        "San Vicente National Museum & Arts",
+        "Philippines Cultural Heritage Center in San Vicente",
+        "Panoramic City Viewpoint - San Vicente"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Santa Rosa": {
+      "airports": [
+        "Santa Rosa International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santa Rosa Branch)",
+        "Santa Rosa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rosa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rosa",
+        "Santa Rosa National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santa Rosa",
+        "Panoramic City Viewpoint - Santa Rosa"
+      ]
+    },
+    "Santiago": {
+      "airports": [
+        "Santiago International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santiago Branch)",
+        "Santiago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago",
+        "Santiago National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santiago",
+        "Panoramic City Viewpoint - Santiago"
+      ]
+    },
+    "Santo": {
+      "airports": [
+        "General Santos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santo Branch)",
+        "Santo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo",
+        "Santo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santo",
+        "Panoramic City Viewpoint - Santo"
+      ]
+    },
+    "Santo Tomas": {
+      "airports": [
+        "Santo Tomas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santo Tomas Branch)",
+        "Santo Tomas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Tomas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Tomas",
+        "Santo Tomas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santo Tomas",
+        "Panoramic City Viewpoint - Santo Tomas"
+      ]
+    },
+    "Santos": {
+      "airports": [
+        "General Santos International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Santos Branch)",
+        "Santos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santos",
+        "Santos National Museum & Arts",
+        "Philippines Cultural Heritage Center in Santos",
+        "Panoramic City Viewpoint - Santos"
+      ]
+    },
+    "Sariaya": {
+      "airports": [
+        "Sariaya International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sariaya Branch)",
+        "Sariaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sariaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sariaya",
+        "Sariaya National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sariaya",
+        "Panoramic City Viewpoint - Sariaya"
+      ]
+    },
+    "Silang": {
+      "airports": [
+        "Silang International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Silang Branch)",
+        "Silang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silang",
+        "Silang National Museum & Arts",
+        "Philippines Cultural Heritage Center in Silang",
+        "Panoramic City Viewpoint - Silang"
+      ]
+    },
+    "Silay": {
+      "airports": [
+        "Bacolod-Silay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Silay Branch)",
+        "Silay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silay",
+        "Silay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Silay",
+        "Panoramic City Viewpoint - Silay"
+      ]
+    },
+    "Siniloan": {
+      "airports": [
+        "Siniloan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Siniloan Branch)",
+        "Siniloan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siniloan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siniloan",
+        "Siniloan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Siniloan",
+        "Panoramic City Viewpoint - Siniloan"
+      ]
+    },
+    "Smart": {
+      "airports": [
+        "Smart International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Smart Branch)",
+        "Smart Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smart"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smart",
+        "Smart National Museum & Arts",
+        "Philippines Cultural Heritage Center in Smart",
+        "Panoramic City Viewpoint - Smart"
+      ]
+    },
+    "Sorsogon": {
+      "airports": [
+        "Sorsogon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sorsogon Branch)",
+        "Sorsogon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sorsogon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sorsogon",
+        "Sorsogon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sorsogon",
+        "Panoramic City Viewpoint - Sorsogon"
+      ]
+    },
+    "Sta Cruz": {
+      "airports": [
+        "Sta Cruz International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sta Cruz Branch)",
+        "Sta Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sta Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sta Cruz",
+        "Sta Cruz National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sta Cruz",
+        "Panoramic City Viewpoint - Sta Cruz"
+      ]
+    },
+    "Sto Nino": {
+      "airports": [
+        "Sto Nino International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sto Nino Branch)",
+        "Sto Nino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sto Nino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sto Nino",
+        "Sto Nino National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sto Nino",
+        "Panoramic City Viewpoint - Sto Nino"
+      ]
+    },
+    "Subic": {
+      "airports": [
+        "Subic Bay International Airport / Naval Air Station Cubi Point"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Subic Branch)",
+        "Subic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Subic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Subic",
+        "Subic National Museum & Arts",
+        "Philippines Cultural Heritage Center in Subic",
+        "Panoramic City Viewpoint - Subic"
+      ]
+    },
+    "Sucat": {
+      "airports": [
+        "Sucat International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sucat Branch)",
+        "Sucat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sucat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sucat",
+        "Sucat National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sucat",
+        "Panoramic City Viewpoint - Sucat"
+      ]
+    },
+    "Sulo": {
+      "airports": [
+        "Sulo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sulo Branch)",
+        "Sulo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sulo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sulo",
+        "Sulo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sulo",
+        "Panoramic City Viewpoint - Sulo"
+      ]
+    },
+    "Sultan Kudarat": {
+      "airports": [
+        "Sultan Kudarat International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Sultan Kudarat Branch)",
+        "Sultan Kudarat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sultan Kudarat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sultan Kudarat",
+        "Sultan Kudarat National Museum & Arts",
+        "Philippines Cultural Heritage Center in Sultan Kudarat",
+        "Panoramic City Viewpoint - Sultan Kudarat"
+      ]
+    },
+    "Summit": {
+      "airports": [
+        "Summit International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Summit Branch)",
+        "Summit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Summit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Summit",
+        "Summit National Museum & Arts",
+        "Philippines Cultural Heritage Center in Summit",
+        "Panoramic City Viewpoint - Summit"
+      ]
+    },
+    "Suyo": {
+      "airports": [
+        "Suyo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Suyo Branch)",
+        "Suyo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suyo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suyo",
+        "Suyo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Suyo",
+        "Panoramic City Viewpoint - Suyo"
+      ]
+    },
+    "Taal": {
+      "airports": [
+        "Taal International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Taal Branch)",
+        "Taal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taal",
+        "Taal National Museum & Arts",
+        "Philippines Cultural Heritage Center in Taal",
+        "Panoramic City Viewpoint - Taal"
+      ]
+    },
+    "Tacloban City": {
+      "airports": [
+        "Daniel Z. Romualdez Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tacloban City Branch)",
+        "Tacloban City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tacloban City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tacloban City",
+        "Tacloban City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tacloban City",
+        "Panoramic City Viewpoint - Tacloban City"
+      ]
+    },
+    "Tacurong": {
+      "airports": [
+        "Tacurong International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tacurong Branch)",
+        "Tacurong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tacurong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tacurong",
+        "Tacurong National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tacurong",
+        "Panoramic City Viewpoint - Tacurong"
+      ]
+    },
+    "Taft": {
+      "airports": [
+        "Taft International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Taft Branch)",
+        "Taft Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taft"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taft",
+        "Taft National Museum & Arts",
+        "Philippines Cultural Heritage Center in Taft",
+        "Panoramic City Viewpoint - Taft"
+      ]
+    },
+    "Tagaytay": {
+      "airports": [
+        "Tagaytay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tagaytay Branch)",
+        "Tagaytay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tagaytay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tagaytay",
+        "Tagaytay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tagaytay",
+        "Panoramic City Viewpoint - Tagaytay"
+      ]
+    },
+    "Tagbilaran City": {
+      "airports": [
+        "Tagbilaran City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tagbilaran City Branch)",
+        "Tagbilaran City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tagbilaran City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tagbilaran City",
+        "Tagbilaran City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tagbilaran City",
+        "Panoramic City Viewpoint - Tagbilaran City"
+      ]
+    },
+    "Taguig": {
+      "airports": [
+        "Taguig International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Taguig Branch)",
+        "Taguig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taguig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taguig",
+        "Taguig National Museum & Arts",
+        "Philippines Cultural Heritage Center in Taguig",
+        "Panoramic City Viewpoint - Taguig"
+      ]
+    },
+    "Tagum": {
+      "airports": [
+        "Tagum International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tagum Branch)",
+        "Tagum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tagum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tagum",
+        "Tagum National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tagum",
+        "Panoramic City Viewpoint - Tagum"
+      ]
+    },
+    "Talisay City": {
+      "airports": [
+        "Talisay City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Talisay City Branch)",
+        "Talisay City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talisay City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talisay City",
+        "Talisay City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Talisay City",
+        "Panoramic City Viewpoint - Talisay City"
+      ]
+    },
+    "Talon": {
+      "airports": [
+        "Talon International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Talon Branch)",
+        "Talon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talon",
+        "Talon National Museum & Arts",
+        "Philippines Cultural Heritage Center in Talon",
+        "Panoramic City Viewpoint - Talon"
+      ]
+    },
+    "Tamag": {
+      "airports": [
+        "Tamag International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tamag Branch)",
+        "Tamag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamag",
+        "Tamag National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tamag",
+        "Panoramic City Viewpoint - Tamag"
+      ]
+    },
+    "Tambler": {
+      "airports": [
+        "Tambler International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tambler Branch)",
+        "Tambler Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tambler"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tambler",
+        "Tambler National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tambler",
+        "Panoramic City Viewpoint - Tambler"
+      ]
+    },
+    "Tambo": {
+      "airports": [
+        "Tambo International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tambo Branch)",
+        "Tambo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tambo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tambo",
+        "Tambo National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tambo",
+        "Panoramic City Viewpoint - Tambo"
+      ]
+    },
+    "Tanauan": {
+      "airports": [
+        "Tanauan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tanauan Branch)",
+        "Tanauan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanauan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanauan",
+        "Tanauan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tanauan",
+        "Panoramic City Viewpoint - Tanauan"
+      ]
+    },
+    "Tanay": {
+      "airports": [
+        "Tanay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tanay Branch)",
+        "Tanay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanay",
+        "Tanay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tanay",
+        "Panoramic City Viewpoint - Tanay"
+      ]
+    },
+    "Tandang Sora": {
+      "airports": [
+        "Tandang Sora International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tandang Sora Branch)",
+        "Tandang Sora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tandang Sora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tandang Sora",
+        "Tandang Sora National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tandang Sora",
+        "Panoramic City Viewpoint - Tandang Sora"
+      ]
+    },
+    "Tanza": {
+      "airports": [
+        "Tanza International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tanza Branch)",
+        "Tanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanza",
+        "Tanza National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tanza",
+        "Panoramic City Viewpoint - Tanza"
+      ]
+    },
+    "Tarlac City": {
+      "airports": [
+        "Tarlac City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tarlac City Branch)",
+        "Tarlac City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarlac City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarlac City",
+        "Tarlac City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tarlac City",
+        "Panoramic City Viewpoint - Tarlac City"
+      ]
+    },
+    "Tayabas": {
+      "airports": [
+        "Tayabas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tayabas Branch)",
+        "Tayabas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tayabas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tayabas",
+        "Tayabas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tayabas",
+        "Panoramic City Viewpoint - Tayabas"
+      ]
+    },
+    "Taytay": {
+      "airports": [
+        "Taytay International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Taytay Branch)",
+        "Taytay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taytay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taytay",
+        "Taytay National Museum & Arts",
+        "Philippines Cultural Heritage Center in Taytay",
+        "Panoramic City Viewpoint - Taytay"
+      ]
+    },
+    "Tayug": {
+      "airports": [
+        "Tayug International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tayug Branch)",
+        "Tayug Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tayug"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tayug",
+        "Tayug National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tayug",
+        "Panoramic City Viewpoint - Tayug"
+      ]
+    },
+    "Tejeros Convention": {
+      "airports": [
+        "Tejeros Convention International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tejeros Convention Branch)",
+        "Tejeros Convention Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tejeros Convention"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tejeros Convention",
+        "Tejeros Convention National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tejeros Convention",
+        "Panoramic City Viewpoint - Tejeros Convention"
+      ]
+    },
+    "Tigbauan": {
+      "airports": [
+        "Tigbauan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tigbauan Branch)",
+        "Tigbauan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tigbauan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tigbauan",
+        "Tigbauan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tigbauan",
+        "Panoramic City Viewpoint - Tigbauan"
+      ]
+    },
+    "Toledo City": {
+      "airports": [
+        "Toledo City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Toledo City Branch)",
+        "Toledo City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toledo City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toledo City",
+        "Toledo City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Toledo City",
+        "Panoramic City Viewpoint - Toledo City"
+      ]
+    },
+    "Trece Martires City": {
+      "airports": [
+        "Trece Martires City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Trece Martires City Branch)",
+        "Trece Martires City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trece Martires City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trece Martires City",
+        "Trece Martires City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Trece Martires City",
+        "Panoramic City Viewpoint - Trece Martires City"
+      ]
+    },
+    "Trinidad": {
+      "airports": [
+        "Trinidad International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Trinidad Branch)",
+        "Trinidad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trinidad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trinidad",
+        "Trinidad National Museum & Arts",
+        "Philippines Cultural Heritage Center in Trinidad",
+        "Panoramic City Viewpoint - Trinidad"
+      ]
+    },
+    "Tuguegarao City": {
+      "airports": [
+        "Tuguegarao Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tuguegarao City Branch)",
+        "Tuguegarao City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuguegarao City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuguegarao City",
+        "Tuguegarao City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tuguegarao City",
+        "Panoramic City Viewpoint - Tuguegarao City"
+      ]
+    },
+    "Tuktukan": {
+      "airports": [
+        "Tuktukan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Tuktukan Branch)",
+        "Tuktukan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuktukan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuktukan",
+        "Tuktukan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Tuktukan",
+        "Panoramic City Viewpoint - Tuktukan"
+      ]
+    },
+    "Ugong Norte": {
+      "airports": [
+        "Ugong Norte International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ugong Norte Branch)",
+        "Ugong Norte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ugong Norte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ugong Norte",
+        "Ugong Norte National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ugong Norte",
+        "Panoramic City Viewpoint - Ugong Norte"
+      ]
+    },
+    "Upper Bicutan": {
+      "airports": [
+        "Upper Bicutan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Upper Bicutan Branch)",
+        "Upper Bicutan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upper Bicutan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upper Bicutan",
+        "Upper Bicutan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Upper Bicutan",
+        "Panoramic City Viewpoint - Upper Bicutan"
+      ]
+    },
+    "Urdaneta": {
+      "airports": [
+        "Urdaneta International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Urdaneta Branch)",
+        "Urdaneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Urdaneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Urdaneta",
+        "Urdaneta National Museum & Arts",
+        "Philippines Cultural Heritage Center in Urdaneta",
+        "Panoramic City Viewpoint - Urdaneta"
+      ]
+    },
+    "Valencia": {
+      "airports": [
+        "Valencia International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Valencia Branch)",
+        "Valencia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valencia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valencia",
+        "Valencia National Museum & Arts",
+        "Philippines Cultural Heritage Center in Valencia",
+        "Panoramic City Viewpoint - Valencia"
+      ]
+    },
+    "Valenzuela": {
+      "airports": [
+        "Valenzuela International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Valenzuela Branch)",
+        "Valenzuela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valenzuela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valenzuela",
+        "Valenzuela National Museum & Arts",
+        "Philippines Cultural Heritage Center in Valenzuela",
+        "Panoramic City Viewpoint - Valenzuela"
+      ]
+    },
+    "Vargas": {
+      "airports": [
+        "Vargas International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Vargas Branch)",
+        "Vargas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vargas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vargas",
+        "Vargas National Museum & Arts",
+        "Philippines Cultural Heritage Center in Vargas",
+        "Panoramic City Viewpoint - Vargas"
+      ]
+    },
+    "Ventura": {
+      "airports": [
+        "Ventura International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Ventura Branch)",
+        "Ventura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ventura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ventura",
+        "Ventura National Museum & Arts",
+        "Philippines Cultural Heritage Center in Ventura",
+        "Panoramic City Viewpoint - Ventura"
+      ]
+    },
+    "Veronica": {
+      "airports": [
+        "Veronica International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Veronica Branch)",
+        "Veronica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veronica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veronica",
+        "Veronica National Museum & Arts",
+        "Philippines Cultural Heritage Center in Veronica",
+        "Panoramic City Viewpoint - Veronica"
+      ]
+    },
+    "Victorias City": {
+      "airports": [
+        "Victorias City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Victorias City Branch)",
+        "Victorias City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victorias City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victorias City",
+        "Victorias City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Victorias City",
+        "Panoramic City Viewpoint - Victorias City"
+      ]
+    },
+    "Victory": {
+      "airports": [
+        "Victory International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Victory Branch)",
+        "Victory Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victory"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victory",
+        "Victory National Museum & Arts",
+        "Philippines Cultural Heritage Center in Victory",
+        "Panoramic City Viewpoint - Victory"
+      ]
+    },
+    "Vigan": {
+      "airports": [
+        "Vigan International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Vigan Branch)",
+        "Vigan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vigan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vigan",
+        "Vigan National Museum & Arts",
+        "Philippines Cultural Heritage Center in Vigan",
+        "Panoramic City Viewpoint - Vigan"
+      ]
+    },
+    "Villa": {
+      "airports": [
+        "Villa International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Villa Branch)",
+        "Villa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villa",
+        "Villa National Museum & Arts",
+        "Philippines Cultural Heritage Center in Villa",
+        "Panoramic City Viewpoint - Villa"
+      ]
+    },
+    "Villanueva": {
+      "airports": [
+        "Villanueva International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Villanueva Branch)",
+        "Villanueva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villanueva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villanueva",
+        "Villanueva National Museum & Arts",
+        "Philippines Cultural Heritage Center in Villanueva",
+        "Panoramic City Viewpoint - Villanueva"
+      ]
+    },
+    "Vito": {
+      "airports": [
+        "Vito International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Vito Branch)",
+        "Vito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vito",
+        "Vito National Museum & Arts",
+        "Philippines Cultural Heritage Center in Vito",
+        "Panoramic City Viewpoint - Vito"
+      ]
+    },
+    "West": {
+      "airports": [
+        "West International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (West Branch)",
+        "West Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from West"
+      ],
+      "touristSpots": [
+        "Historic Downtown West",
+        "West National Museum & Arts",
+        "Philippines Cultural Heritage Center in West",
+        "Panoramic City Viewpoint - West"
+      ]
+    },
+    "West Triangle": {
+      "airports": [
+        "West Triangle International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (West Triangle Branch)",
+        "West Triangle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from West Triangle"
+      ],
+      "touristSpots": [
+        "Historic Downtown West Triangle",
+        "West Triangle National Museum & Arts",
+        "Philippines Cultural Heritage Center in West Triangle",
+        "Panoramic City Viewpoint - West Triangle"
+      ]
+    },
+    "Wines": {
+      "airports": [
+        "Wines International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Wines Branch)",
+        "Wines Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wines"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wines",
+        "Wines National Museum & Arts",
+        "Philippines Cultural Heritage Center in Wines",
+        "Panoramic City Viewpoint - Wines"
+      ]
+    },
+    "Zamboanga City": {
+      "airports": [
+        "Zamboanga City International Airport"
+      ],
+      "borders": [
+        "Philippines Outbound Terminal (Zamboanga City Branch)",
+        "Zamboanga City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zamboanga City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zamboanga City",
+        "Zamboanga City National Museum & Arts",
+        "Philippines Cultural Heritage Center in Zamboanga City",
+        "Panoramic City Viewpoint - Zamboanga City"
+      ]
+    }
+  }
+}

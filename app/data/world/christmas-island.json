@@ -1,0 +1,71 @@
+{
+  "country": "Christmas Island",
+  "iso2": "CX",
+  "iso3": "CXR",
+  "cities": {
+    "Drumsite (settlement)": {
+      "airports": [
+        "Drumsite (settlement) International Airport"
+      ],
+      "borders": [
+        "Christmas Island Outbound Terminal (Drumsite (settlement) Branch)",
+        "Drumsite (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drumsite (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drumsite (settlement)",
+        "Drumsite (settlement) National Museum & Arts",
+        "Christmas Island Cultural Heritage Center in Drumsite (settlement)",
+        "Panoramic City Viewpoint - Drumsite (settlement)"
+      ]
+    },
+    "Flying Fish Cove (settlement)": {
+      "airports": [
+        "Flying Fish Cove (settlement) International Airport"
+      ],
+      "borders": [
+        "Christmas Island Outbound Terminal (Flying Fish Cove (settlement) Branch)",
+        "Flying Fish Cove (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Flying Fish Cove (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Flying Fish Cove (settlement)",
+        "Flying Fish Cove (settlement) National Museum & Arts",
+        "Christmas Island Cultural Heritage Center in Flying Fish Cove (settlement)",
+        "Panoramic City Viewpoint - Flying Fish Cove (settlement)"
+      ]
+    },
+    "Poon Saan (settlement)": {
+      "airports": [
+        "Poon Saan (settlement) International Airport"
+      ],
+      "borders": [
+        "Christmas Island Outbound Terminal (Poon Saan (settlement) Branch)",
+        "Poon Saan (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poon Saan (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poon Saan (settlement)",
+        "Poon Saan (settlement) National Museum & Arts",
+        "Christmas Island Cultural Heritage Center in Poon Saan (settlement)",
+        "Panoramic City Viewpoint - Poon Saan (settlement)"
+      ]
+    },
+    "Silver City (settlement)": {
+      "airports": [
+        "Silver City (settlement) International Airport"
+      ],
+      "borders": [
+        "Christmas Island Outbound Terminal (Silver City (settlement) Branch)",
+        "Silver City (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silver City (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silver City (settlement)",
+        "Silver City (settlement) National Museum & Arts",
+        "Christmas Island Cultural Heritage Center in Silver City (settlement)",
+        "Panoramic City Viewpoint - Silver City (settlement)"
+      ]
+    }
+  }
+}

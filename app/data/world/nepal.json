@@ -1,0 +1,103 @@
+{
+  "country": "Nepal",
+  "iso2": "NP",
+  "iso3": "NPL",
+  "cities": {
+    "Bharatpur": {
+      "airports": [
+        "Bharatpur International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Bharatpur Branch)",
+        "Bharatpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bharatpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bharatpur",
+        "Bharatpur National Museum & Arts",
+        "Nepal Cultural Heritage Center in Bharatpur",
+        "Panoramic City Viewpoint - Bharatpur"
+      ]
+    },
+    "Jawlakhel": {
+      "airports": [
+        "Jawlakhel International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Jawlakhel Branch)",
+        "Jawlakhel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jawlakhel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jawlakhel",
+        "Jawlakhel National Museum & Arts",
+        "Nepal Cultural Heritage Center in Jawlakhel",
+        "Panoramic City Viewpoint - Jawlakhel"
+      ]
+    },
+    "Kathmandu": {
+      "airports": [
+        "Tribhuvan International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Kathmandu Branch)",
+        "Kathmandu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kathmandu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kathmandu",
+        "Kathmandu National Museum & Arts",
+        "Nepal Cultural Heritage Center in Kathmandu",
+        "Panoramic City Viewpoint - Kathmandu"
+      ]
+    },
+    "Lumbini": {
+      "airports": [
+        "Lumbini International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Lumbini Branch)",
+        "Lumbini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lumbini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lumbini",
+        "Lumbini National Museum & Arts",
+        "Nepal Cultural Heritage Center in Lumbini",
+        "Panoramic City Viewpoint - Lumbini"
+      ]
+    },
+    "Palpa": {
+      "airports": [
+        "Palpa International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Palpa Branch)",
+        "Palpa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palpa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palpa",
+        "Palpa National Museum & Arts",
+        "Nepal Cultural Heritage Center in Palpa",
+        "Panoramic City Viewpoint - Palpa"
+      ]
+    },
+    "Patan": {
+      "airports": [
+        "Patan International Airport"
+      ],
+      "borders": [
+        "Nepal Outbound Terminal (Patan Branch)",
+        "Patan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Patan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Patan",
+        "Patan National Museum & Arts",
+        "Nepal Cultural Heritage Center in Patan",
+        "Panoramic City Viewpoint - Patan"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1047 @@
+{
+  "country": "Falkland Islands",
+  "iso2": "FK",
+  "iso3": "FLK",
+  "cities": {
+    "Ajax Bay": {
+      "airports": [
+        "Ajax Bay International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Ajax Bay Branch)",
+        "Ajax Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ajax Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ajax Bay",
+        "Ajax Bay National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Ajax Bay",
+        "Panoramic City Viewpoint - Ajax Bay"
+      ]
+    },
+    "Beaver Settlement": {
+      "airports": [
+        "Beaver Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Beaver Settlement Branch)",
+        "Beaver Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beaver Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beaver Settlement",
+        "Beaver Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Beaver Settlement",
+        "Panoramic City Viewpoint - Beaver Settlement"
+      ]
+    },
+    "Bluff Cove Settlement": {
+      "airports": [
+        "Bluff Cove Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Bluff Cove Settlement Branch)",
+        "Bluff Cove Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bluff Cove Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bluff Cove Settlement",
+        "Bluff Cove Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Bluff Cove Settlement",
+        "Panoramic City Viewpoint - Bluff Cove Settlement"
+      ]
+    },
+    "Bombilia House": {
+      "airports": [
+        "Bombilia House International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Bombilia House Branch)",
+        "Bombilia House Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bombilia House"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bombilia House",
+        "Bombilia House National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Bombilia House",
+        "Panoramic City Viewpoint - Bombilia House"
+      ]
+    },
+    "Burnside House": {
+      "airports": [
+        "Burnside House International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Burnside House Branch)",
+        "Burnside House Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burnside House"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burnside House",
+        "Burnside House National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Burnside House",
+        "Panoramic City Viewpoint - Burnside House"
+      ]
+    },
+    "Camp Verde (Campo Verde)": {
+      "airports": [
+        "Camp Verde (Campo Verde) International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Camp Verde (Campo Verde) Branch)",
+        "Camp Verde (Campo Verde) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Camp Verde (Campo Verde)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Camp Verde (Campo Verde)",
+        "Camp Verde (Campo Verde) National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Camp Verde (Campo Verde)",
+        "Panoramic City Viewpoint - Camp Verde (Campo Verde)"
+      ]
+    },
+    "Carcass Island Settlement": {
+      "airports": [
+        "Carcass Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Carcass Island Settlement Branch)",
+        "Carcass Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carcass Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carcass Island Settlement",
+        "Carcass Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Carcass Island Settlement",
+        "Panoramic City Viewpoint - Carcass Island Settlement"
+      ]
+    },
+    "Ceritos (Cerritos)": {
+      "airports": [
+        "Ceritos (Cerritos) International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Ceritos (Cerritos) Branch)",
+        "Ceritos (Cerritos) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ceritos (Cerritos)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ceritos (Cerritos)",
+        "Ceritos (Cerritos) National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Ceritos (Cerritos)",
+        "Panoramic City Viewpoint - Ceritos (Cerritos)"
+      ]
+    },
+    "Chartres Settlement": {
+      "airports": [
+        "Chartres Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Chartres Settlement Branch)",
+        "Chartres Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chartres Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chartres Settlement",
+        "Chartres Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Chartres Settlement",
+        "Panoramic City Viewpoint - Chartres Settlement"
+      ]
+    },
+    "Cranmer": {
+      "airports": [
+        "Cranmer International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Cranmer Branch)",
+        "Cranmer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cranmer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cranmer",
+        "Cranmer National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Cranmer",
+        "Panoramic City Viewpoint - Cranmer"
+      ]
+    },
+    "Darwin Settlement": {
+      "airports": [
+        "Darwin Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Darwin Settlement Branch)",
+        "Darwin Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darwin Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darwin Settlement",
+        "Darwin Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Darwin Settlement",
+        "Panoramic City Viewpoint - Darwin Settlement"
+      ]
+    },
+    "Dos Lomas": {
+      "airports": [
+        "Dos Lomas International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Dos Lomas Branch)",
+        "Dos Lomas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dos Lomas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dos Lomas",
+        "Dos Lomas National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Dos Lomas",
+        "Panoramic City Viewpoint - Dos Lomas"
+      ]
+    },
+    "Douglas Settlement": {
+      "airports": [
+        "Douglas Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Douglas Settlement Branch)",
+        "Douglas Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Douglas Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Douglas Settlement",
+        "Douglas Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Douglas Settlement",
+        "Panoramic City Viewpoint - Douglas Settlement"
+      ]
+    },
+    "Dunnose Head Settlement": {
+      "airports": [
+        "Dunnose Head Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Dunnose Head Settlement Branch)",
+        "Dunnose Head Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dunnose Head Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dunnose Head Settlement",
+        "Dunnose Head Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Dunnose Head Settlement",
+        "Panoramic City Viewpoint - Dunnose Head Settlement"
+      ]
+    },
+    "Estancia House": {
+      "airports": [
+        "Estancia House International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Estancia House Branch)",
+        "Estancia House Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Estancia House"
+      ],
+      "touristSpots": [
+        "Historic Downtown Estancia House",
+        "Estancia House National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Estancia House",
+        "Panoramic City Viewpoint - Estancia House"
+      ]
+    },
+    "Fitzroy North": {
+      "airports": [
+        "Fitzroy North International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Fitzroy North Branch)",
+        "Fitzroy North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fitzroy North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fitzroy North",
+        "Fitzroy North National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Fitzroy North",
+        "Panoramic City Viewpoint - Fitzroy North"
+      ]
+    },
+    "Fitzroy Settlement": {
+      "airports": [
+        "Fitzroy Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Fitzroy Settlement Branch)",
+        "Fitzroy Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fitzroy Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fitzroy Settlement",
+        "Fitzroy Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Fitzroy Settlement",
+        "Panoramic City Viewpoint - Fitzroy Settlement"
+      ]
+    },
+    "Foam Creek Settlement": {
+      "airports": [
+        "Foam Creek Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Foam Creek Settlement Branch)",
+        "Foam Creek Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Foam Creek Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Foam Creek Settlement",
+        "Foam Creek Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Foam Creek Settlement",
+        "Panoramic City Viewpoint - Foam Creek Settlement"
+      ]
+    },
+    "Fox Bay East Settlement": {
+      "airports": [
+        "Fox Bay East Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Fox Bay East Settlement Branch)",
+        "Fox Bay East Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fox Bay East Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fox Bay East Settlement",
+        "Fox Bay East Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Fox Bay East Settlement",
+        "Panoramic City Viewpoint - Fox Bay East Settlement"
+      ]
+    },
+    "Fox Bay West Settlement": {
+      "airports": [
+        "Fox Bay West Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Fox Bay West Settlement Branch)",
+        "Fox Bay West Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fox Bay West Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fox Bay West Settlement",
+        "Fox Bay West Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Fox Bay West Settlement",
+        "Panoramic City Viewpoint - Fox Bay West Settlement"
+      ]
+    },
+    "Goose Green": {
+      "airports": [
+        "Goose Green International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Goose Green Branch)",
+        "Goose Green Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goose Green"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goose Green",
+        "Goose Green National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Goose Green",
+        "Panoramic City Viewpoint - Goose Green"
+      ]
+    },
+    "Green Patch Settlement": {
+      "airports": [
+        "Green Patch Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Green Patch Settlement Branch)",
+        "Green Patch Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Green Patch Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Green Patch Settlement",
+        "Green Patch Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Green Patch Settlement",
+        "Panoramic City Viewpoint - Green Patch Settlement"
+      ]
+    },
+    "Hill Cove": {
+      "airports": [
+        "Hill Cove International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Hill Cove Branch)",
+        "Hill Cove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hill Cove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hill Cove",
+        "Hill Cove National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Hill Cove",
+        "Panoramic City Viewpoint - Hill Cove"
+      ]
+    },
+    "Hope Cottage": {
+      "airports": [
+        "Hope Cottage International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Hope Cottage Branch)",
+        "Hope Cottage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hope Cottage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hope Cottage",
+        "Hope Cottage National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Hope Cottage",
+        "Panoramic City Viewpoint - Hope Cottage"
+      ]
+    },
+    "Hope Place": {
+      "airports": [
+        "Hope Place International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Hope Place Branch)",
+        "Hope Place Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hope Place"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hope Place",
+        "Hope Place National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Hope Place",
+        "Panoramic City Viewpoint - Hope Place"
+      ]
+    },
+    "Horseshoe Bay": {
+      "airports": [
+        "Horseshoe Bay International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Horseshoe Bay Branch)",
+        "Horseshoe Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horseshoe Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horseshoe Bay",
+        "Horseshoe Bay National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Horseshoe Bay",
+        "Panoramic City Viewpoint - Horseshoe Bay"
+      ]
+    },
+    "Johnson's Harbour": {
+      "airports": [
+        "Johnson's Harbour International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Johnson's Harbour Branch)",
+        "Johnson's Harbour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Johnson's Harbour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Johnson's Harbour",
+        "Johnson's Harbour National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Johnson's Harbour",
+        "Panoramic City Viewpoint - Johnson's Harbour"
+      ]
+    },
+    "Keppel Settlement": {
+      "airports": [
+        "Keppel Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Keppel Settlement Branch)",
+        "Keppel Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keppel Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keppel Settlement",
+        "Keppel Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Keppel Settlement",
+        "Panoramic City Viewpoint - Keppel Settlement"
+      ]
+    },
+    "Lively Settlement": {
+      "airports": [
+        "Lively Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Lively Settlement Branch)",
+        "Lively Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lively Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lively Settlement",
+        "Lively Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Lively Settlement",
+        "Panoramic City Viewpoint - Lively Settlement"
+      ]
+    },
+    "Mare Harbour Rancho": {
+      "airports": [
+        "Mare Harbour Rancho International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Mare Harbour Rancho Branch)",
+        "Mare Harbour Rancho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mare Harbour Rancho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mare Harbour Rancho",
+        "Mare Harbour Rancho National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Mare Harbour Rancho",
+        "Panoramic City Viewpoint - Mare Harbour Rancho"
+      ]
+    },
+    "Mariqueta": {
+      "airports": [
+        "Mariqueta International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Mariqueta Branch)",
+        "Mariqueta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mariqueta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mariqueta",
+        "Mariqueta National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Mariqueta",
+        "Panoramic City Viewpoint - Mariqueta"
+      ]
+    },
+    "Mid Rancho": {
+      "airports": [
+        "Mid Rancho International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Mid Rancho Branch)",
+        "Mid Rancho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mid Rancho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mid Rancho",
+        "Mid Rancho National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Mid Rancho",
+        "Panoramic City Viewpoint - Mid Rancho"
+      ]
+    },
+    "New House of Glamis": {
+      "airports": [
+        "New House of Glamis International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (New House of Glamis Branch)",
+        "New House of Glamis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New House of Glamis"
+      ],
+      "touristSpots": [
+        "Historic Downtown New House of Glamis",
+        "New House of Glamis National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in New House of Glamis",
+        "Panoramic City Viewpoint - New House of Glamis"
+      ]
+    },
+    "New Island Settlement": {
+      "airports": [
+        "New Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (New Island Settlement Branch)",
+        "New Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Island Settlement",
+        "New Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in New Island Settlement",
+        "Panoramic City Viewpoint - New Island Settlement"
+      ]
+    },
+    "North Arm Settlement": {
+      "airports": [
+        "North Arm Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (North Arm Settlement Branch)",
+        "North Arm Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Arm Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Arm Settlement",
+        "North Arm Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in North Arm Settlement",
+        "Panoramic City Viewpoint - North Arm Settlement"
+      ]
+    },
+    "Orqueta": {
+      "airports": [
+        "Orqueta International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Orqueta Branch)",
+        "Orqueta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orqueta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orqueta",
+        "Orqueta National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Orqueta",
+        "Panoramic City Viewpoint - Orqueta"
+      ]
+    },
+    "Pebble Island Settlement": {
+      "airports": [
+        "Pebble Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Pebble Island Settlement Branch)",
+        "Pebble Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pebble Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pebble Island Settlement",
+        "Pebble Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Pebble Island Settlement",
+        "Panoramic City Viewpoint - Pebble Island Settlement"
+      ]
+    },
+    "Piedra Sola": {
+      "airports": [
+        "Piedra Sola International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Piedra Sola Branch)",
+        "Piedra Sola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piedra Sola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piedra Sola",
+        "Piedra Sola National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Piedra Sola",
+        "Panoramic City Viewpoint - Piedra Sola"
+      ]
+    },
+    "Port Albemarle": {
+      "airports": [
+        "Port Albemarle International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Albemarle Branch)",
+        "Port Albemarle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Albemarle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Albemarle",
+        "Port Albemarle National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Albemarle",
+        "Panoramic City Viewpoint - Port Albemarle"
+      ]
+    },
+    "Port Egmont": {
+      "airports": [
+        "Port Egmont International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Egmont Branch)",
+        "Port Egmont Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Egmont"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Egmont",
+        "Port Egmont National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Egmont",
+        "Panoramic City Viewpoint - Port Egmont"
+      ]
+    },
+    "Port Harriet": {
+      "airports": [
+        "Port Harriet International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Harriet Branch)",
+        "Port Harriet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Harriet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Harriet",
+        "Port Harriet National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Harriet",
+        "Panoramic City Viewpoint - Port Harriet"
+      ]
+    },
+    "Port Howard": {
+      "airports": [
+        "Port Howard International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Howard Branch)",
+        "Port Howard Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Howard"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Howard",
+        "Port Howard National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Howard",
+        "Panoramic City Viewpoint - Port Howard"
+      ]
+    },
+    "Port Louis Settlement": {
+      "airports": [
+        "Port Louis Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Louis Settlement Branch)",
+        "Port Louis Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Louis Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Louis Settlement",
+        "Port Louis Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Louis Settlement",
+        "Panoramic City Viewpoint - Port Louis Settlement"
+      ]
+    },
+    "Port Louis South": {
+      "airports": [
+        "Port Louis South International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Louis South Branch)",
+        "Port Louis South Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Louis South"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Louis South",
+        "Port Louis South National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Louis South",
+        "Panoramic City Viewpoint - Port Louis South"
+      ]
+    },
+    "Port Patterson": {
+      "airports": [
+        "Port Patterson International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Patterson Branch)",
+        "Port Patterson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Patterson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Patterson",
+        "Port Patterson National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Patterson",
+        "Panoramic City Viewpoint - Port Patterson"
+      ]
+    },
+    "Port San Carlos Settlement": {
+      "airports": [
+        "Port San Carlos Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port San Carlos Settlement Branch)",
+        "Port San Carlos Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port San Carlos Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port San Carlos Settlement",
+        "Port San Carlos Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port San Carlos Settlement",
+        "Panoramic City Viewpoint - Port San Carlos Settlement"
+      ]
+    },
+    "Port Stephens Settlement": {
+      "airports": [
+        "Port Stephens Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port Stephens Settlement Branch)",
+        "Port Stephens Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Stephens Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Stephens Settlement",
+        "Port Stephens Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port Stephens Settlement",
+        "Panoramic City Viewpoint - Port Stephens Settlement"
+      ]
+    },
+    "Port William": {
+      "airports": [
+        "Port William International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Port William Branch)",
+        "Port William Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port William"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port William",
+        "Port William National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Port William",
+        "Panoramic City Viewpoint - Port William"
+      ]
+    },
+    "RAF Mount Pleasant": {
+      "airports": [
+        "Mount Pleasant Airport / RAF Mount Pleasant"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (RAF Mount Pleasant Branch)",
+        "RAF Mount Pleasant Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from RAF Mount Pleasant"
+      ],
+      "touristSpots": [
+        "Historic Downtown RAF Mount Pleasant",
+        "RAF Mount Pleasant National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in RAF Mount Pleasant",
+        "Panoramic City Viewpoint - RAF Mount Pleasant"
+      ]
+    },
+    "Rincon Grande Settlement": {
+      "airports": [
+        "Rincon Grande Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Rincon Grande Settlement Branch)",
+        "Rincon Grande Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rincon Grande Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rincon Grande Settlement",
+        "Rincon Grande Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Rincon Grande Settlement",
+        "Panoramic City Viewpoint - Rincon Grande Settlement"
+      ]
+    },
+    "Roy Cove Settlement": {
+      "airports": [
+        "Roy Cove Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Roy Cove Settlement Branch)",
+        "Roy Cove Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roy Cove Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roy Cove Settlement",
+        "Roy Cove Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Roy Cove Settlement",
+        "Panoramic City Viewpoint - Roy Cove Settlement"
+      ]
+    },
+    "Salvador": {
+      "airports": [
+        "Salvador International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Salvador Branch)",
+        "Salvador Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salvador"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salvador",
+        "Salvador National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Salvador",
+        "Panoramic City Viewpoint - Salvador"
+      ]
+    },
+    "San Carlos": {
+      "airports": [
+        "San Carlos International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (San Carlos Branch)",
+        "San Carlos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Carlos"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Carlos",
+        "San Carlos National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in San Carlos",
+        "Panoramic City Viewpoint - San Carlos"
+      ]
+    },
+    "Sand Fountain": {
+      "airports": [
+        "Sand Fountain International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Sand Fountain Branch)",
+        "Sand Fountain Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sand Fountain"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sand Fountain",
+        "Sand Fountain National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Sand Fountain",
+        "Panoramic City Viewpoint - Sand Fountain"
+      ]
+    },
+    "Saunders Island Settlement": {
+      "airports": [
+        "Saunders Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Saunders Island Settlement Branch)",
+        "Saunders Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saunders Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saunders Island Settlement",
+        "Saunders Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Saunders Island Settlement",
+        "Panoramic City Viewpoint - Saunders Island Settlement"
+      ]
+    },
+    "Sealion Island Settlement": {
+      "airports": [
+        "Sealion Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Sealion Island Settlement Branch)",
+        "Sealion Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sealion Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sealion Island Settlement",
+        "Sealion Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Sealion Island Settlement",
+        "Panoramic City Viewpoint - Sealion Island Settlement"
+      ]
+    },
+    "Speedwell Island Settlement": {
+      "airports": [
+        "Speedwell Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Speedwell Island Settlement Branch)",
+        "Speedwell Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Speedwell Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Speedwell Island Settlement",
+        "Speedwell Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Speedwell Island Settlement",
+        "Panoramic City Viewpoint - Speedwell Island Settlement"
+      ]
+    },
+    "Spring Point Settlement": {
+      "airports": [
+        "Spring Point Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Spring Point Settlement Branch)",
+        "Spring Point Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spring Point Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spring Point Settlement",
+        "Spring Point Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Spring Point Settlement",
+        "Panoramic City Viewpoint - Spring Point Settlement"
+      ]
+    },
+    "Stanley": {
+      "airports": [
+        "Stanley International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Stanley Branch)",
+        "Stanley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stanley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stanley",
+        "Stanley National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Stanley",
+        "Panoramic City Viewpoint - Stanley"
+      ]
+    },
+    "Teal Inlet Settlement": {
+      "airports": [
+        "Teal Inlet Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Teal Inlet Settlement Branch)",
+        "Teal Inlet Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teal Inlet Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teal Inlet Settlement",
+        "Teal Inlet Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Teal Inlet Settlement",
+        "Panoramic City Viewpoint - Teal Inlet Settlement"
+      ]
+    },
+    "Tranquilidad": {
+      "airports": [
+        "Tranquilidad International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Tranquilidad Branch)",
+        "Tranquilidad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tranquilidad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tranquilidad",
+        "Tranquilidad National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Tranquilidad",
+        "Panoramic City Viewpoint - Tranquilidad"
+      ]
+    },
+    "Volunteer Point": {
+      "airports": [
+        "Volunteer Point International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Volunteer Point Branch)",
+        "Volunteer Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Volunteer Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Volunteer Point",
+        "Volunteer Point National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Volunteer Point",
+        "Panoramic City Viewpoint - Volunteer Point"
+      ]
+    },
+    "Walker Creek": {
+      "airports": [
+        "Walker Creek International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Walker Creek Branch)",
+        "Walker Creek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walker Creek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walker Creek",
+        "Walker Creek National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Walker Creek",
+        "Panoramic City Viewpoint - Walker Creek"
+      ]
+    },
+    "Weddell Settlement": {
+      "airports": [
+        "Weddell Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Weddell Settlement Branch)",
+        "Weddell Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Weddell Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Weddell Settlement",
+        "Weddell Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Weddell Settlement",
+        "Panoramic City Viewpoint - Weddell Settlement"
+      ]
+    },
+    "Westpoint Island Settlement": {
+      "airports": [
+        "Westpoint Island Settlement International Airport"
+      ],
+      "borders": [
+        "Falkland Islands Outbound Terminal (Westpoint Island Settlement Branch)",
+        "Westpoint Island Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Westpoint Island Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown Westpoint Island Settlement",
+        "Westpoint Island Settlement National Museum & Arts",
+        "Falkland Islands Cultural Heritage Center in Westpoint Island Settlement",
+        "Panoramic City Viewpoint - Westpoint Island Settlement"
+      ]
+    }
+  }
+}

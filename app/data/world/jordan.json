@@ -1,0 +1,280 @@
+{
+  "country": "Jordan",
+  "iso2": "JO",
+  "iso3": "JOR",
+  "cities": {
+    "Amman": {
+      "airports": [
+        "Queen Alia International Airport",
+        "Marka International (Amman Civil) Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Amman Branch)",
+        "Amman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amman",
+        "Amman National Museum & Arts",
+        "Jordan Cultural Heritage Center in Amman",
+        "Panoramic City Viewpoint - Amman"
+      ]
+    },
+    "Ar Ramtha": {
+      "airports": [
+        "Ar Ramtha International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Ar Ramtha Branch)",
+        "Ar Ramtha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Ramtha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Ramtha",
+        "Ar Ramtha National Museum & Arts",
+        "Jordan Cultural Heritage Center in Ar Ramtha",
+        "Panoramic City Viewpoint - Ar Ramtha"
+      ]
+    },
+    "Al 'Aqabah": {
+      "airports": [
+        "Al 'Aqabah International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Al 'Aqabah Branch)",
+        "Al 'Aqabah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al 'Aqabah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al 'Aqabah",
+        "Al 'Aqabah National Museum & Arts",
+        "Jordan Cultural Heritage Center in Al 'Aqabah",
+        "Panoramic City Viewpoint - Al 'Aqabah"
+      ]
+    },
+    "Ajlun": {
+      "airports": [
+        "Ajlun International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Ajlun Branch)",
+        "Ajlun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ajlun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ajlun",
+        "Ajlun National Museum & Arts",
+        "Jordan Cultural Heritage Center in Ajlun",
+        "Panoramic City Viewpoint - Ajlun"
+      ]
+    },
+    "Al Balqa'": {
+      "airports": [
+        "Al Balqa' International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Al Balqa' Branch)",
+        "Al Balqa' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Balqa'"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Balqa'",
+        "Al Balqa' National Museum & Arts",
+        "Jordan Cultural Heritage Center in Al Balqa'",
+        "Panoramic City Viewpoint - Al Balqa'"
+      ]
+    },
+    "Al Karak": {
+      "airports": [
+        "Al Karak International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Al Karak Branch)",
+        "Al Karak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Karak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Karak",
+        "Al Karak National Museum & Arts",
+        "Jordan Cultural Heritage Center in Al Karak",
+        "Panoramic City Viewpoint - Al Karak"
+      ]
+    },
+    "Al Mafraq": {
+      "airports": [
+        "Al Mafraq International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Al Mafraq Branch)",
+        "Al Mafraq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Mafraq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Mafraq",
+        "Al Mafraq National Museum & Arts",
+        "Jordan Cultural Heritage Center in Al Mafraq",
+        "Panoramic City Viewpoint - Al Mafraq"
+      ]
+    },
+    "At Tafilah": {
+      "airports": [
+        "At Tafilah International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (At Tafilah Branch)",
+        "At Tafilah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from At Tafilah"
+      ],
+      "touristSpots": [
+        "Historic Downtown At Tafilah",
+        "At Tafilah National Museum & Arts",
+        "Jordan Cultural Heritage Center in At Tafilah",
+        "Panoramic City Viewpoint - At Tafilah"
+      ]
+    },
+    "Az Zarqa'": {
+      "airports": [
+        "Az Zarqa' International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Az Zarqa' Branch)",
+        "Az Zarqa' Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Az Zarqa'"
+      ],
+      "touristSpots": [
+        "Historic Downtown Az Zarqa'",
+        "Az Zarqa' National Museum & Arts",
+        "Jordan Cultural Heritage Center in Az Zarqa'",
+        "Panoramic City Viewpoint - Az Zarqa'"
+      ]
+    },
+    "'Amman": {
+      "airports": [
+        "'Amman International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal ('Amman Branch)",
+        "'Amman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from 'Amman"
+      ],
+      "touristSpots": [
+        "Historic Downtown 'Amman",
+        "'Amman National Museum & Arts",
+        "Jordan Cultural Heritage Center in 'Amman",
+        "Panoramic City Viewpoint - 'Amman"
+      ]
+    },
+    "Farah": {
+      "airports": [
+        "Farah International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Farah Branch)",
+        "Farah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Farah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Farah",
+        "Farah National Museum & Arts",
+        "Jordan Cultural Heritage Center in Farah",
+        "Panoramic City Viewpoint - Farah"
+      ]
+    },
+    "Irbid": {
+      "airports": [
+        "Irbid International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Irbid Branch)",
+        "Irbid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Irbid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Irbid",
+        "Irbid National Museum & Arts",
+        "Jordan Cultural Heritage Center in Irbid",
+        "Panoramic City Viewpoint - Irbid"
+      ]
+    },
+    "Madaba": {
+      "airports": [
+        "Madaba International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Madaba Branch)",
+        "Madaba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madaba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madaba",
+        "Madaba National Museum & Arts",
+        "Jordan Cultural Heritage Center in Madaba",
+        "Panoramic City Viewpoint - Madaba"
+      ]
+    },
+    "Sahab": {
+      "airports": [
+        "Sahab International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Sahab Branch)",
+        "Sahab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sahab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sahab",
+        "Sahab National Museum & Arts",
+        "Jordan Cultural Heritage Center in Sahab",
+        "Panoramic City Viewpoint - Sahab"
+      ]
+    },
+    "Salt": {
+      "airports": [
+        "Muwaffaq Salti Air Base"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Salt Branch)",
+        "Salt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salt",
+        "Salt National Museum & Arts",
+        "Jordan Cultural Heritage Center in Salt",
+        "Panoramic City Viewpoint - Salt"
+      ]
+    },
+    "Jarash": {
+      "airports": [
+        "Jarash International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Jarash Branch)",
+        "Jarash Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jarash"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jarash",
+        "Jarash National Museum & Arts",
+        "Jordan Cultural Heritage Center in Jarash",
+        "Panoramic City Viewpoint - Jarash"
+      ]
+    },
+    "Ma'an": {
+      "airports": [
+        "Ma'an International Airport"
+      ],
+      "borders": [
+        "Jordan Outbound Terminal (Ma'an Branch)",
+        "Ma'an Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma'an"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma'an",
+        "Ma'an National Museum & Arts",
+        "Jordan Cultural Heritage Center in Ma'an",
+        "Panoramic City Viewpoint - Ma'an"
+      ]
+    }
+  }
+}

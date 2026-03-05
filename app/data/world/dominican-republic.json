@@ -1,0 +1,375 @@
+{
+  "country": "Dominican Republic",
+  "iso2": "DO",
+  "iso3": "DOM",
+  "cities": {
+    "Arenazo": {
+      "airports": [
+        "Arenazo International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Arenazo Branch)",
+        "Arenazo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arenazo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arenazo",
+        "Arenazo National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Arenazo",
+        "Panoramic City Viewpoint - Arenazo"
+      ]
+    },
+    "Bavaro": {
+      "airports": [
+        "Bavaro International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Bavaro Branch)",
+        "Bavaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bavaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bavaro",
+        "Bavaro National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Bavaro",
+        "Panoramic City Viewpoint - Bavaro"
+      ]
+    },
+    "Boca Chica": {
+      "airports": [
+        "Boca Chica International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Boca Chica Branch)",
+        "Boca Chica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boca Chica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boca Chica",
+        "Boca Chica National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Boca Chica",
+        "Panoramic City Viewpoint - Boca Chica"
+      ]
+    },
+    "Cabarete": {
+      "airports": [
+        "Cabarete International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Cabarete Branch)",
+        "Cabarete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabarete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabarete",
+        "Cabarete National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Cabarete",
+        "Panoramic City Viewpoint - Cabarete"
+      ]
+    },
+    "Cotui": {
+      "airports": [
+        "Cotui International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Cotui Branch)",
+        "Cotui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cotui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cotui",
+        "Cotui National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Cotui",
+        "Panoramic City Viewpoint - Cotui"
+      ]
+    },
+    "Dominica": {
+      "airports": [
+        "Dominica International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Dominica Branch)",
+        "Dominica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dominica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dominica",
+        "Dominica National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Dominica",
+        "Panoramic City Viewpoint - Dominica"
+      ]
+    },
+    "Guaricano": {
+      "airports": [
+        "Guaricano International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Guaricano Branch)",
+        "Guaricano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guaricano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guaricano",
+        "Guaricano National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Guaricano",
+        "Panoramic City Viewpoint - Guaricano"
+      ]
+    },
+    "Hato Mayor del Rey": {
+      "airports": [
+        "Hato Mayor del Rey International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Hato Mayor del Rey Branch)",
+        "Hato Mayor del Rey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hato Mayor del Rey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hato Mayor del Rey",
+        "Hato Mayor del Rey National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Hato Mayor del Rey",
+        "Panoramic City Viewpoint - Hato Mayor del Rey"
+      ]
+    },
+    "Jimani": {
+      "airports": [
+        "Jimani International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Jimani Branch)",
+        "Jimani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jimani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jimani",
+        "Jimani National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Jimani",
+        "Panoramic City Viewpoint - Jimani"
+      ]
+    },
+    "La Romana": {
+      "airports": [
+        "Casa De Campo International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (La Romana Branch)",
+        "La Romana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Romana"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Romana",
+        "La Romana National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in La Romana",
+        "Panoramic City Viewpoint - La Romana"
+      ]
+    },
+    "Los Alcarrizos": {
+      "airports": [
+        "Los Alcarrizos International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Los Alcarrizos Branch)",
+        "Los Alcarrizos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Alcarrizos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Alcarrizos",
+        "Los Alcarrizos National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Los Alcarrizos",
+        "Panoramic City Viewpoint - Los Alcarrizos"
+      ]
+    },
+    "Los Prados": {
+      "airports": [
+        "Los Prados International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Los Prados Branch)",
+        "Los Prados Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Prados"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Prados",
+        "Los Prados National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Los Prados",
+        "Panoramic City Viewpoint - Los Prados"
+      ]
+    },
+    "Moca": {
+      "airports": [
+        "Moca International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Moca Branch)",
+        "Moca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moca",
+        "Moca National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Moca",
+        "Panoramic City Viewpoint - Moca"
+      ]
+    },
+    "Pedernales": {
+      "airports": [
+        "Pedernales International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Pedernales Branch)",
+        "Pedernales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pedernales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pedernales",
+        "Pedernales National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Pedernales",
+        "Panoramic City Viewpoint - Pedernales"
+      ]
+    },
+    "Puerto Plata": {
+      "airports": [
+        "Gregorio Luperon International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Puerto Plata Branch)",
+        "Puerto Plata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Plata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Plata",
+        "Puerto Plata National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Puerto Plata",
+        "Panoramic City Viewpoint - Puerto Plata"
+      ]
+    },
+    "Punta Cana": {
+      "airports": [
+        "Punta Cana International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Punta Cana Branch)",
+        "Punta Cana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punta Cana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punta Cana",
+        "Punta Cana National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Punta Cana",
+        "Panoramic City Viewpoint - Punta Cana"
+      ]
+    },
+    "Sabaneta": {
+      "airports": [
+        "Sabaneta International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Sabaneta Branch)",
+        "Sabaneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabaneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabaneta",
+        "Sabaneta National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Sabaneta",
+        "Panoramic City Viewpoint - Sabaneta"
+      ]
+    },
+    "San Cristobal": {
+      "airports": [
+        "San Cristobal International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (San Cristobal Branch)",
+        "San Cristobal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Cristobal"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Cristobal",
+        "San Cristobal National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in San Cristobal",
+        "Panoramic City Viewpoint - San Cristobal"
+      ]
+    },
+    "San Fernando de Monte Cristi": {
+      "airports": [
+        "San Fernando de Monte Cristi International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (San Fernando de Monte Cristi Branch)",
+        "San Fernando de Monte Cristi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Fernando de Monte Cristi"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Fernando de Monte Cristi",
+        "San Fernando de Monte Cristi National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in San Fernando de Monte Cristi",
+        "Panoramic City Viewpoint - San Fernando de Monte Cristi"
+      ]
+    },
+    "San Jose de Ocoa": {
+      "airports": [
+        "San Jose de Ocoa International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (San Jose de Ocoa Branch)",
+        "San Jose de Ocoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose de Ocoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose de Ocoa",
+        "San Jose de Ocoa National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in San Jose de Ocoa",
+        "Panoramic City Viewpoint - San Jose de Ocoa"
+      ]
+    },
+    "Santa Cruz de Barahona": {
+      "airports": [
+        "Santa Cruz de Barahona International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Santa Cruz de Barahona Branch)",
+        "Santa Cruz de Barahona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz de Barahona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz de Barahona",
+        "Santa Cruz de Barahona National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Santa Cruz de Barahona",
+        "Panoramic City Viewpoint - Santa Cruz de Barahona"
+      ]
+    },
+    "Santiago de los Caballeros": {
+      "airports": [
+        "Santiago de los Caballeros International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Santiago de los Caballeros Branch)",
+        "Santiago de los Caballeros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago de los Caballeros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago de los Caballeros",
+        "Santiago de los Caballeros National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Santiago de los Caballeros",
+        "Panoramic City Viewpoint - Santiago de los Caballeros"
+      ]
+    },
+    "Santo Domingo": {
+      "airports": [
+        "Las Américas International Airport"
+      ],
+      "borders": [
+        "Dominican Republic Outbound Terminal (Santo Domingo Branch)",
+        "Santo Domingo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Domingo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Domingo",
+        "Santo Domingo National Museum & Arts",
+        "Dominican Republic Cultural Heritage Center in Santo Domingo",
+        "Panoramic City Viewpoint - Santo Domingo"
+      ]
+    }
+  }
+}

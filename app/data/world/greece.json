@@ -1,0 +1,2648 @@
+{
+  "country": "Greece",
+  "iso2": "GR",
+  "iso3": "GRC",
+  "cities": {
+    "Aegina": {
+      "airports": [
+        "Aegina International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Aegina Branch)",
+        "Aegina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aegina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aegina",
+        "Aegina National Museum & Arts",
+        "Greece Cultural Heritage Center in Aegina",
+        "Panoramic City Viewpoint - Aegina"
+      ]
+    },
+    "Agioi Anargyroi": {
+      "airports": [
+        "Agioi Anargyroi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Agioi Anargyroi Branch)",
+        "Agioi Anargyroi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agioi Anargyroi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agioi Anargyroi",
+        "Agioi Anargyroi National Museum & Arts",
+        "Greece Cultural Heritage Center in Agioi Anargyroi",
+        "Panoramic City Viewpoint - Agioi Anargyroi"
+      ]
+    },
+    "Agios Nikolaos": {
+      "airports": [
+        "Agios Nikolaos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Agios Nikolaos Branch)",
+        "Agios Nikolaos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agios Nikolaos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agios Nikolaos",
+        "Agios Nikolaos National Museum & Arts",
+        "Greece Cultural Heritage Center in Agios Nikolaos",
+        "Panoramic City Viewpoint - Agios Nikolaos"
+      ]
+    },
+    "Agrinio": {
+      "airports": [
+        "Agrinio International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Agrinio Branch)",
+        "Agrinio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agrinio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agrinio",
+        "Agrinio National Museum & Arts",
+        "Greece Cultural Heritage Center in Agrinio",
+        "Panoramic City Viewpoint - Agrinio"
+      ]
+    },
+    "Aigaleo": {
+      "airports": [
+        "Aigaleo International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Aigaleo Branch)",
+        "Aigaleo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aigaleo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aigaleo",
+        "Aigaleo National Museum & Arts",
+        "Greece Cultural Heritage Center in Aigaleo",
+        "Panoramic City Viewpoint - Aigaleo"
+      ]
+    },
+    "Aigio": {
+      "airports": [
+        "Aigio International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Aigio Branch)",
+        "Aigio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aigio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aigio",
+        "Aigio National Museum & Arts",
+        "Greece Cultural Heritage Center in Aigio",
+        "Panoramic City Viewpoint - Aigio"
+      ]
+    },
+    "Alexandreia": {
+      "airports": [
+        "Alexandreia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Alexandreia Branch)",
+        "Alexandreia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alexandreia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alexandreia",
+        "Alexandreia National Museum & Arts",
+        "Greece Cultural Heritage Center in Alexandreia",
+        "Panoramic City Viewpoint - Alexandreia"
+      ]
+    },
+    "Alexandroupoli": {
+      "airports": [
+        "Alexandroupoli Democritus Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Alexandroupoli Branch)",
+        "Alexandroupoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alexandroupoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alexandroupoli",
+        "Alexandroupoli National Museum & Arts",
+        "Greece Cultural Heritage Center in Alexandroupoli",
+        "Panoramic City Viewpoint - Alexandroupoli"
+      ]
+    },
+    "Aliartos": {
+      "airports": [
+        "Aliartos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Aliartos Branch)",
+        "Aliartos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aliartos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aliartos",
+        "Aliartos National Museum & Arts",
+        "Greece Cultural Heritage Center in Aliartos",
+        "Panoramic City Viewpoint - Aliartos"
+      ]
+    },
+    "Alimos": {
+      "airports": [
+        "Alimos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Alimos Branch)",
+        "Alimos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alimos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alimos",
+        "Alimos National Museum & Arts",
+        "Greece Cultural Heritage Center in Alimos",
+        "Panoramic City Viewpoint - Alimos"
+      ]
+    },
+    "Amaliada": {
+      "airports": [
+        "Amaliada International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Amaliada Branch)",
+        "Amaliada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amaliada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amaliada",
+        "Amaliada National Museum & Arts",
+        "Greece Cultural Heritage Center in Amaliada",
+        "Panoramic City Viewpoint - Amaliada"
+      ]
+    },
+    "Anavyssos": {
+      "airports": [
+        "Anavyssos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Anavyssos Branch)",
+        "Anavyssos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anavyssos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anavyssos",
+        "Anavyssos National Museum & Arts",
+        "Greece Cultural Heritage Center in Anavyssos",
+        "Panoramic City Viewpoint - Anavyssos"
+      ]
+    },
+    "Andravida": {
+      "airports": [
+        "Andravida Air Base"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Andravida Branch)",
+        "Andravida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Andravida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Andravida",
+        "Andravida National Museum & Arts",
+        "Greece Cultural Heritage Center in Andravida",
+        "Panoramic City Viewpoint - Andravida"
+      ]
+    },
+    "Ano Liosia": {
+      "airports": [
+        "Ano Liosia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ano Liosia Branch)",
+        "Ano Liosia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ano Liosia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ano Liosia",
+        "Ano Liosia National Museum & Arts",
+        "Greece Cultural Heritage Center in Ano Liosia",
+        "Panoramic City Viewpoint - Ano Liosia"
+      ]
+    },
+    "Archaia Nemea": {
+      "airports": [
+        "Archaia Nemea International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Archaia Nemea Branch)",
+        "Archaia Nemea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Archaia Nemea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Archaia Nemea",
+        "Archaia Nemea National Museum & Arts",
+        "Greece Cultural Heritage Center in Archaia Nemea",
+        "Panoramic City Viewpoint - Archaia Nemea"
+      ]
+    },
+    "Argos": {
+      "airports": [
+        "Argos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Argos Branch)",
+        "Argos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Argos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Argos",
+        "Argos National Museum & Arts",
+        "Greece Cultural Heritage Center in Argos",
+        "Panoramic City Viewpoint - Argos"
+      ]
+    },
+    "Argostoli": {
+      "airports": [
+        "Argostoli International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Argostoli Branch)",
+        "Argostoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Argostoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Argostoli",
+        "Argostoli National Museum & Arts",
+        "Greece Cultural Heritage Center in Argostoli",
+        "Panoramic City Viewpoint - Argostoli"
+      ]
+    },
+    "Argyroupoli": {
+      "airports": [
+        "Argyroupoli International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Argyroupoli Branch)",
+        "Argyroupoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Argyroupoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Argyroupoli",
+        "Argyroupoli National Museum & Arts",
+        "Greece Cultural Heritage Center in Argyroupoli",
+        "Panoramic City Viewpoint - Argyroupoli"
+      ]
+    },
+    "Arta": {
+      "airports": [
+        "Arta International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Arta Branch)",
+        "Arta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arta",
+        "Arta National Museum & Arts",
+        "Greece Cultural Heritage Center in Arta",
+        "Panoramic City Viewpoint - Arta"
+      ]
+    },
+    "Aspropyrgos": {
+      "airports": [
+        "Aspropyrgos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Aspropyrgos Branch)",
+        "Aspropyrgos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aspropyrgos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aspropyrgos",
+        "Aspropyrgos National Museum & Arts",
+        "Greece Cultural Heritage Center in Aspropyrgos",
+        "Panoramic City Viewpoint - Aspropyrgos"
+      ]
+    },
+    "Athens": {
+      "airports": [
+        "Athens Eleftherios Venizelos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Athens Branch)",
+        "Athens Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Athens"
+      ],
+      "touristSpots": [
+        "Historic Downtown Athens",
+        "Athens National Museum & Arts",
+        "Greece Cultural Heritage Center in Athens",
+        "Panoramic City Viewpoint - Athens"
+      ]
+    },
+    "Attica": {
+      "airports": [
+        "Attica International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Attica Branch)",
+        "Attica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Attica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Attica",
+        "Attica National Museum & Arts",
+        "Greece Cultural Heritage Center in Attica",
+        "Panoramic City Viewpoint - Attica"
+      ]
+    },
+    "Ayios Stefanos": {
+      "airports": [
+        "Ayios Stefanos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ayios Stefanos Branch)",
+        "Ayios Stefanos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayios Stefanos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayios Stefanos",
+        "Ayios Stefanos National Museum & Arts",
+        "Greece Cultural Heritage Center in Ayios Stefanos",
+        "Panoramic City Viewpoint - Ayios Stefanos"
+      ]
+    },
+    "Chalcis": {
+      "airports": [
+        "Chalcis International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Chalcis Branch)",
+        "Chalcis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chalcis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chalcis",
+        "Chalcis National Museum & Arts",
+        "Greece Cultural Heritage Center in Chalcis",
+        "Panoramic City Viewpoint - Chalcis"
+      ]
+    },
+    "Chania": {
+      "airports": [
+        "Chania International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Chania Branch)",
+        "Chania Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chania"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chania",
+        "Chania National Museum & Arts",
+        "Greece Cultural Heritage Center in Chania",
+        "Panoramic City Viewpoint - Chania"
+      ]
+    },
+    "Chios": {
+      "airports": [
+        "Chios Island National Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Chios Branch)",
+        "Chios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chios",
+        "Chios National Museum & Arts",
+        "Greece Cultural Heritage Center in Chios",
+        "Panoramic City Viewpoint - Chios"
+      ]
+    },
+    "Cholargos": {
+      "airports": [
+        "Cholargos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Cholargos Branch)",
+        "Cholargos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cholargos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cholargos",
+        "Cholargos National Museum & Arts",
+        "Greece Cultural Heritage Center in Cholargos",
+        "Panoramic City Viewpoint - Cholargos"
+      ]
+    },
+    "Corfu": {
+      "airports": [
+        "Corfu Ioannis Kapodistrias International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Corfu Branch)",
+        "Corfu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corfu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corfu",
+        "Corfu National Museum & Arts",
+        "Greece Cultural Heritage Center in Corfu",
+        "Panoramic City Viewpoint - Corfu"
+      ]
+    },
+    "Corinth": {
+      "airports": [
+        "Corinth International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Corinth Branch)",
+        "Corinth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corinth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corinth",
+        "Corinth National Museum & Arts",
+        "Greece Cultural Heritage Center in Corinth",
+        "Panoramic City Viewpoint - Corinth"
+      ]
+    },
+    "Dafni": {
+      "airports": [
+        "Dafni International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Dafni Branch)",
+        "Dafni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dafni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dafni",
+        "Dafni National Museum & Arts",
+        "Greece Cultural Heritage Center in Dafni",
+        "Panoramic City Viewpoint - Dafni"
+      ]
+    },
+    "Dionysos": {
+      "airports": [
+        "Dionysos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Dionysos Branch)",
+        "Dionysos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dionysos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dionysos",
+        "Dionysos National Museum & Arts",
+        "Greece Cultural Heritage Center in Dionysos",
+        "Panoramic City Viewpoint - Dionysos"
+      ]
+    },
+    "Drama": {
+      "airports": [
+        "Drama International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Drama Branch)",
+        "Drama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drama",
+        "Drama National Museum & Arts",
+        "Greece Cultural Heritage Center in Drama",
+        "Panoramic City Viewpoint - Drama"
+      ]
+    },
+    "Ekali": {
+      "airports": [
+        "Ekali International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ekali Branch)",
+        "Ekali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ekali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ekali",
+        "Ekali National Museum & Arts",
+        "Greece Cultural Heritage Center in Ekali",
+        "Panoramic City Viewpoint - Ekali"
+      ]
+    },
+    "Elassona": {
+      "airports": [
+        "Elassona International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Elassona Branch)",
+        "Elassona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elassona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elassona",
+        "Elassona National Museum & Arts",
+        "Greece Cultural Heritage Center in Elassona",
+        "Panoramic City Viewpoint - Elassona"
+      ]
+    },
+    "Elefsina": {
+      "airports": [
+        "Elefsis Air Base"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Elefsina Branch)",
+        "Elefsina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elefsina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elefsina",
+        "Elefsina National Museum & Arts",
+        "Greece Cultural Heritage Center in Elefsina",
+        "Panoramic City Viewpoint - Elefsina"
+      ]
+    },
+    "Elliniko": {
+      "airports": [
+        "Elliniko International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Elliniko Branch)",
+        "Elliniko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elliniko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elliniko",
+        "Elliniko National Museum & Arts",
+        "Greece Cultural Heritage Center in Elliniko",
+        "Panoramic City Viewpoint - Elliniko"
+      ]
+    },
+    "Eretria": {
+      "airports": [
+        "Eretria International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Eretria Branch)",
+        "Eretria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eretria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eretria",
+        "Eretria National Museum & Arts",
+        "Greece Cultural Heritage Center in Eretria",
+        "Panoramic City Viewpoint - Eretria"
+      ]
+    },
+    "Farsala": {
+      "airports": [
+        "Farsala International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Farsala Branch)",
+        "Farsala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Farsala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Farsala",
+        "Farsala National Museum & Arts",
+        "Greece Cultural Heritage Center in Farsala",
+        "Panoramic City Viewpoint - Farsala"
+      ]
+    },
+    "Filippiada": {
+      "airports": [
+        "Filippiada International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Filippiada Branch)",
+        "Filippiada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Filippiada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Filippiada",
+        "Filippiada National Museum & Arts",
+        "Greece Cultural Heritage Center in Filippiada",
+        "Panoramic City Viewpoint - Filippiada"
+      ]
+    },
+    "Filothei": {
+      "airports": [
+        "Filothei International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Filothei Branch)",
+        "Filothei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Filothei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Filothei",
+        "Filothei National Museum & Arts",
+        "Greece Cultural Heritage Center in Filothei",
+        "Panoramic City Viewpoint - Filothei"
+      ]
+    },
+    "Florina": {
+      "airports": [
+        "Florina International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Florina Branch)",
+        "Florina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florina",
+        "Florina National Museum & Arts",
+        "Greece Cultural Heritage Center in Florina",
+        "Panoramic City Viewpoint - Florina"
+      ]
+    },
+    "Galatsi": {
+      "airports": [
+        "Galatsi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Galatsi Branch)",
+        "Galatsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Galatsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Galatsi",
+        "Galatsi National Museum & Arts",
+        "Greece Cultural Heritage Center in Galatsi",
+        "Panoramic City Viewpoint - Galatsi"
+      ]
+    },
+    "Giannitsa": {
+      "airports": [
+        "Giannitsa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Giannitsa Branch)",
+        "Giannitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giannitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giannitsa",
+        "Giannitsa National Museum & Arts",
+        "Greece Cultural Heritage Center in Giannitsa",
+        "Panoramic City Viewpoint - Giannitsa"
+      ]
+    },
+    "Glyfada": {
+      "airports": [
+        "Glyfada International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Glyfada Branch)",
+        "Glyfada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glyfada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glyfada",
+        "Glyfada National Museum & Arts",
+        "Greece Cultural Heritage Center in Glyfada",
+        "Panoramic City Viewpoint - Glyfada"
+      ]
+    },
+    "Gonnoi": {
+      "airports": [
+        "Gonnoi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Gonnoi Branch)",
+        "Gonnoi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gonnoi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gonnoi",
+        "Gonnoi National Museum & Arts",
+        "Greece Cultural Heritage Center in Gonnoi",
+        "Panoramic City Viewpoint - Gonnoi"
+      ]
+    },
+    "Goumenissa": {
+      "airports": [
+        "Goumenissa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Goumenissa Branch)",
+        "Goumenissa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goumenissa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goumenissa",
+        "Goumenissa National Museum & Arts",
+        "Greece Cultural Heritage Center in Goumenissa",
+        "Panoramic City Viewpoint - Goumenissa"
+      ]
+    },
+    "Heraklion": {
+      "airports": [
+        "Heraklion International Nikos Kazantzakis Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Heraklion Branch)",
+        "Heraklion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heraklion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heraklion",
+        "Heraklion National Museum & Arts",
+        "Greece Cultural Heritage Center in Heraklion",
+        "Panoramic City Viewpoint - Heraklion"
+      ]
+    },
+    "Hydra": {
+      "airports": [
+        "Hydra International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Hydra Branch)",
+        "Hydra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hydra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hydra",
+        "Hydra National Museum & Arts",
+        "Greece Cultural Heritage Center in Hydra",
+        "Panoramic City Viewpoint - Hydra"
+      ]
+    },
+    "Ialysos": {
+      "airports": [
+        "Ialysos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ialysos Branch)",
+        "Ialysos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ialysos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ialysos",
+        "Ialysos National Museum & Arts",
+        "Greece Cultural Heritage Center in Ialysos",
+        "Panoramic City Viewpoint - Ialysos"
+      ]
+    },
+    "Ierapetra": {
+      "airports": [
+        "Ierapetra International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ierapetra Branch)",
+        "Ierapetra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ierapetra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ierapetra",
+        "Ierapetra National Museum & Arts",
+        "Greece Cultural Heritage Center in Ierapetra",
+        "Panoramic City Viewpoint - Ierapetra"
+      ]
+    },
+    "Igoumenitsa": {
+      "airports": [
+        "Igoumenitsa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Igoumenitsa Branch)",
+        "Igoumenitsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Igoumenitsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Igoumenitsa",
+        "Igoumenitsa National Museum & Arts",
+        "Greece Cultural Heritage Center in Igoumenitsa",
+        "Panoramic City Viewpoint - Igoumenitsa"
+      ]
+    },
+    "Ioannina": {
+      "airports": [
+        "Ioannina King Pyrrhus National Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ioannina Branch)",
+        "Ioannina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ioannina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ioannina",
+        "Ioannina National Museum & Arts",
+        "Greece Cultural Heritage Center in Ioannina",
+        "Panoramic City Viewpoint - Ioannina"
+      ]
+    },
+    "Kaisariani": {
+      "airports": [
+        "Kaisariani International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kaisariani Branch)",
+        "Kaisariani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaisariani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaisariani",
+        "Kaisariani National Museum & Arts",
+        "Greece Cultural Heritage Center in Kaisariani",
+        "Panoramic City Viewpoint - Kaisariani"
+      ]
+    },
+    "Kalamaria": {
+      "airports": [
+        "Kalamaria International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kalamaria Branch)",
+        "Kalamaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalamaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalamaria",
+        "Kalamaria National Museum & Arts",
+        "Greece Cultural Heritage Center in Kalamaria",
+        "Panoramic City Viewpoint - Kalamaria"
+      ]
+    },
+    "Kalamata": {
+      "airports": [
+        "Kalamata Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kalamata Branch)",
+        "Kalamata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalamata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalamata",
+        "Kalamata National Museum & Arts",
+        "Greece Cultural Heritage Center in Kalamata",
+        "Panoramic City Viewpoint - Kalamata"
+      ]
+    },
+    "Kalamos": {
+      "airports": [
+        "Kalamos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kalamos Branch)",
+        "Kalamos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalamos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalamos",
+        "Kalamos National Museum & Arts",
+        "Greece Cultural Heritage Center in Kalamos",
+        "Panoramic City Viewpoint - Kalamos"
+      ]
+    },
+    "Kallithea": {
+      "airports": [
+        "Kallithea International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kallithea Branch)",
+        "Kallithea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kallithea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kallithea",
+        "Kallithea National Museum & Arts",
+        "Greece Cultural Heritage Center in Kallithea",
+        "Panoramic City Viewpoint - Kallithea"
+      ]
+    },
+    "Kalymnos": {
+      "airports": [
+        "Kalymnos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kalymnos Branch)",
+        "Kalymnos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalymnos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalymnos",
+        "Kalymnos National Museum & Arts",
+        "Greece Cultural Heritage Center in Kalymnos",
+        "Panoramic City Viewpoint - Kalymnos"
+      ]
+    },
+    "Kamatero": {
+      "airports": [
+        "Kamatero International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kamatero Branch)",
+        "Kamatero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamatero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamatero",
+        "Kamatero National Museum & Arts",
+        "Greece Cultural Heritage Center in Kamatero",
+        "Panoramic City Viewpoint - Kamatero"
+      ]
+    },
+    "Karditsa": {
+      "airports": [
+        "Karditsa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Karditsa Branch)",
+        "Karditsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karditsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karditsa",
+        "Karditsa National Museum & Arts",
+        "Greece Cultural Heritage Center in Karditsa",
+        "Panoramic City Viewpoint - Karditsa"
+      ]
+    },
+    "Kassiopi": {
+      "airports": [
+        "Kassiopi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kassiopi Branch)",
+        "Kassiopi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kassiopi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kassiopi",
+        "Kassiopi National Museum & Arts",
+        "Greece Cultural Heritage Center in Kassiopi",
+        "Panoramic City Viewpoint - Kassiopi"
+      ]
+    },
+    "Kastoria": {
+      "airports": [
+        "Kastoria International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kastoria Branch)",
+        "Kastoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kastoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kastoria",
+        "Kastoria National Museum & Arts",
+        "Greece Cultural Heritage Center in Kastoria",
+        "Panoramic City Viewpoint - Kastoria"
+      ]
+    },
+    "Katerini": {
+      "airports": [
+        "Katerini International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Katerini Branch)",
+        "Katerini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katerini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katerini",
+        "Katerini National Museum & Arts",
+        "Greece Cultural Heritage Center in Katerini",
+        "Panoramic City Viewpoint - Katerini"
+      ]
+    },
+    "Kavala": {
+      "airports": [
+        "Kavala Alexander the Great International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kavala Branch)",
+        "Kavala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kavala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kavala",
+        "Kavala National Museum & Arts",
+        "Greece Cultural Heritage Center in Kavala",
+        "Panoramic City Viewpoint - Kavala"
+      ]
+    },
+    "Keratea": {
+      "airports": [
+        "Keratea International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Keratea Branch)",
+        "Keratea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keratea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keratea",
+        "Keratea National Museum & Arts",
+        "Greece Cultural Heritage Center in Keratea",
+        "Panoramic City Viewpoint - Keratea"
+      ]
+    },
+    "Keratsini": {
+      "airports": [
+        "Keratsini International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Keratsini Branch)",
+        "Keratsini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keratsini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keratsini",
+        "Keratsini National Museum & Arts",
+        "Greece Cultural Heritage Center in Keratsini",
+        "Panoramic City Viewpoint - Keratsini"
+      ]
+    },
+    "Kifissia": {
+      "airports": [
+        "Kifissia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kifissia Branch)",
+        "Kifissia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kifissia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kifissia",
+        "Kifissia National Museum & Arts",
+        "Greece Cultural Heritage Center in Kifissia",
+        "Panoramic City Viewpoint - Kifissia"
+      ]
+    },
+    "Kilkis": {
+      "airports": [
+        "Kilkis International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kilkis Branch)",
+        "Kilkis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kilkis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kilkis",
+        "Kilkis National Museum & Arts",
+        "Greece Cultural Heritage Center in Kilkis",
+        "Panoramic City Viewpoint - Kilkis"
+      ]
+    },
+    "Komotini": {
+      "airports": [
+        "Komotini International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Komotini Branch)",
+        "Komotini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Komotini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Komotini",
+        "Komotini National Museum & Arts",
+        "Greece Cultural Heritage Center in Komotini",
+        "Panoramic City Viewpoint - Komotini"
+      ]
+    },
+    "Koropi": {
+      "airports": [
+        "Koropi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Koropi Branch)",
+        "Koropi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koropi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koropi",
+        "Koropi National Museum & Arts",
+        "Greece Cultural Heritage Center in Koropi",
+        "Panoramic City Viewpoint - Koropi"
+      ]
+    },
+    "Kos": {
+      "airports": [
+        "Heraklion International Nikos Kazantzakis Airport",
+        "Kos International Airport Ippokratis"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kos Branch)",
+        "Kos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kos",
+        "Kos National Museum & Arts",
+        "Greece Cultural Heritage Center in Kos",
+        "Panoramic City Viewpoint - Kos"
+      ]
+    },
+    "Kouvaras": {
+      "airports": [
+        "Kouvaras International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kouvaras Branch)",
+        "Kouvaras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kouvaras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kouvaras",
+        "Kouvaras National Museum & Arts",
+        "Greece Cultural Heritage Center in Kouvaras",
+        "Panoramic City Viewpoint - Kouvaras"
+      ]
+    },
+    "Kozani": {
+      "airports": [
+        "Kozani National Airport Filippos"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kozani Branch)",
+        "Kozani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kozani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kozani",
+        "Kozani National Museum & Arts",
+        "Greece Cultural Heritage Center in Kozani",
+        "Panoramic City Viewpoint - Kozani"
+      ]
+    },
+    "Kranidi": {
+      "airports": [
+        "Kranidi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kranidi Branch)",
+        "Kranidi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kranidi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kranidi",
+        "Kranidi National Museum & Arts",
+        "Greece Cultural Heritage Center in Kranidi",
+        "Panoramic City Viewpoint - Kranidi"
+      ]
+    },
+    "Kryonerion": {
+      "airports": [
+        "Kryonerion International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kryonerion Branch)",
+        "Kryonerion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kryonerion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kryonerion",
+        "Kryonerion National Museum & Arts",
+        "Greece Cultural Heritage Center in Kryonerion",
+        "Panoramic City Viewpoint - Kryonerion"
+      ]
+    },
+    "Kymi": {
+      "airports": [
+        "Kymi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Kymi Branch)",
+        "Kymi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kymi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kymi",
+        "Kymi National Museum & Arts",
+        "Greece Cultural Heritage Center in Kymi",
+        "Panoramic City Viewpoint - Kymi"
+      ]
+    },
+    "Lamia": {
+      "airports": [
+        "Lamia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Lamia Branch)",
+        "Lamia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamia",
+        "Lamia National Museum & Arts",
+        "Greece Cultural Heritage Center in Lamia",
+        "Panoramic City Viewpoint - Lamia"
+      ]
+    },
+    "Larisa": {
+      "airports": [
+        "Larisa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Larisa Branch)",
+        "Larisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Larisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Larisa",
+        "Larisa National Museum & Arts",
+        "Greece Cultural Heritage Center in Larisa",
+        "Panoramic City Viewpoint - Larisa"
+      ]
+    },
+    "Lefkada": {
+      "airports": [
+        "Lefkada International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Lefkada Branch)",
+        "Lefkada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lefkada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lefkada",
+        "Lefkada National Museum & Arts",
+        "Greece Cultural Heritage Center in Lefkada",
+        "Panoramic City Viewpoint - Lefkada"
+      ]
+    },
+    "Lefkimmi": {
+      "airports": [
+        "Lefkimmi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Lefkimmi Branch)",
+        "Lefkimmi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lefkimmi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lefkimmi",
+        "Lefkimmi National Museum & Arts",
+        "Greece Cultural Heritage Center in Lefkimmi",
+        "Panoramic City Viewpoint - Lefkimmi"
+      ]
+    },
+    "Leontario": {
+      "airports": [
+        "Leontario International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Leontario Branch)",
+        "Leontario Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leontario"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leontario",
+        "Leontario National Museum & Arts",
+        "Greece Cultural Heritage Center in Leontario",
+        "Panoramic City Viewpoint - Leontario"
+      ]
+    },
+    "Litochoro": {
+      "airports": [
+        "Litochoro International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Litochoro Branch)",
+        "Litochoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Litochoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Litochoro",
+        "Litochoro National Museum & Arts",
+        "Greece Cultural Heritage Center in Litochoro",
+        "Panoramic City Viewpoint - Litochoro"
+      ]
+    },
+    "Lixouri": {
+      "airports": [
+        "Lixouri International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Lixouri Branch)",
+        "Lixouri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lixouri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lixouri",
+        "Lixouri National Museum & Arts",
+        "Greece Cultural Heritage Center in Lixouri",
+        "Panoramic City Viewpoint - Lixouri"
+      ]
+    },
+    "Loutraki": {
+      "airports": [
+        "Loutraki International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Loutraki Branch)",
+        "Loutraki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loutraki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loutraki",
+        "Loutraki National Museum & Arts",
+        "Greece Cultural Heritage Center in Loutraki",
+        "Panoramic City Viewpoint - Loutraki"
+      ]
+    },
+    "Lykovrysi": {
+      "airports": [
+        "Lykovrysi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Lykovrysi Branch)",
+        "Lykovrysi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lykovrysi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lykovrysi",
+        "Lykovrysi National Museum & Arts",
+        "Greece Cultural Heritage Center in Lykovrysi",
+        "Panoramic City Viewpoint - Lykovrysi"
+      ]
+    },
+    "Magoula": {
+      "airports": [
+        "Magoula International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Magoula Branch)",
+        "Magoula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magoula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magoula",
+        "Magoula National Museum & Arts",
+        "Greece Cultural Heritage Center in Magoula",
+        "Panoramic City Viewpoint - Magoula"
+      ]
+    },
+    "Makrygialos": {
+      "airports": [
+        "Makrygialos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Makrygialos Branch)",
+        "Makrygialos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makrygialos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makrygialos",
+        "Makrygialos National Museum & Arts",
+        "Greece Cultural Heritage Center in Makrygialos",
+        "Panoramic City Viewpoint - Makrygialos"
+      ]
+    },
+    "Mandra": {
+      "airports": [
+        "Mandra International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Mandra Branch)",
+        "Mandra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandra",
+        "Mandra National Museum & Arts",
+        "Greece Cultural Heritage Center in Mandra",
+        "Panoramic City Viewpoint - Mandra"
+      ]
+    },
+    "Marathon": {
+      "airports": [
+        "Marathon International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Marathon Branch)",
+        "Marathon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marathon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marathon",
+        "Marathon National Museum & Arts",
+        "Greece Cultural Heritage Center in Marathon",
+        "Panoramic City Viewpoint - Marathon"
+      ]
+    },
+    "Markopoulo Mesogaias": {
+      "airports": [
+        "Markopoulo Mesogaias International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Markopoulo Mesogaias Branch)",
+        "Markopoulo Mesogaias Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Markopoulo Mesogaias"
+      ],
+      "touristSpots": [
+        "Historic Downtown Markopoulo Mesogaias",
+        "Markopoulo Mesogaias National Museum & Arts",
+        "Greece Cultural Heritage Center in Markopoulo Mesogaias",
+        "Panoramic City Viewpoint - Markopoulo Mesogaias"
+      ]
+    },
+    "Megalochari": {
+      "airports": [
+        "Megalochari International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Megalochari Branch)",
+        "Megalochari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Megalochari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Megalochari",
+        "Megalochari National Museum & Arts",
+        "Greece Cultural Heritage Center in Megalochari",
+        "Panoramic City Viewpoint - Megalochari"
+      ]
+    },
+    "Megara": {
+      "airports": [
+        "Megara International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Megara Branch)",
+        "Megara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Megara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Megara",
+        "Megara National Museum & Arts",
+        "Greece Cultural Heritage Center in Megara",
+        "Panoramic City Viewpoint - Megara"
+      ]
+    },
+    "Melissia": {
+      "airports": [
+        "Melissia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Melissia Branch)",
+        "Melissia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melissia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melissia",
+        "Melissia National Museum & Arts",
+        "Greece Cultural Heritage Center in Melissia",
+        "Panoramic City Viewpoint - Melissia"
+      ]
+    },
+    "Mesagros": {
+      "airports": [
+        "Mesagros International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Mesagros Branch)",
+        "Mesagros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mesagros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mesagros",
+        "Mesagros National Museum & Arts",
+        "Greece Cultural Heritage Center in Mesagros",
+        "Panoramic City Viewpoint - Mesagros"
+      ]
+    },
+    "Messolonghi": {
+      "airports": [
+        "Messolonghi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Messolonghi Branch)",
+        "Messolonghi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Messolonghi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Messolonghi",
+        "Messolonghi National Museum & Arts",
+        "Greece Cultural Heritage Center in Messolonghi",
+        "Panoramic City Viewpoint - Messolonghi"
+      ]
+    },
+    "Metaxades": {
+      "airports": [
+        "Metaxades International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Metaxades Branch)",
+        "Metaxades Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Metaxades"
+      ],
+      "touristSpots": [
+        "Historic Downtown Metaxades",
+        "Metaxades National Museum & Arts",
+        "Greece Cultural Heritage Center in Metaxades",
+        "Panoramic City Viewpoint - Metaxades"
+      ]
+    },
+    "Moires": {
+      "airports": [
+        "Moires International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Moires Branch)",
+        "Moires Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moires"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moires",
+        "Moires National Museum & Arts",
+        "Greece Cultural Heritage Center in Moires",
+        "Panoramic City Viewpoint - Moires"
+      ]
+    },
+    "Mytilene": {
+      "airports": [
+        "Mytilene International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Mytilene Branch)",
+        "Mytilene Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mytilene"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mytilene",
+        "Mytilene National Museum & Arts",
+        "Greece Cultural Heritage Center in Mytilene",
+        "Panoramic City Viewpoint - Mytilene"
+      ]
+    },
+    "Nafpaktos": {
+      "airports": [
+        "Nafpaktos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nafpaktos Branch)",
+        "Nafpaktos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nafpaktos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nafpaktos",
+        "Nafpaktos National Museum & Arts",
+        "Greece Cultural Heritage Center in Nafpaktos",
+        "Panoramic City Viewpoint - Nafpaktos"
+      ]
+    },
+    "Nafplion": {
+      "airports": [
+        "Nafplion International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nafplion Branch)",
+        "Nafplion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nafplion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nafplion",
+        "Nafplion National Museum & Arts",
+        "Greece Cultural Heritage Center in Nafplion",
+        "Panoramic City Viewpoint - Nafplion"
+      ]
+    },
+    "Naousa": {
+      "airports": [
+        "Naousa International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Naousa Branch)",
+        "Naousa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naousa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naousa",
+        "Naousa National Museum & Arts",
+        "Greece Cultural Heritage Center in Naousa",
+        "Panoramic City Viewpoint - Naousa"
+      ]
+    },
+    "Naxos": {
+      "airports": [
+        "Naxos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Naxos Branch)",
+        "Naxos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naxos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naxos",
+        "Naxos National Museum & Arts",
+        "Greece Cultural Heritage Center in Naxos",
+        "Panoramic City Viewpoint - Naxos"
+      ]
+    },
+    "Nea Alikarnassos": {
+      "airports": [
+        "Nea Alikarnassos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Alikarnassos Branch)",
+        "Nea Alikarnassos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Alikarnassos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Alikarnassos",
+        "Nea Alikarnassos National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Alikarnassos",
+        "Panoramic City Viewpoint - Nea Alikarnassos"
+      ]
+    },
+    "Nea Filadelfeia": {
+      "airports": [
+        "Nea Filadelfeia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Filadelfeia Branch)",
+        "Nea Filadelfeia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Filadelfeia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Filadelfeia",
+        "Nea Filadelfeia National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Filadelfeia",
+        "Panoramic City Viewpoint - Nea Filadelfeia"
+      ]
+    },
+    "Nea Ionia": {
+      "airports": [
+        "Nea Ionia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Ionia Branch)",
+        "Nea Ionia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Ionia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Ionia",
+        "Nea Ionia National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Ionia",
+        "Panoramic City Viewpoint - Nea Ionia"
+      ]
+    },
+    "Nea Kios": {
+      "airports": [
+        "Nea Kios International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Kios Branch)",
+        "Nea Kios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Kios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Kios",
+        "Nea Kios National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Kios",
+        "Panoramic City Viewpoint - Nea Kios"
+      ]
+    },
+    "Nea Makri": {
+      "airports": [
+        "Nea Makri International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Makri Branch)",
+        "Nea Makri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Makri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Makri",
+        "Nea Makri National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Makri",
+        "Panoramic City Viewpoint - Nea Makri"
+      ]
+    },
+    "Nea Peramos": {
+      "airports": [
+        "Nea Peramos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Peramos Branch)",
+        "Nea Peramos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Peramos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Peramos",
+        "Nea Peramos National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Peramos",
+        "Panoramic City Viewpoint - Nea Peramos"
+      ]
+    },
+    "Nea Smyrni": {
+      "airports": [
+        "Nea Smyrni International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nea Smyrni Branch)",
+        "Nea Smyrni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nea Smyrni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nea Smyrni",
+        "Nea Smyrni National Museum & Arts",
+        "Greece Cultural Heritage Center in Nea Smyrni",
+        "Panoramic City Viewpoint - Nea Smyrni"
+      ]
+    },
+    "Nikaia": {
+      "airports": [
+        "Nikaia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Nikaia Branch)",
+        "Nikaia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nikaia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nikaia",
+        "Nikaia National Museum & Arts",
+        "Greece Cultural Heritage Center in Nikaia",
+        "Panoramic City Viewpoint - Nikaia"
+      ]
+    },
+    "Orestiada": {
+      "airports": [
+        "Orestiada International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Orestiada Branch)",
+        "Orestiada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orestiada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orestiada",
+        "Orestiada National Museum & Arts",
+        "Greece Cultural Heritage Center in Orestiada",
+        "Panoramic City Viewpoint - Orestiada"
+      ]
+    },
+    "Ormylia": {
+      "airports": [
+        "Ormylia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ormylia Branch)",
+        "Ormylia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ormylia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ormylia",
+        "Ormylia National Museum & Arts",
+        "Greece Cultural Heritage Center in Ormylia",
+        "Panoramic City Viewpoint - Ormylia"
+      ]
+    },
+    "Oropos": {
+      "airports": [
+        "Oropos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Oropos Branch)",
+        "Oropos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oropos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oropos",
+        "Oropos National Museum & Arts",
+        "Greece Cultural Heritage Center in Oropos",
+        "Panoramic City Viewpoint - Oropos"
+      ]
+    },
+    "Paiania": {
+      "airports": [
+        "Paiania International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Paiania Branch)",
+        "Paiania Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paiania"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paiania",
+        "Paiania National Museum & Arts",
+        "Greece Cultural Heritage Center in Paiania",
+        "Panoramic City Viewpoint - Paiania"
+      ]
+    },
+    "Pallini": {
+      "airports": [
+        "Pallini International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pallini Branch)",
+        "Pallini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pallini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pallini",
+        "Pallini National Museum & Arts",
+        "Greece Cultural Heritage Center in Pallini",
+        "Panoramic City Viewpoint - Pallini"
+      ]
+    },
+    "Paloukia": {
+      "airports": [
+        "Paloukia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Paloukia Branch)",
+        "Paloukia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paloukia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paloukia",
+        "Paloukia National Museum & Arts",
+        "Greece Cultural Heritage Center in Paloukia",
+        "Panoramic City Viewpoint - Paloukia"
+      ]
+    },
+    "Panorama": {
+      "airports": [
+        "Panorama International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Panorama Branch)",
+        "Panorama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panorama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panorama",
+        "Panorama National Museum & Arts",
+        "Greece Cultural Heritage Center in Panorama",
+        "Panoramic City Viewpoint - Panorama"
+      ]
+    },
+    "Parga": {
+      "airports": [
+        "Parga International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Parga Branch)",
+        "Parga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parga",
+        "Parga National Museum & Arts",
+        "Greece Cultural Heritage Center in Parga",
+        "Panoramic City Viewpoint - Parga"
+      ]
+    },
+    "Patmos": {
+      "airports": [
+        "Patmos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Patmos Branch)",
+        "Patmos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Patmos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Patmos",
+        "Patmos National Museum & Arts",
+        "Greece Cultural Heritage Center in Patmos",
+        "Panoramic City Viewpoint - Patmos"
+      ]
+    },
+    "Pefki": {
+      "airports": [
+        "Pefki International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pefki Branch)",
+        "Pefki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pefki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pefki",
+        "Pefki National Museum & Arts",
+        "Greece Cultural Heritage Center in Pefki",
+        "Panoramic City Viewpoint - Pefki"
+      ]
+    },
+    "Pella": {
+      "airports": [
+        "Pella International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pella Branch)",
+        "Pella Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pella"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pella",
+        "Pella National Museum & Arts",
+        "Greece Cultural Heritage Center in Pella",
+        "Panoramic City Viewpoint - Pella"
+      ]
+    },
+    "Perama": {
+      "airports": [
+        "Perama International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Perama Branch)",
+        "Perama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Perama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Perama",
+        "Perama National Museum & Arts",
+        "Greece Cultural Heritage Center in Perama",
+        "Panoramic City Viewpoint - Perama"
+      ]
+    },
+    "Peristeri": {
+      "airports": [
+        "Peristeri International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Peristeri Branch)",
+        "Peristeri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peristeri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peristeri",
+        "Peristeri National Museum & Arts",
+        "Greece Cultural Heritage Center in Peristeri",
+        "Panoramic City Viewpoint - Peristeri"
+      ]
+    },
+    "Pikermi": {
+      "airports": [
+        "Pikermi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pikermi Branch)",
+        "Pikermi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pikermi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pikermi",
+        "Pikermi National Museum & Arts",
+        "Greece Cultural Heritage Center in Pikermi",
+        "Panoramic City Viewpoint - Pikermi"
+      ]
+    },
+    "Piraeus": {
+      "airports": [
+        "Piraeus International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Piraeus Branch)",
+        "Piraeus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piraeus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piraeus",
+        "Piraeus National Museum & Arts",
+        "Greece Cultural Heritage Center in Piraeus",
+        "Panoramic City Viewpoint - Piraeus"
+      ]
+    },
+    "Platy": {
+      "airports": [
+        "Platy International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Platy Branch)",
+        "Platy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Platy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Platy",
+        "Platy National Museum & Arts",
+        "Greece Cultural Heritage Center in Platy",
+        "Panoramic City Viewpoint - Platy"
+      ]
+    },
+    "Polichni": {
+      "airports": [
+        "Polichni International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Polichni Branch)",
+        "Polichni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polichni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polichni",
+        "Polichni National Museum & Arts",
+        "Greece Cultural Heritage Center in Polichni",
+        "Panoramic City Viewpoint - Polichni"
+      ]
+    },
+    "Porto Rafti": {
+      "airports": [
+        "Porto Rafti International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Porto Rafti Branch)",
+        "Porto Rafti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porto Rafti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porto Rafti",
+        "Porto Rafti National Museum & Arts",
+        "Greece Cultural Heritage Center in Porto Rafti",
+        "Panoramic City Viewpoint - Porto Rafti"
+      ]
+    },
+    "Preveza": {
+      "airports": [
+        "Aktion National Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Preveza Branch)",
+        "Preveza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Preveza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Preveza",
+        "Preveza National Museum & Arts",
+        "Greece Cultural Heritage Center in Preveza",
+        "Panoramic City Viewpoint - Preveza"
+      ]
+    },
+    "Psychiko": {
+      "airports": [
+        "Psychiko International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Psychiko Branch)",
+        "Psychiko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Psychiko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Psychiko",
+        "Psychiko National Museum & Arts",
+        "Greece Cultural Heritage Center in Psychiko",
+        "Panoramic City Viewpoint - Psychiko"
+      ]
+    },
+    "Ptolemaida": {
+      "airports": [
+        "Ptolemaida International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Ptolemaida Branch)",
+        "Ptolemaida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ptolemaida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ptolemaida",
+        "Ptolemaida National Museum & Arts",
+        "Greece Cultural Heritage Center in Ptolemaida",
+        "Panoramic City Viewpoint - Ptolemaida"
+      ]
+    },
+    "Pylaia": {
+      "airports": [
+        "Pylaia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pylaia Branch)",
+        "Pylaia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pylaia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pylaia",
+        "Pylaia National Museum & Arts",
+        "Greece Cultural Heritage Center in Pylaia",
+        "Panoramic City Viewpoint - Pylaia"
+      ]
+    },
+    "Pyrgos": {
+      "airports": [
+        "Pyrgos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Pyrgos Branch)",
+        "Pyrgos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pyrgos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pyrgos",
+        "Pyrgos National Museum & Arts",
+        "Greece Cultural Heritage Center in Pyrgos",
+        "Panoramic City Viewpoint - Pyrgos"
+      ]
+    },
+    "Rafina": {
+      "airports": [
+        "Rafina International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Rafina Branch)",
+        "Rafina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rafina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rafina",
+        "Rafina National Museum & Arts",
+        "Greece Cultural Heritage Center in Rafina",
+        "Panoramic City Viewpoint - Rafina"
+      ]
+    },
+    "Rethymno": {
+      "airports": [
+        "Rethymno International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Rethymno Branch)",
+        "Rethymno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rethymno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rethymno",
+        "Rethymno National Museum & Arts",
+        "Greece Cultural Heritage Center in Rethymno",
+        "Panoramic City Viewpoint - Rethymno"
+      ]
+    },
+    "Rhodes": {
+      "airports": [
+        "Rhodes International Airport Diagoras"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Rhodes Branch)",
+        "Rhodes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rhodes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rhodes",
+        "Rhodes National Museum & Arts",
+        "Greece Cultural Heritage Center in Rhodes",
+        "Panoramic City Viewpoint - Rhodes"
+      ]
+    },
+    "Rio": {
+      "airports": [
+        "Athens Eleftherios Venizelos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Rio Branch)",
+        "Rio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rio",
+        "Rio National Museum & Arts",
+        "Greece Cultural Heritage Center in Rio",
+        "Panoramic City Viewpoint - Rio"
+      ]
+    },
+    "Salamina": {
+      "airports": [
+        "Salamina International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Salamina Branch)",
+        "Salamina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salamina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salamina",
+        "Salamina National Museum & Arts",
+        "Greece Cultural Heritage Center in Salamina",
+        "Panoramic City Viewpoint - Salamina"
+      ]
+    },
+    "Samothraki": {
+      "airports": [
+        "Samothraki International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Samothraki Branch)",
+        "Samothraki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samothraki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samothraki",
+        "Samothraki National Museum & Arts",
+        "Greece Cultural Heritage Center in Samothraki",
+        "Panoramic City Viewpoint - Samothraki"
+      ]
+    },
+    "Serres": {
+      "airports": [
+        "Serres International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Serres Branch)",
+        "Serres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serres",
+        "Serres National Museum & Arts",
+        "Greece Cultural Heritage Center in Serres",
+        "Panoramic City Viewpoint - Serres"
+      ]
+    },
+    "Servia": {
+      "airports": [
+        "Servia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Servia Branch)",
+        "Servia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Servia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Servia",
+        "Servia National Museum & Arts",
+        "Greece Cultural Heritage Center in Servia",
+        "Panoramic City Viewpoint - Servia"
+      ]
+    },
+    "Sindos": {
+      "airports": [
+        "Sindos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Sindos Branch)",
+        "Sindos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sindos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sindos",
+        "Sindos National Museum & Arts",
+        "Greece Cultural Heritage Center in Sindos",
+        "Panoramic City Viewpoint - Sindos"
+      ]
+    },
+    "Skala": {
+      "airports": [
+        "Skala International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Skala Branch)",
+        "Skala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skala",
+        "Skala National Museum & Arts",
+        "Greece Cultural Heritage Center in Skala",
+        "Panoramic City Viewpoint - Skala"
+      ]
+    },
+    "Skala Oropou": {
+      "airports": [
+        "Skala Oropou International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Skala Oropou Branch)",
+        "Skala Oropou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skala Oropou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skala Oropou",
+        "Skala Oropou National Museum & Arts",
+        "Greece Cultural Heritage Center in Skala Oropou",
+        "Panoramic City Viewpoint - Skala Oropou"
+      ]
+    },
+    "Skiathos": {
+      "airports": [
+        "Skiathos Island National Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Skiathos Branch)",
+        "Skiathos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skiathos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skiathos",
+        "Skiathos National Museum & Arts",
+        "Greece Cultural Heritage Center in Skiathos",
+        "Panoramic City Viewpoint - Skiathos"
+      ]
+    },
+    "Sparta": {
+      "airports": [
+        "Sparta International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Sparta Branch)",
+        "Sparta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sparta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sparta",
+        "Sparta National Museum & Arts",
+        "Greece Cultural Heritage Center in Sparta",
+        "Panoramic City Viewpoint - Sparta"
+      ]
+    },
+    "Spata": {
+      "airports": [
+        "Spata International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Spata Branch)",
+        "Spata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spata",
+        "Spata National Museum & Arts",
+        "Greece Cultural Heritage Center in Spata",
+        "Panoramic City Viewpoint - Spata"
+      ]
+    },
+    "Symi": {
+      "airports": [
+        "Symi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Symi Branch)",
+        "Symi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Symi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Symi",
+        "Symi National Museum & Arts",
+        "Greece Cultural Heritage Center in Symi",
+        "Panoramic City Viewpoint - Symi"
+      ]
+    },
+    "Tavros": {
+      "airports": [
+        "Tavros International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Tavros Branch)",
+        "Tavros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tavros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tavros",
+        "Tavros National Museum & Arts",
+        "Greece Cultural Heritage Center in Tavros",
+        "Panoramic City Viewpoint - Tavros"
+      ]
+    },
+    "Thebes": {
+      "airports": [
+        "Thebes International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Thebes Branch)",
+        "Thebes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thebes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thebes",
+        "Thebes National Museum & Arts",
+        "Greece Cultural Heritage Center in Thebes",
+        "Panoramic City Viewpoint - Thebes"
+      ]
+    },
+    "Thermi": {
+      "airports": [
+        "Thermi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Thermi Branch)",
+        "Thermi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thermi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thermi",
+        "Thermi National Museum & Arts",
+        "Greece Cultural Heritage Center in Thermi",
+        "Panoramic City Viewpoint - Thermi"
+      ]
+    },
+    "Thessaloniki": {
+      "airports": [
+        "Thessaloniki Macedonia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Thessaloniki Branch)",
+        "Thessaloniki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thessaloniki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thessaloniki",
+        "Thessaloniki National Museum & Arts",
+        "Greece Cultural Heritage Center in Thessaloniki",
+        "Panoramic City Viewpoint - Thessaloniki"
+      ]
+    },
+    "Tinos": {
+      "airports": [
+        "Tinos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Tinos Branch)",
+        "Tinos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tinos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tinos",
+        "Tinos National Museum & Arts",
+        "Greece Cultural Heritage Center in Tinos",
+        "Panoramic City Viewpoint - Tinos"
+      ]
+    },
+    "Trikala": {
+      "airports": [
+        "Trikala International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Trikala Branch)",
+        "Trikala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trikala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trikala",
+        "Trikala National Museum & Arts",
+        "Greece Cultural Heritage Center in Trikala",
+        "Panoramic City Viewpoint - Trikala"
+      ]
+    },
+    "Tripoli": {
+      "airports": [
+        "Tripoli International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Tripoli Branch)",
+        "Tripoli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tripoli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tripoli",
+        "Tripoli National Museum & Arts",
+        "Greece Cultural Heritage Center in Tripoli",
+        "Panoramic City Viewpoint - Tripoli"
+      ]
+    },
+    "Vari": {
+      "airports": [
+        "Vari International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Vari Branch)",
+        "Vari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vari",
+        "Vari National Museum & Arts",
+        "Greece Cultural Heritage Center in Vari",
+        "Panoramic City Viewpoint - Vari"
+      ]
+    },
+    "Varkiza": {
+      "airports": [
+        "Varkiza International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Varkiza Branch)",
+        "Varkiza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varkiza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varkiza",
+        "Varkiza National Museum & Arts",
+        "Greece Cultural Heritage Center in Varkiza",
+        "Panoramic City Viewpoint - Varkiza"
+      ]
+    },
+    "Vergina": {
+      "airports": [
+        "Vergina International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Vergina Branch)",
+        "Vergina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vergina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vergina",
+        "Vergina National Museum & Arts",
+        "Greece Cultural Heritage Center in Vergina",
+        "Panoramic City Viewpoint - Vergina"
+      ]
+    },
+    "Veroia": {
+      "airports": [
+        "Veroia International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Veroia Branch)",
+        "Veroia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veroia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veroia",
+        "Veroia National Museum & Arts",
+        "Greece Cultural Heritage Center in Veroia",
+        "Panoramic City Viewpoint - Veroia"
+      ]
+    },
+    "Volos": {
+      "airports": [
+        "Volos International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Volos Branch)",
+        "Volos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Volos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Volos",
+        "Volos National Museum & Arts",
+        "Greece Cultural Heritage Center in Volos",
+        "Panoramic City Viewpoint - Volos"
+      ]
+    },
+    "Voula": {
+      "airports": [
+        "Voula International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Voula Branch)",
+        "Voula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Voula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Voula",
+        "Voula National Museum & Arts",
+        "Greece Cultural Heritage Center in Voula",
+        "Panoramic City Viewpoint - Voula"
+      ]
+    },
+    "Vouliagmeni": {
+      "airports": [
+        "Vouliagmeni International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Vouliagmeni Branch)",
+        "Vouliagmeni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vouliagmeni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vouliagmeni",
+        "Vouliagmeni National Museum & Arts",
+        "Greece Cultural Heritage Center in Vouliagmeni",
+        "Panoramic City Viewpoint - Vouliagmeni"
+      ]
+    },
+    "Xanthi": {
+      "airports": [
+        "Xanthi International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Xanthi Branch)",
+        "Xanthi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xanthi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xanthi",
+        "Xanthi National Museum & Arts",
+        "Greece Cultural Heritage Center in Xanthi",
+        "Panoramic City Viewpoint - Xanthi"
+      ]
+    },
+    "Xylokastro": {
+      "airports": [
+        "Xylokastro International Airport"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Xylokastro Branch)",
+        "Xylokastro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xylokastro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xylokastro",
+        "Xylokastro National Museum & Arts",
+        "Greece Cultural Heritage Center in Xylokastro",
+        "Panoramic City Viewpoint - Xylokastro"
+      ]
+    },
+    "Zakynthos": {
+      "airports": [
+        "Zakynthos International Airport Dionysios Solomos"
+      ],
+      "borders": [
+        "Greece Outbound Terminal (Zakynthos Branch)",
+        "Zakynthos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zakynthos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zakynthos",
+        "Zakynthos National Museum & Arts",
+        "Greece Cultural Heritage Center in Zakynthos",
+        "Panoramic City Viewpoint - Zakynthos"
+      ]
+    }
+  }
+}

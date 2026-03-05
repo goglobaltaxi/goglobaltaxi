@@ -1,0 +1,167 @@
+{
+  "country": "Guyana",
+  "iso2": "GY",
+  "iso3": "GUY",
+  "cities": {
+    "Barima-Waini": {
+      "airports": [
+        "Barima-Waini International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Barima-Waini Branch)",
+        "Barima-Waini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barima-Waini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barima-Waini",
+        "Barima-Waini National Museum & Arts",
+        "Guyana Cultural Heritage Center in Barima-Waini",
+        "Panoramic City Viewpoint - Barima-Waini"
+      ]
+    },
+    "Cuyuni-Mazaruni": {
+      "airports": [
+        "Cuyuni-Mazaruni International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Cuyuni-Mazaruni Branch)",
+        "Cuyuni-Mazaruni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cuyuni-Mazaruni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cuyuni-Mazaruni",
+        "Cuyuni-Mazaruni National Museum & Arts",
+        "Guyana Cultural Heritage Center in Cuyuni-Mazaruni",
+        "Panoramic City Viewpoint - Cuyuni-Mazaruni"
+      ]
+    },
+    "Demerara-Mahaica": {
+      "airports": [
+        "Demerara-Mahaica International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Demerara-Mahaica Branch)",
+        "Demerara-Mahaica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Demerara-Mahaica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Demerara-Mahaica",
+        "Demerara-Mahaica National Museum & Arts",
+        "Guyana Cultural Heritage Center in Demerara-Mahaica",
+        "Panoramic City Viewpoint - Demerara-Mahaica"
+      ]
+    },
+    "East Berbice-Corentyne": {
+      "airports": [
+        "East Berbice-Corentyne International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (East Berbice-Corentyne Branch)",
+        "East Berbice-Corentyne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from East Berbice-Corentyne"
+      ],
+      "touristSpots": [
+        "Historic Downtown East Berbice-Corentyne",
+        "East Berbice-Corentyne National Museum & Arts",
+        "Guyana Cultural Heritage Center in East Berbice-Corentyne",
+        "Panoramic City Viewpoint - East Berbice-Corentyne"
+      ]
+    },
+    "Essequibo Islands-West Demerara": {
+      "airports": [
+        "Essequibo Islands-West Demerara International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Essequibo Islands-West Demerara Branch)",
+        "Essequibo Islands-West Demerara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Essequibo Islands-West Demerara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Essequibo Islands-West Demerara",
+        "Essequibo Islands-West Demerara National Museum & Arts",
+        "Guyana Cultural Heritage Center in Essequibo Islands-West Demerara",
+        "Panoramic City Viewpoint - Essequibo Islands-West Demerara"
+      ]
+    },
+    "Mahaica-Berbice": {
+      "airports": [
+        "Mahaica-Berbice International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Mahaica-Berbice Branch)",
+        "Mahaica-Berbice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mahaica-Berbice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mahaica-Berbice",
+        "Mahaica-Berbice National Museum & Arts",
+        "Guyana Cultural Heritage Center in Mahaica-Berbice",
+        "Panoramic City Viewpoint - Mahaica-Berbice"
+      ]
+    },
+    "Pomeroon-Supenaam": {
+      "airports": [
+        "Pomeroon-Supenaam International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Pomeroon-Supenaam Branch)",
+        "Pomeroon-Supenaam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pomeroon-Supenaam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pomeroon-Supenaam",
+        "Pomeroon-Supenaam National Museum & Arts",
+        "Guyana Cultural Heritage Center in Pomeroon-Supenaam",
+        "Panoramic City Viewpoint - Pomeroon-Supenaam"
+      ]
+    },
+    "Potaro-Siparuni": {
+      "airports": [
+        "Potaro-Siparuni International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Potaro-Siparuni Branch)",
+        "Potaro-Siparuni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Potaro-Siparuni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Potaro-Siparuni",
+        "Potaro-Siparuni National Museum & Arts",
+        "Guyana Cultural Heritage Center in Potaro-Siparuni",
+        "Panoramic City Viewpoint - Potaro-Siparuni"
+      ]
+    },
+    "Upper Demerara-Berbice": {
+      "airports": [
+        "Upper Demerara-Berbice International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Upper Demerara-Berbice Branch)",
+        "Upper Demerara-Berbice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upper Demerara-Berbice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upper Demerara-Berbice",
+        "Upper Demerara-Berbice National Museum & Arts",
+        "Guyana Cultural Heritage Center in Upper Demerara-Berbice",
+        "Panoramic City Viewpoint - Upper Demerara-Berbice"
+      ]
+    },
+    "Upper Takutu-Upper Essequibo": {
+      "airports": [
+        "Upper Takutu-Upper Essequibo International Airport"
+      ],
+      "borders": [
+        "Guyana Outbound Terminal (Upper Takutu-Upper Essequibo Branch)",
+        "Upper Takutu-Upper Essequibo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upper Takutu-Upper Essequibo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upper Takutu-Upper Essequibo",
+        "Upper Takutu-Upper Essequibo National Museum & Arts",
+        "Guyana Cultural Heritage Center in Upper Takutu-Upper Essequibo",
+        "Panoramic City Viewpoint - Upper Takutu-Upper Essequibo"
+      ]
+    }
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "country": "Papua New Guinea",
+  "iso2": "PG",
+  "iso3": "PNG",
+  "cities": {
+    "Aitape": {
+      "airports": [
+        "Aitape International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Aitape Branch)",
+        "Aitape Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aitape"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aitape",
+        "Aitape National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Aitape",
+        "Panoramic City Viewpoint - Aitape"
+      ]
+    },
+    "Arawa": {
+      "airports": [
+        "Arawa International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Arawa Branch)",
+        "Arawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arawa",
+        "Arawa National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Arawa",
+        "Panoramic City Viewpoint - Arawa"
+      ]
+    },
+    "Daru": {
+      "airports": [
+        "Daru Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Daru Branch)",
+        "Daru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daru",
+        "Daru National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Daru",
+        "Panoramic City Viewpoint - Daru"
+      ]
+    },
+    "Goroka": {
+      "airports": [
+        "Goroka Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Goroka Branch)",
+        "Goroka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goroka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goroka",
+        "Goroka National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Goroka",
+        "Panoramic City Viewpoint - Goroka"
+      ]
+    },
+    "Kavieng": {
+      "airports": [
+        "Kavieng Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kavieng Branch)",
+        "Kavieng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kavieng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kavieng",
+        "Kavieng National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kavieng",
+        "Panoramic City Viewpoint - Kavieng"
+      ]
+    },
+    "Kerema": {
+      "airports": [
+        "Kerema Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kerema Branch)",
+        "Kerema Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerema"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerema",
+        "Kerema National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kerema",
+        "Panoramic City Viewpoint - Kerema"
+      ]
+    },
+    "Kikori": {
+      "airports": [
+        "Kikori International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kikori Branch)",
+        "Kikori Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kikori"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kikori",
+        "Kikori National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kikori",
+        "Panoramic City Viewpoint - Kikori"
+      ]
+    },
+    "Kimbe": {
+      "airports": [
+        "Hoskins Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kimbe Branch)",
+        "Kimbe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kimbe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kimbe",
+        "Kimbe National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kimbe",
+        "Panoramic City Viewpoint - Kimbe"
+      ]
+    },
+    "Kiunga": {
+      "airports": [
+        "Kiunga International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kiunga Branch)",
+        "Kiunga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiunga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiunga",
+        "Kiunga National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kiunga",
+        "Panoramic City Viewpoint - Kiunga"
+      ]
+    },
+    "Kokopo": {
+      "airports": [
+        "Tokua Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kokopo Branch)",
+        "Kokopo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kokopo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kokopo",
+        "Kokopo National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kokopo",
+        "Panoramic City Viewpoint - Kokopo"
+      ]
+    },
+    "Kundiawa": {
+      "airports": [
+        "Chimbu Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kundiawa Branch)",
+        "Kundiawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kundiawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kundiawa",
+        "Kundiawa National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kundiawa",
+        "Panoramic City Viewpoint - Kundiawa"
+      ]
+    },
+    "Kupano": {
+      "airports": [
+        "Kupano International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Kupano Branch)",
+        "Kupano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kupano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kupano",
+        "Kupano National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Kupano",
+        "Panoramic City Viewpoint - Kupano"
+      ]
+    },
+    "Lae": {
+      "airports": [
+        "Nadzab Tomodachi International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Lae Branch)",
+        "Lae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lae",
+        "Lae National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Lae",
+        "Panoramic City Viewpoint - Lae"
+      ]
+    },
+    "Lorengau": {
+      "airports": [
+        "Lorengau International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Lorengau Branch)",
+        "Lorengau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lorengau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lorengau",
+        "Lorengau National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Lorengau",
+        "Panoramic City Viewpoint - Lorengau"
+      ]
+    },
+    "Madang": {
+      "airports": [
+        "Madang Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Madang Branch)",
+        "Madang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madang",
+        "Madang National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Madang",
+        "Panoramic City Viewpoint - Madang"
+      ]
+    },
+    "Mendi": {
+      "airports": [
+        "Mendi Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Mendi Branch)",
+        "Mendi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mendi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mendi",
+        "Mendi National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Mendi",
+        "Panoramic City Viewpoint - Mendi"
+      ]
+    },
+    "Mount Hagen": {
+      "airports": [
+        "Mount Hagen Kagamuga Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Mount Hagen Branch)",
+        "Mount Hagen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mount Hagen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mount Hagen",
+        "Mount Hagen National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Mount Hagen",
+        "Panoramic City Viewpoint - Mount Hagen"
+      ]
+    },
+    "Namatanai": {
+      "airports": [
+        "Namatanai International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Namatanai Branch)",
+        "Namatanai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namatanai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namatanai",
+        "Namatanai National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Namatanai",
+        "Panoramic City Viewpoint - Namatanai"
+      ]
+    },
+    "Nambaga": {
+      "airports": [
+        "Nambaga International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Nambaga Branch)",
+        "Nambaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nambaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nambaga",
+        "Nambaga National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Nambaga",
+        "Panoramic City Viewpoint - Nambaga"
+      ]
+    },
+    "Paivara": {
+      "airports": [
+        "Paivara International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Paivara Branch)",
+        "Paivara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paivara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paivara",
+        "Paivara National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Paivara",
+        "Panoramic City Viewpoint - Paivara"
+      ]
+    },
+    "Pongani": {
+      "airports": [
+        "Pongani International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Pongani Branch)",
+        "Pongani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pongani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pongani",
+        "Pongani National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Pongani",
+        "Panoramic City Viewpoint - Pongani"
+      ]
+    },
+    "Popondetta": {
+      "airports": [
+        "Girua Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Popondetta Branch)",
+        "Popondetta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Popondetta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Popondetta",
+        "Popondetta National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Popondetta",
+        "Panoramic City Viewpoint - Popondetta"
+      ]
+    },
+    "Port Moresby": {
+      "airports": [
+        "Port Moresby Jacksons International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Port Moresby Branch)",
+        "Port Moresby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Moresby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Moresby",
+        "Port Moresby National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Port Moresby",
+        "Panoramic City Viewpoint - Port Moresby"
+      ]
+    },
+    "Vanimo": {
+      "airports": [
+        "Vanimo Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Vanimo Branch)",
+        "Vanimo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vanimo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vanimo",
+        "Vanimo National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Vanimo",
+        "Panoramic City Viewpoint - Vanimo"
+      ]
+    },
+    "Wabag": {
+      "airports": [
+        "Wabag International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Wabag Branch)",
+        "Wabag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wabag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wabag",
+        "Wabag National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Wabag",
+        "Panoramic City Viewpoint - Wabag"
+      ]
+    },
+    "Waigani": {
+      "airports": [
+        "Waigani International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Waigani Branch)",
+        "Waigani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waigani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waigani",
+        "Waigani National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Waigani",
+        "Panoramic City Viewpoint - Waigani"
+      ]
+    },
+    "Wewak": {
+      "airports": [
+        "Wewak International Airport"
+      ],
+      "borders": [
+        "Papua New Guinea Outbound Terminal (Wewak Branch)",
+        "Wewak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wewak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wewak",
+        "Wewak National Museum & Arts",
+        "Papua New Guinea Cultural Heritage Center in Wewak",
+        "Panoramic City Viewpoint - Wewak"
+      ]
+    }
+  }
+}

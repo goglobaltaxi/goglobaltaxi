@@ -1,0 +1,55 @@
+{
+  "country": "Comoros",
+  "iso2": "KM",
+  "iso3": "COM",
+  "cities": {
+    "Grande Comore (Njazidja)": {
+      "airports": [
+        "Grande Comore (Njazidja) International Airport"
+      ],
+      "borders": [
+        "Comoros Outbound Terminal (Grande Comore (Njazidja) Branch)",
+        "Grande Comore (Njazidja) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grande Comore (Njazidja)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grande Comore (Njazidja)",
+        "Grande Comore (Njazidja) National Museum & Arts",
+        "Comoros Cultural Heritage Center in Grande Comore (Njazidja)",
+        "Panoramic City Viewpoint - Grande Comore (Njazidja)"
+      ]
+    },
+    "Anjouan (Nzwani)": {
+      "airports": [
+        "Anjouan (Nzwani) International Airport"
+      ],
+      "borders": [
+        "Comoros Outbound Terminal (Anjouan (Nzwani) Branch)",
+        "Anjouan (Nzwani) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anjouan (Nzwani)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anjouan (Nzwani)",
+        "Anjouan (Nzwani) National Museum & Arts",
+        "Comoros Cultural Heritage Center in Anjouan (Nzwani)",
+        "Panoramic City Viewpoint - Anjouan (Nzwani)"
+      ]
+    },
+    "Moheli (Mwali)": {
+      "airports": [
+        "Moheli (Mwali) International Airport"
+      ],
+      "borders": [
+        "Comoros Outbound Terminal (Moheli (Mwali) Branch)",
+        "Moheli (Mwali) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moheli (Mwali)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moheli (Mwali)",
+        "Moheli (Mwali) National Museum & Arts",
+        "Comoros Cultural Heritage Center in Moheli (Mwali)",
+        "Panoramic City Viewpoint - Moheli (Mwali)"
+      ]
+    }
+  }
+}

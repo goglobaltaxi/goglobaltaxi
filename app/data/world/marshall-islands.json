@@ -1,0 +1,247 @@
+{
+  "country": "Marshall Islands",
+  "iso2": "MH",
+  "iso3": "MHL",
+  "cities": {
+    "Majuro": {
+      "airports": [
+        "Majuro International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Majuro Branch)",
+        "Majuro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Majuro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Majuro",
+        "Majuro National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Majuro",
+        "Panoramic City Viewpoint - Majuro"
+      ]
+    },
+    "Ebaye": {
+      "airports": [
+        "Ebaye International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Ebaye Branch)",
+        "Ebaye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ebaye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ebaye",
+        "Ebaye National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Ebaye",
+        "Panoramic City Viewpoint - Ebaye"
+      ]
+    },
+    "Arno": {
+      "airports": [
+        "Arno International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Arno Branch)",
+        "Arno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arno",
+        "Arno National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Arno",
+        "Panoramic City Viewpoint - Arno"
+      ]
+    },
+    "Jabor": {
+      "airports": [
+        "Jabor International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Jabor Branch)",
+        "Jabor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jabor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jabor",
+        "Jabor National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Jabor",
+        "Panoramic City Viewpoint - Jabor"
+      ]
+    },
+    "Wotje": {
+      "airports": [
+        "Wotje International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Wotje Branch)",
+        "Wotje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wotje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wotje",
+        "Wotje National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Wotje",
+        "Panoramic City Viewpoint - Wotje"
+      ]
+    },
+    "Mili": {
+      "airports": [
+        "Mili International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Mili Branch)",
+        "Mili Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mili"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mili",
+        "Mili National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Mili",
+        "Panoramic City Viewpoint - Mili"
+      ]
+    },
+    "Namdrik": {
+      "airports": [
+        "Namdrik International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Namdrik Branch)",
+        "Namdrik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namdrik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namdrik",
+        "Namdrik National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Namdrik",
+        "Panoramic City Viewpoint - Namdrik"
+      ]
+    },
+    "Ebon": {
+      "airports": [
+        "Ebon International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Ebon Branch)",
+        "Ebon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ebon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ebon",
+        "Ebon National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Ebon",
+        "Panoramic City Viewpoint - Ebon"
+      ]
+    },
+    "Kili": {
+      "airports": [
+        "Kili International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Kili Branch)",
+        "Kili Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kili"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kili",
+        "Kili National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Kili",
+        "Panoramic City Viewpoint - Kili"
+      ]
+    },
+    "Likiep": {
+      "airports": [
+        "Likiep International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Likiep Branch)",
+        "Likiep Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Likiep"
+      ],
+      "touristSpots": [
+        "Historic Downtown Likiep",
+        "Likiep National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Likiep",
+        "Panoramic City Viewpoint - Likiep"
+      ]
+    },
+    "Ailuk": {
+      "airports": [
+        "Ailuk International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Ailuk Branch)",
+        "Ailuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ailuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ailuk",
+        "Ailuk National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Ailuk",
+        "Panoramic City Viewpoint - Ailuk"
+      ]
+    },
+    "Ujae": {
+      "airports": [
+        "Ujae International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Ujae Branch)",
+        "Ujae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ujae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ujae",
+        "Ujae National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Ujae",
+        "Panoramic City Viewpoint - Ujae"
+      ]
+    },
+    "Laura": {
+      "airports": [
+        "Laura International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Laura Branch)",
+        "Laura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laura",
+        "Laura National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Laura",
+        "Panoramic City Viewpoint - Laura"
+      ]
+    },
+    "Rairok": {
+      "airports": [
+        "Rairok International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Rairok Branch)",
+        "Rairok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rairok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rairok",
+        "Rairok National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Rairok",
+        "Panoramic City Viewpoint - Rairok"
+      ]
+    },
+    "Delap-Uliga-Djarrit": {
+      "airports": [
+        "Delap-Uliga-Djarrit International Airport"
+      ],
+      "borders": [
+        "Marshall Islands Outbound Terminal (Delap-Uliga-Djarrit Branch)",
+        "Delap-Uliga-Djarrit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delap-Uliga-Djarrit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delap-Uliga-Djarrit",
+        "Delap-Uliga-Djarrit National Museum & Arts",
+        "Marshall Islands Cultural Heritage Center in Delap-Uliga-Djarrit",
+        "Panoramic City Viewpoint - Delap-Uliga-Djarrit"
+      ]
+    }
+  }
+}

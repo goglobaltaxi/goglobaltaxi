@@ -1,0 +1,632 @@
+{
+  "country": "Egypt",
+  "iso2": "EG",
+  "iso3": "EGY",
+  "cities": {
+    "Abu Hammad": {
+      "airports": [
+        "Abu Hammad International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Abu Hammad Branch)",
+        "Abu Hammad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abu Hammad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abu Hammad",
+        "Abu Hammad National Museum & Arts",
+        "Egypt Cultural Heritage Center in Abu Hammad",
+        "Panoramic City Viewpoint - Abu Hammad"
+      ]
+    },
+    "Al Mahallah al Kubra": {
+      "airports": [
+        "Al Mahallah al Kubra International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Al Mahallah al Kubra Branch)",
+        "Al Mahallah al Kubra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Mahallah al Kubra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Mahallah al Kubra",
+        "Al Mahallah al Kubra National Museum & Arts",
+        "Egypt Cultural Heritage Center in Al Mahallah al Kubra",
+        "Panoramic City Viewpoint - Al Mahallah al Kubra"
+      ]
+    },
+    "Al Mansurah": {
+      "airports": [
+        "Al Mansurah Airbase"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Al Mansurah Branch)",
+        "Al Mansurah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Mansurah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Mansurah",
+        "Al Mansurah National Museum & Arts",
+        "Egypt Cultural Heritage Center in Al Mansurah",
+        "Panoramic City Viewpoint - Al Mansurah"
+      ]
+    },
+    "Al Marj": {
+      "airports": [
+        "Al Marj International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Al Marj Branch)",
+        "Al Marj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Marj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Marj",
+        "Al Marj National Museum & Arts",
+        "Egypt Cultural Heritage Center in Al Marj",
+        "Panoramic City Viewpoint - Al Marj"
+      ]
+    },
+    "Alexandria": {
+      "airports": [
+        "Alexandria International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Alexandria Branch)",
+        "Alexandria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alexandria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alexandria",
+        "Alexandria National Museum & Arts",
+        "Egypt Cultural Heritage Center in Alexandria",
+        "Panoramic City Viewpoint - Alexandria"
+      ]
+    },
+    "Almazah": {
+      "airports": [
+        "Almazah International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Almazah Branch)",
+        "Almazah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Almazah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Almazah",
+        "Almazah National Museum & Arts",
+        "Egypt Cultural Heritage Center in Almazah",
+        "Panoramic City Viewpoint - Almazah"
+      ]
+    },
+    "Ar Rawdah": {
+      "airports": [
+        "Ar Rawdah International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Ar Rawdah Branch)",
+        "Ar Rawdah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Rawdah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Rawdah",
+        "Ar Rawdah National Museum & Arts",
+        "Egypt Cultural Heritage Center in Ar Rawdah",
+        "Panoramic City Viewpoint - Ar Rawdah"
+      ]
+    },
+    "Assiut": {
+      "airports": [
+        "Assiut International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Assiut Branch)",
+        "Assiut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Assiut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Assiut",
+        "Assiut National Museum & Arts",
+        "Egypt Cultural Heritage Center in Assiut",
+        "Panoramic City Viewpoint - Assiut"
+      ]
+    },
+    "Az Zamalik": {
+      "airports": [
+        "Az Zamalik International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Az Zamalik Branch)",
+        "Az Zamalik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Az Zamalik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Az Zamalik",
+        "Az Zamalik National Museum & Arts",
+        "Egypt Cultural Heritage Center in Az Zamalik",
+        "Panoramic City Viewpoint - Az Zamalik"
+      ]
+    },
+    "Badr": {
+      "airports": [
+        "Badr International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Badr Branch)",
+        "Badr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Badr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Badr",
+        "Badr National Museum & Arts",
+        "Egypt Cultural Heritage Center in Badr",
+        "Panoramic City Viewpoint - Badr"
+      ]
+    },
+    "Banha": {
+      "airports": [
+        "Banha International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Banha Branch)",
+        "Banha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banha",
+        "Banha National Museum & Arts",
+        "Egypt Cultural Heritage Center in Banha",
+        "Panoramic City Viewpoint - Banha"
+      ]
+    },
+    "Bani Suwayf": {
+      "airports": [
+        "Bani Suwayf International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Bani Suwayf Branch)",
+        "Bani Suwayf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bani Suwayf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bani Suwayf",
+        "Bani Suwayf National Museum & Arts",
+        "Egypt Cultural Heritage Center in Bani Suwayf",
+        "Panoramic City Viewpoint - Bani Suwayf"
+      ]
+    },
+    "Cairo": {
+      "airports": [
+        "Cairo International Airport",
+        "Cairo West Air Base"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Cairo Branch)",
+        "Cairo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cairo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cairo",
+        "Cairo National Museum & Arts",
+        "Egypt Cultural Heritage Center in Cairo",
+        "Panoramic City Viewpoint - Cairo"
+      ]
+    },
+    "Damietta": {
+      "airports": [
+        "Damietta International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Damietta Branch)",
+        "Damietta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Damietta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Damietta",
+        "Damietta National Museum & Arts",
+        "Egypt Cultural Heritage Center in Damietta",
+        "Panoramic City Viewpoint - Damietta"
+      ]
+    },
+    "Faraskur": {
+      "airports": [
+        "Faraskur International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Faraskur Branch)",
+        "Faraskur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Faraskur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Faraskur",
+        "Faraskur National Museum & Arts",
+        "Egypt Cultural Heritage Center in Faraskur",
+        "Panoramic City Viewpoint - Faraskur"
+      ]
+    },
+    "Flaminj": {
+      "airports": [
+        "Flaminj International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Flaminj Branch)",
+        "Flaminj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Flaminj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Flaminj",
+        "Flaminj National Museum & Arts",
+        "Egypt Cultural Heritage Center in Flaminj",
+        "Panoramic City Viewpoint - Flaminj"
+      ]
+    },
+    "Giza": {
+      "airports": [
+        "Giza International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Giza Branch)",
+        "Giza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giza",
+        "Giza National Museum & Arts",
+        "Egypt Cultural Heritage Center in Giza",
+        "Panoramic City Viewpoint - Giza"
+      ]
+    },
+    "Heliopolis": {
+      "airports": [
+        "Heliopolis International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Heliopolis Branch)",
+        "Heliopolis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heliopolis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heliopolis",
+        "Heliopolis National Museum & Arts",
+        "Egypt Cultural Heritage Center in Heliopolis",
+        "Panoramic City Viewpoint - Heliopolis"
+      ]
+    },
+    "Helwan": {
+      "airports": [
+        "Helwan International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Helwan Branch)",
+        "Helwan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Helwan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Helwan",
+        "Helwan National Museum & Arts",
+        "Egypt Cultural Heritage Center in Helwan",
+        "Panoramic City Viewpoint - Helwan"
+      ]
+    },
+    "Hurghada": {
+      "airports": [
+        "Hurghada International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Hurghada Branch)",
+        "Hurghada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hurghada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hurghada",
+        "Hurghada National Museum & Arts",
+        "Egypt Cultural Heritage Center in Hurghada",
+        "Panoramic City Viewpoint - Hurghada"
+      ]
+    },
+    "Ismailia": {
+      "airports": [
+        "Ismailia Air Base"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Ismailia Branch)",
+        "Ismailia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ismailia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ismailia",
+        "Ismailia National Museum & Arts",
+        "Egypt Cultural Heritage Center in Ismailia",
+        "Panoramic City Viewpoint - Ismailia"
+      ]
+    },
+    "Kafr ash Shaykh": {
+      "airports": [
+        "Kafr ash Shaykh International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Kafr ash Shaykh Branch)",
+        "Kafr ash Shaykh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kafr ash Shaykh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kafr ash Shaykh",
+        "Kafr ash Shaykh National Museum & Arts",
+        "Egypt Cultural Heritage Center in Kafr ash Shaykh",
+        "Panoramic City Viewpoint - Kafr ash Shaykh"
+      ]
+    },
+    "Luxor": {
+      "airports": [
+        "Luxor International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Luxor Branch)",
+        "Luxor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luxor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luxor",
+        "Luxor National Museum & Arts",
+        "Egypt Cultural Heritage Center in Luxor",
+        "Panoramic City Viewpoint - Luxor"
+      ]
+    },
+    "Madinat an Nasr": {
+      "airports": [
+        "Madinat an Nasr International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Madinat an Nasr Branch)",
+        "Madinat an Nasr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat an Nasr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat an Nasr",
+        "Madinat an Nasr National Museum & Arts",
+        "Egypt Cultural Heritage Center in Madinat an Nasr",
+        "Panoramic City Viewpoint - Madinat an Nasr"
+      ]
+    },
+    "Madinat as Sadis min Uktubar": {
+      "airports": [
+        "Madinat as Sadis min Uktubar International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Madinat as Sadis min Uktubar Branch)",
+        "Madinat as Sadis min Uktubar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat as Sadis min Uktubar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat as Sadis min Uktubar",
+        "Madinat as Sadis min Uktubar National Museum & Arts",
+        "Egypt Cultural Heritage Center in Madinat as Sadis min Uktubar",
+        "Panoramic City Viewpoint - Madinat as Sadis min Uktubar"
+      ]
+    },
+    "Minya": {
+      "airports": [
+        "Minya International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Minya Branch)",
+        "Minya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minya",
+        "Minya National Museum & Arts",
+        "Egypt Cultural Heritage Center in Minya",
+        "Panoramic City Viewpoint - Minya"
+      ]
+    },
+    "Nasr": {
+      "airports": [
+        "Nasr International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Nasr Branch)",
+        "Nasr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nasr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nasr",
+        "Nasr National Museum & Arts",
+        "Egypt Cultural Heritage Center in Nasr",
+        "Panoramic City Viewpoint - Nasr"
+      ]
+    },
+    "New Cairo": {
+      "airports": [
+        "Capital International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (New Cairo Branch)",
+        "New Cairo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Cairo"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Cairo",
+        "New Cairo National Museum & Arts",
+        "Egypt Cultural Heritage Center in New Cairo",
+        "Panoramic City Viewpoint - New Cairo"
+      ]
+    },
+    "Port Said": {
+      "airports": [
+        "Port Said International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Port Said Branch)",
+        "Port Said Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Said"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Said",
+        "Port Said National Museum & Arts",
+        "Egypt Cultural Heritage Center in Port Said",
+        "Panoramic City Viewpoint - Port Said"
+      ]
+    },
+    "Rafah": {
+      "airports": [
+        "Rafah International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Rafah Branch)",
+        "Rafah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rafah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rafah",
+        "Rafah National Museum & Arts",
+        "Egypt Cultural Heritage Center in Rafah",
+        "Panoramic City Viewpoint - Rafah"
+      ]
+    },
+    "Ramsis": {
+      "airports": [
+        "Ramsis International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Ramsis Branch)",
+        "Ramsis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ramsis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ramsis",
+        "Ramsis National Museum & Arts",
+        "Egypt Cultural Heritage Center in Ramsis",
+        "Panoramic City Viewpoint - Ramsis"
+      ]
+    },
+    "Sadat": {
+      "airports": [
+        "Sadat International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Sadat Branch)",
+        "Sadat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sadat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sadat",
+        "Sadat National Museum & Arts",
+        "Egypt Cultural Heritage Center in Sadat",
+        "Panoramic City Viewpoint - Sadat"
+      ]
+    },
+    "Shirbin": {
+      "airports": [
+        "Shirbin International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Shirbin Branch)",
+        "Shirbin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shirbin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shirbin",
+        "Shirbin National Museum & Arts",
+        "Egypt Cultural Heritage Center in Shirbin",
+        "Panoramic City Viewpoint - Shirbin"
+      ]
+    },
+    "Shubra": {
+      "airports": [
+        "Shubra International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Shubra Branch)",
+        "Shubra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shubra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shubra",
+        "Shubra National Museum & Arts",
+        "Egypt Cultural Heritage Center in Shubra",
+        "Panoramic City Viewpoint - Shubra"
+      ]
+    },
+    "Sohag": {
+      "airports": [
+        "Sohag International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Sohag Branch)",
+        "Sohag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sohag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sohag",
+        "Sohag National Museum & Arts",
+        "Egypt Cultural Heritage Center in Sohag",
+        "Panoramic City Viewpoint - Sohag"
+      ]
+    },
+    "Suez": {
+      "airports": [
+        "Suez International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Suez Branch)",
+        "Suez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suez",
+        "Suez National Museum & Arts",
+        "Egypt Cultural Heritage Center in Suez",
+        "Panoramic City Viewpoint - Suez"
+      ]
+    },
+    "Tanta": {
+      "airports": [
+        "Birma Air Base"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Tanta Branch)",
+        "Tanta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanta",
+        "Tanta National Museum & Arts",
+        "Egypt Cultural Heritage Center in Tanta",
+        "Panoramic City Viewpoint - Tanta"
+      ]
+    },
+    "Toukh": {
+      "airports": [
+        "Toukh International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Toukh Branch)",
+        "Toukh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toukh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toukh",
+        "Toukh National Museum & Arts",
+        "Egypt Cultural Heritage Center in Toukh",
+        "Panoramic City Viewpoint - Toukh"
+      ]
+    },
+    "Zagazig": {
+      "airports": [
+        "Zagazig International Airport"
+      ],
+      "borders": [
+        "Egypt Outbound Terminal (Zagazig Branch)",
+        "Zagazig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zagazig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zagazig",
+        "Zagazig National Museum & Arts",
+        "Egypt Cultural Heritage Center in Zagazig",
+        "Panoramic City Viewpoint - Zagazig"
+      ]
+    }
+  }
+}

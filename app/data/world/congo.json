@@ -1,0 +1,87 @@
+{
+  "country": "Congo",
+  "iso2": "CG",
+  "iso3": "COG",
+  "cities": {
+    "Banana": {
+      "airports": [
+        "Banana International Airport"
+      ],
+      "borders": [
+        "Congo Outbound Terminal (Banana Branch)",
+        "Banana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banana",
+        "Banana National Museum & Arts",
+        "Congo Cultural Heritage Center in Banana",
+        "Panoramic City Viewpoint - Banana"
+      ]
+    },
+    "Goma": {
+      "airports": [
+        "Goma International Airport"
+      ],
+      "borders": [
+        "Congo Outbound Terminal (Goma Branch)",
+        "Goma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goma",
+        "Goma National Museum & Arts",
+        "Congo Cultural Heritage Center in Goma",
+        "Panoramic City Viewpoint - Goma"
+      ]
+    },
+    "Kinshasa": {
+      "airports": [
+        "Kinshasa International Airport"
+      ],
+      "borders": [
+        "Congo Outbound Terminal (Kinshasa Branch)",
+        "Kinshasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kinshasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kinshasa",
+        "Kinshasa National Museum & Arts",
+        "Congo Cultural Heritage Center in Kinshasa",
+        "Panoramic City Viewpoint - Kinshasa"
+      ]
+    },
+    "Likasi": {
+      "airports": [
+        "Likasi International Airport"
+      ],
+      "borders": [
+        "Congo Outbound Terminal (Likasi Branch)",
+        "Likasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Likasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Likasi",
+        "Likasi National Museum & Arts",
+        "Congo Cultural Heritage Center in Likasi",
+        "Panoramic City Viewpoint - Likasi"
+      ]
+    },
+    "Lubumbashi": {
+      "airports": [
+        "Lubumbashi International Airport"
+      ],
+      "borders": [
+        "Congo Outbound Terminal (Lubumbashi Branch)",
+        "Lubumbashi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubumbashi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubumbashi",
+        "Lubumbashi National Museum & Arts",
+        "Congo Cultural Heritage Center in Lubumbashi",
+        "Panoramic City Viewpoint - Lubumbashi"
+      ]
+    }
+  }
+}

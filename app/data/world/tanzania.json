@@ -1,0 +1,168 @@
+{
+  "country": "Tanzania",
+  "iso2": "TZ",
+  "iso3": "TZA",
+  "cities": {
+    "Arusha": {
+      "airports": [
+        "Arusha Airport",
+        "Kilimanjaro International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Arusha Branch)",
+        "Arusha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arusha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arusha",
+        "Arusha National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Arusha",
+        "Panoramic City Viewpoint - Arusha"
+      ]
+    },
+    "Bukoba": {
+      "airports": [
+        "Bukoba International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Bukoba Branch)",
+        "Bukoba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukoba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukoba",
+        "Bukoba National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Bukoba",
+        "Panoramic City Viewpoint - Bukoba"
+      ]
+    },
+    "Dar es Salaam": {
+      "airports": [
+        "Julius Nyerere International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Dar es Salaam Branch)",
+        "Dar es Salaam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dar es Salaam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dar es Salaam",
+        "Dar es Salaam National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Dar es Salaam",
+        "Panoramic City Viewpoint - Dar es Salaam"
+      ]
+    },
+    "Dodoma": {
+      "airports": [
+        "Dodoma Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Dodoma Branch)",
+        "Dodoma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dodoma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dodoma",
+        "Dodoma National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Dodoma",
+        "Panoramic City Viewpoint - Dodoma"
+      ]
+    },
+    "Morogoro": {
+      "airports": [
+        "Morogoro International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Morogoro Branch)",
+        "Morogoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morogoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morogoro",
+        "Morogoro National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Morogoro",
+        "Panoramic City Viewpoint - Morogoro"
+      ]
+    },
+    "Mwanza": {
+      "airports": [
+        "Mwanza International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Mwanza Branch)",
+        "Mwanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mwanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mwanza",
+        "Mwanza National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Mwanza",
+        "Panoramic City Viewpoint - Mwanza"
+      ]
+    },
+    "Njombe": {
+      "airports": [
+        "Njombe International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Njombe Branch)",
+        "Njombe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Njombe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Njombe",
+        "Njombe National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Njombe",
+        "Panoramic City Viewpoint - Njombe"
+      ]
+    },
+    "Raha": {
+      "airports": [
+        "Raha International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Raha Branch)",
+        "Raha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Raha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Raha",
+        "Raha National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Raha",
+        "Panoramic City Viewpoint - Raha"
+      ]
+    },
+    "Tanga": {
+      "airports": [
+        "Tanga Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Tanga Branch)",
+        "Tanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanga",
+        "Tanga National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Tanga",
+        "Panoramic City Viewpoint - Tanga"
+      ]
+    },
+    "Zanzibar": {
+      "airports": [
+        "Abeid Amani Karume International Airport"
+      ],
+      "borders": [
+        "Tanzania Outbound Terminal (Zanzibar Branch)",
+        "Zanzibar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zanzibar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zanzibar",
+        "Zanzibar National Museum & Arts",
+        "Tanzania Cultural Heritage Center in Zanzibar",
+        "Panoramic City Viewpoint - Zanzibar"
+      ]
+    }
+  }
+}

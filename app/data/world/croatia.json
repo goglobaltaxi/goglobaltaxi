@@ -1,0 +1,2263 @@
+{
+  "country": "Croatia",
+  "iso2": "HR",
+  "iso3": "HRV",
+  "cities": {
+    "Antunovac": {
+      "airports": [
+        "Antunovac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Antunovac Branch)",
+        "Antunovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antunovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antunovac",
+        "Antunovac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Antunovac",
+        "Panoramic City Viewpoint - Antunovac"
+      ]
+    },
+    "Baska": {
+      "airports": [
+        "Baska International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Baska Branch)",
+        "Baska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baska",
+        "Baska National Museum & Arts",
+        "Croatia Cultural Heritage Center in Baska",
+        "Panoramic City Viewpoint - Baska"
+      ]
+    },
+    "Baska Voda": {
+      "airports": [
+        "Baska Voda International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Baska Voda Branch)",
+        "Baska Voda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baska Voda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baska Voda",
+        "Baska Voda National Museum & Arts",
+        "Croatia Cultural Heritage Center in Baska Voda",
+        "Panoramic City Viewpoint - Baska Voda"
+      ]
+    },
+    "Bedekovcina": {
+      "airports": [
+        "Bedekovcina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bedekovcina Branch)",
+        "Bedekovcina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bedekovcina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bedekovcina",
+        "Bedekovcina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bedekovcina",
+        "Panoramic City Viewpoint - Bedekovcina"
+      ]
+    },
+    "Bestovje": {
+      "airports": [
+        "Bestovje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bestovje Branch)",
+        "Bestovje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bestovje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bestovje",
+        "Bestovje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bestovje",
+        "Panoramic City Viewpoint - Bestovje"
+      ]
+    },
+    "Betina": {
+      "airports": [
+        "Betina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Betina Branch)",
+        "Betina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Betina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Betina",
+        "Betina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Betina",
+        "Panoramic City Viewpoint - Betina"
+      ]
+    },
+    "Bibinje": {
+      "airports": [
+        "Bibinje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bibinje Branch)",
+        "Bibinje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bibinje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bibinje",
+        "Bibinje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bibinje",
+        "Panoramic City Viewpoint - Bibinje"
+      ]
+    },
+    "Bizovac": {
+      "airports": [
+        "Bizovac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bizovac Branch)",
+        "Bizovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bizovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bizovac",
+        "Bizovac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bizovac",
+        "Panoramic City Viewpoint - Bizovac"
+      ]
+    },
+    "Bjelovar": {
+      "airports": [
+        "Bjelovar International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bjelovar Branch)",
+        "Bjelovar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bjelovar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bjelovar",
+        "Bjelovar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bjelovar",
+        "Panoramic City Viewpoint - Bjelovar"
+      ]
+    },
+    "Bracevci": {
+      "airports": [
+        "Bracevci International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bracevci Branch)",
+        "Bracevci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bracevci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bracevci",
+        "Bracevci National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bracevci",
+        "Panoramic City Viewpoint - Bracevci"
+      ]
+    },
+    "Brdovec": {
+      "airports": [
+        "Brdovec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Brdovec Branch)",
+        "Brdovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brdovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brdovec",
+        "Brdovec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Brdovec",
+        "Panoramic City Viewpoint - Brdovec"
+      ]
+    },
+    "Bregana": {
+      "airports": [
+        "Bregana International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Bregana Branch)",
+        "Bregana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bregana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bregana",
+        "Bregana National Museum & Arts",
+        "Croatia Cultural Heritage Center in Bregana",
+        "Panoramic City Viewpoint - Bregana"
+      ]
+    },
+    "Brela": {
+      "airports": [
+        "Brela International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Brela Branch)",
+        "Brela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brela",
+        "Brela National Museum & Arts",
+        "Croatia Cultural Heritage Center in Brela",
+        "Panoramic City Viewpoint - Brela"
+      ]
+    },
+    "Brsadin": {
+      "airports": [
+        "Brsadin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Brsadin Branch)",
+        "Brsadin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brsadin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brsadin",
+        "Brsadin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Brsadin",
+        "Panoramic City Viewpoint - Brsadin"
+      ]
+    },
+    "Buje": {
+      "airports": [
+        "Buje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Buje Branch)",
+        "Buje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buje",
+        "Buje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Buje",
+        "Panoramic City Viewpoint - Buje"
+      ]
+    },
+    "Cabuna": {
+      "airports": [
+        "Cabuna International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Cabuna Branch)",
+        "Cabuna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabuna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabuna",
+        "Cabuna National Museum & Arts",
+        "Croatia Cultural Heritage Center in Cabuna",
+        "Panoramic City Viewpoint - Cabuna"
+      ]
+    },
+    "Cavtat": {
+      "airports": [
+        "Cavtat International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Cavtat Branch)",
+        "Cavtat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cavtat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cavtat",
+        "Cavtat National Museum & Arts",
+        "Croatia Cultural Heritage Center in Cavtat",
+        "Panoramic City Viewpoint - Cavtat"
+      ]
+    },
+    "Cepin": {
+      "airports": [
+        "Cepin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Cepin Branch)",
+        "Cepin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cepin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cepin",
+        "Cepin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Cepin",
+        "Panoramic City Viewpoint - Cepin"
+      ]
+    },
+    "Cestica": {
+      "airports": [
+        "Cestica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Cestica Branch)",
+        "Cestica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cestica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cestica",
+        "Cestica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Cestica",
+        "Panoramic City Viewpoint - Cestica"
+      ]
+    },
+    "Core": {
+      "airports": [
+        "Core International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Core Branch)",
+        "Core Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Core"
+      ],
+      "touristSpots": [
+        "Historic Downtown Core",
+        "Core National Museum & Arts",
+        "Croatia Cultural Heritage Center in Core",
+        "Panoramic City Viewpoint - Core"
+      ]
+    },
+    "Crikvenica": {
+      "airports": [
+        "Crikvenica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Crikvenica Branch)",
+        "Crikvenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Crikvenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Crikvenica",
+        "Crikvenica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Crikvenica",
+        "Panoramic City Viewpoint - Crikvenica"
+      ]
+    },
+    "Dalj": {
+      "airports": [
+        "Dalj International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Dalj Branch)",
+        "Dalj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dalj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dalj",
+        "Dalj National Museum & Arts",
+        "Croatia Cultural Heritage Center in Dalj",
+        "Panoramic City Viewpoint - Dalj"
+      ]
+    },
+    "Darda": {
+      "airports": [
+        "Darda International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Darda Branch)",
+        "Darda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darda",
+        "Darda National Museum & Arts",
+        "Croatia Cultural Heritage Center in Darda",
+        "Panoramic City Viewpoint - Darda"
+      ]
+    },
+    "Delnice": {
+      "airports": [
+        "Delnice International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Delnice Branch)",
+        "Delnice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delnice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delnice",
+        "Delnice National Museum & Arts",
+        "Croatia Cultural Heritage Center in Delnice",
+        "Panoramic City Viewpoint - Delnice"
+      ]
+    },
+    "Desinic": {
+      "airports": [
+        "Desinic International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Desinic Branch)",
+        "Desinic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Desinic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Desinic",
+        "Desinic National Museum & Arts",
+        "Croatia Cultural Heritage Center in Desinic",
+        "Panoramic City Viewpoint - Desinic"
+      ]
+    },
+    "Donja Pusca": {
+      "airports": [
+        "Donja Pusca International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Donja Pusca Branch)",
+        "Donja Pusca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donja Pusca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donja Pusca",
+        "Donja Pusca National Museum & Arts",
+        "Croatia Cultural Heritage Center in Donja Pusca",
+        "Panoramic City Viewpoint - Donja Pusca"
+      ]
+    },
+    "Donja Zelina": {
+      "airports": [
+        "Donja Zelina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Donja Zelina Branch)",
+        "Donja Zelina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donja Zelina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donja Zelina",
+        "Donja Zelina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Donja Zelina",
+        "Panoramic City Viewpoint - Donja Zelina"
+      ]
+    },
+    "Donji Kraljevec": {
+      "airports": [
+        "Donji Kraljevec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Donji Kraljevec Branch)",
+        "Donji Kraljevec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donji Kraljevec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donji Kraljevec",
+        "Donji Kraljevec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Donji Kraljevec",
+        "Panoramic City Viewpoint - Donji Kraljevec"
+      ]
+    },
+    "Dubrovnik": {
+      "airports": [
+        "Dubrovnik Ruđer Bošković Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Dubrovnik Branch)",
+        "Dubrovnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dubrovnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dubrovnik",
+        "Dubrovnik National Museum & Arts",
+        "Croatia Cultural Heritage Center in Dubrovnik",
+        "Panoramic City Viewpoint - Dubrovnik"
+      ]
+    },
+    "Dugo Selo": {
+      "airports": [
+        "Dugo Selo International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Dugo Selo Branch)",
+        "Dugo Selo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dugo Selo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dugo Selo",
+        "Dugo Selo National Museum & Arts",
+        "Croatia Cultural Heritage Center in Dugo Selo",
+        "Panoramic City Viewpoint - Dugo Selo"
+      ]
+    },
+    "Fazana": {
+      "airports": [
+        "Fazana International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Fazana Branch)",
+        "Fazana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fazana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fazana",
+        "Fazana National Museum & Arts",
+        "Croatia Cultural Heritage Center in Fazana",
+        "Panoramic City Viewpoint - Fazana"
+      ]
+    },
+    "Fuzine": {
+      "airports": [
+        "Fuzine International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Fuzine Branch)",
+        "Fuzine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fuzine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fuzine",
+        "Fuzine National Museum & Arts",
+        "Croatia Cultural Heritage Center in Fuzine",
+        "Panoramic City Viewpoint - Fuzine"
+      ]
+    },
+    "Galgovo": {
+      "airports": [
+        "Galgovo International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Galgovo Branch)",
+        "Galgovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Galgovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Galgovo",
+        "Galgovo National Museum & Arts",
+        "Croatia Cultural Heritage Center in Galgovo",
+        "Panoramic City Viewpoint - Galgovo"
+      ]
+    },
+    "Glina": {
+      "airports": [
+        "Glina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Glina Branch)",
+        "Glina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glina",
+        "Glina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Glina",
+        "Panoramic City Viewpoint - Glina"
+      ]
+    },
+    "Gornja Lomnica": {
+      "airports": [
+        "Gornja Lomnica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Gornja Lomnica Branch)",
+        "Gornja Lomnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gornja Lomnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gornja Lomnica",
+        "Gornja Lomnica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Gornja Lomnica",
+        "Panoramic City Viewpoint - Gornja Lomnica"
+      ]
+    },
+    "Gornji Kriz": {
+      "airports": [
+        "Gornji Kriz International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Gornji Kriz Branch)",
+        "Gornji Kriz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gornji Kriz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gornji Kriz",
+        "Gornji Kriz National Museum & Arts",
+        "Croatia Cultural Heritage Center in Gornji Kriz",
+        "Panoramic City Viewpoint - Gornji Kriz"
+      ]
+    },
+    "Gornji Stupnik": {
+      "airports": [
+        "Gornji Stupnik International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Gornji Stupnik Branch)",
+        "Gornji Stupnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gornji Stupnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gornji Stupnik",
+        "Gornji Stupnik National Museum & Arts",
+        "Croatia Cultural Heritage Center in Gornji Stupnik",
+        "Panoramic City Viewpoint - Gornji Stupnik"
+      ]
+    },
+    "Hreljin": {
+      "airports": [
+        "Hreljin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Hreljin Branch)",
+        "Hreljin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hreljin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hreljin",
+        "Hreljin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Hreljin",
+        "Panoramic City Viewpoint - Hreljin"
+      ]
+    },
+    "Icici": {
+      "airports": [
+        "Icici International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Icici Branch)",
+        "Icici Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Icici"
+      ],
+      "touristSpots": [
+        "Historic Downtown Icici",
+        "Icici National Museum & Arts",
+        "Croatia Cultural Heritage Center in Icici",
+        "Panoramic City Viewpoint - Icici"
+      ]
+    },
+    "Ivanec": {
+      "airports": [
+        "Ivanec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Ivanec Branch)",
+        "Ivanec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivanec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivanec",
+        "Ivanec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Ivanec",
+        "Panoramic City Viewpoint - Ivanec"
+      ]
+    },
+    "Ivanic-Grad": {
+      "airports": [
+        "Ivanic-Grad International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Ivanic-Grad Branch)",
+        "Ivanic-Grad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivanic-Grad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivanic-Grad",
+        "Ivanic-Grad National Museum & Arts",
+        "Croatia Cultural Heritage Center in Ivanic-Grad",
+        "Panoramic City Viewpoint - Ivanic-Grad"
+      ]
+    },
+    "Karlovac": {
+      "airports": [
+        "Karlovac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Karlovac Branch)",
+        "Karlovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karlovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karlovac",
+        "Karlovac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Karlovac",
+        "Panoramic City Viewpoint - Karlovac"
+      ]
+    },
+    "Karojba": {
+      "airports": [
+        "Karojba International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Karojba Branch)",
+        "Karojba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karojba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karojba",
+        "Karojba National Museum & Arts",
+        "Croatia Cultural Heritage Center in Karojba",
+        "Panoramic City Viewpoint - Karojba"
+      ]
+    },
+    "Kastel Gomilica": {
+      "airports": [
+        "Kastel Gomilica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kastel Gomilica Branch)",
+        "Kastel Gomilica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kastel Gomilica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kastel Gomilica",
+        "Kastel Gomilica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kastel Gomilica",
+        "Panoramic City Viewpoint - Kastel Gomilica"
+      ]
+    },
+    "Kastel Luksic": {
+      "airports": [
+        "Kastel Luksic International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kastel Luksic Branch)",
+        "Kastel Luksic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kastel Luksic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kastel Luksic",
+        "Kastel Luksic National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kastel Luksic",
+        "Panoramic City Viewpoint - Kastel Luksic"
+      ]
+    },
+    "Kastel Sucurac": {
+      "airports": [
+        "Kastel Sucurac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kastel Sucurac Branch)",
+        "Kastel Sucurac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kastel Sucurac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kastel Sucurac",
+        "Kastel Sucurac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kastel Sucurac",
+        "Panoramic City Viewpoint - Kastel Sucurac"
+      ]
+    },
+    "Koprivnica": {
+      "airports": [
+        "Koprivnica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Koprivnica Branch)",
+        "Koprivnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koprivnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koprivnica",
+        "Koprivnica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Koprivnica",
+        "Panoramic City Viewpoint - Koprivnica"
+      ]
+    },
+    "Kostrena": {
+      "airports": [
+        "Kostrena International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kostrena Branch)",
+        "Kostrena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kostrena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kostrena",
+        "Kostrena National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kostrena",
+        "Panoramic City Viewpoint - Kostrena"
+      ]
+    },
+    "Kraljevec na Sutli": {
+      "airports": [
+        "Kraljevec na Sutli International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kraljevec na Sutli Branch)",
+        "Kraljevec na Sutli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kraljevec na Sutli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kraljevec na Sutli",
+        "Kraljevec na Sutli National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kraljevec na Sutli",
+        "Panoramic City Viewpoint - Kraljevec na Sutli"
+      ]
+    },
+    "Krapina": {
+      "airports": [
+        "Krapina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Krapina Branch)",
+        "Krapina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krapina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krapina",
+        "Krapina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Krapina",
+        "Panoramic City Viewpoint - Krapina"
+      ]
+    },
+    "Kriz": {
+      "airports": [
+        "Kriz International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kriz Branch)",
+        "Kriz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kriz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kriz",
+        "Kriz National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kriz",
+        "Panoramic City Viewpoint - Kriz"
+      ]
+    },
+    "Krk": {
+      "airports": [
+        "Krk International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Krk Branch)",
+        "Krk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krk",
+        "Krk National Museum & Arts",
+        "Croatia Cultural Heritage Center in Krk",
+        "Panoramic City Viewpoint - Krk"
+      ]
+    },
+    "Krsan": {
+      "airports": [
+        "Krsan International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Krsan Branch)",
+        "Krsan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krsan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krsan",
+        "Krsan National Museum & Arts",
+        "Croatia Cultural Heritage Center in Krsan",
+        "Panoramic City Viewpoint - Krsan"
+      ]
+    },
+    "Kutjevo": {
+      "airports": [
+        "Kutjevo International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Kutjevo Branch)",
+        "Kutjevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kutjevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kutjevo",
+        "Kutjevo National Museum & Arts",
+        "Croatia Cultural Heritage Center in Kutjevo",
+        "Panoramic City Viewpoint - Kutjevo"
+      ]
+    },
+    "Labin": {
+      "airports": [
+        "Labin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Labin Branch)",
+        "Labin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Labin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Labin",
+        "Labin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Labin",
+        "Panoramic City Viewpoint - Labin"
+      ]
+    },
+    "Lapad": {
+      "airports": [
+        "Lapad International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lapad Branch)",
+        "Lapad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lapad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lapad",
+        "Lapad National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lapad",
+        "Panoramic City Viewpoint - Lapad"
+      ]
+    },
+    "Lekenik": {
+      "airports": [
+        "Lekenik International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lekenik Branch)",
+        "Lekenik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lekenik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lekenik",
+        "Lekenik National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lekenik",
+        "Panoramic City Viewpoint - Lekenik"
+      ]
+    },
+    "Lepoglava": {
+      "airports": [
+        "Lepoglava International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lepoglava Branch)",
+        "Lepoglava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lepoglava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lepoglava",
+        "Lepoglava National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lepoglava",
+        "Panoramic City Viewpoint - Lepoglava"
+      ]
+    },
+    "Lovran": {
+      "airports": [
+        "Lovran International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lovran Branch)",
+        "Lovran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lovran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lovran",
+        "Lovran National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lovran",
+        "Panoramic City Viewpoint - Lovran"
+      ]
+    },
+    "Lukavec": {
+      "airports": [
+        "Lukavec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lukavec Branch)",
+        "Lukavec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lukavec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lukavec",
+        "Lukavec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lukavec",
+        "Panoramic City Viewpoint - Lukavec"
+      ]
+    },
+    "Lupoglav": {
+      "airports": [
+        "Lupoglav International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Lupoglav Branch)",
+        "Lupoglav Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lupoglav"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lupoglav",
+        "Lupoglav National Museum & Arts",
+        "Croatia Cultural Heritage Center in Lupoglav",
+        "Panoramic City Viewpoint - Lupoglav"
+      ]
+    },
+    "Makarska": {
+      "airports": [
+        "Makarska International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Makarska Branch)",
+        "Makarska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makarska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makarska",
+        "Makarska National Museum & Arts",
+        "Croatia Cultural Heritage Center in Makarska",
+        "Panoramic City Viewpoint - Makarska"
+      ]
+    },
+    "Matulji": {
+      "airports": [
+        "Matulji International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Matulji Branch)",
+        "Matulji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matulji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matulji",
+        "Matulji National Museum & Arts",
+        "Croatia Cultural Heritage Center in Matulji",
+        "Panoramic City Viewpoint - Matulji"
+      ]
+    },
+    "Medulin": {
+      "airports": [
+        "Medulin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Medulin Branch)",
+        "Medulin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medulin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medulin",
+        "Medulin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Medulin",
+        "Panoramic City Viewpoint - Medulin"
+      ]
+    },
+    "Mlini": {
+      "airports": [
+        "Mlini International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Mlini Branch)",
+        "Mlini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mlini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mlini",
+        "Mlini National Museum & Arts",
+        "Croatia Cultural Heritage Center in Mlini",
+        "Panoramic City Viewpoint - Mlini"
+      ]
+    },
+    "Mursko Sredisce": {
+      "airports": [
+        "Mursko Sredisce International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Mursko Sredisce Branch)",
+        "Mursko Sredisce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mursko Sredisce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mursko Sredisce",
+        "Mursko Sredisce National Museum & Arts",
+        "Croatia Cultural Heritage Center in Mursko Sredisce",
+        "Panoramic City Viewpoint - Mursko Sredisce"
+      ]
+    },
+    "Nedelisce": {
+      "airports": [
+        "Nedelisce International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Nedelisce Branch)",
+        "Nedelisce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nedelisce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nedelisce",
+        "Nedelisce National Museum & Arts",
+        "Croatia Cultural Heritage Center in Nedelisce",
+        "Panoramic City Viewpoint - Nedelisce"
+      ]
+    },
+    "Nova Gradiska": {
+      "airports": [
+        "Nova Gradiska International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Nova Gradiska Branch)",
+        "Nova Gradiska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Gradiska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Gradiska",
+        "Nova Gradiska National Museum & Arts",
+        "Croatia Cultural Heritage Center in Nova Gradiska",
+        "Panoramic City Viewpoint - Nova Gradiska"
+      ]
+    },
+    "Novi Marof": {
+      "airports": [
+        "Novi Marof International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Novi Marof Branch)",
+        "Novi Marof Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Marof"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Marof",
+        "Novi Marof National Museum & Arts",
+        "Croatia Cultural Heritage Center in Novi Marof",
+        "Panoramic City Viewpoint - Novi Marof"
+      ]
+    },
+    "Novi Vinodolski": {
+      "airports": [
+        "Novi Vinodolski International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Novi Vinodolski Branch)",
+        "Novi Vinodolski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Vinodolski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Vinodolski",
+        "Novi Vinodolski National Museum & Arts",
+        "Croatia Cultural Heritage Center in Novi Vinodolski",
+        "Panoramic City Viewpoint - Novi Vinodolski"
+      ]
+    },
+    "Novo Cice": {
+      "airports": [
+        "Novo Cice International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Novo Cice Branch)",
+        "Novo Cice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novo Cice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novo Cice",
+        "Novo Cice National Museum & Arts",
+        "Croatia Cultural Heritage Center in Novo Cice",
+        "Panoramic City Viewpoint - Novo Cice"
+      ]
+    },
+    "Nustar": {
+      "airports": [
+        "Nustar International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Nustar Branch)",
+        "Nustar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nustar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nustar",
+        "Nustar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Nustar",
+        "Panoramic City Viewpoint - Nustar"
+      ]
+    },
+    "Okrug Gornji": {
+      "airports": [
+        "Okrug Gornji International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Okrug Gornji Branch)",
+        "Okrug Gornji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okrug Gornji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okrug Gornji",
+        "Okrug Gornji National Museum & Arts",
+        "Croatia Cultural Heritage Center in Okrug Gornji",
+        "Panoramic City Viewpoint - Okrug Gornji"
+      ]
+    },
+    "Opatija": {
+      "airports": [
+        "Opatija International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Opatija Branch)",
+        "Opatija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opatija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opatija",
+        "Opatija National Museum & Arts",
+        "Croatia Cultural Heritage Center in Opatija",
+        "Panoramic City Viewpoint - Opatija"
+      ]
+    },
+    "Orahovica": {
+      "airports": [
+        "Orahovica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Orahovica Branch)",
+        "Orahovica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orahovica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orahovica",
+        "Orahovica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Orahovica",
+        "Panoramic City Viewpoint - Orahovica"
+      ]
+    },
+    "Orebic": {
+      "airports": [
+        "Orebic International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Orebic Branch)",
+        "Orebic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orebic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orebic",
+        "Orebic National Museum & Arts",
+        "Croatia Cultural Heritage Center in Orebic",
+        "Panoramic City Viewpoint - Orebic"
+      ]
+    },
+    "Orle": {
+      "airports": [
+        "Orle International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Orle Branch)",
+        "Orle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orle",
+        "Orle National Museum & Arts",
+        "Croatia Cultural Heritage Center in Orle",
+        "Panoramic City Viewpoint - Orle"
+      ]
+    },
+    "Oroslavje": {
+      "airports": [
+        "Oroslavje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Oroslavje Branch)",
+        "Oroslavje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oroslavje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oroslavje",
+        "Oroslavje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Oroslavje",
+        "Panoramic City Viewpoint - Oroslavje"
+      ]
+    },
+    "Osijek": {
+      "airports": [
+        "Osijek Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Osijek Branch)",
+        "Osijek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osijek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osijek",
+        "Osijek National Museum & Arts",
+        "Croatia Cultural Heritage Center in Osijek",
+        "Panoramic City Viewpoint - Osijek"
+      ]
+    },
+    "Pakrac": {
+      "airports": [
+        "Pakrac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Pakrac Branch)",
+        "Pakrac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pakrac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pakrac",
+        "Pakrac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Pakrac",
+        "Panoramic City Viewpoint - Pakrac"
+      ]
+    },
+    "Pazin": {
+      "airports": [
+        "Pazin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Pazin Branch)",
+        "Pazin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pazin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pazin",
+        "Pazin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Pazin",
+        "Panoramic City Viewpoint - Pazin"
+      ]
+    },
+    "Petrcane": {
+      "airports": [
+        "Petrcane International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Petrcane Branch)",
+        "Petrcane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrcane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrcane",
+        "Petrcane National Museum & Arts",
+        "Croatia Cultural Heritage Center in Petrcane",
+        "Panoramic City Viewpoint - Petrcane"
+      ]
+    },
+    "Petrinja": {
+      "airports": [
+        "Petrinja International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Petrinja Branch)",
+        "Petrinja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrinja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrinja",
+        "Petrinja National Museum & Arts",
+        "Croatia Cultural Heritage Center in Petrinja",
+        "Panoramic City Viewpoint - Petrinja"
+      ]
+    },
+    "Piskorevci": {
+      "airports": [
+        "Piskorevci International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Piskorevci Branch)",
+        "Piskorevci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piskorevci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piskorevci",
+        "Piskorevci National Museum & Arts",
+        "Croatia Cultural Heritage Center in Piskorevci",
+        "Panoramic City Viewpoint - Piskorevci"
+      ]
+    },
+    "Podastrana": {
+      "airports": [
+        "Podastrana International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Podastrana Branch)",
+        "Podastrana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podastrana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podastrana",
+        "Podastrana National Museum & Arts",
+        "Croatia Cultural Heritage Center in Podastrana",
+        "Panoramic City Viewpoint - Podastrana"
+      ]
+    },
+    "Podgajci Posavski": {
+      "airports": [
+        "Podgajci Posavski International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Podgajci Posavski Branch)",
+        "Podgajci Posavski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podgajci Posavski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podgajci Posavski",
+        "Podgajci Posavski National Museum & Arts",
+        "Croatia Cultural Heritage Center in Podgajci Posavski",
+        "Panoramic City Viewpoint - Podgajci Posavski"
+      ]
+    },
+    "Popovaca": {
+      "airports": [
+        "Popovaca International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Popovaca Branch)",
+        "Popovaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Popovaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Popovaca",
+        "Popovaca National Museum & Arts",
+        "Croatia Cultural Heritage Center in Popovaca",
+        "Panoramic City Viewpoint - Popovaca"
+      ]
+    },
+    "Postira": {
+      "airports": [
+        "Postira International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Postira Branch)",
+        "Postira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Postira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Postira",
+        "Postira National Museum & Arts",
+        "Croatia Cultural Heritage Center in Postira",
+        "Panoramic City Viewpoint - Postira"
+      ]
+    },
+    "Pregrada": {
+      "airports": [
+        "Pregrada International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Pregrada Branch)",
+        "Pregrada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pregrada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pregrada",
+        "Pregrada National Museum & Arts",
+        "Croatia Cultural Heritage Center in Pregrada",
+        "Panoramic City Viewpoint - Pregrada"
+      ]
+    },
+    "Prelog": {
+      "airports": [
+        "Prelog International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Prelog Branch)",
+        "Prelog Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prelog"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prelog",
+        "Prelog National Museum & Arts",
+        "Croatia Cultural Heritage Center in Prelog",
+        "Panoramic City Viewpoint - Prelog"
+      ]
+    },
+    "Primosten": {
+      "airports": [
+        "Primosten International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Primosten Branch)",
+        "Primosten Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Primosten"
+      ],
+      "touristSpots": [
+        "Historic Downtown Primosten",
+        "Primosten National Museum & Arts",
+        "Croatia Cultural Heritage Center in Primosten",
+        "Panoramic City Viewpoint - Primosten"
+      ]
+    },
+    "Privlaka": {
+      "airports": [
+        "Privlaka International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Privlaka Branch)",
+        "Privlaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Privlaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Privlaka",
+        "Privlaka National Museum & Arts",
+        "Croatia Cultural Heritage Center in Privlaka",
+        "Panoramic City Viewpoint - Privlaka"
+      ]
+    },
+    "Pula": {
+      "airports": [
+        "Pula Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Pula Branch)",
+        "Pula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pula",
+        "Pula National Museum & Arts",
+        "Croatia Cultural Heritage Center in Pula",
+        "Panoramic City Viewpoint - Pula"
+      ]
+    },
+    "Rab": {
+      "airports": [
+        "Rab International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Rab Branch)",
+        "Rab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rab",
+        "Rab National Museum & Arts",
+        "Croatia Cultural Heritage Center in Rab",
+        "Panoramic City Viewpoint - Rab"
+      ]
+    },
+    "Rakitje": {
+      "airports": [
+        "Rakitje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Rakitje Branch)",
+        "Rakitje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakitje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakitje",
+        "Rakitje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Rakitje",
+        "Panoramic City Viewpoint - Rakitje"
+      ]
+    },
+    "Rijeka": {
+      "airports": [
+        "Rijeka Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Rijeka Branch)",
+        "Rijeka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rijeka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rijeka",
+        "Rijeka National Museum & Arts",
+        "Croatia Cultural Heritage Center in Rijeka",
+        "Panoramic City Viewpoint - Rijeka"
+      ]
+    },
+    "Rovinj": {
+      "airports": [
+        "Rovinj International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Rovinj Branch)",
+        "Rovinj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rovinj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rovinj",
+        "Rovinj National Museum & Arts",
+        "Croatia Cultural Heritage Center in Rovinj",
+        "Panoramic City Viewpoint - Rovinj"
+      ]
+    },
+    "Samobor": {
+      "airports": [
+        "Samobor International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Samobor Branch)",
+        "Samobor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samobor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samobor",
+        "Samobor National Museum & Arts",
+        "Croatia Cultural Heritage Center in Samobor",
+        "Panoramic City Viewpoint - Samobor"
+      ]
+    },
+    "Sapjane": {
+      "airports": [
+        "Sapjane International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sapjane Branch)",
+        "Sapjane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sapjane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sapjane",
+        "Sapjane National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sapjane",
+        "Panoramic City Viewpoint - Sapjane"
+      ]
+    },
+    "Senkovec": {
+      "airports": [
+        "Senkovec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Senkovec Branch)",
+        "Senkovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senkovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senkovec",
+        "Senkovec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Senkovec",
+        "Panoramic City Viewpoint - Senkovec"
+      ]
+    },
+    "Sesvete": {
+      "airports": [
+        "Sesvete International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sesvete Branch)",
+        "Sesvete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sesvete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sesvete",
+        "Sesvete National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sesvete",
+        "Panoramic City Viewpoint - Sesvete"
+      ]
+    },
+    "Sesvetski Kraljevec": {
+      "airports": [
+        "Sesvetski Kraljevec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sesvetski Kraljevec Branch)",
+        "Sesvetski Kraljevec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sesvetski Kraljevec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sesvetski Kraljevec",
+        "Sesvetski Kraljevec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sesvetski Kraljevec",
+        "Panoramic City Viewpoint - Sesvetski Kraljevec"
+      ]
+    },
+    "Sice": {
+      "airports": [
+        "Sice International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sice Branch)",
+        "Sice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sice",
+        "Sice National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sice",
+        "Panoramic City Viewpoint - Sice"
+      ]
+    },
+    "Silas": {
+      "airports": [
+        "Silas International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Silas Branch)",
+        "Silas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silas",
+        "Silas National Museum & Arts",
+        "Croatia Cultural Heritage Center in Silas",
+        "Panoramic City Viewpoint - Silas"
+      ]
+    },
+    "Simuni": {
+      "airports": [
+        "Simuni International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Simuni Branch)",
+        "Simuni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simuni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simuni",
+        "Simuni National Museum & Arts",
+        "Croatia Cultural Heritage Center in Simuni",
+        "Panoramic City Viewpoint - Simuni"
+      ]
+    },
+    "Sinj": {
+      "airports": [
+        "Sinj International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sinj Branch)",
+        "Sinj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sinj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sinj",
+        "Sinj National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sinj",
+        "Panoramic City Viewpoint - Sinj"
+      ]
+    },
+    "Sisak": {
+      "airports": [
+        "Sisak International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sisak Branch)",
+        "Sisak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sisak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sisak",
+        "Sisak National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sisak",
+        "Panoramic City Viewpoint - Sisak"
+      ]
+    },
+    "Slatina": {
+      "airports": [
+        "Slatina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Slatina Branch)",
+        "Slatina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slatina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slatina",
+        "Slatina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Slatina",
+        "Panoramic City Viewpoint - Slatina"
+      ]
+    },
+    "Slavonski Brod": {
+      "airports": [
+        "Slavonski Brod International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Slavonski Brod Branch)",
+        "Slavonski Brod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slavonski Brod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slavonski Brod",
+        "Slavonski Brod National Museum & Arts",
+        "Croatia Cultural Heritage Center in Slavonski Brod",
+        "Panoramic City Viewpoint - Slavonski Brod"
+      ]
+    },
+    "Sokolovac": {
+      "airports": [
+        "Sokolovac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sokolovac Branch)",
+        "Sokolovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sokolovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sokolovac",
+        "Sokolovac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sokolovac",
+        "Panoramic City Viewpoint - Sokolovac"
+      ]
+    },
+    "Solin": {
+      "airports": [
+        "Solin International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Solin Branch)",
+        "Solin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Solin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Solin",
+        "Solin National Museum & Arts",
+        "Croatia Cultural Heritage Center in Solin",
+        "Panoramic City Viewpoint - Solin"
+      ]
+    },
+    "Split": {
+      "airports": [
+        "Split Saint Jerome Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Split Branch)",
+        "Split Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Split"
+      ],
+      "touristSpots": [
+        "Historic Downtown Split",
+        "Split National Museum & Arts",
+        "Croatia Cultural Heritage Center in Split",
+        "Panoramic City Viewpoint - Split"
+      ]
+    },
+    "Splitska": {
+      "airports": [
+        "Splitska International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Splitska Branch)",
+        "Splitska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Splitska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Splitska",
+        "Splitska National Museum & Arts",
+        "Croatia Cultural Heritage Center in Splitska",
+        "Panoramic City Viewpoint - Splitska"
+      ]
+    },
+    "Strmec": {
+      "airports": [
+        "Strmec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Strmec Branch)",
+        "Strmec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strmec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strmec",
+        "Strmec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Strmec",
+        "Panoramic City Viewpoint - Strmec"
+      ]
+    },
+    "Strmec Samoborski": {
+      "airports": [
+        "Strmec Samoborski International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Strmec Samoborski Branch)",
+        "Strmec Samoborski Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strmec Samoborski"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strmec Samoborski",
+        "Strmec Samoborski National Museum & Arts",
+        "Croatia Cultural Heritage Center in Strmec Samoborski",
+        "Panoramic City Viewpoint - Strmec Samoborski"
+      ]
+    },
+    "Sveti Ivan Zelina": {
+      "airports": [
+        "Sveti Ivan Zelina International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Sveti Ivan Zelina Branch)",
+        "Sveti Ivan Zelina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sveti Ivan Zelina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sveti Ivan Zelina",
+        "Sveti Ivan Zelina National Museum & Arts",
+        "Croatia Cultural Heritage Center in Sveti Ivan Zelina",
+        "Panoramic City Viewpoint - Sveti Ivan Zelina"
+      ]
+    },
+    "Tar": {
+      "airports": [
+        "Tar International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Tar Branch)",
+        "Tar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tar",
+        "Tar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Tar",
+        "Panoramic City Viewpoint - Tar"
+      ]
+    },
+    "Torcec": {
+      "airports": [
+        "Torcec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Torcec Branch)",
+        "Torcec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torcec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torcec",
+        "Torcec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Torcec",
+        "Panoramic City Viewpoint - Torcec"
+      ]
+    },
+    "Trogir": {
+      "airports": [
+        "Trogir International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Trogir Branch)",
+        "Trogir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trogir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trogir",
+        "Trogir National Museum & Arts",
+        "Croatia Cultural Heritage Center in Trogir",
+        "Panoramic City Viewpoint - Trogir"
+      ]
+    },
+    "Tuzno": {
+      "airports": [
+        "Tuzno International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Tuzno Branch)",
+        "Tuzno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuzno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuzno",
+        "Tuzno National Museum & Arts",
+        "Croatia Cultural Heritage Center in Tuzno",
+        "Panoramic City Viewpoint - Tuzno"
+      ]
+    },
+    "Umag": {
+      "airports": [
+        "Umag International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Umag Branch)",
+        "Umag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umag",
+        "Umag National Museum & Arts",
+        "Croatia Cultural Heritage Center in Umag",
+        "Panoramic City Viewpoint - Umag"
+      ]
+    },
+    "Varazdinske Toplice": {
+      "airports": [
+        "Varazdinske Toplice International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Varazdinske Toplice Branch)",
+        "Varazdinske Toplice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Varazdinske Toplice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Varazdinske Toplice",
+        "Varazdinske Toplice National Museum & Arts",
+        "Croatia Cultural Heritage Center in Varazdinske Toplice",
+        "Panoramic City Viewpoint - Varazdinske Toplice"
+      ]
+    },
+    "Vardarac": {
+      "airports": [
+        "Vardarac International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vardarac Branch)",
+        "Vardarac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vardarac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vardarac",
+        "Vardarac National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vardarac",
+        "Panoramic City Viewpoint - Vardarac"
+      ]
+    },
+    "Velika Gorica": {
+      "airports": [
+        "Zagreb Franjo Tuđman International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Velika Gorica Branch)",
+        "Velika Gorica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velika Gorica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velika Gorica",
+        "Velika Gorica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Velika Gorica",
+        "Panoramic City Viewpoint - Velika Gorica"
+      ]
+    },
+    "Vetovo": {
+      "airports": [
+        "Vetovo International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vetovo Branch)",
+        "Vetovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vetovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vetovo",
+        "Vetovo National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vetovo",
+        "Panoramic City Viewpoint - Vetovo"
+      ]
+    },
+    "Vinica": {
+      "airports": [
+        "Vinica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vinica Branch)",
+        "Vinica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinica",
+        "Vinica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vinica",
+        "Panoramic City Viewpoint - Vinica"
+      ]
+    },
+    "Vinkovci": {
+      "airports": [
+        "Vinkovci International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vinkovci Branch)",
+        "Vinkovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinkovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinkovci",
+        "Vinkovci National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vinkovci",
+        "Panoramic City Viewpoint - Vinkovci"
+      ]
+    },
+    "Virje": {
+      "airports": [
+        "Virje International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Virje Branch)",
+        "Virje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Virje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Virje",
+        "Virje National Museum & Arts",
+        "Croatia Cultural Heritage Center in Virje",
+        "Panoramic City Viewpoint - Virje"
+      ]
+    },
+    "Virovitica": {
+      "airports": [
+        "Virovitica International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Virovitica Branch)",
+        "Virovitica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Virovitica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Virovitica",
+        "Virovitica National Museum & Arts",
+        "Croatia Cultural Heritage Center in Virovitica",
+        "Panoramic City Viewpoint - Virovitica"
+      ]
+    },
+    "Viskovci": {
+      "airports": [
+        "Viskovci International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Viskovci Branch)",
+        "Viskovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Viskovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Viskovci",
+        "Viskovci National Museum & Arts",
+        "Croatia Cultural Heritage Center in Viskovci",
+        "Panoramic City Viewpoint - Viskovci"
+      ]
+    },
+    "Vojnic": {
+      "airports": [
+        "Vojnic International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vojnic Branch)",
+        "Vojnic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vojnic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vojnic",
+        "Vojnic National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vojnic",
+        "Panoramic City Viewpoint - Vojnic"
+      ]
+    },
+    "Vrata": {
+      "airports": [
+        "Vrata International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vrata Branch)",
+        "Vrata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrata",
+        "Vrata National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vrata",
+        "Panoramic City Viewpoint - Vrata"
+      ]
+    },
+    "Vratisinec": {
+      "airports": [
+        "Vratisinec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vratisinec Branch)",
+        "Vratisinec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vratisinec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vratisinec",
+        "Vratisinec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vratisinec",
+        "Panoramic City Viewpoint - Vratisinec"
+      ]
+    },
+    "Vrbnik": {
+      "airports": [
+        "Vrbnik International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vrbnik Branch)",
+        "Vrbnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrbnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrbnik",
+        "Vrbnik National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vrbnik",
+        "Panoramic City Viewpoint - Vrbnik"
+      ]
+    },
+    "Vrbovec": {
+      "airports": [
+        "Vrbovec International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vrbovec Branch)",
+        "Vrbovec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrbovec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrbovec",
+        "Vrbovec National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vrbovec",
+        "Panoramic City Viewpoint - Vrbovec"
+      ]
+    },
+    "Vukovar": {
+      "airports": [
+        "Vukovar International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Vukovar Branch)",
+        "Vukovar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vukovar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vukovar",
+        "Vukovar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Vukovar",
+        "Panoramic City Viewpoint - Vukovar"
+      ]
+    },
+    "Zabok": {
+      "airports": [
+        "Zabok International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Zabok Branch)",
+        "Zabok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zabok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zabok",
+        "Zabok National Museum & Arts",
+        "Croatia Cultural Heritage Center in Zabok",
+        "Panoramic City Viewpoint - Zabok"
+      ]
+    },
+    "Zadar": {
+      "airports": [
+        "Zadar Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Zadar Branch)",
+        "Zadar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zadar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zadar",
+        "Zadar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Zadar",
+        "Panoramic City Viewpoint - Zadar"
+      ]
+    },
+    "Zagreb": {
+      "airports": [
+        "Zagreb Franjo Tuđman International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Zagreb Branch)",
+        "Zagreb Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zagreb"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zagreb",
+        "Zagreb National Museum & Arts",
+        "Croatia Cultural Heritage Center in Zagreb",
+        "Panoramic City Viewpoint - Zagreb"
+      ]
+    },
+    "Zapresic": {
+      "airports": [
+        "Zapresic International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Zapresic Branch)",
+        "Zapresic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zapresic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zapresic",
+        "Zapresic National Museum & Arts",
+        "Croatia Cultural Heritage Center in Zapresic",
+        "Panoramic City Viewpoint - Zapresic"
+      ]
+    },
+    "Zlatar": {
+      "airports": [
+        "Zlatar International Airport"
+      ],
+      "borders": [
+        "Croatia Outbound Terminal (Zlatar Branch)",
+        "Zlatar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlatar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlatar",
+        "Zlatar National Museum & Arts",
+        "Croatia Cultural Heritage Center in Zlatar",
+        "Panoramic City Viewpoint - Zlatar"
+      ]
+    }
+  }
+}

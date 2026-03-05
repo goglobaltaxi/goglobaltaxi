@@ -1,0 +1,1063 @@
+{
+  "country": "Malta",
+  "iso2": "MT",
+  "iso3": "MLT",
+  "cities": {
+    "Attard": {
+      "airports": [
+        "Attard International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Attard Branch)",
+        "Attard Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Attard"
+      ],
+      "touristSpots": [
+        "Historic Downtown Attard",
+        "Attard National Museum & Arts",
+        "Malta Cultural Heritage Center in Attard",
+        "Panoramic City Viewpoint - Attard"
+      ]
+    },
+    "Balzan": {
+      "airports": [
+        "Balzan International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Balzan Branch)",
+        "Balzan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balzan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balzan",
+        "Balzan National Museum & Arts",
+        "Malta Cultural Heritage Center in Balzan",
+        "Panoramic City Viewpoint - Balzan"
+      ]
+    },
+    "Bingemma": {
+      "airports": [
+        "Bingemma International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Bingemma Branch)",
+        "Bingemma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bingemma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bingemma",
+        "Bingemma National Museum & Arts",
+        "Malta Cultural Heritage Center in Bingemma",
+        "Panoramic City Viewpoint - Bingemma"
+      ]
+    },
+    "Birgu": {
+      "airports": [
+        "Birgu International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Birgu Branch)",
+        "Birgu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Birgu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Birgu",
+        "Birgu National Museum & Arts",
+        "Malta Cultural Heritage Center in Birgu",
+        "Panoramic City Viewpoint - Birgu"
+      ]
+    },
+    "Birkirkara": {
+      "airports": [
+        "Birkirkara International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Birkirkara Branch)",
+        "Birkirkara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Birkirkara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Birkirkara",
+        "Birkirkara National Museum & Arts",
+        "Malta Cultural Heritage Center in Birkirkara",
+        "Panoramic City Viewpoint - Birkirkara"
+      ]
+    },
+    "Bugibba": {
+      "airports": [
+        "Bugibba International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Bugibba Branch)",
+        "Bugibba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bugibba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bugibba",
+        "Bugibba National Museum & Arts",
+        "Malta Cultural Heritage Center in Bugibba",
+        "Panoramic City Viewpoint - Bugibba"
+      ]
+    },
+    "Cospicua": {
+      "airports": [
+        "Cospicua International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Cospicua Branch)",
+        "Cospicua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cospicua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cospicua",
+        "Cospicua National Museum & Arts",
+        "Malta Cultural Heritage Center in Cospicua",
+        "Panoramic City Viewpoint - Cospicua"
+      ]
+    },
+    "Dingli": {
+      "airports": [
+        "Dingli International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Dingli Branch)",
+        "Dingli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dingli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dingli",
+        "Dingli National Museum & Arts",
+        "Malta Cultural Heritage Center in Dingli",
+        "Panoramic City Viewpoint - Dingli"
+      ]
+    },
+    "Fgura": {
+      "airports": [
+        "Fgura International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Fgura Branch)",
+        "Fgura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fgura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fgura",
+        "Fgura National Museum & Arts",
+        "Malta Cultural Heritage Center in Fgura",
+        "Panoramic City Viewpoint - Fgura"
+      ]
+    },
+    "Floriana": {
+      "airports": [
+        "Floriana International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Floriana Branch)",
+        "Floriana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Floriana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Floriana",
+        "Floriana National Museum & Arts",
+        "Malta Cultural Heritage Center in Floriana",
+        "Panoramic City Viewpoint - Floriana"
+      ]
+    },
+    "Fontana": {
+      "airports": [
+        "Fontana International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Fontana Branch)",
+        "Fontana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fontana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fontana",
+        "Fontana National Museum & Arts",
+        "Malta Cultural Heritage Center in Fontana",
+        "Panoramic City Viewpoint - Fontana"
+      ]
+    },
+    "Ghajnsielem": {
+      "airports": [
+        "Ghajnsielem International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Ghajnsielem Branch)",
+        "Ghajnsielem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ghajnsielem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ghajnsielem",
+        "Ghajnsielem National Museum & Arts",
+        "Malta Cultural Heritage Center in Ghajnsielem",
+        "Panoramic City Viewpoint - Ghajnsielem"
+      ]
+    },
+    "Gharb": {
+      "airports": [
+        "Gharb International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Gharb Branch)",
+        "Gharb Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gharb"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gharb",
+        "Gharb National Museum & Arts",
+        "Malta Cultural Heritage Center in Gharb",
+        "Panoramic City Viewpoint - Gharb"
+      ]
+    },
+    "Ghasri": {
+      "airports": [
+        "Ghasri International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Ghasri Branch)",
+        "Ghasri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ghasri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ghasri",
+        "Ghasri National Museum & Arts",
+        "Malta Cultural Heritage Center in Ghasri",
+        "Panoramic City Viewpoint - Ghasri"
+      ]
+    },
+    "Ghaxaq": {
+      "airports": [
+        "Ghaxaq International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Ghaxaq Branch)",
+        "Ghaxaq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ghaxaq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ghaxaq",
+        "Ghaxaq National Museum & Arts",
+        "Malta Cultural Heritage Center in Ghaxaq",
+        "Panoramic City Viewpoint - Ghaxaq"
+      ]
+    },
+    "Gudja": {
+      "airports": [
+        "Gudja International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Gudja Branch)",
+        "Gudja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gudja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gudja",
+        "Gudja National Museum & Arts",
+        "Malta Cultural Heritage Center in Gudja",
+        "Panoramic City Viewpoint - Gudja"
+      ]
+    },
+    "Gzira": {
+      "airports": [
+        "Gzira International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Gzira Branch)",
+        "Gzira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gzira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gzira",
+        "Gzira National Museum & Arts",
+        "Malta Cultural Heritage Center in Gzira",
+        "Panoramic City Viewpoint - Gzira"
+      ]
+    },
+    "Hal Gharghur": {
+      "airports": [
+        "Hal Gharghur International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Hal Gharghur Branch)",
+        "Hal Gharghur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hal Gharghur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hal Gharghur",
+        "Hal Gharghur National Museum & Arts",
+        "Malta Cultural Heritage Center in Hal Gharghur",
+        "Panoramic City Viewpoint - Hal Gharghur"
+      ]
+    },
+    "Hamrun": {
+      "airports": [
+        "Hamrun International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Hamrun Branch)",
+        "Hamrun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hamrun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hamrun",
+        "Hamrun National Museum & Arts",
+        "Malta Cultural Heritage Center in Hamrun",
+        "Panoramic City Viewpoint - Hamrun"
+      ]
+    },
+    "Haz-Zebbug": {
+      "airports": [
+        "Haz-Zebbug International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Haz-Zebbug Branch)",
+        "Haz-Zebbug Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haz-Zebbug"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haz-Zebbug",
+        "Haz-Zebbug National Museum & Arts",
+        "Malta Cultural Heritage Center in Haz-Zebbug",
+        "Panoramic City Viewpoint - Haz-Zebbug"
+      ]
+    },
+    "Il-Madliena": {
+      "airports": [
+        "Il-Madliena International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Il-Madliena Branch)",
+        "Il-Madliena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Il-Madliena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Il-Madliena",
+        "Il-Madliena National Museum & Arts",
+        "Malta Cultural Heritage Center in Il-Madliena",
+        "Panoramic City Viewpoint - Il-Madliena"
+      ]
+    },
+    "Il-Pergla": {
+      "airports": [
+        "Il-Pergla International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Il-Pergla Branch)",
+        "Il-Pergla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Il-Pergla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Il-Pergla",
+        "Il-Pergla National Museum & Arts",
+        "Malta Cultural Heritage Center in Il-Pergla",
+        "Panoramic City Viewpoint - Il-Pergla"
+      ]
+    },
+    "Imsida": {
+      "airports": [
+        "Imsida International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Imsida Branch)",
+        "Imsida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imsida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imsida",
+        "Imsida National Museum & Arts",
+        "Malta Cultural Heritage Center in Imsida",
+        "Panoramic City Viewpoint - Imsida"
+      ]
+    },
+    "Imtarfa": {
+      "airports": [
+        "Imtarfa International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Imtarfa Branch)",
+        "Imtarfa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imtarfa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imtarfa",
+        "Imtarfa National Museum & Arts",
+        "Malta Cultural Heritage Center in Imtarfa",
+        "Panoramic City Viewpoint - Imtarfa"
+      ]
+    },
+    "Iz-Zebbiegh": {
+      "airports": [
+        "Iz-Zebbiegh International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Iz-Zebbiegh Branch)",
+        "Iz-Zebbiegh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iz-Zebbiegh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iz-Zebbiegh",
+        "Iz-Zebbiegh National Museum & Arts",
+        "Malta Cultural Heritage Center in Iz-Zebbiegh",
+        "Panoramic City Viewpoint - Iz-Zebbiegh"
+      ]
+    },
+    "Kirkop": {
+      "airports": [
+        "Kirkop International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Kirkop Branch)",
+        "Kirkop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirkop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirkop",
+        "Kirkop National Museum & Arts",
+        "Malta Cultural Heritage Center in Kirkop",
+        "Panoramic City Viewpoint - Kirkop"
+      ]
+    },
+    "L-Iklin": {
+      "airports": [
+        "L-Iklin International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (L-Iklin Branch)",
+        "L-Iklin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from L-Iklin"
+      ],
+      "touristSpots": [
+        "Historic Downtown L-Iklin",
+        "L-Iklin National Museum & Arts",
+        "Malta Cultural Heritage Center in L-Iklin",
+        "Panoramic City Viewpoint - L-Iklin"
+      ]
+    },
+    "L-Iskorvit": {
+      "airports": [
+        "L-Iskorvit International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (L-Iskorvit Branch)",
+        "L-Iskorvit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from L-Iskorvit"
+      ],
+      "touristSpots": [
+        "Historic Downtown L-Iskorvit",
+        "L-Iskorvit National Museum & Arts",
+        "Malta Cultural Heritage Center in L-Iskorvit",
+        "Panoramic City Viewpoint - L-Iskorvit"
+      ]
+    },
+    "Lija": {
+      "airports": [
+        "Lija International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Lija Branch)",
+        "Lija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lija",
+        "Lija National Museum & Arts",
+        "Malta Cultural Heritage Center in Lija",
+        "Panoramic City Viewpoint - Lija"
+      ]
+    },
+    "Luqa": {
+      "airports": [
+        "Luqa International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Luqa Branch)",
+        "Luqa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luqa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luqa",
+        "Luqa National Museum & Arts",
+        "Malta Cultural Heritage Center in Luqa",
+        "Panoramic City Viewpoint - Luqa"
+      ]
+    },
+    "Manikata": {
+      "airports": [
+        "Manikata International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Manikata Branch)",
+        "Manikata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manikata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manikata",
+        "Manikata National Museum & Arts",
+        "Malta Cultural Heritage Center in Manikata",
+        "Panoramic City Viewpoint - Manikata"
+      ]
+    },
+    "Marsa": {
+      "airports": [
+        "Marsa International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Marsa Branch)",
+        "Marsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marsa",
+        "Marsa National Museum & Arts",
+        "Malta Cultural Heritage Center in Marsa",
+        "Panoramic City Viewpoint - Marsa"
+      ]
+    },
+    "Marsalforn": {
+      "airports": [
+        "Marsalforn International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Marsalforn Branch)",
+        "Marsalforn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marsalforn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marsalforn",
+        "Marsalforn National Museum & Arts",
+        "Malta Cultural Heritage Center in Marsalforn",
+        "Panoramic City Viewpoint - Marsalforn"
+      ]
+    },
+    "Marsaskala": {
+      "airports": [
+        "Marsaskala International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Marsaskala Branch)",
+        "Marsaskala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marsaskala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marsaskala",
+        "Marsaskala National Museum & Arts",
+        "Malta Cultural Heritage Center in Marsaskala",
+        "Panoramic City Viewpoint - Marsaskala"
+      ]
+    },
+    "Marsaxlokk": {
+      "airports": [
+        "Marsaxlokk International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Marsaxlokk Branch)",
+        "Marsaxlokk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marsaxlokk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marsaxlokk",
+        "Marsaxlokk National Museum & Arts",
+        "Malta Cultural Heritage Center in Marsaxlokk",
+        "Panoramic City Viewpoint - Marsaxlokk"
+      ]
+    },
+    "Mdina": {
+      "airports": [
+        "Mdina International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Mdina Branch)",
+        "Mdina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mdina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mdina",
+        "Mdina National Museum & Arts",
+        "Malta Cultural Heritage Center in Mdina",
+        "Panoramic City Viewpoint - Mdina"
+      ]
+    },
+    "Mellieha": {
+      "airports": [
+        "Mellieha International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Mellieha Branch)",
+        "Mellieha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mellieha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mellieha",
+        "Mellieha National Museum & Arts",
+        "Malta Cultural Heritage Center in Mellieha",
+        "Panoramic City Viewpoint - Mellieha"
+      ]
+    },
+    "Mosta": {
+      "airports": [
+        "Mosta International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Mosta Branch)",
+        "Mosta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mosta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mosta",
+        "Mosta National Museum & Arts",
+        "Malta Cultural Heritage Center in Mosta",
+        "Panoramic City Viewpoint - Mosta"
+      ]
+    },
+    "Mqabba": {
+      "airports": [
+        "Mqabba International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Mqabba Branch)",
+        "Mqabba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mqabba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mqabba",
+        "Mqabba National Museum & Arts",
+        "Malta Cultural Heritage Center in Mqabba",
+        "Panoramic City Viewpoint - Mqabba"
+      ]
+    },
+    "Munxar": {
+      "airports": [
+        "Munxar International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Munxar Branch)",
+        "Munxar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Munxar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Munxar",
+        "Munxar National Museum & Arts",
+        "Malta Cultural Heritage Center in Munxar",
+        "Panoramic City Viewpoint - Munxar"
+      ]
+    },
+    "Nadur": {
+      "airports": [
+        "Nadur International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Nadur Branch)",
+        "Nadur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nadur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nadur",
+        "Nadur National Museum & Arts",
+        "Malta Cultural Heritage Center in Nadur",
+        "Panoramic City Viewpoint - Nadur"
+      ]
+    },
+    "Naxxar": {
+      "airports": [
+        "Naxxar International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Naxxar Branch)",
+        "Naxxar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naxxar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naxxar",
+        "Naxxar National Museum & Arts",
+        "Malta Cultural Heritage Center in Naxxar",
+        "Panoramic City Viewpoint - Naxxar"
+      ]
+    },
+    "Paola": {
+      "airports": [
+        "Paola International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Paola Branch)",
+        "Paola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paola",
+        "Paola National Museum & Arts",
+        "Malta Cultural Heritage Center in Paola",
+        "Panoramic City Viewpoint - Paola"
+      ]
+    },
+    "Pembroke": {
+      "airports": [
+        "Pembroke International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Pembroke Branch)",
+        "Pembroke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pembroke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pembroke",
+        "Pembroke National Museum & Arts",
+        "Malta Cultural Heritage Center in Pembroke",
+        "Panoramic City Viewpoint - Pembroke"
+      ]
+    },
+    "Qormi": {
+      "airports": [
+        "Qormi International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Qormi Branch)",
+        "Qormi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qormi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qormi",
+        "Qormi National Museum & Arts",
+        "Malta Cultural Heritage Center in Qormi",
+        "Panoramic City Viewpoint - Qormi"
+      ]
+    },
+    "Qrendi": {
+      "airports": [
+        "Qrendi International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Qrendi Branch)",
+        "Qrendi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qrendi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qrendi",
+        "Qrendi National Museum & Arts",
+        "Malta Cultural Heritage Center in Qrendi",
+        "Panoramic City Viewpoint - Qrendi"
+      ]
+    },
+    "Rabat": {
+      "airports": [
+        "Rabat International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Rabat Branch)",
+        "Rabat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rabat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rabat",
+        "Rabat National Museum & Arts",
+        "Malta Cultural Heritage Center in Rabat",
+        "Panoramic City Viewpoint - Rabat"
+      ]
+    },
+    "Safi": {
+      "airports": [
+        "Safi International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Safi Branch)",
+        "Safi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Safi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Safi",
+        "Safi National Museum & Arts",
+        "Malta Cultural Heritage Center in Safi",
+        "Panoramic City Viewpoint - Safi"
+      ]
+    },
+    "Saint John": {
+      "airports": [
+        "Saint John International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Saint John Branch)",
+        "Saint John Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint John"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint John",
+        "Saint John National Museum & Arts",
+        "Malta Cultural Heritage Center in Saint John",
+        "Panoramic City Viewpoint - Saint John"
+      ]
+    },
+    "Saint Lawrence": {
+      "airports": [
+        "Saint Lawrence International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Saint Lawrence Branch)",
+        "Saint Lawrence Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Lawrence"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Lawrence",
+        "Saint Lawrence National Museum & Arts",
+        "Malta Cultural Heritage Center in Saint Lawrence",
+        "Panoramic City Viewpoint - Saint Lawrence"
+      ]
+    },
+    "Saint Lucia": {
+      "airports": [
+        "Saint Lucia International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Saint Lucia Branch)",
+        "Saint Lucia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Lucia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Lucia",
+        "Saint Lucia National Museum & Arts",
+        "Malta Cultural Heritage Center in Saint Lucia",
+        "Panoramic City Viewpoint - Saint Lucia"
+      ]
+    },
+    "Saint Venera": {
+      "airports": [
+        "Saint Venera International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Saint Venera Branch)",
+        "Saint Venera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Venera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Venera",
+        "Saint Venera National Museum & Arts",
+        "Malta Cultural Heritage Center in Saint Venera",
+        "Panoramic City Viewpoint - Saint Venera"
+      ]
+    },
+    "San Pawl il-Bahar": {
+      "airports": [
+        "San Pawl il-Bahar International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (San Pawl il-Bahar Branch)",
+        "San Pawl il-Bahar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pawl il-Bahar"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pawl il-Bahar",
+        "San Pawl il-Bahar National Museum & Arts",
+        "Malta Cultural Heritage Center in San Pawl il-Bahar",
+        "Panoramic City Viewpoint - San Pawl il-Bahar"
+      ]
+    },
+    "Sannat": {
+      "airports": [
+        "Sannat International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Sannat Branch)",
+        "Sannat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sannat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sannat",
+        "Sannat National Museum & Arts",
+        "Malta Cultural Heritage Center in Sannat",
+        "Panoramic City Viewpoint - Sannat"
+      ]
+    },
+    "Senglea": {
+      "airports": [
+        "Senglea International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Senglea Branch)",
+        "Senglea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senglea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senglea",
+        "Senglea National Museum & Arts",
+        "Malta Cultural Heritage Center in Senglea",
+        "Panoramic City Viewpoint - Senglea"
+      ]
+    },
+    "Siggiewi": {
+      "airports": [
+        "Siggiewi International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Siggiewi Branch)",
+        "Siggiewi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siggiewi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siggiewi",
+        "Siggiewi National Museum & Arts",
+        "Malta Cultural Heritage Center in Siggiewi",
+        "Panoramic City Viewpoint - Siggiewi"
+      ]
+    },
+    "Sliema": {
+      "airports": [
+        "Sliema International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Sliema Branch)",
+        "Sliema Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sliema"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sliema",
+        "Sliema National Museum & Arts",
+        "Malta Cultural Heritage Center in Sliema",
+        "Panoramic City Viewpoint - Sliema"
+      ]
+    },
+    "Swieqi": {
+      "airports": [
+        "Swieqi International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Swieqi Branch)",
+        "Swieqi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Swieqi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Swieqi",
+        "Swieqi National Museum & Arts",
+        "Malta Cultural Heritage Center in Swieqi",
+        "Panoramic City Viewpoint - Swieqi"
+      ]
+    },
+    "Tarxien": {
+      "airports": [
+        "Tarxien International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Tarxien Branch)",
+        "Tarxien Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarxien"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarxien",
+        "Tarxien National Museum & Arts",
+        "Malta Cultural Heritage Center in Tarxien",
+        "Panoramic City Viewpoint - Tarxien"
+      ]
+    },
+    "Valletta": {
+      "airports": [
+        "Malta International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Valletta Branch)",
+        "Valletta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valletta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valletta",
+        "Valletta National Museum & Arts",
+        "Malta Cultural Heritage Center in Valletta",
+        "Panoramic City Viewpoint - Valletta"
+      ]
+    },
+    "Victoria": {
+      "airports": [
+        "Victoria International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Victoria Branch)",
+        "Victoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victoria",
+        "Victoria National Museum & Arts",
+        "Malta Cultural Heritage Center in Victoria",
+        "Panoramic City Viewpoint - Victoria"
+      ]
+    },
+    "Xaghra": {
+      "airports": [
+        "Xaghra International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Xaghra Branch)",
+        "Xaghra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xaghra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xaghra",
+        "Xaghra National Museum & Arts",
+        "Malta Cultural Heritage Center in Xaghra",
+        "Panoramic City Viewpoint - Xaghra"
+      ]
+    },
+    "Xewkija": {
+      "airports": [
+        "Xewkija International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Xewkija Branch)",
+        "Xewkija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xewkija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xewkija",
+        "Xewkija National Museum & Arts",
+        "Malta Cultural Heritage Center in Xewkija",
+        "Panoramic City Viewpoint - Xewkija"
+      ]
+    },
+    "Zabbar": {
+      "airports": [
+        "Zabbar International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Zabbar Branch)",
+        "Zabbar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zabbar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zabbar",
+        "Zabbar National Museum & Arts",
+        "Malta Cultural Heritage Center in Zabbar",
+        "Panoramic City Viewpoint - Zabbar"
+      ]
+    },
+    "Zejtun": {
+      "airports": [
+        "Zejtun International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Zejtun Branch)",
+        "Zejtun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zejtun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zejtun",
+        "Zejtun National Museum & Arts",
+        "Malta Cultural Heritage Center in Zejtun",
+        "Panoramic City Viewpoint - Zejtun"
+      ]
+    },
+    "Zurrieq": {
+      "airports": [
+        "Zurrieq International Airport"
+      ],
+      "borders": [
+        "Malta Outbound Terminal (Zurrieq Branch)",
+        "Zurrieq Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zurrieq"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zurrieq",
+        "Zurrieq National Museum & Arts",
+        "Malta Cultural Heritage Center in Zurrieq",
+        "Panoramic City Viewpoint - Zurrieq"
+      ]
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "country": "Honduras",
+  "iso2": "HN",
+  "iso3": "HND",
+  "cities": {
+    "Honduras": {
+      "airports": [
+        "Honduras International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Honduras Branch)",
+        "Honduras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Honduras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Honduras",
+        "Honduras National Museum & Arts",
+        "Honduras Cultural Heritage Center in Honduras",
+        "Panoramic City Viewpoint - Honduras"
+      ]
+    },
+    "Choloma": {
+      "airports": [
+        "Choloma International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Choloma Branch)",
+        "Choloma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choloma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choloma",
+        "Choloma National Museum & Arts",
+        "Honduras Cultural Heritage Center in Choloma",
+        "Panoramic City Viewpoint - Choloma"
+      ]
+    },
+    "Comayagua": {
+      "airports": [
+        "Comayagua International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Comayagua Branch)",
+        "Comayagua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Comayagua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Comayagua",
+        "Comayagua National Museum & Arts",
+        "Honduras Cultural Heritage Center in Comayagua",
+        "Panoramic City Viewpoint - Comayagua"
+      ]
+    },
+    "Comayaguela": {
+      "airports": [
+        "Comayaguela International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Comayaguela Branch)",
+        "Comayaguela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Comayaguela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Comayaguela",
+        "Comayaguela National Museum & Arts",
+        "Honduras Cultural Heritage Center in Comayaguela",
+        "Panoramic City Viewpoint - Comayaguela"
+      ]
+    },
+    "Coxen Hole": {
+      "airports": [
+        "Juan Manuel Gálvez International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Coxen Hole Branch)",
+        "Coxen Hole Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coxen Hole"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coxen Hole",
+        "Coxen Hole National Museum & Arts",
+        "Honduras Cultural Heritage Center in Coxen Hole",
+        "Panoramic City Viewpoint - Coxen Hole"
+      ]
+    },
+    "El Barro": {
+      "airports": [
+        "El Barro International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (El Barro Branch)",
+        "El Barro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Barro"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Barro",
+        "El Barro National Museum & Arts",
+        "Honduras Cultural Heritage Center in El Barro",
+        "Panoramic City Viewpoint - El Barro"
+      ]
+    },
+    "El Paraiso": {
+      "airports": [
+        "El Paraiso International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (El Paraiso Branch)",
+        "El Paraiso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Paraiso"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Paraiso",
+        "El Paraiso National Museum & Arts",
+        "Honduras Cultural Heritage Center in El Paraiso",
+        "Panoramic City Viewpoint - El Paraiso"
+      ]
+    },
+    "El Progreso": {
+      "airports": [
+        "El Progreso International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (El Progreso Branch)",
+        "El Progreso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Progreso"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Progreso",
+        "El Progreso National Museum & Arts",
+        "Honduras Cultural Heritage Center in El Progreso",
+        "Panoramic City Viewpoint - El Progreso"
+      ]
+    },
+    "La Ceiba": {
+      "airports": [
+        "Golosón International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (La Ceiba Branch)",
+        "La Ceiba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Ceiba"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Ceiba",
+        "La Ceiba National Museum & Arts",
+        "Honduras Cultural Heritage Center in La Ceiba",
+        "Panoramic City Viewpoint - La Ceiba"
+      ]
+    },
+    "La Hacienda": {
+      "airports": [
+        "La Hacienda International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (La Hacienda Branch)",
+        "La Hacienda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Hacienda"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Hacienda",
+        "La Hacienda National Museum & Arts",
+        "Honduras Cultural Heritage Center in La Hacienda",
+        "Panoramic City Viewpoint - La Hacienda"
+      ]
+    },
+    "Morazan": {
+      "airports": [
+        "Morazan International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Morazan Branch)",
+        "Morazan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morazan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morazan",
+        "Morazan National Museum & Arts",
+        "Honduras Cultural Heritage Center in Morazan",
+        "Panoramic City Viewpoint - Morazan"
+      ]
+    },
+    "Nacaome": {
+      "airports": [
+        "Nacaome International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Nacaome Branch)",
+        "Nacaome Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nacaome"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nacaome",
+        "Nacaome National Museum & Arts",
+        "Honduras Cultural Heritage Center in Nacaome",
+        "Panoramic City Viewpoint - Nacaome"
+      ]
+    },
+    "Pinalejo": {
+      "airports": [
+        "Pinalejo International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Pinalejo Branch)",
+        "Pinalejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pinalejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pinalejo",
+        "Pinalejo National Museum & Arts",
+        "Honduras Cultural Heritage Center in Pinalejo",
+        "Panoramic City Viewpoint - Pinalejo"
+      ]
+    },
+    "Piraera": {
+      "airports": [
+        "Piraera International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Piraera Branch)",
+        "Piraera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piraera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piraera",
+        "Piraera National Museum & Arts",
+        "Honduras Cultural Heritage Center in Piraera",
+        "Panoramic City Viewpoint - Piraera"
+      ]
+    },
+    "Puerto Lempira": {
+      "airports": [
+        "Puerto Lempira International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Puerto Lempira Branch)",
+        "Puerto Lempira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Lempira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Lempira",
+        "Puerto Lempira National Museum & Arts",
+        "Honduras Cultural Heritage Center in Puerto Lempira",
+        "Panoramic City Viewpoint - Puerto Lempira"
+      ]
+    },
+    "San Antonio de Flores": {
+      "airports": [
+        "San Antonio de Flores International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (San Antonio de Flores Branch)",
+        "San Antonio de Flores Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Antonio de Flores"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Antonio de Flores",
+        "San Antonio de Flores National Museum & Arts",
+        "Honduras Cultural Heritage Center in San Antonio de Flores",
+        "Panoramic City Viewpoint - San Antonio de Flores"
+      ]
+    },
+    "San Pedro Sula": {
+      "airports": [
+        "Ramón Villeda Morales International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (San Pedro Sula Branch)",
+        "San Pedro Sula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pedro Sula"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pedro Sula",
+        "San Pedro Sula National Museum & Arts",
+        "Honduras Cultural Heritage Center in San Pedro Sula",
+        "Panoramic City Viewpoint - San Pedro Sula"
+      ]
+    },
+    "Santa Barbara": {
+      "airports": [
+        "Santa Barbara International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Santa Barbara Branch)",
+        "Santa Barbara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Barbara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Barbara",
+        "Santa Barbara National Museum & Arts",
+        "Honduras Cultural Heritage Center in Santa Barbara",
+        "Panoramic City Viewpoint - Santa Barbara"
+      ]
+    },
+    "Sula": {
+      "airports": [
+        "Sula International Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Sula Branch)",
+        "Sula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sula",
+        "Sula National Museum & Arts",
+        "Honduras Cultural Heritage Center in Sula",
+        "Panoramic City Viewpoint - Sula"
+      ]
+    },
+    "Tegucigalpa": {
+      "airports": [
+        "Toncontín Airport"
+      ],
+      "borders": [
+        "Honduras Outbound Terminal (Tegucigalpa Branch)",
+        "Tegucigalpa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tegucigalpa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tegucigalpa",
+        "Tegucigalpa National Museum & Arts",
+        "Honduras Cultural Heritage Center in Tegucigalpa",
+        "Panoramic City Viewpoint - Tegucigalpa"
+      ]
+    }
+  }
+}

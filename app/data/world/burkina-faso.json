@@ -1,0 +1,727 @@
+{
+  "country": "Burkina Faso",
+  "iso2": "BF",
+  "iso3": "BFA",
+  "cities": {
+    "Bale": {
+      "airports": [
+        "Bale International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Bale Branch)",
+        "Bale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bale",
+        "Bale National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Bale",
+        "Panoramic City Viewpoint - Bale"
+      ]
+    },
+    "Bam": {
+      "airports": [
+        "Bam International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Bam Branch)",
+        "Bam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bam",
+        "Bam National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Bam",
+        "Panoramic City Viewpoint - Bam"
+      ]
+    },
+    "Banwa": {
+      "airports": [
+        "Banwa International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Banwa Branch)",
+        "Banwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banwa",
+        "Banwa National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Banwa",
+        "Panoramic City Viewpoint - Banwa"
+      ]
+    },
+    "Bazega": {
+      "airports": [
+        "Bazega International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Bazega Branch)",
+        "Bazega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bazega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bazega",
+        "Bazega National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Bazega",
+        "Panoramic City Viewpoint - Bazega"
+      ]
+    },
+    "Bougouriba": {
+      "airports": [
+        "Bougouriba International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Bougouriba Branch)",
+        "Bougouriba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bougouriba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bougouriba",
+        "Bougouriba National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Bougouriba",
+        "Panoramic City Viewpoint - Bougouriba"
+      ]
+    },
+    "Boulgou": {
+      "airports": [
+        "Boulgou International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Boulgou Branch)",
+        "Boulgou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boulgou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boulgou",
+        "Boulgou National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Boulgou",
+        "Panoramic City Viewpoint - Boulgou"
+      ]
+    },
+    "Boulkiemde": {
+      "airports": [
+        "Boulkiemde International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Boulkiemde Branch)",
+        "Boulkiemde Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boulkiemde"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boulkiemde",
+        "Boulkiemde National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Boulkiemde",
+        "Panoramic City Viewpoint - Boulkiemde"
+      ]
+    },
+    "Comoe": {
+      "airports": [
+        "Comoe International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Comoe Branch)",
+        "Comoe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Comoe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Comoe",
+        "Comoe National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Comoe",
+        "Panoramic City Viewpoint - Comoe"
+      ]
+    },
+    "Ganzourgou": {
+      "airports": [
+        "Ganzourgou International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Ganzourgou Branch)",
+        "Ganzourgou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ganzourgou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ganzourgou",
+        "Ganzourgou National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Ganzourgou",
+        "Panoramic City Viewpoint - Ganzourgou"
+      ]
+    },
+    "Gnagna": {
+      "airports": [
+        "Gnagna International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Gnagna Branch)",
+        "Gnagna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gnagna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gnagna",
+        "Gnagna National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Gnagna",
+        "Panoramic City Viewpoint - Gnagna"
+      ]
+    },
+    "Gourma": {
+      "airports": [
+        "Gourma International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Gourma Branch)",
+        "Gourma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gourma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gourma",
+        "Gourma National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Gourma",
+        "Panoramic City Viewpoint - Gourma"
+      ]
+    },
+    "Houet": {
+      "airports": [
+        "Houet International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Houet Branch)",
+        "Houet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Houet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Houet",
+        "Houet National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Houet",
+        "Panoramic City Viewpoint - Houet"
+      ]
+    },
+    "Ioba": {
+      "airports": [
+        "Ioba International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Ioba Branch)",
+        "Ioba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ioba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ioba",
+        "Ioba National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Ioba",
+        "Panoramic City Viewpoint - Ioba"
+      ]
+    },
+    "Kadiogo": {
+      "airports": [
+        "Kadiogo International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kadiogo Branch)",
+        "Kadiogo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kadiogo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kadiogo",
+        "Kadiogo National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kadiogo",
+        "Panoramic City Viewpoint - Kadiogo"
+      ]
+    },
+    "Kenedougou": {
+      "airports": [
+        "Kenedougou International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kenedougou Branch)",
+        "Kenedougou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kenedougou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kenedougou",
+        "Kenedougou National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kenedougou",
+        "Panoramic City Viewpoint - Kenedougou"
+      ]
+    },
+    "Komondjari": {
+      "airports": [
+        "Komondjari International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Komondjari Branch)",
+        "Komondjari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Komondjari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Komondjari",
+        "Komondjari National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Komondjari",
+        "Panoramic City Viewpoint - Komondjari"
+      ]
+    },
+    "Kompienga": {
+      "airports": [
+        "Kompienga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kompienga Branch)",
+        "Kompienga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kompienga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kompienga",
+        "Kompienga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kompienga",
+        "Panoramic City Viewpoint - Kompienga"
+      ]
+    },
+    "Kossi": {
+      "airports": [
+        "Kossi International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kossi Branch)",
+        "Kossi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kossi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kossi",
+        "Kossi National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kossi",
+        "Panoramic City Viewpoint - Kossi"
+      ]
+    },
+    "Koulpelogo": {
+      "airports": [
+        "Koulpelogo International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Koulpelogo Branch)",
+        "Koulpelogo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koulpelogo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koulpelogo",
+        "Koulpelogo National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Koulpelogo",
+        "Panoramic City Viewpoint - Koulpelogo"
+      ]
+    },
+    "Kouritenga": {
+      "airports": [
+        "Kouritenga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kouritenga Branch)",
+        "Kouritenga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kouritenga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kouritenga",
+        "Kouritenga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kouritenga",
+        "Panoramic City Viewpoint - Kouritenga"
+      ]
+    },
+    "Kourweogo": {
+      "airports": [
+        "Kourweogo International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Kourweogo Branch)",
+        "Kourweogo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kourweogo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kourweogo",
+        "Kourweogo National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Kourweogo",
+        "Panoramic City Viewpoint - Kourweogo"
+      ]
+    },
+    "Leraba": {
+      "airports": [
+        "Leraba International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Leraba Branch)",
+        "Leraba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leraba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leraba",
+        "Leraba National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Leraba",
+        "Panoramic City Viewpoint - Leraba"
+      ]
+    },
+    "Loroum": {
+      "airports": [
+        "Loroum International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Loroum Branch)",
+        "Loroum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loroum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loroum",
+        "Loroum National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Loroum",
+        "Panoramic City Viewpoint - Loroum"
+      ]
+    },
+    "Mouhoun": {
+      "airports": [
+        "Mouhoun International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Mouhoun Branch)",
+        "Mouhoun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mouhoun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mouhoun",
+        "Mouhoun National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Mouhoun",
+        "Panoramic City Viewpoint - Mouhoun"
+      ]
+    },
+    "Namentenga": {
+      "airports": [
+        "Namentenga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Namentenga Branch)",
+        "Namentenga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namentenga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namentenga",
+        "Namentenga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Namentenga",
+        "Panoramic City Viewpoint - Namentenga"
+      ]
+    },
+    "Nahouri": {
+      "airports": [
+        "Nahouri International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Nahouri Branch)",
+        "Nahouri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nahouri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nahouri",
+        "Nahouri National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Nahouri",
+        "Panoramic City Viewpoint - Nahouri"
+      ]
+    },
+    "Nayala": {
+      "airports": [
+        "Nayala International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Nayala Branch)",
+        "Nayala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nayala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nayala",
+        "Nayala National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Nayala",
+        "Panoramic City Viewpoint - Nayala"
+      ]
+    },
+    "Noumbiel": {
+      "airports": [
+        "Noumbiel International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Noumbiel Branch)",
+        "Noumbiel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noumbiel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noumbiel",
+        "Noumbiel National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Noumbiel",
+        "Panoramic City Viewpoint - Noumbiel"
+      ]
+    },
+    "Oubritenga": {
+      "airports": [
+        "Oubritenga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Oubritenga Branch)",
+        "Oubritenga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oubritenga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oubritenga",
+        "Oubritenga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Oubritenga",
+        "Panoramic City Viewpoint - Oubritenga"
+      ]
+    },
+    "Oudalan": {
+      "airports": [
+        "Oudalan International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Oudalan Branch)",
+        "Oudalan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oudalan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oudalan",
+        "Oudalan National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Oudalan",
+        "Panoramic City Viewpoint - Oudalan"
+      ]
+    },
+    "Passore": {
+      "airports": [
+        "Passore International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Passore Branch)",
+        "Passore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Passore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Passore",
+        "Passore National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Passore",
+        "Panoramic City Viewpoint - Passore"
+      ]
+    },
+    "Poni": {
+      "airports": [
+        "Poni International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Poni Branch)",
+        "Poni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poni",
+        "Poni National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Poni",
+        "Panoramic City Viewpoint - Poni"
+      ]
+    },
+    "Sanguie": {
+      "airports": [
+        "Sanguie International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Sanguie Branch)",
+        "Sanguie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanguie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanguie",
+        "Sanguie National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Sanguie",
+        "Panoramic City Viewpoint - Sanguie"
+      ]
+    },
+    "Sanmatenga": {
+      "airports": [
+        "Sanmatenga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Sanmatenga Branch)",
+        "Sanmatenga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanmatenga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanmatenga",
+        "Sanmatenga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Sanmatenga",
+        "Panoramic City Viewpoint - Sanmatenga"
+      ]
+    },
+    "Seno": {
+      "airports": [
+        "Seno International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Seno Branch)",
+        "Seno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seno",
+        "Seno National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Seno",
+        "Panoramic City Viewpoint - Seno"
+      ]
+    },
+    "Sissili": {
+      "airports": [
+        "Sissili International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Sissili Branch)",
+        "Sissili Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sissili"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sissili",
+        "Sissili National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Sissili",
+        "Panoramic City Viewpoint - Sissili"
+      ]
+    },
+    "Soum": {
+      "airports": [
+        "Soum International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Soum Branch)",
+        "Soum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soum",
+        "Soum National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Soum",
+        "Panoramic City Viewpoint - Soum"
+      ]
+    },
+    "Sourou": {
+      "airports": [
+        "Sourou International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Sourou Branch)",
+        "Sourou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sourou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sourou",
+        "Sourou National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Sourou",
+        "Panoramic City Viewpoint - Sourou"
+      ]
+    },
+    "Tapoa": {
+      "airports": [
+        "Tapoa International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Tapoa Branch)",
+        "Tapoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tapoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tapoa",
+        "Tapoa National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Tapoa",
+        "Panoramic City Viewpoint - Tapoa"
+      ]
+    },
+    "Tuy": {
+      "airports": [
+        "Tuy International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Tuy Branch)",
+        "Tuy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuy",
+        "Tuy National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Tuy",
+        "Panoramic City Viewpoint - Tuy"
+      ]
+    },
+    "Yagha": {
+      "airports": [
+        "Yagha International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Yagha Branch)",
+        "Yagha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yagha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yagha",
+        "Yagha National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Yagha",
+        "Panoramic City Viewpoint - Yagha"
+      ]
+    },
+    "Yatenga": {
+      "airports": [
+        "Yatenga International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Yatenga Branch)",
+        "Yatenga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yatenga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yatenga",
+        "Yatenga National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Yatenga",
+        "Panoramic City Viewpoint - Yatenga"
+      ]
+    },
+    "Ziro": {
+      "airports": [
+        "Ziro International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Ziro Branch)",
+        "Ziro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ziro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ziro",
+        "Ziro National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Ziro",
+        "Panoramic City Viewpoint - Ziro"
+      ]
+    },
+    "Zondoma": {
+      "airports": [
+        "Zondoma International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Zondoma Branch)",
+        "Zondoma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zondoma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zondoma",
+        "Zondoma National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Zondoma",
+        "Panoramic City Viewpoint - Zondoma"
+      ]
+    },
+    "Zoundweogo": {
+      "airports": [
+        "Zoundweogo International Airport"
+      ],
+      "borders": [
+        "Burkina Faso Outbound Terminal (Zoundweogo Branch)",
+        "Zoundweogo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zoundweogo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zoundweogo",
+        "Zoundweogo National Museum & Arts",
+        "Burkina Faso Cultural Heritage Center in Zoundweogo",
+        "Panoramic City Viewpoint - Zoundweogo"
+      ]
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "country": "Iraq",
+  "iso2": "IQ",
+  "iso3": "IRQ",
+  "cities": {
+    "Al `Amarah": {
+      "airports": [
+        "Al `Amarah International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Al `Amarah Branch)",
+        "Al `Amarah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al `Amarah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al `Amarah",
+        "Al `Amarah National Museum & Arts",
+        "Iraq Cultural Heritage Center in Al `Amarah",
+        "Panoramic City Viewpoint - Al `Amarah"
+      ]
+    },
+    "Al Hillah": {
+      "airports": [
+        "Al Hillah International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Al Hillah Branch)",
+        "Al Hillah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Hillah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Hillah",
+        "Al Hillah National Museum & Arts",
+        "Iraq Cultural Heritage Center in Al Hillah",
+        "Panoramic City Viewpoint - Al Hillah"
+      ]
+    },
+    "Baghdad": {
+      "airports": [
+        "Rasheed Air Base",
+        "Baghdad International Airport / New Al Muthana Air Base"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Baghdad Branch)",
+        "Baghdad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baghdad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baghdad",
+        "Baghdad National Museum & Arts",
+        "Iraq Cultural Heritage Center in Baghdad",
+        "Panoramic City Viewpoint - Baghdad"
+      ]
+    },
+    "Bahr": {
+      "airports": [
+        "Bahr International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Bahr Branch)",
+        "Bahr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bahr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahr",
+        "Bahr National Museum & Arts",
+        "Iraq Cultural Heritage Center in Bahr",
+        "Panoramic City Viewpoint - Bahr"
+      ]
+    },
+    "Basere": {
+      "airports": [
+        "Basere International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Basere Branch)",
+        "Basere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basere",
+        "Basere National Museum & Arts",
+        "Iraq Cultural Heritage Center in Basere",
+        "Panoramic City Viewpoint - Basere"
+      ]
+    },
+    "Basra": {
+      "airports": [
+        "Basra International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Basra Branch)",
+        "Basra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basra",
+        "Basra National Museum & Arts",
+        "Iraq Cultural Heritage Center in Basra",
+        "Panoramic City Viewpoint - Basra"
+      ]
+    },
+    "Erbil": {
+      "airports": [
+        "Erbil International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Erbil Branch)",
+        "Erbil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erbil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erbil",
+        "Erbil National Museum & Arts",
+        "Iraq Cultural Heritage Center in Erbil",
+        "Panoramic City Viewpoint - Erbil"
+      ]
+    },
+    "Haji Hasan": {
+      "airports": [
+        "Haji Hasan International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Haji Hasan Branch)",
+        "Haji Hasan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haji Hasan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haji Hasan",
+        "Haji Hasan National Museum & Arts",
+        "Iraq Cultural Heritage Center in Haji Hasan",
+        "Panoramic City Viewpoint - Haji Hasan"
+      ]
+    },
+    "Hayat": {
+      "airports": [
+        "Hayat International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Hayat Branch)",
+        "Hayat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hayat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hayat",
+        "Hayat National Museum & Arts",
+        "Iraq Cultural Heritage Center in Hayat",
+        "Panoramic City Viewpoint - Hayat"
+      ]
+    },
+    "Karkh": {
+      "airports": [
+        "Karkh International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Karkh Branch)",
+        "Karkh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karkh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karkh",
+        "Karkh National Museum & Arts",
+        "Iraq Cultural Heritage Center in Karkh",
+        "Panoramic City Viewpoint - Karkh"
+      ]
+    },
+    "Kirkuk": {
+      "airports": [
+        "Kirkuk International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Kirkuk Branch)",
+        "Kirkuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirkuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirkuk",
+        "Kirkuk National Museum & Arts",
+        "Iraq Cultural Heritage Center in Kirkuk",
+        "Panoramic City Viewpoint - Kirkuk"
+      ]
+    },
+    "Manawi": {
+      "airports": [
+        "Manawi International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Manawi Branch)",
+        "Manawi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manawi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manawi",
+        "Manawi National Museum & Arts",
+        "Iraq Cultural Heritage Center in Manawi",
+        "Panoramic City Viewpoint - Manawi"
+      ]
+    },
+    "Mosul": {
+      "airports": [
+        "Mosul International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Mosul Branch)",
+        "Mosul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mosul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mosul",
+        "Mosul National Museum & Arts",
+        "Iraq Cultural Heritage Center in Mosul",
+        "Panoramic City Viewpoint - Mosul"
+      ]
+    },
+    "Najaf": {
+      "airports": [
+        "Al Najaf International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Najaf Branch)",
+        "Najaf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Najaf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Najaf",
+        "Najaf National Museum & Arts",
+        "Iraq Cultural Heritage Center in Najaf",
+        "Panoramic City Viewpoint - Najaf"
+      ]
+    },
+    "Sulaymaniyah": {
+      "airports": [
+        "Sulaymaniyah International Airport"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Sulaymaniyah Branch)",
+        "Sulaymaniyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sulaymaniyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sulaymaniyah",
+        "Sulaymaniyah National Museum & Arts",
+        "Iraq Cultural Heritage Center in Sulaymaniyah",
+        "Panoramic City Viewpoint - Sulaymaniyah"
+      ]
+    },
+    "Tikrit": {
+      "airports": [
+        "Al Sahra Army Air Field"
+      ],
+      "borders": [
+        "Iraq Outbound Terminal (Tikrit Branch)",
+        "Tikrit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tikrit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tikrit",
+        "Tikrit National Museum & Arts",
+        "Iraq Cultural Heritage Center in Tikrit",
+        "Panoramic City Viewpoint - Tikrit"
+      ]
+    }
+  }
+}

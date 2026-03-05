@@ -1,0 +1,600 @@
+{
+  "country": "Sri Lanka",
+  "iso2": "LK",
+  "iso3": "LKA",
+  "cities": {
+    "Badulla": {
+      "airports": [
+        "Badulla International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Badulla Branch)",
+        "Badulla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Badulla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Badulla",
+        "Badulla National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Badulla",
+        "Panoramic City Viewpoint - Badulla"
+      ]
+    },
+    "Battaramulla South": {
+      "airports": [
+        "Battaramulla South International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Battaramulla South Branch)",
+        "Battaramulla South Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Battaramulla South"
+      ],
+      "touristSpots": [
+        "Historic Downtown Battaramulla South",
+        "Battaramulla South National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Battaramulla South",
+        "Panoramic City Viewpoint - Battaramulla South"
+      ]
+    },
+    "Biyagama": {
+      "airports": [
+        "Biyagama International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Biyagama Branch)",
+        "Biyagama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Biyagama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Biyagama",
+        "Biyagama National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Biyagama",
+        "Panoramic City Viewpoint - Biyagama"
+      ]
+    },
+    "Boralesgamuwa South": {
+      "airports": [
+        "Boralesgamuwa South International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Boralesgamuwa South Branch)",
+        "Boralesgamuwa South Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boralesgamuwa South"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boralesgamuwa South",
+        "Boralesgamuwa South National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Boralesgamuwa South",
+        "Panoramic City Viewpoint - Boralesgamuwa South"
+      ]
+    },
+    "Colombo": {
+      "airports": [
+        "Bandaranaike International Colombo Airport",
+        "Colombo Ratmalana International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Colombo Branch)",
+        "Colombo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colombo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colombo",
+        "Colombo National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Colombo",
+        "Panoramic City Viewpoint - Colombo"
+      ]
+    },
+    "Dehiwala": {
+      "airports": [
+        "Dehiwala International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Dehiwala Branch)",
+        "Dehiwala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dehiwala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dehiwala",
+        "Dehiwala National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Dehiwala",
+        "Panoramic City Viewpoint - Dehiwala"
+      ]
+    },
+    "Dehiwala-Mount Lavinia": {
+      "airports": [
+        "Dehiwala-Mount Lavinia International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Dehiwala-Mount Lavinia Branch)",
+        "Dehiwala-Mount Lavinia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dehiwala-Mount Lavinia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dehiwala-Mount Lavinia",
+        "Dehiwala-Mount Lavinia National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Dehiwala-Mount Lavinia",
+        "Panoramic City Viewpoint - Dehiwala-Mount Lavinia"
+      ]
+    },
+    "Eppawala": {
+      "airports": [
+        "Eppawala International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Eppawala Branch)",
+        "Eppawala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eppawala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eppawala",
+        "Eppawala National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Eppawala",
+        "Panoramic City Viewpoint - Eppawala"
+      ]
+    },
+    "Gampaha": {
+      "airports": [
+        "Gampaha International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Gampaha Branch)",
+        "Gampaha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gampaha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gampaha",
+        "Gampaha National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Gampaha",
+        "Panoramic City Viewpoint - Gampaha"
+      ]
+    },
+    "Gangodawila North": {
+      "airports": [
+        "Gangodawila North International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Gangodawila North Branch)",
+        "Gangodawila North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gangodawila North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gangodawila North",
+        "Gangodawila North National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Gangodawila North",
+        "Panoramic City Viewpoint - Gangodawila North"
+      ]
+    },
+    "Hekitta": {
+      "airports": [
+        "Hekitta International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Hekitta Branch)",
+        "Hekitta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hekitta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hekitta",
+        "Hekitta National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Hekitta",
+        "Panoramic City Viewpoint - Hekitta"
+      ]
+    },
+    "Homagama": {
+      "airports": [
+        "Homagama International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Homagama Branch)",
+        "Homagama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Homagama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Homagama",
+        "Homagama National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Homagama",
+        "Panoramic City Viewpoint - Homagama"
+      ]
+    },
+    "Kaduwela": {
+      "airports": [
+        "Kaduwela International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Kaduwela Branch)",
+        "Kaduwela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaduwela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaduwela",
+        "Kaduwela National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Kaduwela",
+        "Panoramic City Viewpoint - Kaduwela"
+      ]
+    },
+    "Kandana": {
+      "airports": [
+        "Kandana International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Kandana Branch)",
+        "Kandana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kandana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandana",
+        "Kandana National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Kandana",
+        "Panoramic City Viewpoint - Kandana"
+      ]
+    },
+    "Kandy": {
+      "airports": [
+        "Kandy International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Kandy Branch)",
+        "Kandy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kandy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandy",
+        "Kandy National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Kandy",
+        "Panoramic City Viewpoint - Kandy"
+      ]
+    },
+    "Katubedda": {
+      "airports": [
+        "Katubedda International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Katubedda Branch)",
+        "Katubedda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katubedda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katubedda",
+        "Katubedda National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Katubedda",
+        "Panoramic City Viewpoint - Katubedda"
+      ]
+    },
+    "Katunayaka": {
+      "airports": [
+        "Katunayaka International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Katunayaka Branch)",
+        "Katunayaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katunayaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katunayaka",
+        "Katunayaka National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Katunayaka",
+        "Panoramic City Viewpoint - Katunayaka"
+      ]
+    },
+    "Kelaniya": {
+      "airports": [
+        "Kelaniya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Kelaniya Branch)",
+        "Kelaniya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kelaniya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kelaniya",
+        "Kelaniya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Kelaniya",
+        "Panoramic City Viewpoint - Kelaniya"
+      ]
+    },
+    "Kohuwala": {
+      "airports": [
+        "Kohuwala International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Kohuwala Branch)",
+        "Kohuwala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kohuwala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kohuwala",
+        "Kohuwala National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Kohuwala",
+        "Panoramic City Viewpoint - Kohuwala"
+      ]
+    },
+    "Maharagama": {
+      "airports": [
+        "Maharagama International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Maharagama Branch)",
+        "Maharagama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maharagama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maharagama",
+        "Maharagama National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Maharagama",
+        "Panoramic City Viewpoint - Maharagama"
+      ]
+    },
+    "Makola South": {
+      "airports": [
+        "Makola South International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Makola South Branch)",
+        "Makola South Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makola South"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makola South",
+        "Makola South National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Makola South",
+        "Panoramic City Viewpoint - Makola South"
+      ]
+    },
+    "Matale": {
+      "airports": [
+        "Matale International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Matale Branch)",
+        "Matale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matale",
+        "Matale National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Matale",
+        "Panoramic City Viewpoint - Matale"
+      ]
+    },
+    "Moratuwa": {
+      "airports": [
+        "Moratuwa International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Moratuwa Branch)",
+        "Moratuwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moratuwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moratuwa",
+        "Moratuwa National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Moratuwa",
+        "Panoramic City Viewpoint - Moratuwa"
+      ]
+    },
+    "Nattandiya Town": {
+      "airports": [
+        "Nattandiya Town International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Nattandiya Town Branch)",
+        "Nattandiya Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nattandiya Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nattandiya Town",
+        "Nattandiya Town National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Nattandiya Town",
+        "Panoramic City Viewpoint - Nattandiya Town"
+      ]
+    },
+    "Negombo": {
+      "airports": [
+        "Negombo International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Negombo Branch)",
+        "Negombo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Negombo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Negombo",
+        "Negombo National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Negombo",
+        "Panoramic City Viewpoint - Negombo"
+      ]
+    },
+    "Nugegoda": {
+      "airports": [
+        "Nugegoda International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Nugegoda Branch)",
+        "Nugegoda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nugegoda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nugegoda",
+        "Nugegoda National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Nugegoda",
+        "Panoramic City Viewpoint - Nugegoda"
+      ]
+    },
+    "Orugodawatta": {
+      "airports": [
+        "Orugodawatta International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Orugodawatta Branch)",
+        "Orugodawatta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orugodawatta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orugodawatta",
+        "Orugodawatta National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Orugodawatta",
+        "Panoramic City Viewpoint - Orugodawatta"
+      ]
+    },
+    "Padukka": {
+      "airports": [
+        "Padukka International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Padukka Branch)",
+        "Padukka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Padukka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Padukka",
+        "Padukka National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Padukka",
+        "Panoramic City Viewpoint - Padukka"
+      ]
+    },
+    "Pannipitiya": {
+      "airports": [
+        "Pannipitiya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Pannipitiya Branch)",
+        "Pannipitiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pannipitiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pannipitiya",
+        "Pannipitiya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Pannipitiya",
+        "Panoramic City Viewpoint - Pannipitiya"
+      ]
+    },
+    "Peradeniya": {
+      "airports": [
+        "Peradeniya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Peradeniya Branch)",
+        "Peradeniya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peradeniya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peradeniya",
+        "Peradeniya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Peradeniya",
+        "Panoramic City Viewpoint - Peradeniya"
+      ]
+    },
+    "Piliyandala": {
+      "airports": [
+        "Piliyandala International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Piliyandala Branch)",
+        "Piliyandala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piliyandala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piliyandala",
+        "Piliyandala National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Piliyandala",
+        "Panoramic City Viewpoint - Piliyandala"
+      ]
+    },
+    "Ragama": {
+      "airports": [
+        "Ragama International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Ragama Branch)",
+        "Ragama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ragama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ragama",
+        "Ragama National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Ragama",
+        "Panoramic City Viewpoint - Ragama"
+      ]
+    },
+    "Rajagiriya": {
+      "airports": [
+        "Rajagiriya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Rajagiriya Branch)",
+        "Rajagiriya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rajagiriya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rajagiriya",
+        "Rajagiriya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Rajagiriya",
+        "Panoramic City Viewpoint - Rajagiriya"
+      ]
+    },
+    "Sri Jayewardenepura Kotte": {
+      "airports": [
+        "Sri Jayewardenepura Kotte International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Sri Jayewardenepura Kotte Branch)",
+        "Sri Jayewardenepura Kotte Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sri Jayewardenepura Kotte"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sri Jayewardenepura Kotte",
+        "Sri Jayewardenepura Kotte National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Sri Jayewardenepura Kotte",
+        "Panoramic City Viewpoint - Sri Jayewardenepura Kotte"
+      ]
+    },
+    "Talapathpitiya": {
+      "airports": [
+        "Talapathpitiya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Talapathpitiya Branch)",
+        "Talapathpitiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talapathpitiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talapathpitiya",
+        "Talapathpitiya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Talapathpitiya",
+        "Panoramic City Viewpoint - Talapathpitiya"
+      ]
+    },
+    "Wattala": {
+      "airports": [
+        "Wattala International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Wattala Branch)",
+        "Wattala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wattala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wattala",
+        "Wattala National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Wattala",
+        "Panoramic City Viewpoint - Wattala"
+      ]
+    },
+    "Wellampitiya": {
+      "airports": [
+        "Wellampitiya International Airport"
+      ],
+      "borders": [
+        "Sri Lanka Outbound Terminal (Wellampitiya Branch)",
+        "Wellampitiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wellampitiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wellampitiya",
+        "Wellampitiya National Museum & Arts",
+        "Sri Lanka Cultural Heritage Center in Wellampitiya",
+        "Panoramic City Viewpoint - Wellampitiya"
+      ]
+    }
+  }
+}

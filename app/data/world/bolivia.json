@@ -1,0 +1,265 @@
+{
+  "country": "Bolivia",
+  "iso2": "BO",
+  "iso3": "BOL",
+  "cities": {
+    "Anillo": {
+      "airports": [
+        "Anillo International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Anillo Branch)",
+        "Anillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anillo",
+        "Anillo National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Anillo",
+        "Panoramic City Viewpoint - Anillo"
+      ]
+    },
+    "Aroma": {
+      "airports": [
+        "Aroma International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Aroma Branch)",
+        "Aroma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aroma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aroma",
+        "Aroma National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Aroma",
+        "Panoramic City Viewpoint - Aroma"
+      ]
+    },
+    "Bermejo": {
+      "airports": [
+        "Bermejo Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Bermejo Branch)",
+        "Bermejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bermejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bermejo",
+        "Bermejo National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Bermejo",
+        "Panoramic City Viewpoint - Bermejo"
+      ]
+    },
+    "Caracasa": {
+      "airports": [
+        "Caracasa International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Caracasa Branch)",
+        "Caracasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caracasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caracasa",
+        "Caracasa National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Caracasa",
+        "Panoramic City Viewpoint - Caracasa"
+      ]
+    },
+    "Cobija": {
+      "airports": [
+        "Capitán Aníbal Arab Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Cobija Branch)",
+        "Cobija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cobija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cobija",
+        "Cobija National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Cobija",
+        "Panoramic City Viewpoint - Cobija"
+      ]
+    },
+    "Cochabamba": {
+      "airports": [
+        "Jorge Wilsterman International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Cochabamba Branch)",
+        "Cochabamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cochabamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cochabamba",
+        "Cochabamba National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Cochabamba",
+        "Panoramic City Viewpoint - Cochabamba"
+      ]
+    },
+    "Cotoca": {
+      "airports": [
+        "Cotoca International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Cotoca Branch)",
+        "Cotoca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cotoca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cotoca",
+        "Cotoca National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Cotoca",
+        "Panoramic City Viewpoint - Cotoca"
+      ]
+    },
+    "Cruz": {
+      "airports": [
+        "Cruz International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Cruz Branch)",
+        "Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cruz",
+        "Cruz National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Cruz",
+        "Panoramic City Viewpoint - Cruz"
+      ]
+    },
+    "Guayaramerin": {
+      "airports": [
+        "Guayaramerin International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Guayaramerin Branch)",
+        "Guayaramerin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayaramerin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayaramerin",
+        "Guayaramerin National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Guayaramerin",
+        "Panoramic City Viewpoint - Guayaramerin"
+      ]
+    },
+    "La Paz": {
+      "airports": [
+        "La Paz International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (La Paz Branch)",
+        "La Paz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Paz"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Paz",
+        "La Paz National Museum & Arts",
+        "Bolivia Cultural Heritage Center in La Paz",
+        "Panoramic City Viewpoint - La Paz"
+      ]
+    },
+    "Oruro": {
+      "airports": [
+        "Juan Mendoza International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Oruro Branch)",
+        "Oruro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oruro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oruro",
+        "Oruro National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Oruro",
+        "Panoramic City Viewpoint - Oruro"
+      ]
+    },
+    "Riberalta": {
+      "airports": [
+        "Capitán Av. Selin Zeitun Lopez Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Riberalta Branch)",
+        "Riberalta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riberalta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riberalta",
+        "Riberalta National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Riberalta",
+        "Panoramic City Viewpoint - Riberalta"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "El Trompillo Airport",
+        "Viru Viru International Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Sucre": {
+      "airports": [
+        "Alcantarí International Airport",
+        "Juana Azurduy de Padilla Air Force Base"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Sucre Branch)",
+        "Sucre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sucre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sucre",
+        "Sucre National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Sucre",
+        "Panoramic City Viewpoint - Sucre"
+      ]
+    },
+    "Tarija": {
+      "airports": [
+        "Capitan Oriel Lea Plaza Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Tarija Branch)",
+        "Tarija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarija",
+        "Tarija National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Tarija",
+        "Panoramic City Viewpoint - Tarija"
+      ]
+    },
+    "Trinidad": {
+      "airports": [
+        "Teniente Av. Jorge Henrich Arauz Airport"
+      ],
+      "borders": [
+        "Bolivia Outbound Terminal (Trinidad Branch)",
+        "Trinidad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trinidad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trinidad",
+        "Trinidad National Museum & Arts",
+        "Bolivia Cultural Heritage Center in Trinidad",
+        "Panoramic City Viewpoint - Trinidad"
+      ]
+    }
+  }
+}

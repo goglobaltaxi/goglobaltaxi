@@ -1,0 +1,295 @@
+{
+  "country": "Myanmar",
+  "iso2": "MM",
+  "iso3": "MMR",
+  "cities": {
+    "Ayeyarwady": {
+      "airports": [
+        "Ayeyarwady International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Ayeyarwady Branch)",
+        "Ayeyarwady Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayeyarwady"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayeyarwady",
+        "Ayeyarwady National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Ayeyarwady",
+        "Panoramic City Viewpoint - Ayeyarwady"
+      ]
+    },
+    "Bago": {
+      "airports": [
+        "Bago International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Bago Branch)",
+        "Bago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bago",
+        "Bago National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Bago",
+        "Panoramic City Viewpoint - Bago"
+      ]
+    },
+    "Magway": {
+      "airports": [
+        "Magway International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Magway Branch)",
+        "Magway Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magway"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magway",
+        "Magway National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Magway",
+        "Panoramic City Viewpoint - Magway"
+      ]
+    },
+    "Mandalay": {
+      "airports": [
+        "Mandalay International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Mandalay Branch)",
+        "Mandalay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mandalay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mandalay",
+        "Mandalay National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Mandalay",
+        "Panoramic City Viewpoint - Mandalay"
+      ]
+    },
+    "Sagaing": {
+      "airports": [
+        "Sagaing International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Sagaing Branch)",
+        "Sagaing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sagaing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sagaing",
+        "Sagaing National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Sagaing",
+        "Panoramic City Viewpoint - Sagaing"
+      ]
+    },
+    "Tanintharyi": {
+      "airports": [
+        "Tanintharyi International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Tanintharyi Branch)",
+        "Tanintharyi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanintharyi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanintharyi",
+        "Tanintharyi National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Tanintharyi",
+        "Panoramic City Viewpoint - Tanintharyi"
+      ]
+    },
+    "Yangon": {
+      "airports": [
+        "Yangon International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Yangon Branch)",
+        "Yangon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yangon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yangon",
+        "Yangon National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Yangon",
+        "Panoramic City Viewpoint - Yangon"
+      ]
+    },
+    "Chin State": {
+      "airports": [
+        "Chin State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Chin State Branch)",
+        "Chin State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chin State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chin State",
+        "Chin State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Chin State",
+        "Panoramic City Viewpoint - Chin State"
+      ]
+    },
+    "Kachin State": {
+      "airports": [
+        "Kachin State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Kachin State Branch)",
+        "Kachin State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kachin State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kachin State",
+        "Kachin State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Kachin State",
+        "Panoramic City Viewpoint - Kachin State"
+      ]
+    },
+    "Kayin State": {
+      "airports": [
+        "Kayin State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Kayin State Branch)",
+        "Kayin State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayin State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayin State",
+        "Kayin State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Kayin State",
+        "Panoramic City Viewpoint - Kayin State"
+      ]
+    },
+    "Kayah State": {
+      "airports": [
+        "Kayah State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Kayah State Branch)",
+        "Kayah State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayah State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayah State",
+        "Kayah State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Kayah State",
+        "Panoramic City Viewpoint - Kayah State"
+      ]
+    },
+    "Mon State": {
+      "airports": [
+        "Mon State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Mon State Branch)",
+        "Mon State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mon State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mon State",
+        "Mon State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Mon State",
+        "Panoramic City Viewpoint - Mon State"
+      ]
+    },
+    "Rakhine State": {
+      "airports": [
+        "Rakhine State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Rakhine State Branch)",
+        "Rakhine State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakhine State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakhine State",
+        "Rakhine State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Rakhine State",
+        "Panoramic City Viewpoint - Rakhine State"
+      ]
+    },
+    "Shan State": {
+      "airports": [
+        "Shan State International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Shan State Branch)",
+        "Shan State Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shan State"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shan State",
+        "Shan State National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Shan State",
+        "Panoramic City Viewpoint - Shan State"
+      ]
+    },
+    "Hlaing": {
+      "airports": [
+        "Hlaing International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Hlaing Branch)",
+        "Hlaing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hlaing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hlaing",
+        "Hlaing National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Hlaing",
+        "Panoramic City Viewpoint - Hlaing"
+      ]
+    },
+    "Inya": {
+      "airports": [
+        "Inya International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Inya Branch)",
+        "Inya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Inya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Inya",
+        "Inya National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Inya",
+        "Panoramic City Viewpoint - Inya"
+      ]
+    },
+    "Kyauktada": {
+      "airports": [
+        "Kyauktada International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Kyauktada Branch)",
+        "Kyauktada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyauktada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyauktada",
+        "Kyauktada National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Kyauktada",
+        "Panoramic City Viewpoint - Kyauktada"
+      ]
+    },
+    "Wagan": {
+      "airports": [
+        "Wagan International Airport"
+      ],
+      "borders": [
+        "Myanmar Outbound Terminal (Wagan Branch)",
+        "Wagan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wagan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wagan",
+        "Wagan National Museum & Arts",
+        "Myanmar Cultural Heritage Center in Wagan",
+        "Panoramic City Viewpoint - Wagan"
+      ]
+    }
+  }
+}

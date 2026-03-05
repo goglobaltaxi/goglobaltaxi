@@ -1,0 +1,23 @@
+{
+  "country": "Jersey",
+  "iso2": "JE",
+  "iso3": "JEY",
+  "cities": {
+    "St. Helier (settlement)": {
+      "airports": [
+        "St. Helier (settlement) International Airport"
+      ],
+      "borders": [
+        "Jersey Outbound Terminal (St. Helier (settlement) Branch)",
+        "St. Helier (settlement) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from St. Helier (settlement)"
+      ],
+      "touristSpots": [
+        "Historic Downtown St. Helier (settlement)",
+        "St. Helier (settlement) National Museum & Arts",
+        "Jersey Cultural Heritage Center in St. Helier (settlement)",
+        "Panoramic City Viewpoint - St. Helier (settlement)"
+      ]
+    }
+  }
+}

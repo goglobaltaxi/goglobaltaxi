@@ -1,0 +1,119 @@
+{
+  "country": "Brunei",
+  "iso2": "BN",
+  "iso3": "BRN",
+  "cities": {
+    "Bandar Seri Begawan": {
+      "airports": [
+        "Brunei International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Bandar Seri Begawan Branch)",
+        "Bandar Seri Begawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar Seri Begawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar Seri Begawan",
+        "Bandar Seri Begawan National Museum & Arts",
+        "Brunei Cultural Heritage Center in Bandar Seri Begawan",
+        "Panoramic City Viewpoint - Bandar Seri Begawan"
+      ]
+    },
+    "Bangar": {
+      "airports": [
+        "Bangar International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Bangar Branch)",
+        "Bangar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangar",
+        "Bangar National Museum & Arts",
+        "Brunei Cultural Heritage Center in Bangar",
+        "Panoramic City Viewpoint - Bangar"
+      ]
+    },
+    "Kampong Jerudong": {
+      "airports": [
+        "Kampong Jerudong International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Kampong Jerudong Branch)",
+        "Kampong Jerudong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Jerudong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Jerudong",
+        "Kampong Jerudong National Museum & Arts",
+        "Brunei Cultural Heritage Center in Kampong Jerudong",
+        "Panoramic City Viewpoint - Kampong Jerudong"
+      ]
+    },
+    "Kuala Belait": {
+      "airports": [
+        "Kuala Belait International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Kuala Belait Branch)",
+        "Kuala Belait Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Belait"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Belait",
+        "Kuala Belait National Museum & Arts",
+        "Brunei Cultural Heritage Center in Kuala Belait",
+        "Panoramic City Viewpoint - Kuala Belait"
+      ]
+    },
+    "Panaga": {
+      "airports": [
+        "Panaga International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Panaga Branch)",
+        "Panaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panaga",
+        "Panaga National Museum & Arts",
+        "Brunei Cultural Heritage Center in Panaga",
+        "Panoramic City Viewpoint - Panaga"
+      ]
+    },
+    "Seria": {
+      "airports": [
+        "Seria International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Seria Branch)",
+        "Seria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seria",
+        "Seria National Museum & Arts",
+        "Brunei Cultural Heritage Center in Seria",
+        "Panoramic City Viewpoint - Seria"
+      ]
+    },
+    "Tutong": {
+      "airports": [
+        "Tutong International Airport"
+      ],
+      "borders": [
+        "Brunei Outbound Terminal (Tutong Branch)",
+        "Tutong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tutong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tutong",
+        "Tutong National Museum & Arts",
+        "Brunei Cultural Heritage Center in Tutong",
+        "Panoramic City Viewpoint - Tutong"
+      ]
+    }
+  }
+}

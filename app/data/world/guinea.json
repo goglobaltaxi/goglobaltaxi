@@ -1,0 +1,135 @@
+{
+  "country": "Guinea",
+  "iso2": "GN",
+  "iso3": "GIN",
+  "cities": {
+    "Conakry": {
+      "airports": [
+        "Ahmed Sékou Touré International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Conakry Branch)",
+        "Conakry Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Conakry"
+      ],
+      "touristSpots": [
+        "Historic Downtown Conakry",
+        "Conakry National Museum & Arts",
+        "Guinea Cultural Heritage Center in Conakry",
+        "Panoramic City Viewpoint - Conakry"
+      ]
+    },
+    "Dabola": {
+      "airports": [
+        "Dabola International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Dabola Branch)",
+        "Dabola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dabola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dabola",
+        "Dabola National Museum & Arts",
+        "Guinea Cultural Heritage Center in Dabola",
+        "Panoramic City Viewpoint - Dabola"
+      ]
+    },
+    "Kalia": {
+      "airports": [
+        "Kalia International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Kalia Branch)",
+        "Kalia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalia",
+        "Kalia National Museum & Arts",
+        "Guinea Cultural Heritage Center in Kalia",
+        "Panoramic City Viewpoint - Kalia"
+      ]
+    },
+    "Kankan": {
+      "airports": [
+        "Kankan International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Kankan Branch)",
+        "Kankan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kankan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kankan",
+        "Kankan National Museum & Arts",
+        "Guinea Cultural Heritage Center in Kankan",
+        "Panoramic City Viewpoint - Kankan"
+      ]
+    },
+    "Lola": {
+      "airports": [
+        "Lola International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Lola Branch)",
+        "Lola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lola",
+        "Lola National Museum & Arts",
+        "Guinea Cultural Heritage Center in Lola",
+        "Panoramic City Viewpoint - Lola"
+      ]
+    },
+    "Mamou": {
+      "airports": [
+        "Mamou International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Mamou Branch)",
+        "Mamou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamou",
+        "Mamou National Museum & Arts",
+        "Guinea Cultural Heritage Center in Mamou",
+        "Panoramic City Viewpoint - Mamou"
+      ]
+    },
+    "Port Kamsar": {
+      "airports": [
+        "Port Kamsar International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Port Kamsar Branch)",
+        "Port Kamsar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Kamsar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Kamsar",
+        "Port Kamsar National Museum & Arts",
+        "Guinea Cultural Heritage Center in Port Kamsar",
+        "Panoramic City Viewpoint - Port Kamsar"
+      ]
+    },
+    "Sangaredi": {
+      "airports": [
+        "Sangaredi International Airport"
+      ],
+      "borders": [
+        "Guinea Outbound Terminal (Sangaredi Branch)",
+        "Sangaredi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sangaredi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sangaredi",
+        "Sangaredi National Museum & Arts",
+        "Guinea Cultural Heritage Center in Sangaredi",
+        "Panoramic City Viewpoint - Sangaredi"
+      ]
+    }
+  }
+}

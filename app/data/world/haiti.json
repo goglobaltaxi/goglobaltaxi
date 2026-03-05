@@ -1,0 +1,167 @@
+{
+  "country": "Haiti",
+  "iso2": "HT",
+  "iso3": "HTI",
+  "cities": {
+    "Carrefour": {
+      "airports": [
+        "Carrefour International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Carrefour Branch)",
+        "Carrefour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carrefour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carrefour",
+        "Carrefour National Museum & Arts",
+        "Haiti Cultural Heritage Center in Carrefour",
+        "Panoramic City Viewpoint - Carrefour"
+      ]
+    },
+    "Delmar": {
+      "airports": [
+        "Delmar International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Delmar Branch)",
+        "Delmar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Delmar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Delmar",
+        "Delmar National Museum & Arts",
+        "Haiti Cultural Heritage Center in Delmar",
+        "Panoramic City Viewpoint - Delmar"
+      ]
+    },
+    "Duverger": {
+      "airports": [
+        "Duverger International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Duverger Branch)",
+        "Duverger Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duverger"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duverger",
+        "Duverger National Museum & Arts",
+        "Haiti Cultural Heritage Center in Duverger",
+        "Panoramic City Viewpoint - Duverger"
+      ]
+    },
+    "Jacmel": {
+      "airports": [
+        "Jacmel Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Jacmel Branch)",
+        "Jacmel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jacmel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jacmel",
+        "Jacmel National Museum & Arts",
+        "Haiti Cultural Heritage Center in Jacmel",
+        "Panoramic City Viewpoint - Jacmel"
+      ]
+    },
+    "Masseau": {
+      "airports": [
+        "Masseau International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Masseau Branch)",
+        "Masseau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masseau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masseau",
+        "Masseau National Museum & Arts",
+        "Haiti Cultural Heritage Center in Masseau",
+        "Panoramic City Viewpoint - Masseau"
+      ]
+    },
+    "Moise": {
+      "airports": [
+        "Moise International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Moise Branch)",
+        "Moise Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moise"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moise",
+        "Moise National Museum & Arts",
+        "Haiti Cultural Heritage Center in Moise",
+        "Panoramic City Viewpoint - Moise"
+      ]
+    },
+    "Petionville": {
+      "airports": [
+        "Petionville International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Petionville Branch)",
+        "Petionville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petionville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petionville",
+        "Petionville National Museum & Arts",
+        "Haiti Cultural Heritage Center in Petionville",
+        "Panoramic City Viewpoint - Petionville"
+      ]
+    },
+    "Port-au-Prince": {
+      "airports": [
+        "Toussaint Louverture International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Port-au-Prince Branch)",
+        "Port-au-Prince Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port-au-Prince"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port-au-Prince",
+        "Port-au-Prince National Museum & Arts",
+        "Haiti Cultural Heritage Center in Port-au-Prince",
+        "Panoramic City Viewpoint - Port-au-Prince"
+      ]
+    },
+    "Prince": {
+      "airports": [
+        "Prince International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Prince Branch)",
+        "Prince Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prince"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prince",
+        "Prince National Museum & Arts",
+        "Haiti Cultural Heritage Center in Prince",
+        "Panoramic City Viewpoint - Prince"
+      ]
+    },
+    "Turgeau": {
+      "airports": [
+        "Turgeau International Airport"
+      ],
+      "borders": [
+        "Haiti Outbound Terminal (Turgeau Branch)",
+        "Turgeau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turgeau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turgeau",
+        "Turgeau National Museum & Arts",
+        "Haiti Cultural Heritage Center in Turgeau",
+        "Panoramic City Viewpoint - Turgeau"
+      ]
+    }
+  }
+}

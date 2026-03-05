@@ -1,0 +1,1495 @@
+{
+  "country": "Serbia",
+  "iso2": "RS",
+  "iso3": "SRB",
+  "cities": {
+    "Ada": {
+      "airports": [
+        "Ada International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Ada Branch)",
+        "Ada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ada",
+        "Ada National Museum & Arts",
+        "Serbia Cultural Heritage Center in Ada",
+        "Panoramic City Viewpoint - Ada"
+      ]
+    },
+    "Aleksinac": {
+      "airports": [
+        "Aleksinac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Aleksinac Branch)",
+        "Aleksinac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aleksinac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aleksinac",
+        "Aleksinac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Aleksinac",
+        "Panoramic City Viewpoint - Aleksinac"
+      ]
+    },
+    "Apatin": {
+      "airports": [
+        "Apatin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Apatin Branch)",
+        "Apatin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apatin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apatin",
+        "Apatin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Apatin",
+        "Panoramic City Viewpoint - Apatin"
+      ]
+    },
+    "Arilje": {
+      "airports": [
+        "Arilje International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Arilje Branch)",
+        "Arilje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arilje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arilje",
+        "Arilje National Museum & Arts",
+        "Serbia Cultural Heritage Center in Arilje",
+        "Panoramic City Viewpoint - Arilje"
+      ]
+    },
+    "Avala": {
+      "airports": [
+        "Avala International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Avala Branch)",
+        "Avala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avala",
+        "Avala National Museum & Arts",
+        "Serbia Cultural Heritage Center in Avala",
+        "Panoramic City Viewpoint - Avala"
+      ]
+    },
+    "Backa Topola": {
+      "airports": [
+        "Backa Topola International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Backa Topola Branch)",
+        "Backa Topola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Backa Topola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Backa Topola",
+        "Backa Topola National Museum & Arts",
+        "Serbia Cultural Heritage Center in Backa Topola",
+        "Panoramic City Viewpoint - Backa Topola"
+      ]
+    },
+    "Backi Jarak": {
+      "airports": [
+        "Backi Jarak International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Backi Jarak Branch)",
+        "Backi Jarak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Backi Jarak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Backi Jarak",
+        "Backi Jarak National Museum & Arts",
+        "Serbia Cultural Heritage Center in Backi Jarak",
+        "Panoramic City Viewpoint - Backi Jarak"
+      ]
+    },
+    "Backi Petrovac": {
+      "airports": [
+        "Backi Petrovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Backi Petrovac Branch)",
+        "Backi Petrovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Backi Petrovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Backi Petrovac",
+        "Backi Petrovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Backi Petrovac",
+        "Panoramic City Viewpoint - Backi Petrovac"
+      ]
+    },
+    "Backo Gradiste": {
+      "airports": [
+        "Backo Gradiste International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Backo Gradiste Branch)",
+        "Backo Gradiste Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Backo Gradiste"
+      ],
+      "touristSpots": [
+        "Historic Downtown Backo Gradiste",
+        "Backo Gradiste National Museum & Arts",
+        "Serbia Cultural Heritage Center in Backo Gradiste",
+        "Panoramic City Viewpoint - Backo Gradiste"
+      ]
+    },
+    "Banatsko Novo Selo": {
+      "airports": [
+        "Banatsko Novo Selo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Banatsko Novo Selo Branch)",
+        "Banatsko Novo Selo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banatsko Novo Selo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banatsko Novo Selo",
+        "Banatsko Novo Selo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Banatsko Novo Selo",
+        "Panoramic City Viewpoint - Banatsko Novo Selo"
+      ]
+    },
+    "Barajevo": {
+      "airports": [
+        "Barajevo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Barajevo Branch)",
+        "Barajevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barajevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barajevo",
+        "Barajevo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Barajevo",
+        "Panoramic City Viewpoint - Barajevo"
+      ]
+    },
+    "Basaid": {
+      "airports": [
+        "Basaid International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Basaid Branch)",
+        "Basaid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basaid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basaid",
+        "Basaid National Museum & Arts",
+        "Serbia Cultural Heritage Center in Basaid",
+        "Panoramic City Viewpoint - Basaid"
+      ]
+    },
+    "Batajnica": {
+      "airports": [
+        "Batajnica Air Base"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Batajnica Branch)",
+        "Batajnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batajnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batajnica",
+        "Batajnica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Batajnica",
+        "Panoramic City Viewpoint - Batajnica"
+      ]
+    },
+    "Becej": {
+      "airports": [
+        "Becej International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Becej Branch)",
+        "Becej Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Becej"
+      ],
+      "touristSpots": [
+        "Historic Downtown Becej",
+        "Becej National Museum & Arts",
+        "Serbia Cultural Heritage Center in Becej",
+        "Panoramic City Viewpoint - Becej"
+      ]
+    },
+    "Belgrade": {
+      "airports": [
+        "Belgrade Nikola Tesla Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Belgrade Branch)",
+        "Belgrade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belgrade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belgrade",
+        "Belgrade National Museum & Arts",
+        "Serbia Cultural Heritage Center in Belgrade",
+        "Panoramic City Viewpoint - Belgrade"
+      ]
+    },
+    "Bocar": {
+      "airports": [
+        "Bocar International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Bocar Branch)",
+        "Bocar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bocar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bocar",
+        "Bocar National Museum & Arts",
+        "Serbia Cultural Heritage Center in Bocar",
+        "Panoramic City Viewpoint - Bocar"
+      ]
+    },
+    "Bor": {
+      "airports": [
+        "Bor International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Bor Branch)",
+        "Bor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bor",
+        "Bor National Museum & Arts",
+        "Serbia Cultural Heritage Center in Bor",
+        "Panoramic City Viewpoint - Bor"
+      ]
+    },
+    "Cantavir": {
+      "airports": [
+        "Cantavir International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Cantavir Branch)",
+        "Cantavir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cantavir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cantavir",
+        "Cantavir National Museum & Arts",
+        "Serbia Cultural Heritage Center in Cantavir",
+        "Panoramic City Viewpoint - Cantavir"
+      ]
+    },
+    "Coka": {
+      "airports": [
+        "Coka International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Coka Branch)",
+        "Coka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coka",
+        "Coka National Museum & Arts",
+        "Serbia Cultural Heritage Center in Coka",
+        "Panoramic City Viewpoint - Coka"
+      ]
+    },
+    "Cukarica": {
+      "airports": [
+        "Cukarica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Cukarica Branch)",
+        "Cukarica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cukarica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cukarica",
+        "Cukarica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Cukarica",
+        "Panoramic City Viewpoint - Cukarica"
+      ]
+    },
+    "Cuprija": {
+      "airports": [
+        "Cuprija International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Cuprija Branch)",
+        "Cuprija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cuprija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cuprija",
+        "Cuprija National Museum & Arts",
+        "Serbia Cultural Heritage Center in Cuprija",
+        "Panoramic City Viewpoint - Cuprija"
+      ]
+    },
+    "Debeljaca": {
+      "airports": [
+        "Debeljaca International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Debeljaca Branch)",
+        "Debeljaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Debeljaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Debeljaca",
+        "Debeljaca National Museum & Arts",
+        "Serbia Cultural Heritage Center in Debeljaca",
+        "Panoramic City Viewpoint - Debeljaca"
+      ]
+    },
+    "Despotovac": {
+      "airports": [
+        "Despotovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Despotovac Branch)",
+        "Despotovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Despotovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Despotovac",
+        "Despotovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Despotovac",
+        "Panoramic City Viewpoint - Despotovac"
+      ]
+    },
+    "Dolovo": {
+      "airports": [
+        "Dolovo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Dolovo Branch)",
+        "Dolovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolovo",
+        "Dolovo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Dolovo",
+        "Panoramic City Viewpoint - Dolovo"
+      ]
+    },
+    "Drenovac": {
+      "airports": [
+        "Drenovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Drenovac Branch)",
+        "Drenovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drenovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drenovac",
+        "Drenovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Drenovac",
+        "Panoramic City Viewpoint - Drenovac"
+      ]
+    },
+    "Futog": {
+      "airports": [
+        "Futog International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Futog Branch)",
+        "Futog Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Futog"
+      ],
+      "touristSpots": [
+        "Historic Downtown Futog",
+        "Futog National Museum & Arts",
+        "Serbia Cultural Heritage Center in Futog",
+        "Panoramic City Viewpoint - Futog"
+      ]
+    },
+    "Glozan": {
+      "airports": [
+        "Glozan International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Glozan Branch)",
+        "Glozan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glozan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glozan",
+        "Glozan National Museum & Arts",
+        "Serbia Cultural Heritage Center in Glozan",
+        "Panoramic City Viewpoint - Glozan"
+      ]
+    },
+    "Golubinci": {
+      "airports": [
+        "Golubinci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Golubinci Branch)",
+        "Golubinci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Golubinci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Golubinci",
+        "Golubinci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Golubinci",
+        "Panoramic City Viewpoint - Golubinci"
+      ]
+    },
+    "Gornji Milanovac": {
+      "airports": [
+        "Gornji Milanovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Gornji Milanovac Branch)",
+        "Gornji Milanovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gornji Milanovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gornji Milanovac",
+        "Gornji Milanovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Gornji Milanovac",
+        "Panoramic City Viewpoint - Gornji Milanovac"
+      ]
+    },
+    "Grocka": {
+      "airports": [
+        "Grocka International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Grocka Branch)",
+        "Grocka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grocka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grocka",
+        "Grocka National Museum & Arts",
+        "Serbia Cultural Heritage Center in Grocka",
+        "Panoramic City Viewpoint - Grocka"
+      ]
+    },
+    "Ingija": {
+      "airports": [
+        "Ingija International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Ingija Branch)",
+        "Ingija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ingija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ingija",
+        "Ingija National Museum & Arts",
+        "Serbia Cultural Heritage Center in Ingija",
+        "Panoramic City Viewpoint - Ingija"
+      ]
+    },
+    "Izvor": {
+      "airports": [
+        "Izvor International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Izvor Branch)",
+        "Izvor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Izvor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Izvor",
+        "Izvor National Museum & Arts",
+        "Serbia Cultural Heritage Center in Izvor",
+        "Panoramic City Viewpoint - Izvor"
+      ]
+    },
+    "Jagodina": {
+      "airports": [
+        "Jagodina International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Jagodina Branch)",
+        "Jagodina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jagodina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jagodina",
+        "Jagodina National Museum & Arts",
+        "Serbia Cultural Heritage Center in Jagodina",
+        "Panoramic City Viewpoint - Jagodina"
+      ]
+    },
+    "Kacarevo": {
+      "airports": [
+        "Kacarevo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Kacarevo Branch)",
+        "Kacarevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kacarevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kacarevo",
+        "Kacarevo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Kacarevo",
+        "Panoramic City Viewpoint - Kacarevo"
+      ]
+    },
+    "Kanjiza": {
+      "airports": [
+        "Kanjiza International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Kanjiza Branch)",
+        "Kanjiza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kanjiza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kanjiza",
+        "Kanjiza National Museum & Arts",
+        "Serbia Cultural Heritage Center in Kanjiza",
+        "Panoramic City Viewpoint - Kanjiza"
+      ]
+    },
+    "Kovin": {
+      "airports": [
+        "Kovin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Kovin Branch)",
+        "Kovin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kovin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kovin",
+        "Kovin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Kovin",
+        "Panoramic City Viewpoint - Kovin"
+      ]
+    },
+    "Kragujevac": {
+      "airports": [
+        "Kragujevac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Kragujevac Branch)",
+        "Kragujevac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kragujevac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kragujevac",
+        "Kragujevac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Kragujevac",
+        "Panoramic City Viewpoint - Kragujevac"
+      ]
+    },
+    "Kraljevo": {
+      "airports": [
+        "Morava Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Kraljevo Branch)",
+        "Kraljevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kraljevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kraljevo",
+        "Kraljevo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Kraljevo",
+        "Panoramic City Viewpoint - Kraljevo"
+      ]
+    },
+    "Leskovac": {
+      "airports": [
+        "Leskovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Leskovac Branch)",
+        "Leskovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leskovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leskovac",
+        "Leskovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Leskovac",
+        "Panoramic City Viewpoint - Leskovac"
+      ]
+    },
+    "Loznica": {
+      "airports": [
+        "Loznica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Loznica Branch)",
+        "Loznica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loznica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loznica",
+        "Loznica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Loznica",
+        "Panoramic City Viewpoint - Loznica"
+      ]
+    },
+    "Melenci": {
+      "airports": [
+        "Melenci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Melenci Branch)",
+        "Melenci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melenci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melenci",
+        "Melenci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Melenci",
+        "Panoramic City Viewpoint - Melenci"
+      ]
+    },
+    "Nikinci": {
+      "airports": [
+        "Nikinci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Nikinci Branch)",
+        "Nikinci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nikinci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nikinci",
+        "Nikinci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Nikinci",
+        "Panoramic City Viewpoint - Nikinci"
+      ]
+    },
+    "Nova Pazova": {
+      "airports": [
+        "Nova Pazova International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Nova Pazova Branch)",
+        "Nova Pazova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Pazova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Pazova",
+        "Nova Pazova National Museum & Arts",
+        "Serbia Cultural Heritage Center in Nova Pazova",
+        "Panoramic City Viewpoint - Nova Pazova"
+      ]
+    },
+    "Novi Banovci": {
+      "airports": [
+        "Novi Banovci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Novi Banovci Branch)",
+        "Novi Banovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Banovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Banovci",
+        "Novi Banovci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Novi Banovci",
+        "Panoramic City Viewpoint - Novi Banovci"
+      ]
+    },
+    "Novi Becej": {
+      "airports": [
+        "Novi Becej International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Novi Becej Branch)",
+        "Novi Becej Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Becej"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Becej",
+        "Novi Becej National Museum & Arts",
+        "Serbia Cultural Heritage Center in Novi Becej",
+        "Panoramic City Viewpoint - Novi Becej"
+      ]
+    },
+    "Novi Belgrade": {
+      "airports": [
+        "Novi Belgrade International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Novi Belgrade Branch)",
+        "Novi Belgrade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Belgrade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Belgrade",
+        "Novi Belgrade National Museum & Arts",
+        "Serbia Cultural Heritage Center in Novi Belgrade",
+        "Panoramic City Viewpoint - Novi Belgrade"
+      ]
+    },
+    "Novi Pazar": {
+      "airports": [
+        "Novi Pazar International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Novi Pazar Branch)",
+        "Novi Pazar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Pazar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Pazar",
+        "Novi Pazar National Museum & Arts",
+        "Serbia Cultural Heritage Center in Novi Pazar",
+        "Panoramic City Viewpoint - Novi Pazar"
+      ]
+    },
+    "Novi Sad": {
+      "airports": [
+        "Novi Sad International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Novi Sad Branch)",
+        "Novi Sad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Sad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Sad",
+        "Novi Sad National Museum & Arts",
+        "Serbia Cultural Heritage Center in Novi Sad",
+        "Panoramic City Viewpoint - Novi Sad"
+      ]
+    },
+    "Odzaci": {
+      "airports": [
+        "Odzaci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Odzaci Branch)",
+        "Odzaci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Odzaci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Odzaci",
+        "Odzaci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Odzaci",
+        "Panoramic City Viewpoint - Odzaci"
+      ]
+    },
+    "Palic": {
+      "airports": [
+        "Palic International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Palic Branch)",
+        "Palic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palic",
+        "Palic National Museum & Arts",
+        "Serbia Cultural Heritage Center in Palic",
+        "Panoramic City Viewpoint - Palic"
+      ]
+    },
+    "Paracin": {
+      "airports": [
+        "Paracin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Paracin Branch)",
+        "Paracin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paracin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paracin",
+        "Paracin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Paracin",
+        "Panoramic City Viewpoint - Paracin"
+      ]
+    },
+    "Petrovac": {
+      "airports": [
+        "Petrovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Petrovac Branch)",
+        "Petrovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrovac",
+        "Petrovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Petrovac",
+        "Panoramic City Viewpoint - Petrovac"
+      ]
+    },
+    "Petrovaradin": {
+      "airports": [
+        "Petrovaradin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Petrovaradin Branch)",
+        "Petrovaradin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrovaradin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrovaradin",
+        "Petrovaradin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Petrovaradin",
+        "Panoramic City Viewpoint - Petrovaradin"
+      ]
+    },
+    "Pirot": {
+      "airports": [
+        "Pirot International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Pirot Branch)",
+        "Pirot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pirot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pirot",
+        "Pirot National Museum & Arts",
+        "Serbia Cultural Heritage Center in Pirot",
+        "Panoramic City Viewpoint - Pirot"
+      ]
+    },
+    "Popovac": {
+      "airports": [
+        "Popovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Popovac Branch)",
+        "Popovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Popovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Popovac",
+        "Popovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Popovac",
+        "Panoramic City Viewpoint - Popovac"
+      ]
+    },
+    "Priboj": {
+      "airports": [
+        "Priboj International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Priboj Branch)",
+        "Priboj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Priboj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Priboj",
+        "Priboj National Museum & Arts",
+        "Serbia Cultural Heritage Center in Priboj",
+        "Panoramic City Viewpoint - Priboj"
+      ]
+    },
+    "Prokuplje": {
+      "airports": [
+        "Prokuplje International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Prokuplje Branch)",
+        "Prokuplje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prokuplje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prokuplje",
+        "Prokuplje National Museum & Arts",
+        "Serbia Cultural Heritage Center in Prokuplje",
+        "Panoramic City Viewpoint - Prokuplje"
+      ]
+    },
+    "Ratkovo": {
+      "airports": [
+        "Ratkovo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Ratkovo Branch)",
+        "Ratkovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ratkovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ratkovo",
+        "Ratkovo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Ratkovo",
+        "Panoramic City Viewpoint - Ratkovo"
+      ]
+    },
+    "Ruma": {
+      "airports": [
+        "Ruma International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Ruma Branch)",
+        "Ruma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruma",
+        "Ruma National Museum & Arts",
+        "Serbia Cultural Heritage Center in Ruma",
+        "Panoramic City Viewpoint - Ruma"
+      ]
+    },
+    "Rumenka": {
+      "airports": [
+        "Rumenka International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Rumenka Branch)",
+        "Rumenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rumenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rumenka",
+        "Rumenka National Museum & Arts",
+        "Serbia Cultural Heritage Center in Rumenka",
+        "Panoramic City Viewpoint - Rumenka"
+      ]
+    },
+    "Savski Venac": {
+      "airports": [
+        "Savski Venac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Savski Venac Branch)",
+        "Savski Venac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Savski Venac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Savski Venac",
+        "Savski Venac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Savski Venac",
+        "Panoramic City Viewpoint - Savski Venac"
+      ]
+    },
+    "Selo Mladenovac": {
+      "airports": [
+        "Selo Mladenovac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Selo Mladenovac Branch)",
+        "Selo Mladenovac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selo Mladenovac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selo Mladenovac",
+        "Selo Mladenovac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Selo Mladenovac",
+        "Panoramic City Viewpoint - Selo Mladenovac"
+      ]
+    },
+    "Senta": {
+      "airports": [
+        "Senta International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Senta Branch)",
+        "Senta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senta",
+        "Senta National Museum & Arts",
+        "Serbia Cultural Heritage Center in Senta",
+        "Panoramic City Viewpoint - Senta"
+      ]
+    },
+    "Sibac": {
+      "airports": [
+        "Sibac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sibac Branch)",
+        "Sibac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sibac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sibac",
+        "Sibac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sibac",
+        "Panoramic City Viewpoint - Sibac"
+      ]
+    },
+    "Simanovci": {
+      "airports": [
+        "Simanovci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Simanovci Branch)",
+        "Simanovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simanovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simanovci",
+        "Simanovci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Simanovci",
+        "Panoramic City Viewpoint - Simanovci"
+      ]
+    },
+    "Sirig": {
+      "airports": [
+        "Sirig International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sirig Branch)",
+        "Sirig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sirig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sirig",
+        "Sirig National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sirig",
+        "Panoramic City Viewpoint - Sirig"
+      ]
+    },
+    "Smederevo": {
+      "airports": [
+        "Smederevo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Smederevo Branch)",
+        "Smederevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smederevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smederevo",
+        "Smederevo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Smederevo",
+        "Panoramic City Viewpoint - Smederevo"
+      ]
+    },
+    "Sombor": {
+      "airports": [
+        "Sombor International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sombor Branch)",
+        "Sombor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sombor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sombor",
+        "Sombor National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sombor",
+        "Panoramic City Viewpoint - Sombor"
+      ]
+    },
+    "Srbobran": {
+      "airports": [
+        "Srbobran International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Srbobran Branch)",
+        "Srbobran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Srbobran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Srbobran",
+        "Srbobran National Museum & Arts",
+        "Serbia Cultural Heritage Center in Srbobran",
+        "Panoramic City Viewpoint - Srbobran"
+      ]
+    },
+    "Sremcica": {
+      "airports": [
+        "Sremcica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sremcica Branch)",
+        "Sremcica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sremcica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sremcica",
+        "Sremcica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sremcica",
+        "Panoramic City Viewpoint - Sremcica"
+      ]
+    },
+    "Sremska Kamenica": {
+      "airports": [
+        "Sremska Kamenica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sremska Kamenica Branch)",
+        "Sremska Kamenica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sremska Kamenica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sremska Kamenica",
+        "Sremska Kamenica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sremska Kamenica",
+        "Panoramic City Viewpoint - Sremska Kamenica"
+      ]
+    },
+    "Sremska Mitrovica": {
+      "airports": [
+        "Sremska Mitrovica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sremska Mitrovica Branch)",
+        "Sremska Mitrovica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sremska Mitrovica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sremska Mitrovica",
+        "Sremska Mitrovica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sremska Mitrovica",
+        "Panoramic City Viewpoint - Sremska Mitrovica"
+      ]
+    },
+    "Sremski Karlovci": {
+      "airports": [
+        "Sremski Karlovci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Sremski Karlovci Branch)",
+        "Sremski Karlovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sremski Karlovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sremski Karlovci",
+        "Sremski Karlovci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Sremski Karlovci",
+        "Panoramic City Viewpoint - Sremski Karlovci"
+      ]
+    },
+    "Stara Pazova": {
+      "airports": [
+        "Stara Pazova International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Stara Pazova Branch)",
+        "Stara Pazova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stara Pazova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stara Pazova",
+        "Stara Pazova National Museum & Arts",
+        "Serbia Cultural Heritage Center in Stara Pazova",
+        "Panoramic City Viewpoint - Stara Pazova"
+      ]
+    },
+    "Stari Banovci": {
+      "airports": [
+        "Stari Banovci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Stari Banovci Branch)",
+        "Stari Banovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stari Banovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stari Banovci",
+        "Stari Banovci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Stari Banovci",
+        "Panoramic City Viewpoint - Stari Banovci"
+      ]
+    },
+    "Subotica": {
+      "airports": [
+        "Subotica International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Subotica Branch)",
+        "Subotica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Subotica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Subotica",
+        "Subotica National Museum & Arts",
+        "Serbia Cultural Heritage Center in Subotica",
+        "Panoramic City Viewpoint - Subotica"
+      ]
+    },
+    "Surcin": {
+      "airports": [
+        "Surcin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Surcin Branch)",
+        "Surcin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surcin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surcin",
+        "Surcin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Surcin",
+        "Panoramic City Viewpoint - Surcin"
+      ]
+    },
+    "Svilajnac": {
+      "airports": [
+        "Svilajnac International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Svilajnac Branch)",
+        "Svilajnac Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svilajnac"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svilajnac",
+        "Svilajnac National Museum & Arts",
+        "Serbia Cultural Heritage Center in Svilajnac",
+        "Panoramic City Viewpoint - Svilajnac"
+      ]
+    },
+    "Svrljig": {
+      "airports": [
+        "Svrljig International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Svrljig Branch)",
+        "Svrljig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svrljig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svrljig",
+        "Svrljig National Museum & Arts",
+        "Serbia Cultural Heritage Center in Svrljig",
+        "Panoramic City Viewpoint - Svrljig"
+      ]
+    },
+    "Temerin": {
+      "airports": [
+        "Temerin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Temerin Branch)",
+        "Temerin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temerin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temerin",
+        "Temerin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Temerin",
+        "Panoramic City Viewpoint - Temerin"
+      ]
+    },
+    "Titel": {
+      "airports": [
+        "Titel International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Titel Branch)",
+        "Titel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Titel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Titel",
+        "Titel National Museum & Arts",
+        "Serbia Cultural Heritage Center in Titel",
+        "Panoramic City Viewpoint - Titel"
+      ]
+    },
+    "Tornjos": {
+      "airports": [
+        "Tornjos International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Tornjos Branch)",
+        "Tornjos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tornjos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tornjos",
+        "Tornjos National Museum & Arts",
+        "Serbia Cultural Heritage Center in Tornjos",
+        "Panoramic City Viewpoint - Tornjos"
+      ]
+    },
+    "Ugrinovci": {
+      "airports": [
+        "Ugrinovci International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Ugrinovci Branch)",
+        "Ugrinovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ugrinovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ugrinovci",
+        "Ugrinovci National Museum & Arts",
+        "Serbia Cultural Heritage Center in Ugrinovci",
+        "Panoramic City Viewpoint - Ugrinovci"
+      ]
+    },
+    "Umcari": {
+      "airports": [
+        "Umcari International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Umcari Branch)",
+        "Umcari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umcari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umcari",
+        "Umcari National Museum & Arts",
+        "Serbia Cultural Heritage Center in Umcari",
+        "Panoramic City Viewpoint - Umcari"
+      ]
+    },
+    "Umka": {
+      "airports": [
+        "Umka International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Umka Branch)",
+        "Umka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umka",
+        "Umka National Museum & Arts",
+        "Serbia Cultural Heritage Center in Umka",
+        "Panoramic City Viewpoint - Umka"
+      ]
+    },
+    "Vajska": {
+      "airports": [
+        "Vajska International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Vajska Branch)",
+        "Vajska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vajska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vajska",
+        "Vajska National Museum & Arts",
+        "Serbia Cultural Heritage Center in Vajska",
+        "Panoramic City Viewpoint - Vajska"
+      ]
+    },
+    "Valjevo": {
+      "airports": [
+        "Valjevo International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Valjevo Branch)",
+        "Valjevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valjevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valjevo",
+        "Valjevo National Museum & Arts",
+        "Serbia Cultural Heritage Center in Valjevo",
+        "Panoramic City Viewpoint - Valjevo"
+      ]
+    },
+    "Veternik": {
+      "airports": [
+        "Veternik International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Veternik Branch)",
+        "Veternik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Veternik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Veternik",
+        "Veternik National Museum & Arts",
+        "Serbia Cultural Heritage Center in Veternik",
+        "Panoramic City Viewpoint - Veternik"
+      ]
+    },
+    "Vrbas": {
+      "airports": [
+        "Vrbas International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Vrbas Branch)",
+        "Vrbas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrbas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrbas",
+        "Vrbas National Museum & Arts",
+        "Serbia Cultural Heritage Center in Vrbas",
+        "Panoramic City Viewpoint - Vrbas"
+      ]
+    },
+    "Zajecar": {
+      "airports": [
+        "Zajecar International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Zajecar Branch)",
+        "Zajecar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zajecar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zajecar",
+        "Zajecar National Museum & Arts",
+        "Serbia Cultural Heritage Center in Zajecar",
+        "Panoramic City Viewpoint - Zajecar"
+      ]
+    },
+    "Zemun Polje": {
+      "airports": [
+        "Zemun Polje International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Zemun Polje Branch)",
+        "Zemun Polje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zemun Polje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zemun Polje",
+        "Zemun Polje National Museum & Arts",
+        "Serbia Cultural Heritage Center in Zemun Polje",
+        "Panoramic City Viewpoint - Zemun Polje"
+      ]
+    },
+    "Zlatibor": {
+      "airports": [
+        "Zlatibor International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Zlatibor Branch)",
+        "Zlatibor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlatibor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlatibor",
+        "Zlatibor National Museum & Arts",
+        "Serbia Cultural Heritage Center in Zlatibor",
+        "Panoramic City Viewpoint - Zlatibor"
+      ]
+    },
+    "Zrenjanin": {
+      "airports": [
+        "Zrenjanin International Airport"
+      ],
+      "borders": [
+        "Serbia Outbound Terminal (Zrenjanin Branch)",
+        "Zrenjanin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zrenjanin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zrenjanin",
+        "Zrenjanin National Museum & Arts",
+        "Serbia Cultural Heritage Center in Zrenjanin",
+        "Panoramic City Viewpoint - Zrenjanin"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "country": "British Indian Ocean Territory",
+  "iso2": "IO",
+  "iso3": "IOT",
+  "cities": {
+    "Carcasse": {
+      "airports": [
+        "Carcasse International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Carcasse Branch)",
+        "Carcasse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carcasse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carcasse",
+        "Carcasse National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Carcasse",
+        "Panoramic City Viewpoint - Carcasse"
+      ]
+    },
+    "Downtown": {
+      "airports": [
+        "Downtown International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Downtown Branch)",
+        "Downtown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Downtown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Downtown",
+        "Downtown National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Downtown",
+        "Panoramic City Viewpoint - Downtown"
+      ]
+    },
+    "East Point Settlement": {
+      "airports": [
+        "East Point Settlement International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (East Point Settlement Branch)",
+        "East Point Settlement Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from East Point Settlement"
+      ],
+      "touristSpots": [
+        "Historic Downtown East Point Settlement",
+        "East Point Settlement National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in East Point Settlement",
+        "Panoramic City Viewpoint - East Point Settlement"
+      ]
+    },
+    "Minni Minni": {
+      "airports": [
+        "Minni Minni International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Minni Minni Branch)",
+        "Minni Minni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minni Minni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minni Minni",
+        "Minni Minni National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Minni Minni",
+        "Panoramic City Viewpoint - Minni Minni"
+      ]
+    },
+    "Diego Garcia (island)": {
+      "airports": [
+        "Diego Garcia (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Diego Garcia (island) Branch)",
+        "Diego Garcia (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diego Garcia (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diego Garcia (island)",
+        "Diego Garcia (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Diego Garcia (island)",
+        "Panoramic City Viewpoint - Diego Garcia (island)"
+      ]
+    },
+    "Three Brothers Islands (island)": {
+      "airports": [
+        "Three Brothers Islands (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Three Brothers Islands (island) Branch)",
+        "Three Brothers Islands (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Three Brothers Islands (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Three Brothers Islands (island)",
+        "Three Brothers Islands (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Three Brothers Islands (island)",
+        "Panoramic City Viewpoint - Three Brothers Islands (island)"
+      ]
+    },
+    "Egmont Islands (island)": {
+      "airports": [
+        "Egmont Islands (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Egmont Islands (island) Branch)",
+        "Egmont Islands (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Egmont Islands (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Egmont Islands (island)",
+        "Egmont Islands (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Egmont Islands (island)",
+        "Panoramic City Viewpoint - Egmont Islands (island)"
+      ]
+    },
+    "Nelson Island (island)": {
+      "airports": [
+        "Nelson Island (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Nelson Island (island) Branch)",
+        "Nelson Island (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nelson Island (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nelson Island (island)",
+        "Nelson Island (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Nelson Island (island)",
+        "Panoramic City Viewpoint - Nelson Island (island)"
+      ]
+    },
+    "Peros Banhos (island)": {
+      "airports": [
+        "Peros Banhos (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Peros Banhos (island) Branch)",
+        "Peros Banhos (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peros Banhos (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peros Banhos (island)",
+        "Peros Banhos (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Peros Banhos (island)",
+        "Panoramic City Viewpoint - Peros Banhos (island)"
+      ]
+    },
+    "Eagle Islands (island)": {
+      "airports": [
+        "Eagle Islands (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Eagle Islands (island) Branch)",
+        "Eagle Islands (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eagle Islands (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eagle Islands (island)",
+        "Eagle Islands (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Eagle Islands (island)",
+        "Panoramic City Viewpoint - Eagle Islands (island)"
+      ]
+    },
+    "Salomon Islands (island)": {
+      "airports": [
+        "Salomon Islands (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Salomon Islands (island) Branch)",
+        "Salomon Islands (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salomon Islands (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salomon Islands (island)",
+        "Salomon Islands (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Salomon Islands (island)",
+        "Panoramic City Viewpoint - Salomon Islands (island)"
+      ]
+    },
+    "Danger Islands (island)": {
+      "airports": [
+        "Danger Islands (island) International Airport"
+      ],
+      "borders": [
+        "British Indian Ocean Territory Outbound Terminal (Danger Islands (island) Branch)",
+        "Danger Islands (island) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Danger Islands (island)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Danger Islands (island)",
+        "Danger Islands (island) National Museum & Arts",
+        "British Indian Ocean Territory Cultural Heritage Center in Danger Islands (island)",
+        "Panoramic City Viewpoint - Danger Islands (island)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "country": "Wallis and Futuna",
+  "iso2": "WF",
+  "iso3": "WLF",
+  "cities": {
+    "Alele": {
+      "airports": [
+        "Alele International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Alele Branch)",
+        "Alele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alele",
+        "Alele National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Alele",
+        "Panoramic City Viewpoint - Alele"
+      ]
+    },
+    "Vaitupu": {
+      "airports": [
+        "Vaitupu International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Vaitupu Branch)",
+        "Vaitupu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaitupu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaitupu",
+        "Vaitupu National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Vaitupu",
+        "Panoramic City Viewpoint - Vaitupu"
+      ]
+    },
+    "Mala'e": {
+      "airports": [
+        "Mala'e International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Mala'e Branch)",
+        "Mala'e Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mala'e"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mala'e",
+        "Mala'e National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Mala'e",
+        "Panoramic City Viewpoint - Mala'e"
+      ]
+    },
+    "Vailala": {
+      "airports": [
+        "Vailala International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Vailala Branch)",
+        "Vailala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vailala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vailala",
+        "Vailala National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Vailala",
+        "Panoramic City Viewpoint - Vailala"
+      ]
+    },
+    "Tufuone": {
+      "airports": [
+        "Tufuone International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Tufuone Branch)",
+        "Tufuone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tufuone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tufuone",
+        "Tufuone National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Tufuone",
+        "Panoramic City Viewpoint - Tufuone"
+      ]
+    },
+    "Mata'utu": {
+      "airports": [
+        "Mata'utu International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Mata'utu Branch)",
+        "Mata'utu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mata'utu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mata'utu",
+        "Mata'utu National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Mata'utu",
+        "Panoramic City Viewpoint - Mata'utu"
+      ]
+    },
+    "Liku": {
+      "airports": [
+        "Liku International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Liku Branch)",
+        "Liku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liku",
+        "Liku National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Liku",
+        "Panoramic City Viewpoint - Liku"
+      ]
+    },
+    "Falaleu": {
+      "airports": [
+        "Falaleu International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Falaleu Branch)",
+        "Falaleu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Falaleu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Falaleu",
+        "Falaleu National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Falaleu",
+        "Panoramic City Viewpoint - Falaleu"
+      ]
+    },
+    "Aka'aka": {
+      "airports": [
+        "Aka'aka International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Aka'aka Branch)",
+        "Aka'aka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aka'aka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aka'aka",
+        "Aka'aka National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Aka'aka",
+        "Panoramic City Viewpoint - Aka'aka"
+      ]
+    },
+    "Ahoa": {
+      "airports": [
+        "Ahoa International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Ahoa Branch)",
+        "Ahoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahoa",
+        "Ahoa National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Ahoa",
+        "Panoramic City Viewpoint - Ahoa"
+      ]
+    },
+    "Haafuasia": {
+      "airports": [
+        "Haafuasia International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Haafuasia Branch)",
+        "Haafuasia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haafuasia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haafuasia",
+        "Haafuasia National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Haafuasia",
+        "Panoramic City Viewpoint - Haafuasia"
+      ]
+    },
+    "Utufua": {
+      "airports": [
+        "Utufua International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Utufua Branch)",
+        "Utufua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Utufua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Utufua",
+        "Utufua National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Utufua",
+        "Panoramic City Viewpoint - Utufua"
+      ]
+    },
+    "Halalo": {
+      "airports": [
+        "Halalo International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Halalo Branch)",
+        "Halalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Halalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Halalo",
+        "Halalo National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Halalo",
+        "Panoramic City Viewpoint - Halalo"
+      ]
+    },
+    "Vaimalau": {
+      "airports": [
+        "Vaimalau International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Vaimalau Branch)",
+        "Vaimalau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaimalau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaimalau",
+        "Vaimalau National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Vaimalau",
+        "Panoramic City Viewpoint - Vaimalau"
+      ]
+    },
+    "Lavegahau": {
+      "airports": [
+        "Lavegahau International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Lavegahau Branch)",
+        "Lavegahau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lavegahau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lavegahau",
+        "Lavegahau National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Lavegahau",
+        "Panoramic City Viewpoint - Lavegahau"
+      ]
+    },
+    "Teesi": {
+      "airports": [
+        "Teesi International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Teesi Branch)",
+        "Teesi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teesi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teesi",
+        "Teesi National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Teesi",
+        "Panoramic City Viewpoint - Teesi"
+      ]
+    },
+    "Malaefoou": {
+      "airports": [
+        "Malaefoou International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Malaefoou Branch)",
+        "Malaefoou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malaefoou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malaefoou",
+        "Malaefoou National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Malaefoou",
+        "Panoramic City Viewpoint - Malaefoou"
+      ]
+    },
+    "Gahi": {
+      "airports": [
+        "Gahi International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Gahi Branch)",
+        "Gahi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gahi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gahi",
+        "Gahi National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Gahi",
+        "Panoramic City Viewpoint - Gahi"
+      ]
+    },
+    "Tepa": {
+      "airports": [
+        "Tepa International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Tepa Branch)",
+        "Tepa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tepa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tepa",
+        "Tepa National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Tepa",
+        "Panoramic City Viewpoint - Tepa"
+      ]
+    },
+    "Haatofo": {
+      "airports": [
+        "Haatofo International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Haatofo Branch)",
+        "Haatofo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haatofo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haatofo",
+        "Haatofo National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Haatofo",
+        "Panoramic City Viewpoint - Haatofo"
+      ]
+    },
+    "Kolopopo": {
+      "airports": [
+        "Kolopopo International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Kolopopo Branch)",
+        "Kolopopo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kolopopo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kolopopo",
+        "Kolopopo National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Kolopopo",
+        "Panoramic City Viewpoint - Kolopopo"
+      ]
+    },
+    "Ono": {
+      "airports": [
+        "Ono International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Ono Branch)",
+        "Ono Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ono"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ono",
+        "Ono National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Ono",
+        "Panoramic City Viewpoint - Ono"
+      ]
+    },
+    "Taoa": {
+      "airports": [
+        "Taoa International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Taoa Branch)",
+        "Taoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taoa",
+        "Taoa National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Taoa",
+        "Panoramic City Viewpoint - Taoa"
+      ]
+    },
+    "Kolia": {
+      "airports": [
+        "Kolia International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Kolia Branch)",
+        "Kolia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kolia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kolia",
+        "Kolia National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Kolia",
+        "Panoramic City Viewpoint - Kolia"
+      ]
+    },
+    "Vele": {
+      "airports": [
+        "Vele International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Vele Branch)",
+        "Vele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vele",
+        "Vele National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Vele",
+        "Panoramic City Viewpoint - Vele"
+      ]
+    },
+    "Poi": {
+      "airports": [
+        "Poi International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Poi Branch)",
+        "Poi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poi",
+        "Poi National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Poi",
+        "Panoramic City Viewpoint - Poi"
+      ]
+    },
+    "Tamana": {
+      "airports": [
+        "Tamana International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Tamana Branch)",
+        "Tamana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamana",
+        "Tamana National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Tamana",
+        "Panoramic City Viewpoint - Tamana"
+      ]
+    },
+    "Tuatafa": {
+      "airports": [
+        "Tuatafa International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Tuatafa Branch)",
+        "Tuatafa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuatafa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuatafa",
+        "Tuatafa National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Tuatafa",
+        "Panoramic City Viewpoint - Tuatafa"
+      ]
+    },
+    "Alofitai": {
+      "airports": [
+        "Alofitai International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Alofitai Branch)",
+        "Alofitai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alofitai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alofitai",
+        "Alofitai National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Alofitai",
+        "Panoramic City Viewpoint - Alofitai"
+      ]
+    },
+    "Leava": {
+      "airports": [
+        "Leava International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Leava Branch)",
+        "Leava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leava",
+        "Leava National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Leava",
+        "Panoramic City Viewpoint - Leava"
+      ]
+    },
+    "Toloke": {
+      "airports": [
+        "Toloke International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Toloke Branch)",
+        "Toloke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toloke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toloke",
+        "Toloke National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Toloke",
+        "Panoramic City Viewpoint - Toloke"
+      ]
+    },
+    "Nuku": {
+      "airports": [
+        "Nuku International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Nuku Branch)",
+        "Nuku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nuku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nuku",
+        "Nuku National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Nuku",
+        "Panoramic City Viewpoint - Nuku"
+      ]
+    },
+    "Fiua": {
+      "airports": [
+        "Fiua International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Fiua Branch)",
+        "Fiua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fiua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fiua",
+        "Fiua National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Fiua",
+        "Panoramic City Viewpoint - Fiua"
+      ]
+    },
+    "Vaisei": {
+      "airports": [
+        "Vaisei International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Vaisei Branch)",
+        "Vaisei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaisei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaisei",
+        "Vaisei National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Vaisei",
+        "Panoramic City Viewpoint - Vaisei"
+      ]
+    },
+    "Tavai": {
+      "airports": [
+        "Tavai International Airport"
+      ],
+      "borders": [
+        "Wallis and Futuna Outbound Terminal (Tavai Branch)",
+        "Tavai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tavai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tavai",
+        "Tavai National Museum & Arts",
+        "Wallis and Futuna Cultural Heritage Center in Tavai",
+        "Panoramic City Viewpoint - Tavai"
+      ]
+    }
+  }
+}

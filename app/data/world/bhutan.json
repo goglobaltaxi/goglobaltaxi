@@ -1,0 +1,327 @@
+{
+  "country": "Bhutan",
+  "iso2": "BT",
+  "iso3": "BTN",
+  "cities": {
+    "Bumthang": {
+      "airports": [
+        "Bumthang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Bumthang Branch)",
+        "Bumthang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bumthang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bumthang",
+        "Bumthang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Bumthang",
+        "Panoramic City Viewpoint - Bumthang"
+      ]
+    },
+    "Chukha": {
+      "airports": [
+        "Chukha International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Chukha Branch)",
+        "Chukha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chukha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chukha",
+        "Chukha National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Chukha",
+        "Panoramic City Viewpoint - Chukha"
+      ]
+    },
+    "Dagana": {
+      "airports": [
+        "Dagana International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Dagana Branch)",
+        "Dagana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dagana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dagana",
+        "Dagana National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Dagana",
+        "Panoramic City Viewpoint - Dagana"
+      ]
+    },
+    "Gasa": {
+      "airports": [
+        "Gasa International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Gasa Branch)",
+        "Gasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gasa",
+        "Gasa National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Gasa",
+        "Panoramic City Viewpoint - Gasa"
+      ]
+    },
+    "Haa": {
+      "airports": [
+        "Haa International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Haa Branch)",
+        "Haa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haa",
+        "Haa National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Haa",
+        "Panoramic City Viewpoint - Haa"
+      ]
+    },
+    "Lhuntse": {
+      "airports": [
+        "Lhuntse International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Lhuntse Branch)",
+        "Lhuntse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lhuntse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lhuntse",
+        "Lhuntse National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Lhuntse",
+        "Panoramic City Viewpoint - Lhuntse"
+      ]
+    },
+    "Mongar": {
+      "airports": [
+        "Mongar International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Mongar Branch)",
+        "Mongar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mongar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mongar",
+        "Mongar National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Mongar",
+        "Panoramic City Viewpoint - Mongar"
+      ]
+    },
+    "Paro": {
+      "airports": [
+        "Paro International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Paro Branch)",
+        "Paro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paro",
+        "Paro National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Paro",
+        "Panoramic City Viewpoint - Paro"
+      ]
+    },
+    "Pemagatshel": {
+      "airports": [
+        "Pemagatshel International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Pemagatshel Branch)",
+        "Pemagatshel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pemagatshel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pemagatshel",
+        "Pemagatshel National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Pemagatshel",
+        "Panoramic City Viewpoint - Pemagatshel"
+      ]
+    },
+    "Punakha": {
+      "airports": [
+        "Punakha International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Punakha Branch)",
+        "Punakha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punakha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punakha",
+        "Punakha National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Punakha",
+        "Panoramic City Viewpoint - Punakha"
+      ]
+    },
+    "Samdrup Jongkhar": {
+      "airports": [
+        "Samdrup Jongkhar International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Samdrup Jongkhar Branch)",
+        "Samdrup Jongkhar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samdrup Jongkhar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samdrup Jongkhar",
+        "Samdrup Jongkhar National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Samdrup Jongkhar",
+        "Panoramic City Viewpoint - Samdrup Jongkhar"
+      ]
+    },
+    "Samtse": {
+      "airports": [
+        "Samtse International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Samtse Branch)",
+        "Samtse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samtse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samtse",
+        "Samtse National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Samtse",
+        "Panoramic City Viewpoint - Samtse"
+      ]
+    },
+    "Sarpang": {
+      "airports": [
+        "Sarpang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Sarpang Branch)",
+        "Sarpang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sarpang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sarpang",
+        "Sarpang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Sarpang",
+        "Panoramic City Viewpoint - Sarpang"
+      ]
+    },
+    "Thimphu": {
+      "airports": [
+        "Thimphu International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Thimphu Branch)",
+        "Thimphu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thimphu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thimphu",
+        "Thimphu National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Thimphu",
+        "Panoramic City Viewpoint - Thimphu"
+      ]
+    },
+    "Trashigang": {
+      "airports": [
+        "Trashigang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Trashigang Branch)",
+        "Trashigang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trashigang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trashigang",
+        "Trashigang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Trashigang",
+        "Panoramic City Viewpoint - Trashigang"
+      ]
+    },
+    "Trashiyangste": {
+      "airports": [
+        "Trashiyangste International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Trashiyangste Branch)",
+        "Trashiyangste Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trashiyangste"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trashiyangste",
+        "Trashiyangste National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Trashiyangste",
+        "Panoramic City Viewpoint - Trashiyangste"
+      ]
+    },
+    "Trongsa": {
+      "airports": [
+        "Trongsa International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Trongsa Branch)",
+        "Trongsa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trongsa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trongsa",
+        "Trongsa National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Trongsa",
+        "Panoramic City Viewpoint - Trongsa"
+      ]
+    },
+    "Tsirang": {
+      "airports": [
+        "Tsirang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Tsirang Branch)",
+        "Tsirang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsirang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsirang",
+        "Tsirang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Tsirang",
+        "Panoramic City Viewpoint - Tsirang"
+      ]
+    },
+    "Wangdue Phodrang": {
+      "airports": [
+        "Wangdue Phodrang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Wangdue Phodrang Branch)",
+        "Wangdue Phodrang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wangdue Phodrang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wangdue Phodrang",
+        "Wangdue Phodrang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Wangdue Phodrang",
+        "Panoramic City Viewpoint - Wangdue Phodrang"
+      ]
+    },
+    "Zhemgang": {
+      "airports": [
+        "Zhemgang International Airport"
+      ],
+      "borders": [
+        "Bhutan Outbound Terminal (Zhemgang Branch)",
+        "Zhemgang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhemgang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhemgang",
+        "Zhemgang National Museum & Arts",
+        "Bhutan Cultural Heritage Center in Zhemgang",
+        "Panoramic City Viewpoint - Zhemgang"
+      ]
+    }
+  }
+}

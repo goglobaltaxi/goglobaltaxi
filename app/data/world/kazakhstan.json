@@ -1,0 +1,680 @@
+{
+  "country": "Kazakhstan",
+  "iso2": "KZ",
+  "iso3": "KAZ",
+  "cities": {
+    "Aksay": {
+      "airports": [
+        "Aksay International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Aksay Branch)",
+        "Aksay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aksay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aksay",
+        "Aksay National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Aksay",
+        "Panoramic City Viewpoint - Aksay"
+      ]
+    },
+    "Aksoran": {
+      "airports": [
+        "Aksoran International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Aksoran Branch)",
+        "Aksoran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aksoran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aksoran",
+        "Aksoran National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Aksoran",
+        "Panoramic City Viewpoint - Aksoran"
+      ]
+    },
+    "Almaty": {
+      "airports": [
+        "Almaty International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Almaty Branch)",
+        "Almaty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Almaty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Almaty",
+        "Almaty National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Almaty",
+        "Panoramic City Viewpoint - Almaty"
+      ]
+    },
+    "Aqtas": {
+      "airports": [
+        "Aqtas International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Aqtas Branch)",
+        "Aqtas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aqtas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aqtas",
+        "Aqtas National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Aqtas",
+        "Panoramic City Viewpoint - Aqtas"
+      ]
+    },
+    "Aqtau": {
+      "airports": [
+        "Aqtau International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Aqtau Branch)",
+        "Aqtau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aqtau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aqtau",
+        "Aqtau National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Aqtau",
+        "Panoramic City Viewpoint - Aqtau"
+      ]
+    },
+    "Astana": {
+      "airports": [
+        "Nursultan Nazarbayev International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Astana Branch)",
+        "Astana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Astana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Astana",
+        "Astana National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Astana",
+        "Panoramic City Viewpoint - Astana"
+      ]
+    },
+    "Atyrau": {
+      "airports": [
+        "Atyrau International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Atyrau Branch)",
+        "Atyrau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atyrau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atyrau",
+        "Atyrau National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Atyrau",
+        "Panoramic City Viewpoint - Atyrau"
+      ]
+    },
+    "Baikonur": {
+      "airports": [
+        "Baikonur Krayniy International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Baikonur Branch)",
+        "Baikonur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baikonur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baikonur",
+        "Baikonur National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Baikonur",
+        "Panoramic City Viewpoint - Baikonur"
+      ]
+    },
+    "Dostyk": {
+      "airports": [
+        "Dostyk International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Dostyk Branch)",
+        "Dostyk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dostyk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dostyk",
+        "Dostyk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Dostyk",
+        "Panoramic City Viewpoint - Dostyk"
+      ]
+    },
+    "Dzhezkazgan": {
+      "airports": [
+        "Dzhezkazgan International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Dzhezkazgan Branch)",
+        "Dzhezkazgan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dzhezkazgan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dzhezkazgan",
+        "Dzhezkazgan National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Dzhezkazgan",
+        "Panoramic City Viewpoint - Dzhezkazgan"
+      ]
+    },
+    "Ekibastuz": {
+      "airports": [
+        "Ekibastuz Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Ekibastuz Branch)",
+        "Ekibastuz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ekibastuz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ekibastuz",
+        "Ekibastuz National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Ekibastuz",
+        "Panoramic City Viewpoint - Ekibastuz"
+      ]
+    },
+    "Esil": {
+      "airports": [
+        "Esil International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Esil Branch)",
+        "Esil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esil",
+        "Esil National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Esil",
+        "Panoramic City Viewpoint - Esil"
+      ]
+    },
+    "Karagandy": {
+      "airports": [
+        "Karagandy International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Karagandy Branch)",
+        "Karagandy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karagandy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karagandy",
+        "Karagandy National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Karagandy",
+        "Panoramic City Viewpoint - Karagandy"
+      ]
+    },
+    "Kazakh": {
+      "airports": [
+        "Kazakh International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Kazakh Branch)",
+        "Kazakh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kazakh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kazakh",
+        "Kazakh National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Kazakh",
+        "Panoramic City Viewpoint - Kazakh"
+      ]
+    },
+    "Kentau": {
+      "airports": [
+        "Kentau International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Kentau Branch)",
+        "Kentau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kentau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kentau",
+        "Kentau National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Kentau",
+        "Panoramic City Viewpoint - Kentau"
+      ]
+    },
+    "Koktem": {
+      "airports": [
+        "Koktem International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Koktem Branch)",
+        "Koktem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koktem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koktem",
+        "Koktem National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Koktem",
+        "Panoramic City Viewpoint - Koktem"
+      ]
+    },
+    "Kostanay": {
+      "airports": [
+        "Kostanay International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Kostanay Branch)",
+        "Kostanay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kostanay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kostanay",
+        "Kostanay National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Kostanay",
+        "Panoramic City Viewpoint - Kostanay"
+      ]
+    },
+    "Kyzyl": {
+      "airports": [
+        "Kyzyl International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Kyzyl Branch)",
+        "Kyzyl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyzyl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyzyl",
+        "Kyzyl National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Kyzyl",
+        "Panoramic City Viewpoint - Kyzyl"
+      ]
+    },
+    "Kyzylorda": {
+      "airports": [
+        "Korkyt Ata International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Kyzylorda Branch)",
+        "Kyzylorda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyzylorda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyzylorda",
+        "Kyzylorda National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Kyzylorda",
+        "Panoramic City Viewpoint - Kyzylorda"
+      ]
+    },
+    "Lomonosovka": {
+      "airports": [
+        "Lomonosovka International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Lomonosovka Branch)",
+        "Lomonosovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lomonosovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lomonosovka",
+        "Lomonosovka National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Lomonosovka",
+        "Panoramic City Viewpoint - Lomonosovka"
+      ]
+    },
+    "Oral": {
+      "airports": [
+        "Oral International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Oral Branch)",
+        "Oral Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oral"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oral",
+        "Oral National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Oral",
+        "Panoramic City Viewpoint - Oral"
+      ]
+    },
+    "Pavlodar": {
+      "airports": [
+        "Pavlodar International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Pavlodar Branch)",
+        "Pavlodar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavlodar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavlodar",
+        "Pavlodar National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Pavlodar",
+        "Panoramic City Viewpoint - Pavlodar"
+      ]
+    },
+    "Petropavl": {
+      "airports": [
+        "Petropavl International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Petropavl Branch)",
+        "Petropavl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petropavl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petropavl",
+        "Petropavl National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Petropavl",
+        "Panoramic City Viewpoint - Petropavl"
+      ]
+    },
+    "Qaraghandy": {
+      "airports": [
+        "Qaraghandy International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Qaraghandy Branch)",
+        "Qaraghandy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qaraghandy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qaraghandy",
+        "Qaraghandy National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Qaraghandy",
+        "Panoramic City Viewpoint - Qaraghandy"
+      ]
+    },
+    "Qaskeleng": {
+      "airports": [
+        "Qaskeleng International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Qaskeleng Branch)",
+        "Qaskeleng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qaskeleng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qaskeleng",
+        "Qaskeleng National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Qaskeleng",
+        "Panoramic City Viewpoint - Qaskeleng"
+      ]
+    },
+    "Ridder": {
+      "airports": [
+        "Ridder International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Ridder Branch)",
+        "Ridder Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ridder"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ridder",
+        "Ridder National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Ridder",
+        "Panoramic City Viewpoint - Ridder"
+      ]
+    },
+    "Rudnyy": {
+      "airports": [
+        "Rudnyy International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Rudnyy Branch)",
+        "Rudnyy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rudnyy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rudnyy",
+        "Rudnyy National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Rudnyy",
+        "Panoramic City Viewpoint - Rudnyy"
+      ]
+    },
+    "Semey": {
+      "airports": [
+        "Dolon Air Base",
+        "Semei International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Semey Branch)",
+        "Semey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semey",
+        "Semey National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Semey",
+        "Panoramic City Viewpoint - Semey"
+      ]
+    },
+    "Serebryansk": {
+      "airports": [
+        "Serebryansk International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Serebryansk Branch)",
+        "Serebryansk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serebryansk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serebryansk",
+        "Serebryansk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Serebryansk",
+        "Panoramic City Viewpoint - Serebryansk"
+      ]
+    },
+    "Shymkent": {
+      "airports": [
+        "Shymkent International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Shymkent Branch)",
+        "Shymkent Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shymkent"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shymkent",
+        "Shymkent National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Shymkent",
+        "Panoramic City Viewpoint - Shymkent"
+      ]
+    },
+    "Sonaly": {
+      "airports": [
+        "Sonaly International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Sonaly Branch)",
+        "Sonaly Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sonaly"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sonaly",
+        "Sonaly National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Sonaly",
+        "Panoramic City Viewpoint - Sonaly"
+      ]
+    },
+    "Stepnogorsk": {
+      "airports": [
+        "Stepnogorsk International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Stepnogorsk Branch)",
+        "Stepnogorsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stepnogorsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stepnogorsk",
+        "Stepnogorsk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Stepnogorsk",
+        "Panoramic City Viewpoint - Stepnogorsk"
+      ]
+    },
+    "Taldyk": {
+      "airports": [
+        "Taldykorgan Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Taldyk Branch)",
+        "Taldyk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taldyk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taldyk",
+        "Taldyk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Taldyk",
+        "Panoramic City Viewpoint - Taldyk"
+      ]
+    },
+    "Taldykorgan": {
+      "airports": [
+        "Taldykorgan Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Taldykorgan Branch)",
+        "Taldykorgan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taldykorgan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taldykorgan",
+        "Taldykorgan National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Taldykorgan",
+        "Panoramic City Viewpoint - Taldykorgan"
+      ]
+    },
+    "Talghar": {
+      "airports": [
+        "Talghar International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Talghar Branch)",
+        "Talghar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talghar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talghar",
+        "Talghar National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Talghar",
+        "Panoramic City Viewpoint - Talghar"
+      ]
+    },
+    "Taraz": {
+      "airports": [
+        "Taraz International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Taraz Branch)",
+        "Taraz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taraz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taraz",
+        "Taraz National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Taraz",
+        "Panoramic City Viewpoint - Taraz"
+      ]
+    },
+    "Temirtau": {
+      "airports": [
+        "Temirtau International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Temirtau Branch)",
+        "Temirtau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temirtau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temirtau",
+        "Temirtau National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Temirtau",
+        "Panoramic City Viewpoint - Temirtau"
+      ]
+    },
+    "Turkestan": {
+      "airports": [
+        "Turkestan International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Turkestan Branch)",
+        "Turkestan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turkestan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turkestan",
+        "Turkestan National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Turkestan",
+        "Panoramic City Viewpoint - Turkestan"
+      ]
+    },
+    "Uritskiy": {
+      "airports": [
+        "Uritskiy International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Uritskiy Branch)",
+        "Uritskiy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uritskiy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uritskiy",
+        "Uritskiy National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Uritskiy",
+        "Panoramic City Viewpoint - Uritskiy"
+      ]
+    },
+    "Ust-Kamenogorsk": {
+      "airports": [
+        "Ust-Kamenogorsk International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Ust-Kamenogorsk Branch)",
+        "Ust-Kamenogorsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ust-Kamenogorsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ust-Kamenogorsk",
+        "Ust-Kamenogorsk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Ust-Kamenogorsk",
+        "Panoramic City Viewpoint - Ust-Kamenogorsk"
+      ]
+    },
+    "Vostok": {
+      "airports": [
+        "Vostok International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Vostok Branch)",
+        "Vostok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vostok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vostok",
+        "Vostok National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Vostok",
+        "Panoramic City Viewpoint - Vostok"
+      ]
+    },
+    "Zyryanovsk": {
+      "airports": [
+        "Zyryanovsk International Airport"
+      ],
+      "borders": [
+        "Kazakhstan Outbound Terminal (Zyryanovsk Branch)",
+        "Zyryanovsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zyryanovsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zyryanovsk",
+        "Zyryanovsk National Museum & Arts",
+        "Kazakhstan Cultural Heritage Center in Zyryanovsk",
+        "Panoramic City Viewpoint - Zyryanovsk"
+      ]
+    }
+  }
+}

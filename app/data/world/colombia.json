@@ -1,0 +1,1783 @@
+{
+  "country": "Colombia",
+  "iso2": "CO",
+  "iso3": "COL",
+  "cities": {
+    "Acacias": {
+      "airports": [
+        "Acacias International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Acacias Branch)",
+        "Acacias Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Acacias"
+      ],
+      "touristSpots": [
+        "Historic Downtown Acacias",
+        "Acacias National Museum & Arts",
+        "Colombia Cultural Heritage Center in Acacias",
+        "Panoramic City Viewpoint - Acacias"
+      ]
+    },
+    "Acevedo": {
+      "airports": [
+        "Acevedo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Acevedo Branch)",
+        "Acevedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Acevedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Acevedo",
+        "Acevedo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Acevedo",
+        "Panoramic City Viewpoint - Acevedo"
+      ]
+    },
+    "Aguachica": {
+      "airports": [
+        "Aguachica International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Aguachica Branch)",
+        "Aguachica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguachica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguachica",
+        "Aguachica National Museum & Arts",
+        "Colombia Cultural Heritage Center in Aguachica",
+        "Panoramic City Viewpoint - Aguachica"
+      ]
+    },
+    "Antioquia": {
+      "airports": [
+        "Antioquia International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Antioquia Branch)",
+        "Antioquia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antioquia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antioquia",
+        "Antioquia National Museum & Arts",
+        "Colombia Cultural Heritage Center in Antioquia",
+        "Panoramic City Viewpoint - Antioquia"
+      ]
+    },
+    "Arauca": {
+      "airports": [
+        "Santiago Perez Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Arauca Branch)",
+        "Arauca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arauca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arauca",
+        "Arauca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Arauca",
+        "Panoramic City Viewpoint - Arauca"
+      ]
+    },
+    "Armenia": {
+      "airports": [
+        "El Eden Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Armenia Branch)",
+        "Armenia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Armenia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Armenia",
+        "Armenia National Museum & Arts",
+        "Colombia Cultural Heritage Center in Armenia",
+        "Panoramic City Viewpoint - Armenia"
+      ]
+    },
+    "Atlantico": {
+      "airports": [
+        "Atlantico International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Atlantico Branch)",
+        "Atlantico Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atlantico"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atlantico",
+        "Atlantico National Museum & Arts",
+        "Colombia Cultural Heritage Center in Atlantico",
+        "Panoramic City Viewpoint - Atlantico"
+      ]
+    },
+    "Barrancabermeja": {
+      "airports": [
+        "Yariguíes Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Barrancabermeja Branch)",
+        "Barrancabermeja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barrancabermeja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barrancabermeja",
+        "Barrancabermeja National Museum & Arts",
+        "Colombia Cultural Heritage Center in Barrancabermeja",
+        "Panoramic City Viewpoint - Barrancabermeja"
+      ]
+    },
+    "Barranquilla": {
+      "airports": [
+        "Ernesto Cortissoz International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Barranquilla Branch)",
+        "Barranquilla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barranquilla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barranquilla",
+        "Barranquilla National Museum & Arts",
+        "Colombia Cultural Heritage Center in Barranquilla",
+        "Panoramic City Viewpoint - Barranquilla"
+      ]
+    },
+    "Bello": {
+      "airports": [
+        "Bello International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Bello Branch)",
+        "Bello Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bello"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bello",
+        "Bello National Museum & Arts",
+        "Colombia Cultural Heritage Center in Bello",
+        "Panoramic City Viewpoint - Bello"
+      ]
+    },
+    "Bermudez": {
+      "airports": [
+        "Bermudez International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Bermudez Branch)",
+        "Bermudez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bermudez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bermudez",
+        "Bermudez National Museum & Arts",
+        "Colombia Cultural Heritage Center in Bermudez",
+        "Panoramic City Viewpoint - Bermudez"
+      ]
+    },
+    "Boyaca": {
+      "airports": [
+        "Boyaca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Boyaca Branch)",
+        "Boyaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boyaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boyaca",
+        "Boyaca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Boyaca",
+        "Panoramic City Viewpoint - Boyaca"
+      ]
+    },
+    "Bucaramanga": {
+      "airports": [
+        "Palonegro Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Bucaramanga Branch)",
+        "Bucaramanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bucaramanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bucaramanga",
+        "Bucaramanga National Museum & Arts",
+        "Colombia Cultural Heritage Center in Bucaramanga",
+        "Panoramic City Viewpoint - Bucaramanga"
+      ]
+    },
+    "Buenaventura": {
+      "airports": [
+        "Gerardo Tobar López Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Buenaventura Branch)",
+        "Buenaventura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buenaventura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buenaventura",
+        "Buenaventura National Museum & Arts",
+        "Colombia Cultural Heritage Center in Buenaventura",
+        "Panoramic City Viewpoint - Buenaventura"
+      ]
+    },
+    "Buga": {
+      "airports": [
+        "Buga International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Buga Branch)",
+        "Buga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buga",
+        "Buga National Museum & Arts",
+        "Colombia Cultural Heritage Center in Buga",
+        "Panoramic City Viewpoint - Buga"
+      ]
+    },
+    "Cajica": {
+      "airports": [
+        "Cajica International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cajica Branch)",
+        "Cajica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cajica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cajica",
+        "Cajica National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cajica",
+        "Panoramic City Viewpoint - Cajica"
+      ]
+    },
+    "Calamar": {
+      "airports": [
+        "Calamar International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Calamar Branch)",
+        "Calamar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calamar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calamar",
+        "Calamar National Museum & Arts",
+        "Colombia Cultural Heritage Center in Calamar",
+        "Panoramic City Viewpoint - Calamar"
+      ]
+    },
+    "Caldas": {
+      "airports": [
+        "Caldas International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Caldas Branch)",
+        "Caldas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caldas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caldas",
+        "Caldas National Museum & Arts",
+        "Colombia Cultural Heritage Center in Caldas",
+        "Panoramic City Viewpoint - Caldas"
+      ]
+    },
+    "Candelaria": {
+      "airports": [
+        "Candelaria International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Candelaria Branch)",
+        "Candelaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Candelaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Candelaria",
+        "Candelaria National Museum & Arts",
+        "Colombia Cultural Heritage Center in Candelaria",
+        "Panoramic City Viewpoint - Candelaria"
+      ]
+    },
+    "Cartagena": {
+      "airports": [
+        "Rafael Nuñez International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cartagena Branch)",
+        "Cartagena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cartagena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cartagena",
+        "Cartagena National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cartagena",
+        "Panoramic City Viewpoint - Cartagena"
+      ]
+    },
+    "Cartago": {
+      "airports": [
+        "Santa Ana Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cartago Branch)",
+        "Cartago Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cartago"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cartago",
+        "Cartago National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cartago",
+        "Panoramic City Viewpoint - Cartago"
+      ]
+    },
+    "Cauca": {
+      "airports": [
+        "Cauca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cauca Branch)",
+        "Cauca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cauca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cauca",
+        "Cauca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cauca",
+        "Panoramic City Viewpoint - Cauca"
+      ]
+    },
+    "Chia": {
+      "airports": [
+        "Chia International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Chia Branch)",
+        "Chia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chia",
+        "Chia National Museum & Arts",
+        "Colombia Cultural Heritage Center in Chia",
+        "Panoramic City Viewpoint - Chia"
+      ]
+    },
+    "Chiquinquira": {
+      "airports": [
+        "Chiquinquira International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Chiquinquira Branch)",
+        "Chiquinquira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiquinquira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiquinquira",
+        "Chiquinquira National Museum & Arts",
+        "Colombia Cultural Heritage Center in Chiquinquira",
+        "Panoramic City Viewpoint - Chiquinquira"
+      ]
+    },
+    "Chocho": {
+      "airports": [
+        "Chocho International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Chocho Branch)",
+        "Chocho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chocho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chocho",
+        "Chocho National Museum & Arts",
+        "Colombia Cultural Heritage Center in Chocho",
+        "Panoramic City Viewpoint - Chocho"
+      ]
+    },
+    "Columbia": {
+      "airports": [
+        "Columbia International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Columbia Branch)",
+        "Columbia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Columbia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Columbia",
+        "Columbia National Museum & Arts",
+        "Colombia Cultural Heritage Center in Columbia",
+        "Panoramic City Viewpoint - Columbia"
+      ]
+    },
+    "Corozal": {
+      "airports": [
+        "Las Brujas Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Corozal Branch)",
+        "Corozal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Corozal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Corozal",
+        "Corozal National Museum & Arts",
+        "Colombia Cultural Heritage Center in Corozal",
+        "Panoramic City Viewpoint - Corozal"
+      ]
+    },
+    "Cota": {
+      "airports": [
+        "Cota International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cota Branch)",
+        "Cota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cota",
+        "Cota National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cota",
+        "Panoramic City Viewpoint - Cota"
+      ]
+    },
+    "Cumaribo": {
+      "airports": [
+        "Cumaribo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cumaribo Branch)",
+        "Cumaribo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cumaribo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cumaribo",
+        "Cumaribo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cumaribo",
+        "Panoramic City Viewpoint - Cumaribo"
+      ]
+    },
+    "Cundinamarca": {
+      "airports": [
+        "Cundinamarca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Cundinamarca Branch)",
+        "Cundinamarca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cundinamarca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cundinamarca",
+        "Cundinamarca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Cundinamarca",
+        "Panoramic City Viewpoint - Cundinamarca"
+      ]
+    },
+    "Dosquebradas": {
+      "airports": [
+        "Dosquebradas International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Dosquebradas Branch)",
+        "Dosquebradas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dosquebradas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dosquebradas",
+        "Dosquebradas National Museum & Arts",
+        "Colombia Cultural Heritage Center in Dosquebradas",
+        "Panoramic City Viewpoint - Dosquebradas"
+      ]
+    },
+    "Duitama": {
+      "airports": [
+        "Duitama International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Duitama Branch)",
+        "Duitama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duitama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duitama",
+        "Duitama National Museum & Arts",
+        "Colombia Cultural Heritage Center in Duitama",
+        "Panoramic City Viewpoint - Duitama"
+      ]
+    },
+    "El Colegio": {
+      "airports": [
+        "El Colegio International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (El Colegio Branch)",
+        "El Colegio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Colegio"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Colegio",
+        "El Colegio National Museum & Arts",
+        "Colombia Cultural Heritage Center in El Colegio",
+        "Panoramic City Viewpoint - El Colegio"
+      ]
+    },
+    "Engativa": {
+      "airports": [
+        "Engativa International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Engativa Branch)",
+        "Engativa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Engativa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Engativa",
+        "Engativa National Museum & Arts",
+        "Colombia Cultural Heritage Center in Engativa",
+        "Panoramic City Viewpoint - Engativa"
+      ]
+    },
+    "Envigado": {
+      "airports": [
+        "Envigado International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Envigado Branch)",
+        "Envigado Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Envigado"
+      ],
+      "touristSpots": [
+        "Historic Downtown Envigado",
+        "Envigado National Museum & Arts",
+        "Colombia Cultural Heritage Center in Envigado",
+        "Panoramic City Viewpoint - Envigado"
+      ]
+    },
+    "Espinal": {
+      "airports": [
+        "Espinal International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Espinal Branch)",
+        "Espinal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Espinal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Espinal",
+        "Espinal National Museum & Arts",
+        "Colombia Cultural Heritage Center in Espinal",
+        "Panoramic City Viewpoint - Espinal"
+      ]
+    },
+    "Florencia": {
+      "airports": [
+        "Gustavo Artunduaga Paredes Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Florencia Branch)",
+        "Florencia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florencia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florencia",
+        "Florencia National Museum & Arts",
+        "Colombia Cultural Heritage Center in Florencia",
+        "Panoramic City Viewpoint - Florencia"
+      ]
+    },
+    "Floridablanca": {
+      "airports": [
+        "Floridablanca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Floridablanca Branch)",
+        "Floridablanca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Floridablanca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Floridablanca",
+        "Floridablanca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Floridablanca",
+        "Panoramic City Viewpoint - Floridablanca"
+      ]
+    },
+    "Fonseca": {
+      "airports": [
+        "Fonseca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Fonseca Branch)",
+        "Fonseca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fonseca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fonseca",
+        "Fonseca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Fonseca",
+        "Panoramic City Viewpoint - Fonseca"
+      ]
+    },
+    "Fundacion": {
+      "airports": [
+        "Fundacion International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Fundacion Branch)",
+        "Fundacion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fundacion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fundacion",
+        "Fundacion National Museum & Arts",
+        "Colombia Cultural Heritage Center in Fundacion",
+        "Panoramic City Viewpoint - Fundacion"
+      ]
+    },
+    "Fusagasuga": {
+      "airports": [
+        "Fusagasuga International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Fusagasuga Branch)",
+        "Fusagasuga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fusagasuga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fusagasuga",
+        "Fusagasuga National Museum & Arts",
+        "Colombia Cultural Heritage Center in Fusagasuga",
+        "Panoramic City Viewpoint - Fusagasuga"
+      ]
+    },
+    "Galapa": {
+      "airports": [
+        "Galapa International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Galapa Branch)",
+        "Galapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Galapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Galapa",
+        "Galapa National Museum & Arts",
+        "Colombia Cultural Heritage Center in Galapa",
+        "Panoramic City Viewpoint - Galapa"
+      ]
+    },
+    "Ginebra": {
+      "airports": [
+        "Ginebra International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Ginebra Branch)",
+        "Ginebra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ginebra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ginebra",
+        "Ginebra National Museum & Arts",
+        "Colombia Cultural Heritage Center in Ginebra",
+        "Panoramic City Viewpoint - Ginebra"
+      ]
+    },
+    "Giron": {
+      "airports": [
+        "Giron International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Giron Branch)",
+        "Giron Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giron"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giron",
+        "Giron National Museum & Arts",
+        "Colombia Cultural Heritage Center in Giron",
+        "Panoramic City Viewpoint - Giron"
+      ]
+    },
+    "Guarne": {
+      "airports": [
+        "Guarne International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Guarne Branch)",
+        "Guarne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guarne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guarne",
+        "Guarne National Museum & Arts",
+        "Colombia Cultural Heritage Center in Guarne",
+        "Panoramic City Viewpoint - Guarne"
+      ]
+    },
+    "Ibague": {
+      "airports": [
+        "Ibague International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Ibague Branch)",
+        "Ibague Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ibague"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ibague",
+        "Ibague National Museum & Arts",
+        "Colombia Cultural Heritage Center in Ibague",
+        "Panoramic City Viewpoint - Ibague"
+      ]
+    },
+    "Inirida": {
+      "airports": [
+        "Inirida International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Inirida Branch)",
+        "Inirida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Inirida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Inirida",
+        "Inirida National Museum & Arts",
+        "Colombia Cultural Heritage Center in Inirida",
+        "Panoramic City Viewpoint - Inirida"
+      ]
+    },
+    "Ipiales": {
+      "airports": [
+        "San Luis Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Ipiales Branch)",
+        "Ipiales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ipiales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ipiales",
+        "Ipiales National Museum & Arts",
+        "Colombia Cultural Heritage Center in Ipiales",
+        "Panoramic City Viewpoint - Ipiales"
+      ]
+    },
+    "Itagui": {
+      "airports": [
+        "Itagui International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Itagui Branch)",
+        "Itagui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Itagui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Itagui",
+        "Itagui National Museum & Arts",
+        "Colombia Cultural Heritage Center in Itagui",
+        "Panoramic City Viewpoint - Itagui"
+      ]
+    },
+    "La Ceja": {
+      "airports": [
+        "La Ceja International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (La Ceja Branch)",
+        "La Ceja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Ceja"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Ceja",
+        "La Ceja National Museum & Arts",
+        "Colombia Cultural Heritage Center in La Ceja",
+        "Panoramic City Viewpoint - La Ceja"
+      ]
+    },
+    "La Estrella": {
+      "airports": [
+        "La Estrella International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (La Estrella Branch)",
+        "La Estrella Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Estrella"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Estrella",
+        "La Estrella National Museum & Arts",
+        "Colombia Cultural Heritage Center in La Estrella",
+        "Panoramic City Viewpoint - La Estrella"
+      ]
+    },
+    "La Mesa": {
+      "airports": [
+        "La Mesa International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (La Mesa Branch)",
+        "La Mesa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Mesa"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Mesa",
+        "La Mesa National Museum & Arts",
+        "Colombia Cultural Heritage Center in La Mesa",
+        "Panoramic City Viewpoint - La Mesa"
+      ]
+    },
+    "La Union": {
+      "airports": [
+        "La Union International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (La Union Branch)",
+        "La Union Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Union"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Union",
+        "La Union National Museum & Arts",
+        "Colombia Cultural Heritage Center in La Union",
+        "Panoramic City Viewpoint - La Union"
+      ]
+    },
+    "Los Patios": {
+      "airports": [
+        "Los Patios International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Los Patios Branch)",
+        "Los Patios Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Patios"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Patios",
+        "Los Patios National Museum & Arts",
+        "Colombia Cultural Heritage Center in Los Patios",
+        "Panoramic City Viewpoint - Los Patios"
+      ]
+    },
+    "Madrid": {
+      "airports": [
+        "Madrid International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Madrid Branch)",
+        "Madrid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madrid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madrid",
+        "Madrid National Museum & Arts",
+        "Colombia Cultural Heritage Center in Madrid",
+        "Panoramic City Viewpoint - Madrid"
+      ]
+    },
+    "Magdalena": {
+      "airports": [
+        "Magdalena International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Magdalena Branch)",
+        "Magdalena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magdalena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magdalena",
+        "Magdalena National Museum & Arts",
+        "Colombia Cultural Heritage Center in Magdalena",
+        "Panoramic City Viewpoint - Magdalena"
+      ]
+    },
+    "Manizales": {
+      "airports": [
+        "La Nubia Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Manizales Branch)",
+        "Manizales Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manizales"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manizales",
+        "Manizales National Museum & Arts",
+        "Colombia Cultural Heritage Center in Manizales",
+        "Panoramic City Viewpoint - Manizales"
+      ]
+    },
+    "Miami": {
+      "airports": [
+        "Miami International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Miami Branch)",
+        "Miami Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miami"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miami",
+        "Miami National Museum & Arts",
+        "Colombia Cultural Heritage Center in Miami",
+        "Panoramic City Viewpoint - Miami"
+      ]
+    },
+    "Mitu": {
+      "airports": [
+        "Mitu International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Mitu Branch)",
+        "Mitu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mitu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mitu",
+        "Mitu National Museum & Arts",
+        "Colombia Cultural Heritage Center in Mitu",
+        "Panoramic City Viewpoint - Mitu"
+      ]
+    },
+    "Montenegro": {
+      "airports": [
+        "Montenegro International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Montenegro Branch)",
+        "Montenegro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montenegro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montenegro",
+        "Montenegro National Museum & Arts",
+        "Colombia Cultural Heritage Center in Montenegro",
+        "Panoramic City Viewpoint - Montenegro"
+      ]
+    },
+    "Mosquera": {
+      "airports": [
+        "Mosquera International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Mosquera Branch)",
+        "Mosquera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mosquera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mosquera",
+        "Mosquera National Museum & Arts",
+        "Colombia Cultural Heritage Center in Mosquera",
+        "Panoramic City Viewpoint - Mosquera"
+      ]
+    },
+    "Municipio de Copacabana": {
+      "airports": [
+        "Municipio de Copacabana International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Municipio de Copacabana Branch)",
+        "Municipio de Copacabana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Municipio de Copacabana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Municipio de Copacabana",
+        "Municipio de Copacabana National Museum & Arts",
+        "Colombia Cultural Heritage Center in Municipio de Copacabana",
+        "Panoramic City Viewpoint - Municipio de Copacabana"
+      ]
+    },
+    "Neiva": {
+      "airports": [
+        "Benito Salas Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Neiva Branch)",
+        "Neiva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Neiva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Neiva",
+        "Neiva National Museum & Arts",
+        "Colombia Cultural Heritage Center in Neiva",
+        "Panoramic City Viewpoint - Neiva"
+      ]
+    },
+    "Obando": {
+      "airports": [
+        "Obando Cesar Gaviria Trujillo Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Obando Branch)",
+        "Obando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Obando"
+      ],
+      "touristSpots": [
+        "Historic Downtown Obando",
+        "Obando National Museum & Arts",
+        "Colombia Cultural Heritage Center in Obando",
+        "Panoramic City Viewpoint - Obando"
+      ]
+    },
+    "Palmira": {
+      "airports": [
+        "Palmira International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Palmira Branch)",
+        "Palmira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palmira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palmira",
+        "Palmira National Museum & Arts",
+        "Colombia Cultural Heritage Center in Palmira",
+        "Panoramic City Viewpoint - Palmira"
+      ]
+    },
+    "Pamplona": {
+      "airports": [
+        "Pamplona International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Pamplona Branch)",
+        "Pamplona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pamplona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pamplona",
+        "Pamplona National Museum & Arts",
+        "Colombia Cultural Heritage Center in Pamplona",
+        "Panoramic City Viewpoint - Pamplona"
+      ]
+    },
+    "Pasto": {
+      "airports": [
+        "Pasto International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Pasto Branch)",
+        "Pasto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasto",
+        "Pasto National Museum & Arts",
+        "Colombia Cultural Heritage Center in Pasto",
+        "Panoramic City Viewpoint - Pasto"
+      ]
+    },
+    "Pereira": {
+      "airports": [
+        "Matecaña International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Pereira Branch)",
+        "Pereira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pereira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pereira",
+        "Pereira National Museum & Arts",
+        "Colombia Cultural Heritage Center in Pereira",
+        "Panoramic City Viewpoint - Pereira"
+      ]
+    },
+    "Piedecuesta": {
+      "airports": [
+        "Piedecuesta International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Piedecuesta Branch)",
+        "Piedecuesta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piedecuesta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piedecuesta",
+        "Piedecuesta National Museum & Arts",
+        "Colombia Cultural Heritage Center in Piedecuesta",
+        "Panoramic City Viewpoint - Piedecuesta"
+      ]
+    },
+    "Pitalito": {
+      "airports": [
+        "Pitalito Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Pitalito Branch)",
+        "Pitalito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pitalito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pitalito",
+        "Pitalito National Museum & Arts",
+        "Colombia Cultural Heritage Center in Pitalito",
+        "Panoramic City Viewpoint - Pitalito"
+      ]
+    },
+    "Planadas": {
+      "airports": [
+        "Planadas International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Planadas Branch)",
+        "Planadas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Planadas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Planadas",
+        "Planadas National Museum & Arts",
+        "Colombia Cultural Heritage Center in Planadas",
+        "Panoramic City Viewpoint - Planadas"
+      ]
+    },
+    "Popayan": {
+      "airports": [
+        "Popayan International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Popayan Branch)",
+        "Popayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Popayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Popayan",
+        "Popayan National Museum & Arts",
+        "Colombia Cultural Heritage Center in Popayan",
+        "Panoramic City Viewpoint - Popayan"
+      ]
+    },
+    "Puerta Roja": {
+      "airports": [
+        "Puerta Roja International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Puerta Roja Branch)",
+        "Puerta Roja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerta Roja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerta Roja",
+        "Puerta Roja National Museum & Arts",
+        "Colombia Cultural Heritage Center in Puerta Roja",
+        "Panoramic City Viewpoint - Puerta Roja"
+      ]
+    },
+    "Puerto Tejada": {
+      "airports": [
+        "Puerto Tejada International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Puerto Tejada Branch)",
+        "Puerto Tejada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Tejada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Tejada",
+        "Puerto Tejada National Museum & Arts",
+        "Colombia Cultural Heritage Center in Puerto Tejada",
+        "Panoramic City Viewpoint - Puerto Tejada"
+      ]
+    },
+    "Purificacion": {
+      "airports": [
+        "Purificacion International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Purificacion Branch)",
+        "Purificacion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Purificacion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Purificacion",
+        "Purificacion National Museum & Arts",
+        "Colombia Cultural Heritage Center in Purificacion",
+        "Panoramic City Viewpoint - Purificacion"
+      ]
+    },
+    "Riohacha": {
+      "airports": [
+        "Almirante Padilla Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Riohacha Branch)",
+        "Riohacha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riohacha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riohacha",
+        "Riohacha National Museum & Arts",
+        "Colombia Cultural Heritage Center in Riohacha",
+        "Panoramic City Viewpoint - Riohacha"
+      ]
+    },
+    "Rionegro": {
+      "airports": [
+        "Rionegro International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Rionegro Branch)",
+        "Rionegro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rionegro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rionegro",
+        "Rionegro National Museum & Arts",
+        "Colombia Cultural Heritage Center in Rionegro",
+        "Panoramic City Viewpoint - Rionegro"
+      ]
+    },
+    "Risaralda": {
+      "airports": [
+        "Risaralda International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Risaralda Branch)",
+        "Risaralda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Risaralda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Risaralda",
+        "Risaralda National Museum & Arts",
+        "Colombia Cultural Heritage Center in Risaralda",
+        "Panoramic City Viewpoint - Risaralda"
+      ]
+    },
+    "Sabana de Torres": {
+      "airports": [
+        "Sabana de Torres International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sabana de Torres Branch)",
+        "Sabana de Torres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabana de Torres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabana de Torres",
+        "Sabana de Torres National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sabana de Torres",
+        "Panoramic City Viewpoint - Sabana de Torres"
+      ]
+    },
+    "Sabaneta": {
+      "airports": [
+        "Sabaneta International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sabaneta Branch)",
+        "Sabaneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabaneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabaneta",
+        "Sabaneta National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sabaneta",
+        "Panoramic City Viewpoint - Sabaneta"
+      ]
+    },
+    "Sachica": {
+      "airports": [
+        "Sachica International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sachica Branch)",
+        "Sachica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sachica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sachica",
+        "Sachica National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sachica",
+        "Panoramic City Viewpoint - Sachica"
+      ]
+    },
+    "San Clemente": {
+      "airports": [
+        "San Clemente International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (San Clemente Branch)",
+        "San Clemente Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Clemente"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Clemente",
+        "San Clemente National Museum & Arts",
+        "Colombia Cultural Heritage Center in San Clemente",
+        "Panoramic City Viewpoint - San Clemente"
+      ]
+    },
+    "San Diego": {
+      "airports": [
+        "San Diego International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (San Diego Branch)",
+        "San Diego Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Diego"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Diego",
+        "San Diego National Museum & Arts",
+        "Colombia Cultural Heritage Center in San Diego",
+        "Panoramic City Viewpoint - San Diego"
+      ]
+    },
+    "San Gil": {
+      "airports": [
+        "San Gil International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (San Gil Branch)",
+        "San Gil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Gil"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Gil",
+        "San Gil National Museum & Arts",
+        "Colombia Cultural Heritage Center in San Gil",
+        "Panoramic City Viewpoint - San Gil"
+      ]
+    },
+    "San Martin": {
+      "airports": [
+        "San Martin International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (San Martin Branch)",
+        "San Martin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Martin"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Martin",
+        "San Martin National Museum & Arts",
+        "Colombia Cultural Heritage Center in San Martin",
+        "Panoramic City Viewpoint - San Martin"
+      ]
+    },
+    "Santa Marta": {
+      "airports": [
+        "Simón Bolívar International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Santa Marta Branch)",
+        "Santa Marta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Marta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Marta",
+        "Santa Marta National Museum & Arts",
+        "Colombia Cultural Heritage Center in Santa Marta",
+        "Panoramic City Viewpoint - Santa Marta"
+      ]
+    },
+    "Santa Rosa de Cabal": {
+      "airports": [
+        "Santa Rosa de Cabal International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Santa Rosa de Cabal Branch)",
+        "Santa Rosa de Cabal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rosa de Cabal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rosa de Cabal",
+        "Santa Rosa de Cabal National Museum & Arts",
+        "Colombia Cultural Heritage Center in Santa Rosa de Cabal",
+        "Panoramic City Viewpoint - Santa Rosa de Cabal"
+      ]
+    },
+    "Santa Rosa del Sur": {
+      "airports": [
+        "Santa Rosa del Sur International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Santa Rosa del Sur Branch)",
+        "Santa Rosa del Sur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Rosa del Sur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Rosa del Sur",
+        "Santa Rosa del Sur National Museum & Arts",
+        "Colombia Cultural Heritage Center in Santa Rosa del Sur",
+        "Panoramic City Viewpoint - Santa Rosa del Sur"
+      ]
+    },
+    "Santiago de Cali": {
+      "airports": [
+        "Santiago de Cali International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Santiago de Cali Branch)",
+        "Santiago de Cali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santiago de Cali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santiago de Cali",
+        "Santiago de Cali National Museum & Arts",
+        "Colombia Cultural Heritage Center in Santiago de Cali",
+        "Panoramic City Viewpoint - Santiago de Cali"
+      ]
+    },
+    "Silvania": {
+      "airports": [
+        "Silvania International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Silvania Branch)",
+        "Silvania Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silvania"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silvania",
+        "Silvania National Museum & Arts",
+        "Colombia Cultural Heritage Center in Silvania",
+        "Panoramic City Viewpoint - Silvania"
+      ]
+    },
+    "Sincelejo": {
+      "airports": [
+        "Sincelejo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sincelejo Branch)",
+        "Sincelejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sincelejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sincelejo",
+        "Sincelejo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sincelejo",
+        "Panoramic City Viewpoint - Sincelejo"
+      ]
+    },
+    "Soacha": {
+      "airports": [
+        "Soacha International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Soacha Branch)",
+        "Soacha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soacha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soacha",
+        "Soacha National Museum & Arts",
+        "Colombia Cultural Heritage Center in Soacha",
+        "Panoramic City Viewpoint - Soacha"
+      ]
+    },
+    "Sogamoso": {
+      "airports": [
+        "Sogamoso International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sogamoso Branch)",
+        "Sogamoso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sogamoso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sogamoso",
+        "Sogamoso National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sogamoso",
+        "Panoramic City Viewpoint - Sogamoso"
+      ]
+    },
+    "Soledad": {
+      "airports": [
+        "Soledad International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Soledad Branch)",
+        "Soledad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soledad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soledad",
+        "Soledad National Museum & Arts",
+        "Colombia Cultural Heritage Center in Soledad",
+        "Panoramic City Viewpoint - Soledad"
+      ]
+    },
+    "Sopo": {
+      "airports": [
+        "Sopo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Sopo Branch)",
+        "Sopo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sopo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sopo",
+        "Sopo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Sopo",
+        "Panoramic City Viewpoint - Sopo"
+      ]
+    },
+    "Tarapaca": {
+      "airports": [
+        "Tarapaca International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Tarapaca Branch)",
+        "Tarapaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarapaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarapaca",
+        "Tarapaca National Museum & Arts",
+        "Colombia Cultural Heritage Center in Tarapaca",
+        "Panoramic City Viewpoint - Tarapaca"
+      ]
+    },
+    "Tauramena": {
+      "airports": [
+        "Tauramena International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Tauramena Branch)",
+        "Tauramena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tauramena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tauramena",
+        "Tauramena National Museum & Arts",
+        "Colombia Cultural Heritage Center in Tauramena",
+        "Panoramic City Viewpoint - Tauramena"
+      ]
+    },
+    "Tenjo": {
+      "airports": [
+        "Tenjo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Tenjo Branch)",
+        "Tenjo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tenjo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tenjo",
+        "Tenjo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Tenjo",
+        "Panoramic City Viewpoint - Tenjo"
+      ]
+    },
+    "Tocancipa": {
+      "airports": [
+        "Tocancipa International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Tocancipa Branch)",
+        "Tocancipa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tocancipa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tocancipa",
+        "Tocancipa National Museum & Arts",
+        "Colombia Cultural Heritage Center in Tocancipa",
+        "Panoramic City Viewpoint - Tocancipa"
+      ]
+    },
+    "Tunja": {
+      "airports": [
+        "Tunja Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Tunja Branch)",
+        "Tunja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tunja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tunja",
+        "Tunja National Museum & Arts",
+        "Colombia Cultural Heritage Center in Tunja",
+        "Panoramic City Viewpoint - Tunja"
+      ]
+    },
+    "Turbaco": {
+      "airports": [
+        "Turbaco International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Turbaco Branch)",
+        "Turbaco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turbaco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turbaco",
+        "Turbaco National Museum & Arts",
+        "Colombia Cultural Heritage Center in Turbaco",
+        "Panoramic City Viewpoint - Turbaco"
+      ]
+    },
+    "Ubaque": {
+      "airports": [
+        "Ubaque International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Ubaque Branch)",
+        "Ubaque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ubaque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ubaque",
+        "Ubaque National Museum & Arts",
+        "Colombia Cultural Heritage Center in Ubaque",
+        "Panoramic City Viewpoint - Ubaque"
+      ]
+    },
+    "Urumita": {
+      "airports": [
+        "Urumita International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Urumita Branch)",
+        "Urumita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Urumita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Urumita",
+        "Urumita National Museum & Arts",
+        "Colombia Cultural Heritage Center in Urumita",
+        "Panoramic City Viewpoint - Urumita"
+      ]
+    },
+    "Valledupar": {
+      "airports": [
+        "Alfonso López Pumarejo Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Valledupar Branch)",
+        "Valledupar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valledupar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valledupar",
+        "Valledupar National Museum & Arts",
+        "Colombia Cultural Heritage Center in Valledupar",
+        "Panoramic City Viewpoint - Valledupar"
+      ]
+    },
+    "Velez": {
+      "airports": [
+        "Velez International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Velez Branch)",
+        "Velez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velez",
+        "Velez National Museum & Arts",
+        "Colombia Cultural Heritage Center in Velez",
+        "Panoramic City Viewpoint - Velez"
+      ]
+    },
+    "Villa del Rosario": {
+      "airports": [
+        "Villa del Rosario International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Villa del Rosario Branch)",
+        "Villa del Rosario Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villa del Rosario"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villa del Rosario",
+        "Villa del Rosario National Museum & Arts",
+        "Colombia Cultural Heritage Center in Villa del Rosario",
+        "Panoramic City Viewpoint - Villa del Rosario"
+      ]
+    },
+    "Villamaria": {
+      "airports": [
+        "Villamaria International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Villamaria Branch)",
+        "Villamaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villamaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villamaria",
+        "Villamaria National Museum & Arts",
+        "Colombia Cultural Heritage Center in Villamaria",
+        "Panoramic City Viewpoint - Villamaria"
+      ]
+    },
+    "Villavicencio": {
+      "airports": [
+        "Vanguardia Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Villavicencio Branch)",
+        "Villavicencio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Villavicencio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Villavicencio",
+        "Villavicencio National Museum & Arts",
+        "Colombia Cultural Heritage Center in Villavicencio",
+        "Panoramic City Viewpoint - Villavicencio"
+      ]
+    },
+    "Yopal": {
+      "airports": [
+        "El Alcaravan - Yopal Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Yopal Branch)",
+        "Yopal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yopal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yopal",
+        "Yopal National Museum & Arts",
+        "Colombia Cultural Heritage Center in Yopal",
+        "Panoramic City Viewpoint - Yopal"
+      ]
+    },
+    "Yotoco": {
+      "airports": [
+        "Yotoco International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Yotoco Branch)",
+        "Yotoco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yotoco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yotoco",
+        "Yotoco National Museum & Arts",
+        "Colombia Cultural Heritage Center in Yotoco",
+        "Panoramic City Viewpoint - Yotoco"
+      ]
+    },
+    "Yumbo": {
+      "airports": [
+        "Yumbo International Airport"
+      ],
+      "borders": [
+        "Colombia Outbound Terminal (Yumbo Branch)",
+        "Yumbo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yumbo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yumbo",
+        "Yumbo National Museum & Arts",
+        "Colombia Cultural Heritage Center in Yumbo",
+        "Panoramic City Viewpoint - Yumbo"
+      ]
+    }
+  }
+}

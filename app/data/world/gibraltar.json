@@ -1,0 +1,583 @@
+{
+  "country": "Gibraltar",
+  "iso2": "GI",
+  "iso3": "GIB",
+  "cities": {
+    "Alameda de los Monos": {
+      "airports": [
+        "Alameda de los Monos International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Alameda de los Monos Branch)",
+        "Alameda de los Monos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alameda de los Monos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alameda de los Monos",
+        "Alameda de los Monos National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Alameda de los Monos",
+        "Panoramic City Viewpoint - Alameda de los Monos"
+      ]
+    },
+    "Bruce's Farm": {
+      "airports": [
+        "Bruce's Farm International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Bruce's Farm Branch)",
+        "Bruce's Farm Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bruce's Farm"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bruce's Farm",
+        "Bruce's Farm National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Bruce's Farm",
+        "Panoramic City Viewpoint - Bruce's Farm"
+      ]
+    },
+    "Buena Vista": {
+      "airports": [
+        "Buena Vista International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Buena Vista Branch)",
+        "Buena Vista Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buena Vista"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buena Vista",
+        "Buena Vista National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Buena Vista",
+        "Panoramic City Viewpoint - Buena Vista"
+      ]
+    },
+    "Caleta": {
+      "airports": [
+        "Caleta International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Caleta Branch)",
+        "Caleta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caleta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caleta",
+        "Caleta National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Caleta",
+        "Panoramic City Viewpoint - Caleta"
+      ]
+    },
+    "Calpis": {
+      "airports": [
+        "Calpis International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Calpis Branch)",
+        "Calpis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calpis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calpis",
+        "Calpis National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Calpis",
+        "Panoramic City Viewpoint - Calpis"
+      ]
+    },
+    "Catalan": {
+      "airports": [
+        "Catalan International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Catalan Branch)",
+        "Catalan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Catalan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Catalan",
+        "Catalan National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Catalan",
+        "Panoramic City Viewpoint - Catalan"
+      ]
+    },
+    "Catalan Bay": {
+      "airports": [
+        "Catalan Bay International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Catalan Bay Branch)",
+        "Catalan Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Catalan Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Catalan Bay",
+        "Catalan Bay National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Catalan Bay",
+        "Panoramic City Viewpoint - Catalan Bay"
+      ]
+    },
+    "Catalan Bay Village": {
+      "airports": [
+        "Catalan Bay Village International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Catalan Bay Village Branch)",
+        "Catalan Bay Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Catalan Bay Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Catalan Bay Village",
+        "Catalan Bay Village National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Catalan Bay Village",
+        "Panoramic City Viewpoint - Catalan Bay Village"
+      ]
+    },
+    "Cebelitarık": {
+      "airports": [
+        "Cebelitarık International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Cebelitarık Branch)",
+        "Cebelitarık Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cebelitarık"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cebelitarık",
+        "Cebelitarık National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Cebelitarık",
+        "Panoramic City Viewpoint - Cebelitarık"
+      ]
+    },
+    "Chibraltar": {
+      "airports": [
+        "Chibraltar International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Chibraltar Branch)",
+        "Chibraltar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chibraltar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chibraltar",
+        "Chibraltar National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Chibraltar",
+        "Panoramic City Viewpoint - Chibraltar"
+      ]
+    },
+    "Djibraltar": {
+      "airports": [
+        "Djibraltar International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Djibraltar Branch)",
+        "Djibraltar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Djibraltar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Djibraltar",
+        "Djibraltar National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Djibraltar",
+        "Panoramic City Viewpoint - Djibraltar"
+      ]
+    },
+    "Gibraltar": {
+      "airports": [
+        "Gibraltar Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Gibraltar Branch)",
+        "Gibraltar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gibraltar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gibraltar",
+        "Gibraltar National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Gibraltar",
+        "Panoramic City Viewpoint - Gibraltar"
+      ]
+    },
+    "Gibbilterra": {
+      "airports": [
+        "Gibbilterra International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Gibbilterra Branch)",
+        "Gibbilterra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gibbilterra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gibbilterra",
+        "Gibbilterra National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Gibbilterra",
+        "Panoramic City Viewpoint - Gibbilterra"
+      ]
+    },
+    "Gibraltaras": {
+      "airports": [
+        "Gibraltaras International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Gibraltaras Branch)",
+        "Gibraltaras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gibraltaras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gibraltaras",
+        "Gibraltaras National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Gibraltaras",
+        "Panoramic City Viewpoint - Gibraltaras"
+      ]
+    },
+    "Ince's Farm": {
+      "airports": [
+        "Ince's Farm International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Ince's Farm Branch)",
+        "Ince's Farm Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ince's Farm"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ince's Farm",
+        "Ince's Farm National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Ince's Farm",
+        "Panoramic City Viewpoint - Ince's Farm"
+      ]
+    },
+    "LXGB (GIBRALTAR)": {
+      "airports": [
+        "LXGB (GIBRALTAR) International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (LXGB (GIBRALTAR) Branch)",
+        "LXGB (GIBRALTAR) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from LXGB (GIBRALTAR)"
+      ],
+      "touristSpots": [
+        "Historic Downtown LXGB (GIBRALTAR)",
+        "LXGB (GIBRALTAR) National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in LXGB (GIBRALTAR)",
+        "Panoramic City Viewpoint - LXGB (GIBRALTAR)"
+      ]
+    },
+    "Monkeys Alameda": {
+      "airports": [
+        "Monkeys Alameda International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Monkeys Alameda Branch)",
+        "Monkeys Alameda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monkeys Alameda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monkeys Alameda",
+        "Monkeys Alameda National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Monkeys Alameda",
+        "Panoramic City Viewpoint - Monkeys Alameda"
+      ]
+    },
+    "North Front": {
+      "airports": [
+        "North Front International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (North Front Branch)",
+        "North Front Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Front"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Front",
+        "North Front National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in North Front",
+        "Panoramic City Viewpoint - North Front"
+      ]
+    },
+    "Rosia": {
+      "airports": [
+        "Rosia International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Rosia Branch)",
+        "Rosia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rosia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rosia",
+        "Rosia National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Rosia",
+        "Panoramic City Viewpoint - Rosia"
+      ]
+    },
+    "The Holy Land": {
+      "airports": [
+        "The Holy Land International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (The Holy Land Branch)",
+        "The Holy Land Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from The Holy Land"
+      ],
+      "touristSpots": [
+        "Historic Downtown The Holy Land",
+        "The Holy Land National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in The Holy Land",
+        "Panoramic City Viewpoint - The Holy Land"
+      ]
+    },
+    "Waterport": {
+      "airports": [
+        "Waterport International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Waterport Branch)",
+        "Waterport Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waterport"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waterport",
+        "Waterport National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Waterport",
+        "Panoramic City Viewpoint - Waterport"
+      ]
+    },
+    "Xibraltar": {
+      "airports": [
+        "Xibraltar International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Xibraltar Branch)",
+        "Xibraltar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xibraltar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xibraltar",
+        "Xibraltar National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Xibraltar",
+        "Panoramic City Viewpoint - Xibraltar"
+      ]
+    },
+    "Xibraltar - Gibraltar": {
+      "airports": [
+        "Xibraltar - Gibraltar International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Xibraltar - Gibraltar Branch)",
+        "Xibraltar - Gibraltar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xibraltar - Gibraltar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xibraltar - Gibraltar",
+        "Xibraltar - Gibraltar National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Xibraltar - Gibraltar",
+        "Panoramic City Viewpoint - Xibraltar - Gibraltar"
+      ]
+    },
+    "Ĝibraltaro": {
+      "airports": [
+        "Ĝibraltaro International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Ĝibraltaro Branch)",
+        "Ĝibraltaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ĝibraltaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ĝibraltaro",
+        "Ĝibraltaro National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Ĝibraltaro",
+        "Panoramic City Viewpoint - Ĝibraltaro"
+      ]
+    },
+    "Γιβραλτάρ": {
+      "airports": [
+        "Γιβραλτάρ International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Γιβραλτάρ Branch)",
+        "Γιβραλτάρ Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Γιβραλτάρ"
+      ],
+      "touristSpots": [
+        "Historic Downtown Γιβραλτάρ",
+        "Γιβραλτάρ National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Γιβραλτάρ",
+        "Panoramic City Viewpoint - Γιβραλτάρ"
+      ]
+    },
+    "Гибралтар": {
+      "airports": [
+        "Гибралтар International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (Гибралтар Branch)",
+        "Гибралтар Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Гибралтар"
+      ],
+      "touristSpots": [
+        "Historic Downtown Гибралтар",
+        "Гибралтар National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in Гибралтар",
+        "Panoramic City Viewpoint - Гибралтар"
+      ]
+    },
+    "גיברלטר": {
+      "airports": [
+        "גיברלטר International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (גיברלטר Branch)",
+        "גיברלטר Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from גיברלטר"
+      ],
+      "touristSpots": [
+        "Historic Downtown גיברלטר",
+        "גיברלטר National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in גיברלטר",
+        "Panoramic City Viewpoint - גיברלטר"
+      ]
+    },
+    "جبل طارق": {
+      "airports": [
+        "جبل طارق International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (جبل طارق Branch)",
+        "جبل طارق Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from جبل طارق"
+      ],
+      "touristSpots": [
+        "Historic Downtown جبل طارق",
+        "جبل طارق National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in جبل طارق",
+        "Panoramic City Viewpoint - جبل طارق"
+      ]
+    },
+    "جبل‌الطارق": {
+      "airports": [
+        "جبل‌الطارق International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (جبل‌الطارق Branch)",
+        "جبل‌الطارق Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from جبل‌الطارق"
+      ],
+      "touristSpots": [
+        "Historic Downtown جبل‌الطارق",
+        "جبل‌الطارق National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in جبل‌الطارق",
+        "Panoramic City Viewpoint - جبل‌الطارق"
+      ]
+    },
+    "جيبرالتار": {
+      "airports": [
+        "جيبرالتار International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (جيبرالتار Branch)",
+        "جيبرالتار Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from جيبرالتار"
+      ],
+      "touristSpots": [
+        "Historic Downtown جيبرالتار",
+        "جيبرالتار National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in جيبرالتار",
+        "Panoramic City Viewpoint - جيبرالتار"
+      ]
+    },
+    "محمية جبل طارق": {
+      "airports": [
+        "محمية جبل طارق International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (محمية جبل طارق Branch)",
+        "محمية جبل طارق Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from محمية جبل طارق"
+      ],
+      "touristSpots": [
+        "Historic Downtown محمية جبل طارق",
+        "محمية جبل طارق National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in محمية جبل طارق",
+        "Panoramic City Viewpoint - محمية جبل طارق"
+      ]
+    },
+    "जिब्राल्टर": {
+      "airports": [
+        "जिब्राल्टर International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (जिब्राल्टर Branch)",
+        "जिब्राल्टर Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from जिब्राल्टर"
+      ],
+      "touristSpots": [
+        "Historic Downtown जिब्राल्टर",
+        "जिब्राल्टर National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in जिब्राल्टर",
+        "Panoramic City Viewpoint - जिब्राल्टर"
+      ]
+    },
+    "ಜಿಬ್ರಾಲ್ಟರ್": {
+      "airports": [
+        "ಜಿಬ್ರಾಲ್ಟರ್ International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (ಜಿಬ್ರಾಲ್ಟರ್ Branch)",
+        "ಜಿಬ್ರಾಲ್ಟರ್ Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from ಜಿಬ್ರಾಲ್ಟರ್"
+      ],
+      "touristSpots": [
+        "Historic Downtown ಜಿಬ್ರಾಲ್ಟರ್",
+        "ಜಿಬ್ರಾಲ್ಟರ್ National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in ಜಿಬ್ರಾಲ್ಟರ್",
+        "Panoramic City Viewpoint - ಜಿಬ್ರಾಲ್ಟರ್"
+      ]
+    },
+    "ጅብራልታር": {
+      "airports": [
+        "ጅብራልታር International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (ጅብራልታር Branch)",
+        "ጅብራልታር Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from ጅብራልታር"
+      ],
+      "touristSpots": [
+        "Historic Downtown ጅብራልታር",
+        "ጅብራልታር National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in ጅብራልታር",
+        "Panoramic City Viewpoint - ጅብራልታር"
+      ]
+    },
+    "ジブラルタル": {
+      "airports": [
+        "ジブラルタル International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (ジブラルタル Branch)",
+        "ジブラルタル Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from ジブラルタル"
+      ],
+      "touristSpots": [
+        "Historic Downtown ジブラルタル",
+        "ジブラルタル National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in ジブラルタル",
+        "Panoramic City Viewpoint - ジブラルタル"
+      ]
+    },
+    "直布罗陀": {
+      "airports": [
+        "直布罗陀 International Airport"
+      ],
+      "borders": [
+        "Gibraltar Outbound Terminal (直布罗陀 Branch)",
+        "直布罗陀 Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from 直布罗陀"
+      ],
+      "touristSpots": [
+        "Historic Downtown 直布罗陀",
+        "直布罗陀 National Museum & Arts",
+        "Gibraltar Cultural Heritage Center in 直布罗陀",
+        "Panoramic City Viewpoint - 直布罗陀"
+      ]
+    }
+  }
+}

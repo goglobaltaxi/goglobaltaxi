@@ -1,0 +1,167 @@
+{
+  "country": "Bermuda",
+  "iso2": "BM",
+  "iso3": "BMU",
+  "cities": {
+    "Devonshire": {
+      "airports": [
+        "Devonshire International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Devonshire Branch)",
+        "Devonshire Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Devonshire"
+      ],
+      "touristSpots": [
+        "Historic Downtown Devonshire",
+        "Devonshire National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Devonshire",
+        "Panoramic City Viewpoint - Devonshire"
+      ]
+    },
+    "Hamilton": {
+      "airports": [
+        "L.F. Wade International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Hamilton Branch)",
+        "Hamilton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hamilton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hamilton",
+        "Hamilton National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Hamilton",
+        "Panoramic City Viewpoint - Hamilton"
+      ]
+    },
+    "Paget": {
+      "airports": [
+        "Paget International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Paget Branch)",
+        "Paget Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paget"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paget",
+        "Paget National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Paget",
+        "Panoramic City Viewpoint - Paget"
+      ]
+    },
+    "Pembroke": {
+      "airports": [
+        "Pembroke International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Pembroke Branch)",
+        "Pembroke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pembroke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pembroke",
+        "Pembroke National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Pembroke",
+        "Panoramic City Viewpoint - Pembroke"
+      ]
+    },
+    "Saint George": {
+      "airports": [
+        "Saint George International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Saint George Branch)",
+        "Saint George Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint George"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint George",
+        "Saint George National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Saint George",
+        "Panoramic City Viewpoint - Saint George"
+      ]
+    },
+    "Saint George's": {
+      "airports": [
+        "Saint George's International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Saint George's Branch)",
+        "Saint George's Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint George's"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint George's",
+        "Saint George's National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Saint George's",
+        "Panoramic City Viewpoint - Saint George's"
+      ]
+    },
+    "Sandys": {
+      "airports": [
+        "Sandys International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Sandys Branch)",
+        "Sandys Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandys"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandys",
+        "Sandys National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Sandys",
+        "Panoramic City Viewpoint - Sandys"
+      ]
+    },
+    "Smith's": {
+      "airports": [
+        "Smith's International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Smith's Branch)",
+        "Smith's Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smith's"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smith's",
+        "Smith's National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Smith's",
+        "Panoramic City Viewpoint - Smith's"
+      ]
+    },
+    "Southampton": {
+      "airports": [
+        "Southampton International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Southampton Branch)",
+        "Southampton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Southampton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Southampton",
+        "Southampton National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Southampton",
+        "Panoramic City Viewpoint - Southampton"
+      ]
+    },
+    "Warwick": {
+      "airports": [
+        "Warwick International Airport"
+      ],
+      "borders": [
+        "Bermuda Outbound Terminal (Warwick Branch)",
+        "Warwick Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Warwick"
+      ],
+      "touristSpots": [
+        "Historic Downtown Warwick",
+        "Warwick National Museum & Arts",
+        "Bermuda Cultural Heritage Center in Warwick",
+        "Panoramic City Viewpoint - Warwick"
+      ]
+    }
+  }
+}

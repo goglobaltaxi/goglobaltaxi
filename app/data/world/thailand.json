@@ -1,0 +1,2650 @@
+{
+  "country": "Thailand",
+  "iso2": "TH",
+  "iso3": "THA",
+  "cities": {
+    "Amnat Charoen": {
+      "airports": [
+        "Amnat Charoen International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Amnat Charoen Branch)",
+        "Amnat Charoen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amnat Charoen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amnat Charoen",
+        "Amnat Charoen National Museum & Arts",
+        "Thailand Cultural Heritage Center in Amnat Charoen",
+        "Panoramic City Viewpoint - Amnat Charoen"
+      ]
+    },
+    "Amphawa": {
+      "airports": [
+        "Amphawa International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Amphawa Branch)",
+        "Amphawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amphawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amphawa",
+        "Amphawa National Museum & Arts",
+        "Thailand Cultural Heritage Center in Amphawa",
+        "Panoramic City Viewpoint - Amphawa"
+      ]
+    },
+    "Amphoe Aranyaprathet": {
+      "airports": [
+        "Amphoe Aranyaprathet International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Amphoe Aranyaprathet Branch)",
+        "Amphoe Aranyaprathet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amphoe Aranyaprathet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amphoe Aranyaprathet",
+        "Amphoe Aranyaprathet National Museum & Arts",
+        "Thailand Cultural Heritage Center in Amphoe Aranyaprathet",
+        "Panoramic City Viewpoint - Amphoe Aranyaprathet"
+      ]
+    },
+    "Ang Thong": {
+      "airports": [
+        "Ang Thong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ang Thong Branch)",
+        "Ang Thong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ang Thong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ang Thong",
+        "Ang Thong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ang Thong",
+        "Panoramic City Viewpoint - Ang Thong"
+      ]
+    },
+    "Ayutthaya": {
+      "airports": [
+        "Ayutthaya International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ayutthaya Branch)",
+        "Ayutthaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayutthaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayutthaya",
+        "Ayutthaya National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ayutthaya",
+        "Panoramic City Viewpoint - Ayutthaya"
+      ]
+    },
+    "Ban Ang Thong": {
+      "airports": [
+        "Ban Ang Thong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Ang Thong Branch)",
+        "Ban Ang Thong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Ang Thong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Ang Thong",
+        "Ban Ang Thong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Ang Thong",
+        "Panoramic City Viewpoint - Ban Ang Thong"
+      ]
+    },
+    "Ban Bang Phli Nakhon": {
+      "airports": [
+        "Ban Bang Phli Nakhon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Bang Phli Nakhon Branch)",
+        "Ban Bang Phli Nakhon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Bang Phli Nakhon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Bang Phli Nakhon",
+        "Ban Bang Phli Nakhon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Bang Phli Nakhon",
+        "Panoramic City Viewpoint - Ban Bang Phli Nakhon"
+      ]
+    },
+    "Ban Bang Plong": {
+      "airports": [
+        "Ban Bang Plong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Bang Plong Branch)",
+        "Ban Bang Plong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Bang Plong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Bang Plong",
+        "Ban Bang Plong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Bang Plong",
+        "Panoramic City Viewpoint - Ban Bang Plong"
+      ]
+    },
+    "Ban Bueng": {
+      "airports": [
+        "Ban Bueng International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Bueng Branch)",
+        "Ban Bueng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Bueng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Bueng",
+        "Ban Bueng National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Bueng",
+        "Panoramic City Viewpoint - Ban Bueng"
+      ]
+    },
+    "Ban Don Sak": {
+      "airports": [
+        "Ban Don Sak International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Don Sak Branch)",
+        "Ban Don Sak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Don Sak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Don Sak",
+        "Ban Don Sak National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Don Sak",
+        "Panoramic City Viewpoint - Ban Don Sak"
+      ]
+    },
+    "Ban Hua Thale": {
+      "airports": [
+        "Ban Hua Thale International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Hua Thale Branch)",
+        "Ban Hua Thale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Hua Thale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Hua Thale",
+        "Ban Hua Thale National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Hua Thale",
+        "Panoramic City Viewpoint - Ban Hua Thale"
+      ]
+    },
+    "Ban Khlong Ngae": {
+      "airports": [
+        "Ban Khlong Ngae International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Khlong Ngae Branch)",
+        "Ban Khlong Ngae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Khlong Ngae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Khlong Ngae",
+        "Ban Khlong Ngae National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Khlong Ngae",
+        "Panoramic City Viewpoint - Ban Khlong Ngae"
+      ]
+    },
+    "Ban Khlong Prasong": {
+      "airports": [
+        "Ban Khlong Prasong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Khlong Prasong Branch)",
+        "Ban Khlong Prasong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Khlong Prasong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Khlong Prasong",
+        "Ban Khlong Prasong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Khlong Prasong",
+        "Panoramic City Viewpoint - Ban Khlong Prasong"
+      ]
+    },
+    "Ban Khlong Prawet": {
+      "airports": [
+        "Ban Khlong Prawet International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Khlong Prawet Branch)",
+        "Ban Khlong Prawet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Khlong Prawet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Khlong Prawet",
+        "Ban Khlong Prawet National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Khlong Prawet",
+        "Panoramic City Viewpoint - Ban Khlong Prawet"
+      ]
+    },
+    "Ban Khlong Takhian": {
+      "airports": [
+        "Ban Khlong Takhian International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Khlong Takhian Branch)",
+        "Ban Khlong Takhian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Khlong Takhian"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Khlong Takhian",
+        "Ban Khlong Takhian National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Khlong Takhian",
+        "Panoramic City Viewpoint - Ban Khlong Takhian"
+      ]
+    },
+    "Ban Ko Pao": {
+      "airports": [
+        "Ban Ko Pao International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Ko Pao Branch)",
+        "Ban Ko Pao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Ko Pao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Ko Pao",
+        "Ban Ko Pao National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Ko Pao",
+        "Panoramic City Viewpoint - Ban Ko Pao"
+      ]
+    },
+    "Ban Na": {
+      "airports": [
+        "Ban Na International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Na Branch)",
+        "Ban Na Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Na"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Na",
+        "Ban Na National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Na",
+        "Panoramic City Viewpoint - Ban Na"
+      ]
+    },
+    "Ban Nam Hak": {
+      "airports": [
+        "Ban Nam Hak International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Nam Hak Branch)",
+        "Ban Nam Hak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Nam Hak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Nam Hak",
+        "Ban Nam Hak National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Nam Hak",
+        "Panoramic City Viewpoint - Ban Nam Hak"
+      ]
+    },
+    "Ban Pat Mon": {
+      "airports": [
+        "Ban Pat Mon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Pat Mon Branch)",
+        "Ban Pat Mon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Pat Mon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Pat Mon",
+        "Ban Pat Mon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Pat Mon",
+        "Panoramic City Viewpoint - Ban Pat Mon"
+      ]
+    },
+    "Ban Phichit": {
+      "airports": [
+        "Ban Phichit International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Phichit Branch)",
+        "Ban Phichit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Phichit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Phichit",
+        "Ban Phichit National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Phichit",
+        "Panoramic City Viewpoint - Ban Phichit"
+      ]
+    },
+    "Ban Phlam": {
+      "airports": [
+        "Ban Phlam International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Phlam Branch)",
+        "Ban Phlam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Phlam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Phlam",
+        "Ban Phlam National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Phlam",
+        "Panoramic City Viewpoint - Ban Phlam"
+      ]
+    },
+    "Ban Pong Lang": {
+      "airports": [
+        "Ban Pong Lang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Pong Lang Branch)",
+        "Ban Pong Lang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Pong Lang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Pong Lang",
+        "Ban Pong Lang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Pong Lang",
+        "Panoramic City Viewpoint - Ban Pong Lang"
+      ]
+    },
+    "Ban Pratunam Tha Khai": {
+      "airports": [
+        "Ban Pratunam Tha Khai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Pratunam Tha Khai Branch)",
+        "Ban Pratunam Tha Khai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Pratunam Tha Khai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Pratunam Tha Khai",
+        "Ban Pratunam Tha Khai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Pratunam Tha Khai",
+        "Panoramic City Viewpoint - Ban Pratunam Tha Khai"
+      ]
+    },
+    "Ban Talat Rangsit": {
+      "airports": [
+        "Ban Talat Rangsit International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Talat Rangsit Branch)",
+        "Ban Talat Rangsit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Talat Rangsit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Talat Rangsit",
+        "Ban Talat Rangsit National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Talat Rangsit",
+        "Panoramic City Viewpoint - Ban Talat Rangsit"
+      ]
+    },
+    "Ban Tha Duea": {
+      "airports": [
+        "Ban Tha Duea International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Tha Duea Branch)",
+        "Ban Tha Duea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Tha Duea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Tha Duea",
+        "Ban Tha Duea National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Tha Duea",
+        "Panoramic City Viewpoint - Ban Tha Duea"
+      ]
+    },
+    "Ban Tha Pai": {
+      "airports": [
+        "Ban Tha Pai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Tha Pai Branch)",
+        "Ban Tha Pai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Tha Pai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Tha Pai",
+        "Ban Tha Pai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Tha Pai",
+        "Panoramic City Viewpoint - Ban Tha Pai"
+      ]
+    },
+    "Ban Tha Ruea": {
+      "airports": [
+        "Ban Tha Ruea International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Tha Ruea Branch)",
+        "Ban Tha Ruea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Tha Ruea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Tha Ruea",
+        "Ban Tha Ruea National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Tha Ruea",
+        "Panoramic City Viewpoint - Ban Tha Ruea"
+      ]
+    },
+    "Ban Tham": {
+      "airports": [
+        "Ban Tham International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Tham Branch)",
+        "Ban Tham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Tham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Tham",
+        "Ban Tham National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Tham",
+        "Panoramic City Viewpoint - Ban Tham"
+      ]
+    },
+    "Ban Wang Yai": {
+      "airports": [
+        "Ban Wang Yai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ban Wang Yai Branch)",
+        "Ban Wang Yai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ban Wang Yai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ban Wang Yai",
+        "Ban Wang Yai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ban Wang Yai",
+        "Panoramic City Viewpoint - Ban Wang Yai"
+      ]
+    },
+    "Bang Kapi": {
+      "airports": [
+        "Bang Kapi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Kapi Branch)",
+        "Bang Kapi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Kapi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Kapi",
+        "Bang Kapi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Kapi",
+        "Panoramic City Viewpoint - Bang Kapi"
+      ]
+    },
+    "Bang Khae": {
+      "airports": [
+        "Bang Khae International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Khae Branch)",
+        "Bang Khae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Khae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Khae",
+        "Bang Khae National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Khae",
+        "Panoramic City Viewpoint - Bang Khae"
+      ]
+    },
+    "Bang Khun Thian": {
+      "airports": [
+        "Bang Khun Thian International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Khun Thian Branch)",
+        "Bang Khun Thian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Khun Thian"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Khun Thian",
+        "Bang Khun Thian National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Khun Thian",
+        "Panoramic City Viewpoint - Bang Khun Thian"
+      ]
+    },
+    "Bang Kruai": {
+      "airports": [
+        "Bang Kruai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Kruai Branch)",
+        "Bang Kruai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Kruai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Kruai",
+        "Bang Kruai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Kruai",
+        "Panoramic City Viewpoint - Bang Kruai"
+      ]
+    },
+    "Bang Lamung": {
+      "airports": [
+        "Bang Lamung International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Lamung Branch)",
+        "Bang Lamung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Lamung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Lamung",
+        "Bang Lamung National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Lamung",
+        "Panoramic City Viewpoint - Bang Lamung"
+      ]
+    },
+    "Bang Na": {
+      "airports": [
+        "Bang Na International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Na Branch)",
+        "Bang Na Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Na"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Na",
+        "Bang Na National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Na",
+        "Panoramic City Viewpoint - Bang Na"
+      ]
+    },
+    "Bang Phlat": {
+      "airports": [
+        "Bang Phlat International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Phlat Branch)",
+        "Bang Phlat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Phlat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Phlat",
+        "Bang Phlat National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Phlat",
+        "Panoramic City Viewpoint - Bang Phlat"
+      ]
+    },
+    "Bang Sao Thong": {
+      "airports": [
+        "Bang Sao Thong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Sao Thong Branch)",
+        "Bang Sao Thong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Sao Thong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Sao Thong",
+        "Bang Sao Thong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Sao Thong",
+        "Panoramic City Viewpoint - Bang Sao Thong"
+      ]
+    },
+    "Bang Sue": {
+      "airports": [
+        "Bang Sue International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bang Sue Branch)",
+        "Bang Sue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang Sue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang Sue",
+        "Bang Sue National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bang Sue",
+        "Panoramic City Viewpoint - Bang Sue"
+      ]
+    },
+    "Bangkok": {
+      "airports": [
+        "Don Mueang International Airport",
+        "Suvarnabhumi Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Bangkok Branch)",
+        "Bangkok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangkok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangkok",
+        "Bangkok National Museum & Arts",
+        "Thailand Cultural Heritage Center in Bangkok",
+        "Panoramic City Viewpoint - Bangkok"
+      ]
+    },
+    "Buriram": {
+      "airports": [
+        "Buri Ram Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Buriram Branch)",
+        "Buriram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buriram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buriram",
+        "Buriram National Museum & Arts",
+        "Thailand Cultural Heritage Center in Buriram",
+        "Panoramic City Viewpoint - Buriram"
+      ]
+    },
+    "Cha-am": {
+      "airports": [
+        "Cha-am International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Cha-am Branch)",
+        "Cha-am Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cha-am"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cha-am",
+        "Cha-am National Museum & Arts",
+        "Thailand Cultural Heritage Center in Cha-am",
+        "Panoramic City Viewpoint - Cha-am"
+      ]
+    },
+    "Chachoengsao": {
+      "airports": [
+        "Chachoengsao International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chachoengsao Branch)",
+        "Chachoengsao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chachoengsao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chachoengsao",
+        "Chachoengsao National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chachoengsao",
+        "Panoramic City Viewpoint - Chachoengsao"
+      ]
+    },
+    "Chaiyaphum": {
+      "airports": [
+        "Chaiyaphum International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chaiyaphum Branch)",
+        "Chaiyaphum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chaiyaphum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chaiyaphum",
+        "Chaiyaphum National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chaiyaphum",
+        "Panoramic City Viewpoint - Chaiyaphum"
+      ]
+    },
+    "Chanthaburi": {
+      "airports": [
+        "Chanthaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chanthaburi Branch)",
+        "Chanthaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chanthaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chanthaburi",
+        "Chanthaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chanthaburi",
+        "Panoramic City Viewpoint - Chanthaburi"
+      ]
+    },
+    "Chatuchak": {
+      "airports": [
+        "Chatuchak International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chatuchak Branch)",
+        "Chatuchak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chatuchak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chatuchak",
+        "Chatuchak National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chatuchak",
+        "Panoramic City Viewpoint - Chatuchak"
+      ]
+    },
+    "Chiang Mai": {
+      "airports": [
+        "Chiang Mai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chiang Mai Branch)",
+        "Chiang Mai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiang Mai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiang Mai",
+        "Chiang Mai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chiang Mai",
+        "Panoramic City Viewpoint - Chiang Mai"
+      ]
+    },
+    "Chiang Muan": {
+      "airports": [
+        "Chiang Muan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chiang Muan Branch)",
+        "Chiang Muan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiang Muan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiang Muan",
+        "Chiang Muan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chiang Muan",
+        "Panoramic City Viewpoint - Chiang Muan"
+      ]
+    },
+    "Chiang Rai": {
+      "airports": [
+        "Mae Fah Luang - Chiang Rai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chiang Rai Branch)",
+        "Chiang Rai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiang Rai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiang Rai",
+        "Chiang Rai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chiang Rai",
+        "Panoramic City Viewpoint - Chiang Rai"
+      ]
+    },
+    "Chon Buri": {
+      "airports": [
+        "Chon Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chon Buri Branch)",
+        "Chon Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chon Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chon Buri",
+        "Chon Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chon Buri",
+        "Panoramic City Viewpoint - Chon Buri"
+      ]
+    },
+    "Chulabhorn": {
+      "airports": [
+        "Chulabhorn International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chulabhorn Branch)",
+        "Chulabhorn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chulabhorn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chulabhorn",
+        "Chulabhorn National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chulabhorn",
+        "Panoramic City Viewpoint - Chulabhorn"
+      ]
+    },
+    "Chumphon": {
+      "airports": [
+        "Chumphon Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Chumphon Branch)",
+        "Chumphon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chumphon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chumphon",
+        "Chumphon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Chumphon",
+        "Panoramic City Viewpoint - Chumphon"
+      ]
+    },
+    "Din Daeng": {
+      "airports": [
+        "Din Daeng International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Din Daeng Branch)",
+        "Din Daeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Din Daeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Din Daeng",
+        "Din Daeng National Museum & Arts",
+        "Thailand Cultural Heritage Center in Din Daeng",
+        "Panoramic City Viewpoint - Din Daeng"
+      ]
+    },
+    "Don Mueang": {
+      "airports": [
+        "Don Mueang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Don Mueang Branch)",
+        "Don Mueang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Don Mueang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Don Mueang",
+        "Don Mueang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Don Mueang",
+        "Panoramic City Viewpoint - Don Mueang"
+      ]
+    },
+    "Dusit": {
+      "airports": [
+        "Dusit International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Dusit Branch)",
+        "Dusit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dusit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dusit",
+        "Dusit National Museum & Arts",
+        "Thailand Cultural Heritage Center in Dusit",
+        "Panoramic City Viewpoint - Dusit"
+      ]
+    },
+    "Hat Yai": {
+      "airports": [
+        "Hat Yai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Hat Yai Branch)",
+        "Hat Yai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hat Yai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hat Yai",
+        "Hat Yai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Hat Yai",
+        "Panoramic City Viewpoint - Hat Yai"
+      ]
+    },
+    "Hua Hin": {
+      "airports": [
+        "Hua Hin Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Hua Hin Branch)",
+        "Hua Hin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hua Hin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hua Hin",
+        "Hua Hin National Museum & Arts",
+        "Thailand Cultural Heritage Center in Hua Hin",
+        "Panoramic City Viewpoint - Hua Hin"
+      ]
+    },
+    "Huai Khwang": {
+      "airports": [
+        "Huai Khwang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Huai Khwang Branch)",
+        "Huai Khwang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Huai Khwang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Huai Khwang",
+        "Huai Khwang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Huai Khwang",
+        "Panoramic City Viewpoint - Huai Khwang"
+      ]
+    },
+    "Ka Bang": {
+      "airports": [
+        "Ka Bang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ka Bang Branch)",
+        "Ka Bang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ka Bang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ka Bang",
+        "Ka Bang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ka Bang",
+        "Panoramic City Viewpoint - Ka Bang"
+      ]
+    },
+    "Kalasin": {
+      "airports": [
+        "Kalasin International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kalasin Branch)",
+        "Kalasin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalasin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalasin",
+        "Kalasin National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kalasin",
+        "Panoramic City Viewpoint - Kalasin"
+      ]
+    },
+    "Kamphaeng Phet": {
+      "airports": [
+        "Kamphaeng Phet International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kamphaeng Phet Branch)",
+        "Kamphaeng Phet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamphaeng Phet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamphaeng Phet",
+        "Kamphaeng Phet National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kamphaeng Phet",
+        "Panoramic City Viewpoint - Kamphaeng Phet"
+      ]
+    },
+    "Kanchanaburi": {
+      "airports": [
+        "Kanchanaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kanchanaburi Branch)",
+        "Kanchanaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kanchanaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kanchanaburi",
+        "Kanchanaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kanchanaburi",
+        "Panoramic City Viewpoint - Kanchanaburi"
+      ]
+    },
+    "Kathu": {
+      "airports": [
+        "Kathu International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kathu Branch)",
+        "Kathu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kathu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kathu",
+        "Kathu National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kathu",
+        "Panoramic City Viewpoint - Kathu"
+      ]
+    },
+    "Khan Na Yao": {
+      "airports": [
+        "Khan Na Yao International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khan Na Yao Branch)",
+        "Khan Na Yao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khan Na Yao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khan Na Yao",
+        "Khan Na Yao National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khan Na Yao",
+        "Panoramic City Viewpoint - Khan Na Yao"
+      ]
+    },
+    "Khlong Luang": {
+      "airports": [
+        "Khlong Luang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khlong Luang Branch)",
+        "Khlong Luang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khlong Luang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khlong Luang",
+        "Khlong Luang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khlong Luang",
+        "Panoramic City Viewpoint - Khlong Luang"
+      ]
+    },
+    "Khlong San": {
+      "airports": [
+        "Khlong San International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khlong San Branch)",
+        "Khlong San Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khlong San"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khlong San",
+        "Khlong San National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khlong San",
+        "Panoramic City Viewpoint - Khlong San"
+      ]
+    },
+    "Khlong Toei": {
+      "airports": [
+        "Khlong Toei International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khlong Toei Branch)",
+        "Khlong Toei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khlong Toei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khlong Toei",
+        "Khlong Toei National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khlong Toei",
+        "Panoramic City Viewpoint - Khlong Toei"
+      ]
+    },
+    "Khlung": {
+      "airports": [
+        "Khlung International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khlung Branch)",
+        "Khlung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khlung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khlung",
+        "Khlung National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khlung",
+        "Panoramic City Viewpoint - Khlung"
+      ]
+    },
+    "Khon Kaen": {
+      "airports": [
+        "Khon Kaen Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Khon Kaen Branch)",
+        "Khon Kaen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khon Kaen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khon Kaen",
+        "Khon Kaen National Museum & Arts",
+        "Thailand Cultural Heritage Center in Khon Kaen",
+        "Panoramic City Viewpoint - Khon Kaen"
+      ]
+    },
+    "Klaeng": {
+      "airports": [
+        "Klaeng International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Klaeng Branch)",
+        "Klaeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klaeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klaeng",
+        "Klaeng National Museum & Arts",
+        "Thailand Cultural Heritage Center in Klaeng",
+        "Panoramic City Viewpoint - Klaeng"
+      ]
+    },
+    "Kosum Phisai": {
+      "airports": [
+        "Kosum Phisai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kosum Phisai Branch)",
+        "Kosum Phisai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kosum Phisai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kosum Phisai",
+        "Kosum Phisai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kosum Phisai",
+        "Panoramic City Viewpoint - Kosum Phisai"
+      ]
+    },
+    "Krabi": {
+      "airports": [
+        "Krabi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Krabi Branch)",
+        "Krabi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krabi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krabi",
+        "Krabi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Krabi",
+        "Panoramic City Viewpoint - Krabi"
+      ]
+    },
+    "Krathum Baen": {
+      "airports": [
+        "Krathum Baen International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Krathum Baen Branch)",
+        "Krathum Baen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krathum Baen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krathum Baen",
+        "Krathum Baen National Museum & Arts",
+        "Thailand Cultural Heritage Center in Krathum Baen",
+        "Panoramic City Viewpoint - Krathum Baen"
+      ]
+    },
+    "Kumphawapi": {
+      "airports": [
+        "Kumphawapi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Kumphawapi Branch)",
+        "Kumphawapi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumphawapi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumphawapi",
+        "Kumphawapi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Kumphawapi",
+        "Panoramic City Viewpoint - Kumphawapi"
+      ]
+    },
+    "Lampang": {
+      "airports": [
+        "Lampang Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Lampang Branch)",
+        "Lampang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lampang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lampang",
+        "Lampang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Lampang",
+        "Panoramic City Viewpoint - Lampang"
+      ]
+    },
+    "Lamphun": {
+      "airports": [
+        "Lamphun International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Lamphun Branch)",
+        "Lamphun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamphun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamphun",
+        "Lamphun National Museum & Arts",
+        "Thailand Cultural Heritage Center in Lamphun",
+        "Panoramic City Viewpoint - Lamphun"
+      ]
+    },
+    "Lat Krabang": {
+      "airports": [
+        "Lat Krabang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Lat Krabang Branch)",
+        "Lat Krabang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lat Krabang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lat Krabang",
+        "Lat Krabang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Lat Krabang",
+        "Panoramic City Viewpoint - Lat Krabang"
+      ]
+    },
+    "Loei": {
+      "airports": [
+        "Loei Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Loei Branch)",
+        "Loei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loei",
+        "Loei National Museum & Arts",
+        "Thailand Cultural Heritage Center in Loei",
+        "Panoramic City Viewpoint - Loei"
+      ]
+    },
+    "Long": {
+      "airports": [
+        "Long International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Long Branch)",
+        "Long Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Long"
+      ],
+      "touristSpots": [
+        "Historic Downtown Long",
+        "Long National Museum & Arts",
+        "Thailand Cultural Heritage Center in Long",
+        "Panoramic City Viewpoint - Long"
+      ]
+    },
+    "Lopburi": {
+      "airports": [
+        "Lopburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Lopburi Branch)",
+        "Lopburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lopburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lopburi",
+        "Lopburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Lopburi",
+        "Panoramic City Viewpoint - Lopburi"
+      ]
+    },
+    "Mae Hong Son": {
+      "airports": [
+        "Mae Hong Son Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Mae Hong Son Branch)",
+        "Mae Hong Son Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mae Hong Son"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mae Hong Son",
+        "Mae Hong Son National Museum & Arts",
+        "Thailand Cultural Heritage Center in Mae Hong Son",
+        "Panoramic City Viewpoint - Mae Hong Son"
+      ]
+    },
+    "Mae Sot": {
+      "airports": [
+        "Mae Sot Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Mae Sot Branch)",
+        "Mae Sot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mae Sot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mae Sot",
+        "Mae Sot National Museum & Arts",
+        "Thailand Cultural Heritage Center in Mae Sot",
+        "Panoramic City Viewpoint - Mae Sot"
+      ]
+    },
+    "Maha Sarakham": {
+      "airports": [
+        "Maha Sarakham International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Maha Sarakham Branch)",
+        "Maha Sarakham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maha Sarakham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maha Sarakham",
+        "Maha Sarakham National Museum & Arts",
+        "Thailand Cultural Heritage Center in Maha Sarakham",
+        "Panoramic City Viewpoint - Maha Sarakham"
+      ]
+    },
+    "Makkasan": {
+      "airports": [
+        "Makkasan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Makkasan Branch)",
+        "Makkasan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makkasan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makkasan",
+        "Makkasan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Makkasan",
+        "Panoramic City Viewpoint - Makkasan"
+      ]
+    },
+    "Manorom": {
+      "airports": [
+        "Manorom International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Manorom Branch)",
+        "Manorom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manorom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manorom",
+        "Manorom National Museum & Arts",
+        "Thailand Cultural Heritage Center in Manorom",
+        "Panoramic City Viewpoint - Manorom"
+      ]
+    },
+    "Min Buri": {
+      "airports": [
+        "Min Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Min Buri Branch)",
+        "Min Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Min Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Min Buri",
+        "Min Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Min Buri",
+        "Panoramic City Viewpoint - Min Buri"
+      ]
+    },
+    "Muak Lek": {
+      "airports": [
+        "Muak Lek International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Muak Lek Branch)",
+        "Muak Lek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muak Lek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muak Lek",
+        "Muak Lek National Museum & Arts",
+        "Thailand Cultural Heritage Center in Muak Lek",
+        "Panoramic City Viewpoint - Muak Lek"
+      ]
+    },
+    "Mueang Nonthaburi": {
+      "airports": [
+        "Mueang Nonthaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Mueang Nonthaburi Branch)",
+        "Mueang Nonthaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mueang Nonthaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mueang Nonthaburi",
+        "Mueang Nonthaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Mueang Nonthaburi",
+        "Panoramic City Viewpoint - Mueang Nonthaburi"
+      ]
+    },
+    "Mueang Samut Prakan": {
+      "airports": [
+        "Mueang Samut Prakan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Mueang Samut Prakan Branch)",
+        "Mueang Samut Prakan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mueang Samut Prakan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mueang Samut Prakan",
+        "Mueang Samut Prakan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Mueang Samut Prakan",
+        "Panoramic City Viewpoint - Mueang Samut Prakan"
+      ]
+    },
+    "Mukdahan": {
+      "airports": [
+        "Mukdahan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Mukdahan Branch)",
+        "Mukdahan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mukdahan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mukdahan",
+        "Mukdahan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Mukdahan",
+        "Panoramic City Viewpoint - Mukdahan"
+      ]
+    },
+    "Nakhon Pathom": {
+      "airports": [
+        "Kamphaeng Saen Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nakhon Pathom Branch)",
+        "Nakhon Pathom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakhon Pathom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakhon Pathom",
+        "Nakhon Pathom National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nakhon Pathom",
+        "Panoramic City Viewpoint - Nakhon Pathom"
+      ]
+    },
+    "Nakhon Ratchasima": {
+      "airports": [
+        "Nakhon Ratchasima Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nakhon Ratchasima Branch)",
+        "Nakhon Ratchasima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakhon Ratchasima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakhon Ratchasima",
+        "Nakhon Ratchasima National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nakhon Ratchasima",
+        "Panoramic City Viewpoint - Nakhon Ratchasima"
+      ]
+    },
+    "Nakhon Sawan": {
+      "airports": [
+        "Nakhon Sawan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nakhon Sawan Branch)",
+        "Nakhon Sawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakhon Sawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakhon Sawan",
+        "Nakhon Sawan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nakhon Sawan",
+        "Panoramic City Viewpoint - Nakhon Sawan"
+      ]
+    },
+    "Nakhon Si Thammarat": {
+      "airports": [
+        "Nakhon Si Thammarat Airport",
+        "Cha Eian Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nakhon Si Thammarat Branch)",
+        "Nakhon Si Thammarat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakhon Si Thammarat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakhon Si Thammarat",
+        "Nakhon Si Thammarat National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nakhon Si Thammarat",
+        "Panoramic City Viewpoint - Nakhon Si Thammarat"
+      ]
+    },
+    "Nan": {
+      "airports": [
+        "Nan Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nan Branch)",
+        "Nan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nan",
+        "Nan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nan",
+        "Panoramic City Viewpoint - Nan"
+      ]
+    },
+    "Narathiwat": {
+      "airports": [
+        "Narathiwat Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Narathiwat Branch)",
+        "Narathiwat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Narathiwat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Narathiwat",
+        "Narathiwat National Museum & Arts",
+        "Thailand Cultural Heritage Center in Narathiwat",
+        "Panoramic City Viewpoint - Narathiwat"
+      ]
+    },
+    "New Sukhothai": {
+      "airports": [
+        "New Sukhothai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (New Sukhothai Branch)",
+        "New Sukhothai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Sukhothai"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Sukhothai",
+        "New Sukhothai National Museum & Arts",
+        "Thailand Cultural Heritage Center in New Sukhothai",
+        "Panoramic City Viewpoint - New Sukhothai"
+      ]
+    },
+    "Non Thai": {
+      "airports": [
+        "Non Thai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Non Thai Branch)",
+        "Non Thai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Non Thai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Non Thai",
+        "Non Thai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Non Thai",
+        "Panoramic City Viewpoint - Non Thai"
+      ]
+    },
+    "Nong Bua": {
+      "airports": [
+        "Nong Bua International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nong Bua Branch)",
+        "Nong Bua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nong Bua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nong Bua",
+        "Nong Bua National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nong Bua",
+        "Panoramic City Viewpoint - Nong Bua"
+      ]
+    },
+    "Nong Bua Lamphu": {
+      "airports": [
+        "Nong Bua Lamphu International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nong Bua Lamphu Branch)",
+        "Nong Bua Lamphu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nong Bua Lamphu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nong Bua Lamphu",
+        "Nong Bua Lamphu National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nong Bua Lamphu",
+        "Panoramic City Viewpoint - Nong Bua Lamphu"
+      ]
+    },
+    "Nong Khai": {
+      "airports": [
+        "Nong Khai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nong Khai Branch)",
+        "Nong Khai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nong Khai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nong Khai",
+        "Nong Khai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nong Khai",
+        "Panoramic City Viewpoint - Nong Khai"
+      ]
+    },
+    "Nong Prue": {
+      "airports": [
+        "Nong Prue International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Nong Prue Branch)",
+        "Nong Prue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nong Prue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nong Prue",
+        "Nong Prue National Museum & Arts",
+        "Thailand Cultural Heritage Center in Nong Prue",
+        "Panoramic City Viewpoint - Nong Prue"
+      ]
+    },
+    "Pak Kret": {
+      "airports": [
+        "Pak Kret International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Pak Kret Branch)",
+        "Pak Kret Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pak Kret"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pak Kret",
+        "Pak Kret National Museum & Arts",
+        "Thailand Cultural Heritage Center in Pak Kret",
+        "Panoramic City Viewpoint - Pak Kret"
+      ]
+    },
+    "Pathum Thani": {
+      "airports": [
+        "Pathum Thani International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Pathum Thani Branch)",
+        "Pathum Thani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pathum Thani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pathum Thani",
+        "Pathum Thani National Museum & Arts",
+        "Thailand Cultural Heritage Center in Pathum Thani",
+        "Panoramic City Viewpoint - Pathum Thani"
+      ]
+    },
+    "Pathum Wan": {
+      "airports": [
+        "Pathum Wan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Pathum Wan Branch)",
+        "Pathum Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pathum Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pathum Wan",
+        "Pathum Wan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Pathum Wan",
+        "Panoramic City Viewpoint - Pathum Wan"
+      ]
+    },
+    "Pattani": {
+      "airports": [
+        "Pattani Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Pattani Branch)",
+        "Pattani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pattani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pattani",
+        "Pattani National Museum & Arts",
+        "Thailand Cultural Heritage Center in Pattani",
+        "Panoramic City Viewpoint - Pattani"
+      ]
+    },
+    "Pattaya": {
+      "airports": [
+        "U-Tapao–Rayong–Pattaya International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Pattaya Branch)",
+        "Pattaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pattaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pattaya",
+        "Pattaya National Museum & Arts",
+        "Thailand Cultural Heritage Center in Pattaya",
+        "Panoramic City Viewpoint - Pattaya"
+      ]
+    },
+    "Phachi": {
+      "airports": [
+        "Phachi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phachi Branch)",
+        "Phachi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phachi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phachi",
+        "Phachi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phachi",
+        "Panoramic City Viewpoint - Phachi"
+      ]
+    },
+    "Phan": {
+      "airports": [
+        "Nakhon Phanom Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phan Branch)",
+        "Phan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phan",
+        "Phan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phan",
+        "Panoramic City Viewpoint - Phan"
+      ]
+    },
+    "Phang Khon": {
+      "airports": [
+        "Phang Khon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phang Khon Branch)",
+        "Phang Khon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phang Khon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phang Khon",
+        "Phang Khon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phang Khon",
+        "Panoramic City Viewpoint - Phang Khon"
+      ]
+    },
+    "Phang Nga": {
+      "airports": [
+        "Phang Nga International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phang Nga Branch)",
+        "Phang Nga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phang Nga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phang Nga",
+        "Phang Nga National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phang Nga",
+        "Panoramic City Viewpoint - Phang Nga"
+      ]
+    },
+    "Phanna Nikhom": {
+      "airports": [
+        "Phanna Nikhom International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phanna Nikhom Branch)",
+        "Phanna Nikhom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phanna Nikhom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phanna Nikhom",
+        "Phanna Nikhom National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phanna Nikhom",
+        "Panoramic City Viewpoint - Phanna Nikhom"
+      ]
+    },
+    "Phatthalung": {
+      "airports": [
+        "Phatthalung International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phatthalung Branch)",
+        "Phatthalung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phatthalung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phatthalung",
+        "Phatthalung National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phatthalung",
+        "Panoramic City Viewpoint - Phatthalung"
+      ]
+    },
+    "Phaya Thai": {
+      "airports": [
+        "Phaya Thai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phaya Thai Branch)",
+        "Phaya Thai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phaya Thai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phaya Thai",
+        "Phaya Thai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phaya Thai",
+        "Panoramic City Viewpoint - Phaya Thai"
+      ]
+    },
+    "Phayao": {
+      "airports": [
+        "Phayao International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phayao Branch)",
+        "Phayao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phayao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phayao",
+        "Phayao National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phayao",
+        "Panoramic City Viewpoint - Phayao"
+      ]
+    },
+    "Phetchabun": {
+      "airports": [
+        "Phetchabun Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phetchabun Branch)",
+        "Phetchabun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phetchabun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phetchabun",
+        "Phetchabun National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phetchabun",
+        "Panoramic City Viewpoint - Phetchabun"
+      ]
+    },
+    "Phetchaburi": {
+      "airports": [
+        "Phetchaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phetchaburi Branch)",
+        "Phetchaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phetchaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phetchaburi",
+        "Phetchaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phetchaburi",
+        "Panoramic City Viewpoint - Phetchaburi"
+      ]
+    },
+    "Phichit": {
+      "airports": [
+        "Phichit International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phichit Branch)",
+        "Phichit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phichit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phichit",
+        "Phichit National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phichit",
+        "Panoramic City Viewpoint - Phichit"
+      ]
+    },
+    "Phitsanulok": {
+      "airports": [
+        "Phitsanulok Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phitsanulok Branch)",
+        "Phitsanulok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phitsanulok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phitsanulok",
+        "Phitsanulok National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phitsanulok",
+        "Panoramic City Viewpoint - Phitsanulok"
+      ]
+    },
+    "Photharam": {
+      "airports": [
+        "Photharam International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Photharam Branch)",
+        "Photharam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Photharam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Photharam",
+        "Photharam National Museum & Arts",
+        "Thailand Cultural Heritage Center in Photharam",
+        "Panoramic City Viewpoint - Photharam"
+      ]
+    },
+    "Phrae": {
+      "airports": [
+        "Phrae Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phrae Branch)",
+        "Phrae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phrae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phrae",
+        "Phrae National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phrae",
+        "Panoramic City Viewpoint - Phrae"
+      ]
+    },
+    "Phuket": {
+      "airports": [
+        "Phuket International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Phuket Branch)",
+        "Phuket Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phuket"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phuket",
+        "Phuket National Museum & Arts",
+        "Thailand Cultural Heritage Center in Phuket",
+        "Panoramic City Viewpoint - Phuket"
+      ]
+    },
+    "Prachin Buri": {
+      "airports": [
+        "Prachin Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Prachin Buri Branch)",
+        "Prachin Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prachin Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prachin Buri",
+        "Prachin Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Prachin Buri",
+        "Panoramic City Viewpoint - Prachin Buri"
+      ]
+    },
+    "Prachuap Khiri Khan": {
+      "airports": [
+        "Prachuap Khiri Khan International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Prachuap Khiri Khan Branch)",
+        "Prachuap Khiri Khan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prachuap Khiri Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prachuap Khiri Khan",
+        "Prachuap Khiri Khan National Museum & Arts",
+        "Thailand Cultural Heritage Center in Prachuap Khiri Khan",
+        "Panoramic City Viewpoint - Prachuap Khiri Khan"
+      ]
+    },
+    "Prakanong": {
+      "airports": [
+        "Prakanong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Prakanong Branch)",
+        "Prakanong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prakanong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prakanong",
+        "Prakanong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Prakanong",
+        "Panoramic City Viewpoint - Prakanong"
+      ]
+    },
+    "Ranong": {
+      "airports": [
+        "Ranong Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ranong Branch)",
+        "Ranong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ranong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ranong",
+        "Ranong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ranong",
+        "Panoramic City Viewpoint - Ranong"
+      ]
+    },
+    "Ratchaburi": {
+      "airports": [
+        "Ratchaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ratchaburi Branch)",
+        "Ratchaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ratchaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ratchaburi",
+        "Ratchaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ratchaburi",
+        "Panoramic City Viewpoint - Ratchaburi"
+      ]
+    },
+    "Rawai": {
+      "airports": [
+        "Rawai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Rawai Branch)",
+        "Rawai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rawai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rawai",
+        "Rawai National Museum & Arts",
+        "Thailand Cultural Heritage Center in Rawai",
+        "Panoramic City Viewpoint - Rawai"
+      ]
+    },
+    "Rayong": {
+      "airports": [
+        "U-Tapao–Rayong–Pattaya International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Rayong Branch)",
+        "Rayong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rayong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rayong",
+        "Rayong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Rayong",
+        "Panoramic City Viewpoint - Rayong"
+      ]
+    },
+    "Roi Et": {
+      "airports": [
+        "Roi Et Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Roi Et Branch)",
+        "Roi Et Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roi Et"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roi Et",
+        "Roi Et National Museum & Arts",
+        "Thailand Cultural Heritage Center in Roi Et",
+        "Panoramic City Viewpoint - Roi Et"
+      ]
+    },
+    "Sa Kaeo": {
+      "airports": [
+        "Sa Kaeo International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sa Kaeo Branch)",
+        "Sa Kaeo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sa Kaeo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sa Kaeo",
+        "Sa Kaeo National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sa Kaeo",
+        "Panoramic City Viewpoint - Sa Kaeo"
+      ]
+    },
+    "Sakon Nakhon": {
+      "airports": [
+        "Sakon Nakhon Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sakon Nakhon Branch)",
+        "Sakon Nakhon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sakon Nakhon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sakon Nakhon",
+        "Sakon Nakhon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sakon Nakhon",
+        "Panoramic City Viewpoint - Sakon Nakhon"
+      ]
+    },
+    "Salaya": {
+      "airports": [
+        "Salaya International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Salaya Branch)",
+        "Salaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salaya",
+        "Salaya National Museum & Arts",
+        "Thailand Cultural Heritage Center in Salaya",
+        "Panoramic City Viewpoint - Salaya"
+      ]
+    },
+    "Sam Khok": {
+      "airports": [
+        "Sam Khok International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sam Khok Branch)",
+        "Sam Khok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sam Khok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sam Khok",
+        "Sam Khok National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sam Khok",
+        "Panoramic City Viewpoint - Sam Khok"
+      ]
+    },
+    "Sam Sen": {
+      "airports": [
+        "Sam Sen International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sam Sen Branch)",
+        "Sam Sen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sam Sen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sam Sen",
+        "Sam Sen National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sam Sen",
+        "Panoramic City Viewpoint - Sam Sen"
+      ]
+    },
+    "Samphanthawong": {
+      "airports": [
+        "Samphanthawong International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Samphanthawong Branch)",
+        "Samphanthawong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samphanthawong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samphanthawong",
+        "Samphanthawong National Museum & Arts",
+        "Thailand Cultural Heritage Center in Samphanthawong",
+        "Panoramic City Viewpoint - Samphanthawong"
+      ]
+    },
+    "Samut Sakhon": {
+      "airports": [
+        "Samut Sakhon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Samut Sakhon Branch)",
+        "Samut Sakhon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samut Sakhon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samut Sakhon",
+        "Samut Sakhon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Samut Sakhon",
+        "Panoramic City Viewpoint - Samut Sakhon"
+      ]
+    },
+    "Samut Songkhram": {
+      "airports": [
+        "Samut Songkhram International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Samut Songkhram Branch)",
+        "Samut Songkhram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samut Songkhram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samut Songkhram",
+        "Samut Songkhram National Museum & Arts",
+        "Thailand Cultural Heritage Center in Samut Songkhram",
+        "Panoramic City Viewpoint - Samut Songkhram"
+      ]
+    },
+    "San Sai": {
+      "airports": [
+        "San Sai International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (San Sai Branch)",
+        "San Sai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Sai"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Sai",
+        "San Sai National Museum & Arts",
+        "Thailand Cultural Heritage Center in San Sai",
+        "Panoramic City Viewpoint - San Sai"
+      ]
+    },
+    "Sathon": {
+      "airports": [
+        "Sathon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sathon Branch)",
+        "Sathon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sathon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sathon",
+        "Sathon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sathon",
+        "Panoramic City Viewpoint - Sathon"
+      ]
+    },
+    "Sattahip": {
+      "airports": [
+        "Sattahip International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sattahip Branch)",
+        "Sattahip Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sattahip"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sattahip",
+        "Sattahip National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sattahip",
+        "Panoramic City Viewpoint - Sattahip"
+      ]
+    },
+    "Satun": {
+      "airports": [
+        "Satun International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Satun Branch)",
+        "Satun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Satun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Satun",
+        "Satun National Museum & Arts",
+        "Thailand Cultural Heritage Center in Satun",
+        "Panoramic City Viewpoint - Satun"
+      ]
+    },
+    "Sena": {
+      "airports": [
+        "Sena International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sena Branch)",
+        "Sena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sena",
+        "Sena National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sena",
+        "Panoramic City Viewpoint - Sena"
+      ]
+    },
+    "Si Racha": {
+      "airports": [
+        "Si Racha International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Si Racha Branch)",
+        "Si Racha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Si Racha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Si Racha",
+        "Si Racha National Museum & Arts",
+        "Thailand Cultural Heritage Center in Si Racha",
+        "Panoramic City Viewpoint - Si Racha"
+      ]
+    },
+    "Si Sa Ket": {
+      "airports": [
+        "Si Sa Ket International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Si Sa Ket Branch)",
+        "Si Sa Ket Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Si Sa Ket"
+      ],
+      "touristSpots": [
+        "Historic Downtown Si Sa Ket",
+        "Si Sa Ket National Museum & Arts",
+        "Thailand Cultural Heritage Center in Si Sa Ket",
+        "Panoramic City Viewpoint - Si Sa Ket"
+      ]
+    },
+    "Sing Buri": {
+      "airports": [
+        "Sing Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sing Buri Branch)",
+        "Sing Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sing Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sing Buri",
+        "Sing Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sing Buri",
+        "Panoramic City Viewpoint - Sing Buri"
+      ]
+    },
+    "Songkhla": {
+      "airports": [
+        "Songkhla Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Songkhla Branch)",
+        "Songkhla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Songkhla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Songkhla",
+        "Songkhla National Museum & Arts",
+        "Thailand Cultural Heritage Center in Songkhla",
+        "Panoramic City Viewpoint - Songkhla"
+      ]
+    },
+    "Suan Luang": {
+      "airports": [
+        "Suan Luang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Suan Luang Branch)",
+        "Suan Luang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suan Luang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suan Luang",
+        "Suan Luang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Suan Luang",
+        "Panoramic City Viewpoint - Suan Luang"
+      ]
+    },
+    "Sung Noen": {
+      "airports": [
+        "Sung Noen International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Sung Noen Branch)",
+        "Sung Noen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sung Noen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sung Noen",
+        "Sung Noen National Museum & Arts",
+        "Thailand Cultural Heritage Center in Sung Noen",
+        "Panoramic City Viewpoint - Sung Noen"
+      ]
+    },
+    "Suphan Buri": {
+      "airports": [
+        "Suphan Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Suphan Buri Branch)",
+        "Suphan Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Suphan Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Suphan Buri",
+        "Suphan Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Suphan Buri",
+        "Panoramic City Viewpoint - Suphan Buri"
+      ]
+    },
+    "Surin": {
+      "airports": [
+        "Surin Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Surin Branch)",
+        "Surin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surin",
+        "Surin National Museum & Arts",
+        "Thailand Cultural Heritage Center in Surin",
+        "Panoramic City Viewpoint - Surin"
+      ]
+    },
+    "Tak": {
+      "airports": [
+        "Takhli Royal Thai Air Force Base",
+        "Tak Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Tak Branch)",
+        "Tak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tak",
+        "Tak National Museum & Arts",
+        "Thailand Cultural Heritage Center in Tak",
+        "Panoramic City Viewpoint - Tak"
+      ]
+    },
+    "Thalang": {
+      "airports": [
+        "Thalang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Thalang Branch)",
+        "Thalang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thalang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thalang",
+        "Thalang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Thalang",
+        "Panoramic City Viewpoint - Thalang"
+      ]
+    },
+    "Thanyaburi": {
+      "airports": [
+        "Thanyaburi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Thanyaburi Branch)",
+        "Thanyaburi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanyaburi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanyaburi",
+        "Thanyaburi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Thanyaburi",
+        "Panoramic City Viewpoint - Thanyaburi"
+      ]
+    },
+    "Thon Buri": {
+      "airports": [
+        "Thon Buri International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Thon Buri Branch)",
+        "Thon Buri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thon Buri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thon Buri",
+        "Thon Buri National Museum & Arts",
+        "Thailand Cultural Heritage Center in Thon Buri",
+        "Panoramic City Viewpoint - Thon Buri"
+      ]
+    },
+    "Trang": {
+      "airports": [
+        "Trang Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Trang Branch)",
+        "Trang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trang",
+        "Trang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Trang",
+        "Panoramic City Viewpoint - Trang"
+      ]
+    },
+    "Trat": {
+      "airports": [
+        "Trat Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Trat Branch)",
+        "Trat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trat",
+        "Trat National Museum & Arts",
+        "Thailand Cultural Heritage Center in Trat",
+        "Panoramic City Viewpoint - Trat"
+      ]
+    },
+    "Ubon Ratchathani": {
+      "airports": [
+        "Ubon Ratchathani Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Ubon Ratchathani Branch)",
+        "Ubon Ratchathani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ubon Ratchathani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ubon Ratchathani",
+        "Ubon Ratchathani National Museum & Arts",
+        "Thailand Cultural Heritage Center in Ubon Ratchathani",
+        "Panoramic City Viewpoint - Ubon Ratchathani"
+      ]
+    },
+    "Udon Thani": {
+      "airports": [
+        "Udon Thani International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Udon Thani Branch)",
+        "Udon Thani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Udon Thani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Udon Thani",
+        "Udon Thani National Museum & Arts",
+        "Thailand Cultural Heritage Center in Udon Thani",
+        "Panoramic City Viewpoint - Udon Thani"
+      ]
+    },
+    "Uthai Thani": {
+      "airports": [
+        "Uthai Thani International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Uthai Thani Branch)",
+        "Uthai Thani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uthai Thani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uthai Thani",
+        "Uthai Thani National Museum & Arts",
+        "Thailand Cultural Heritage Center in Uthai Thani",
+        "Panoramic City Viewpoint - Uthai Thani"
+      ]
+    },
+    "Uttaradit": {
+      "airports": [
+        "Uttaradit International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Uttaradit Branch)",
+        "Uttaradit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uttaradit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uttaradit",
+        "Uttaradit National Museum & Arts",
+        "Thailand Cultural Heritage Center in Uttaradit",
+        "Panoramic City Viewpoint - Uttaradit"
+      ]
+    },
+    "Wang Thonglang": {
+      "airports": [
+        "Wang Thonglang International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Wang Thonglang Branch)",
+        "Wang Thonglang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wang Thonglang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wang Thonglang",
+        "Wang Thonglang National Museum & Arts",
+        "Thailand Cultural Heritage Center in Wang Thonglang",
+        "Panoramic City Viewpoint - Wang Thonglang"
+      ]
+    },
+    "Watthana": {
+      "airports": [
+        "Watthana International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Watthana Branch)",
+        "Watthana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Watthana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Watthana",
+        "Watthana National Museum & Arts",
+        "Thailand Cultural Heritage Center in Watthana",
+        "Panoramic City Viewpoint - Watthana"
+      ]
+    },
+    "Wiphawadi": {
+      "airports": [
+        "Wiphawadi International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Wiphawadi Branch)",
+        "Wiphawadi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wiphawadi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wiphawadi",
+        "Wiphawadi National Museum & Arts",
+        "Thailand Cultural Heritage Center in Wiphawadi",
+        "Panoramic City Viewpoint - Wiphawadi"
+      ]
+    },
+    "Yala": {
+      "airports": [
+        "Yala International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Yala Branch)",
+        "Yala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yala",
+        "Yala National Museum & Arts",
+        "Thailand Cultural Heritage Center in Yala",
+        "Panoramic City Viewpoint - Yala"
+      ]
+    },
+    "Yasothon": {
+      "airports": [
+        "Yasothon International Airport"
+      ],
+      "borders": [
+        "Thailand Outbound Terminal (Yasothon Branch)",
+        "Yasothon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yasothon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yasothon",
+        "Yasothon National Museum & Arts",
+        "Thailand Cultural Heritage Center in Yasothon",
+        "Panoramic City Viewpoint - Yasothon"
+      ]
+    }
+  }
+}

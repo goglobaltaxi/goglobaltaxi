@@ -1,0 +1,87 @@
+{
+  "country": "Turkmenistan",
+  "iso2": "TM",
+  "iso3": "TKM",
+  "cities": {
+    "Ahal Welayaty (Ashgabat)": {
+      "airports": [
+        "Ahal Welayaty (Ashgabat) International Airport"
+      ],
+      "borders": [
+        "Turkmenistan Outbound Terminal (Ahal Welayaty (Ashgabat) Branch)",
+        "Ahal Welayaty (Ashgabat) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahal Welayaty (Ashgabat)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahal Welayaty (Ashgabat)",
+        "Ahal Welayaty (Ashgabat) National Museum & Arts",
+        "Turkmenistan Cultural Heritage Center in Ahal Welayaty (Ashgabat)",
+        "Panoramic City Viewpoint - Ahal Welayaty (Ashgabat)"
+      ]
+    },
+    "Balkan Welayaty (Balkanabat)": {
+      "airports": [
+        "Balkan Welayaty (Balkanabat) International Airport"
+      ],
+      "borders": [
+        "Turkmenistan Outbound Terminal (Balkan Welayaty (Balkanabat) Branch)",
+        "Balkan Welayaty (Balkanabat) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balkan Welayaty (Balkanabat)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balkan Welayaty (Balkanabat)",
+        "Balkan Welayaty (Balkanabat) National Museum & Arts",
+        "Turkmenistan Cultural Heritage Center in Balkan Welayaty (Balkanabat)",
+        "Panoramic City Viewpoint - Balkan Welayaty (Balkanabat)"
+      ]
+    },
+    "Dashoguz Welayaty": {
+      "airports": [
+        "Dashoguz Welayaty International Airport"
+      ],
+      "borders": [
+        "Turkmenistan Outbound Terminal (Dashoguz Welayaty Branch)",
+        "Dashoguz Welayaty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dashoguz Welayaty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dashoguz Welayaty",
+        "Dashoguz Welayaty National Museum & Arts",
+        "Turkmenistan Cultural Heritage Center in Dashoguz Welayaty",
+        "Panoramic City Viewpoint - Dashoguz Welayaty"
+      ]
+    },
+    "Lebap Welayaty (Turkmenabat)": {
+      "airports": [
+        "Lebap Welayaty (Turkmenabat) International Airport"
+      ],
+      "borders": [
+        "Turkmenistan Outbound Terminal (Lebap Welayaty (Turkmenabat) Branch)",
+        "Lebap Welayaty (Turkmenabat) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lebap Welayaty (Turkmenabat)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lebap Welayaty (Turkmenabat)",
+        "Lebap Welayaty (Turkmenabat) National Museum & Arts",
+        "Turkmenistan Cultural Heritage Center in Lebap Welayaty (Turkmenabat)",
+        "Panoramic City Viewpoint - Lebap Welayaty (Turkmenabat)"
+      ]
+    },
+    "Mary Welayaty": {
+      "airports": [
+        "Mary Welayaty International Airport"
+      ],
+      "borders": [
+        "Turkmenistan Outbound Terminal (Mary Welayaty Branch)",
+        "Mary Welayaty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mary Welayaty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mary Welayaty",
+        "Mary Welayaty National Museum & Arts",
+        "Turkmenistan Cultural Heritage Center in Mary Welayaty",
+        "Panoramic City Viewpoint - Mary Welayaty"
+      ]
+    }
+  }
+}

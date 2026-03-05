@@ -1,0 +1,151 @@
+{
+  "country": "Zimbabwe",
+  "iso2": "ZW",
+  "iso3": "ZWE",
+  "cities": {
+    "Bulawayo": {
+      "airports": [
+        "Joshua Mqabuko Nkomo International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Bulawayo Branch)",
+        "Bulawayo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bulawayo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bulawayo",
+        "Bulawayo National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Bulawayo",
+        "Panoramic City Viewpoint - Bulawayo"
+      ]
+    },
+    "Chinhoyi": {
+      "airports": [
+        "Chinhoyi International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Chinhoyi Branch)",
+        "Chinhoyi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chinhoyi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chinhoyi",
+        "Chinhoyi National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Chinhoyi",
+        "Panoramic City Viewpoint - Chinhoyi"
+      ]
+    },
+    "Greendale": {
+      "airports": [
+        "Greendale International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Greendale Branch)",
+        "Greendale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Greendale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Greendale",
+        "Greendale National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Greendale",
+        "Panoramic City Viewpoint - Greendale"
+      ]
+    },
+    "Gwanda": {
+      "airports": [
+        "Gwanda International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Gwanda Branch)",
+        "Gwanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gwanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gwanda",
+        "Gwanda National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Gwanda",
+        "Panoramic City Viewpoint - Gwanda"
+      ]
+    },
+    "Harare": {
+      "airports": [
+        "Robert Gabriel Mugabe International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Harare Branch)",
+        "Harare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Harare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Harare",
+        "Harare National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Harare",
+        "Panoramic City Viewpoint - Harare"
+      ]
+    },
+    "Kwekwe": {
+      "airports": [
+        "Kwekwe International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Kwekwe Branch)",
+        "Kwekwe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kwekwe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kwekwe",
+        "Kwekwe National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Kwekwe",
+        "Panoramic City Viewpoint - Kwekwe"
+      ]
+    },
+    "Mufakose": {
+      "airports": [
+        "Mufakose International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Mufakose Branch)",
+        "Mufakose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mufakose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mufakose",
+        "Mufakose National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Mufakose",
+        "Panoramic City Viewpoint - Mufakose"
+      ]
+    },
+    "Mutare": {
+      "airports": [
+        "Mutare International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Mutare Branch)",
+        "Mutare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mutare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mutare",
+        "Mutare National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Mutare",
+        "Panoramic City Viewpoint - Mutare"
+      ]
+    },
+    "Victoria Falls": {
+      "airports": [
+        "Victoria Falls International Airport"
+      ],
+      "borders": [
+        "Zimbabwe Outbound Terminal (Victoria Falls Branch)",
+        "Victoria Falls Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victoria Falls"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victoria Falls",
+        "Victoria Falls National Museum & Arts",
+        "Zimbabwe Cultural Heritage Center in Victoria Falls",
+        "Panoramic City Viewpoint - Victoria Falls"
+      ]
+    }
+  }
+}

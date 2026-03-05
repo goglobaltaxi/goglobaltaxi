@@ -1,0 +1,103 @@
+{
+  "country": "Gambia",
+  "iso2": "GM",
+  "iso3": "GMB",
+  "cities": {
+    "Banjul": {
+      "airports": [
+        "Banjul International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (Banjul Branch)",
+        "Banjul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banjul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banjul",
+        "Banjul National Museum & Arts",
+        "Gambia Cultural Heritage Center in Banjul",
+        "Panoramic City Viewpoint - Banjul"
+      ]
+    },
+    "Central River": {
+      "airports": [
+        "Central River International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (Central River Branch)",
+        "Central River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Central River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Central River",
+        "Central River National Museum & Arts",
+        "Gambia Cultural Heritage Center in Central River",
+        "Panoramic City Viewpoint - Central River"
+      ]
+    },
+    "Lower River": {
+      "airports": [
+        "Lower River International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (Lower River Branch)",
+        "Lower River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lower River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lower River",
+        "Lower River National Museum & Arts",
+        "Gambia Cultural Heritage Center in Lower River",
+        "Panoramic City Viewpoint - Lower River"
+      ]
+    },
+    "North Bank": {
+      "airports": [
+        "North Bank International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (North Bank Branch)",
+        "North Bank Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Bank"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Bank",
+        "North Bank National Museum & Arts",
+        "Gambia Cultural Heritage Center in North Bank",
+        "Panoramic City Viewpoint - North Bank"
+      ]
+    },
+    "Upper River": {
+      "airports": [
+        "Upper River International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (Upper River Branch)",
+        "Upper River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upper River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upper River",
+        "Upper River National Museum & Arts",
+        "Gambia Cultural Heritage Center in Upper River",
+        "Panoramic City Viewpoint - Upper River"
+      ]
+    },
+    "Western": {
+      "airports": [
+        "Western International Airport"
+      ],
+      "borders": [
+        "Gambia Outbound Terminal (Western Branch)",
+        "Western Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Western"
+      ],
+      "touristSpots": [
+        "Historic Downtown Western",
+        "Western National Museum & Arts",
+        "Gambia Cultural Heritage Center in Western",
+        "Panoramic City Viewpoint - Western"
+      ]
+    }
+  }
+}

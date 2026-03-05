@@ -1,0 +1,391 @@
+{
+  "country": "Palau",
+  "iso2": "PW",
+  "iso3": "PLW",
+  "cities": {
+    "Airai": {
+      "airports": [
+        "Airai International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Airai Branch)",
+        "Airai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Airai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Airai",
+        "Airai National Museum & Arts",
+        "Palau Cultural Heritage Center in Airai",
+        "Panoramic City Viewpoint - Airai"
+      ]
+    },
+    "Kloulklubed": {
+      "airports": [
+        "Kloulklubed International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Kloulklubed Branch)",
+        "Kloulklubed Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kloulklubed"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kloulklubed",
+        "Kloulklubed National Museum & Arts",
+        "Palau Cultural Heritage Center in Kloulklubed",
+        "Panoramic City Viewpoint - Kloulklubed"
+      ]
+    },
+    "Meyungs": {
+      "airports": [
+        "Meyungs International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Meyungs Branch)",
+        "Meyungs Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Meyungs"
+      ],
+      "touristSpots": [
+        "Historic Downtown Meyungs",
+        "Meyungs National Museum & Arts",
+        "Palau Cultural Heritage Center in Meyungs",
+        "Panoramic City Viewpoint - Meyungs"
+      ]
+    },
+    "Melekeok (capital)": {
+      "airports": [
+        "Melekeok (capital) International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Melekeok (capital) Branch)",
+        "Melekeok (capital) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melekeok (capital)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melekeok (capital)",
+        "Melekeok (capital) National Museum & Arts",
+        "Palau Cultural Heritage Center in Melekeok (capital)",
+        "Panoramic City Viewpoint - Melekeok (capital)"
+      ]
+    },
+    "Ngermid": {
+      "airports": [
+        "Ngermid International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngermid Branch)",
+        "Ngermid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngermid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngermid",
+        "Ngermid National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngermid",
+        "Panoramic City Viewpoint - Ngermid"
+      ]
+    },
+    "Hatobohei": {
+      "airports": [
+        "Hatobohei International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Hatobohei Branch)",
+        "Hatobohei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hatobohei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hatobohei",
+        "Hatobohei National Museum & Arts",
+        "Palau Cultural Heritage Center in Hatobohei",
+        "Panoramic City Viewpoint - Hatobohei"
+      ]
+    },
+    "Ollei": {
+      "airports": [
+        "Ollei International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ollei Branch)",
+        "Ollei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ollei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ollei",
+        "Ollei National Museum & Arts",
+        "Palau Cultural Heritage Center in Ollei",
+        "Panoramic City Viewpoint - Ollei"
+      ]
+    },
+    "Imetang": {
+      "airports": [
+        "Imetang International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Imetang Branch)",
+        "Imetang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imetang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imetang",
+        "Imetang National Museum & Arts",
+        "Palau Cultural Heritage Center in Imetang",
+        "Panoramic City Viewpoint - Imetang"
+      ]
+    },
+    "Choll": {
+      "airports": [
+        "Choll International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Choll Branch)",
+        "Choll Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choll"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choll",
+        "Choll National Museum & Arts",
+        "Palau Cultural Heritage Center in Choll",
+        "Panoramic City Viewpoint - Choll"
+      ]
+    },
+    "Elab": {
+      "airports": [
+        "Elab International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Elab Branch)",
+        "Elab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elab",
+        "Elab National Museum & Arts",
+        "Palau Cultural Heritage Center in Elab",
+        "Panoramic City Viewpoint - Elab"
+      ]
+    },
+    "Ngebuked": {
+      "airports": [
+        "Ngebuked International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngebuked Branch)",
+        "Ngebuked Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngebuked"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngebuked",
+        "Ngebuked National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngebuked",
+        "Panoramic City Viewpoint - Ngebuked"
+      ]
+    },
+    "Ngkeklau": {
+      "airports": [
+        "Ngkeklau International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngkeklau Branch)",
+        "Ngkeklau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngkeklau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngkeklau",
+        "Ngkeklau National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngkeklau",
+        "Panoramic City Viewpoint - Ngkeklau"
+      ]
+    },
+    "Ngetbong": {
+      "airports": [
+        "Ngetbong International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngetbong Branch)",
+        "Ngetbong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngetbong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngetbong",
+        "Ngetbong National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngetbong",
+        "Panoramic City Viewpoint - Ngetbong"
+      ]
+    },
+    "Bkulangriil": {
+      "airports": [
+        "Bkulangriil International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Bkulangriil Branch)",
+        "Bkulangriil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bkulangriil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bkulangriil",
+        "Bkulangriil National Museum & Arts",
+        "Palau Cultural Heritage Center in Bkulangriil",
+        "Panoramic City Viewpoint - Bkulangriil"
+      ]
+    },
+    "Ibobang": {
+      "airports": [
+        "Ibobang International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ibobang Branch)",
+        "Ibobang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ibobang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ibobang",
+        "Ibobang National Museum & Arts",
+        "Palau Cultural Heritage Center in Ibobang",
+        "Panoramic City Viewpoint - Ibobang"
+      ]
+    },
+    "Bkurrengel": {
+      "airports": [
+        "Bkurrengel International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Bkurrengel Branch)",
+        "Bkurrengel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bkurrengel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bkurrengel",
+        "Bkurrengel National Museum & Arts",
+        "Palau Cultural Heritage Center in Bkurrengel",
+        "Panoramic City Viewpoint - Bkurrengel"
+      ]
+    },
+    "Ngerkeai": {
+      "airports": [
+        "Ngerkeai International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngerkeai Branch)",
+        "Ngerkeai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngerkeai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngerkeai",
+        "Ngerkeai National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngerkeai",
+        "Panoramic City Viewpoint - Ngerkeai"
+      ]
+    },
+    "Southwest Islanders Village": {
+      "airports": [
+        "Southwest Islanders Village International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Southwest Islanders Village Branch)",
+        "Southwest Islanders Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Southwest Islanders Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Southwest Islanders Village",
+        "Southwest Islanders Village National Museum & Arts",
+        "Palau Cultural Heritage Center in Southwest Islanders Village",
+        "Panoramic City Viewpoint - Southwest Islanders Village"
+      ]
+    },
+    "Lemon Heights": {
+      "airports": [
+        "Lemon Heights International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Lemon Heights Branch)",
+        "Lemon Heights Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lemon Heights"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lemon Heights",
+        "Lemon Heights National Museum & Arts",
+        "Palau Cultural Heritage Center in Lemon Heights",
+        "Panoramic City Viewpoint - Lemon Heights"
+      ]
+    },
+    "Imeong": {
+      "airports": [
+        "Imeong International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Imeong Branch)",
+        "Imeong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imeong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imeong",
+        "Imeong National Museum & Arts",
+        "Palau Cultural Heritage Center in Imeong",
+        "Panoramic City Viewpoint - Imeong"
+      ]
+    },
+    "Imelchol Village": {
+      "airports": [
+        "Imelchol Village International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Imelchol Village Branch)",
+        "Imelchol Village Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Imelchol Village"
+      ],
+      "touristSpots": [
+        "Historic Downtown Imelchol Village",
+        "Imelchol Village National Museum & Arts",
+        "Palau Cultural Heritage Center in Imelchol Village",
+        "Panoramic City Viewpoint - Imelchol Village"
+      ]
+    },
+    "Koska": {
+      "airports": [
+        "Koska International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Koska Branch)",
+        "Koska Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koska"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koska",
+        "Koska National Museum & Arts",
+        "Palau Cultural Heritage Center in Koska",
+        "Panoramic City Viewpoint - Koska"
+      ]
+    },
+    "Urdmang": {
+      "airports": [
+        "Urdmang International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Urdmang Branch)",
+        "Urdmang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Urdmang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Urdmang",
+        "Urdmang National Museum & Arts",
+        "Palau Cultural Heritage Center in Urdmang",
+        "Panoramic City Viewpoint - Urdmang"
+      ]
+    },
+    "Ngriil": {
+      "airports": [
+        "Ngriil International Airport"
+      ],
+      "borders": [
+        "Palau Outbound Terminal (Ngriil Branch)",
+        "Ngriil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngriil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngriil",
+        "Ngriil National Museum & Arts",
+        "Palau Cultural Heritage Center in Ngriil",
+        "Panoramic City Viewpoint - Ngriil"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "country": "Rwanda",
+  "iso2": "RW",
+  "iso3": "RWA",
+  "cities": {
+    "Butare": {
+      "airports": [
+        "Butare International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Butare Branch)",
+        "Butare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Butare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Butare",
+        "Butare National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Butare",
+        "Panoramic City Viewpoint - Butare"
+      ]
+    },
+    "Byumba": {
+      "airports": [
+        "Byumba International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Byumba Branch)",
+        "Byumba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Byumba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Byumba",
+        "Byumba National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Byumba",
+        "Panoramic City Viewpoint - Byumba"
+      ]
+    },
+    "Cyangugu": {
+      "airports": [
+        "Cyangugu International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Cyangugu Branch)",
+        "Cyangugu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cyangugu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cyangugu",
+        "Cyangugu National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Cyangugu",
+        "Panoramic City Viewpoint - Cyangugu"
+      ]
+    },
+    "Gikongoro": {
+      "airports": [
+        "Gikongoro International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Gikongoro Branch)",
+        "Gikongoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gikongoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gikongoro",
+        "Gikongoro National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Gikongoro",
+        "Panoramic City Viewpoint - Gikongoro"
+      ]
+    },
+    "Gisenyi": {
+      "airports": [
+        "Gisenyi Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Gisenyi Branch)",
+        "Gisenyi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gisenyi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gisenyi",
+        "Gisenyi National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Gisenyi",
+        "Panoramic City Viewpoint - Gisenyi"
+      ]
+    },
+    "Gitarama": {
+      "airports": [
+        "Gitarama International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Gitarama Branch)",
+        "Gitarama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gitarama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gitarama",
+        "Gitarama National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Gitarama",
+        "Panoramic City Viewpoint - Gitarama"
+      ]
+    },
+    "Kibungo": {
+      "airports": [
+        "Kibungo International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Kibungo Branch)",
+        "Kibungo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kibungo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kibungo",
+        "Kibungo National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Kibungo",
+        "Panoramic City Viewpoint - Kibungo"
+      ]
+    },
+    "Kibuye": {
+      "airports": [
+        "Kibuye International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Kibuye Branch)",
+        "Kibuye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kibuye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kibuye",
+        "Kibuye National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Kibuye",
+        "Panoramic City Viewpoint - Kibuye"
+      ]
+    },
+    "Kigali Rurale": {
+      "airports": [
+        "Kigali Rurale International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Kigali Rurale Branch)",
+        "Kigali Rurale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kigali Rurale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kigali Rurale",
+        "Kigali Rurale National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Kigali Rurale",
+        "Panoramic City Viewpoint - Kigali Rurale"
+      ]
+    },
+    "Kigali-ville": {
+      "airports": [
+        "Kigali-ville International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Kigali-ville Branch)",
+        "Kigali-ville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kigali-ville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kigali-ville",
+        "Kigali-ville National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Kigali-ville",
+        "Panoramic City Viewpoint - Kigali-ville"
+      ]
+    },
+    "Umutara": {
+      "airports": [
+        "Umutara International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Umutara Branch)",
+        "Umutara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umutara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umutara",
+        "Umutara National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Umutara",
+        "Panoramic City Viewpoint - Umutara"
+      ]
+    },
+    "Ruhengeri": {
+      "airports": [
+        "Ruhengeri International Airport"
+      ],
+      "borders": [
+        "Rwanda Outbound Terminal (Ruhengeri Branch)",
+        "Ruhengeri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruhengeri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruhengeri",
+        "Ruhengeri National Museum & Arts",
+        "Rwanda Cultural Heritage Center in Ruhengeri",
+        "Panoramic City Viewpoint - Ruhengeri"
+      ]
+    }
+  }
+}

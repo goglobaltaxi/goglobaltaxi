@@ -1,0 +1,119 @@
+{
+  "country": "Bahamas",
+  "iso2": "BS",
+  "iso3": "BHS",
+  "cities": {
+    "Andros Town": {
+      "airports": [
+        "Andros Town Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Andros Town Branch)",
+        "Andros Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Andros Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Andros Town",
+        "Andros Town National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Andros Town",
+        "Panoramic City Viewpoint - Andros Town"
+      ]
+    },
+    "Dunmore Town": {
+      "airports": [
+        "Dunmore Town International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Dunmore Town Branch)",
+        "Dunmore Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dunmore Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dunmore Town",
+        "Dunmore Town National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Dunmore Town",
+        "Panoramic City Viewpoint - Dunmore Town"
+      ]
+    },
+    "Freeport": {
+      "airports": [
+        "Grand Bahama International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Freeport Branch)",
+        "Freeport Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Freeport"
+      ],
+      "touristSpots": [
+        "Historic Downtown Freeport",
+        "Freeport National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Freeport",
+        "Panoramic City Viewpoint - Freeport"
+      ]
+    },
+    "Marsh Harbour": {
+      "airports": [
+        "Leonard M. Thompson International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Marsh Harbour Branch)",
+        "Marsh Harbour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marsh Harbour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marsh Harbour",
+        "Marsh Harbour National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Marsh Harbour",
+        "Panoramic City Viewpoint - Marsh Harbour"
+      ]
+    },
+    "Nassau": {
+      "airports": [
+        "Lynden Pindling International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Nassau Branch)",
+        "Nassau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nassau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nassau",
+        "Nassau National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Nassau",
+        "Panoramic City Viewpoint - Nassau"
+      ]
+    },
+    "Palmetto Point": {
+      "airports": [
+        "Palmetto Point International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Palmetto Point Branch)",
+        "Palmetto Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palmetto Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palmetto Point",
+        "Palmetto Point National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Palmetto Point",
+        "Panoramic City Viewpoint - Palmetto Point"
+      ]
+    },
+    "Spanish Wells": {
+      "airports": [
+        "Spanish Wells International Airport"
+      ],
+      "borders": [
+        "Bahamas Outbound Terminal (Spanish Wells Branch)",
+        "Spanish Wells Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spanish Wells"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spanish Wells",
+        "Spanish Wells National Museum & Arts",
+        "Bahamas Cultural Heritage Center in Spanish Wells",
+        "Panoramic City Viewpoint - Spanish Wells"
+      ]
+    }
+  }
+}

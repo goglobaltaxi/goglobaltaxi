@@ -1,0 +1,377 @@
+{
+  "country": "Kenya",
+  "iso2": "KE",
+  "iso3": "KEN",
+  "cities": {
+    "Bondo": {
+      "airports": [
+        "Bondo International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Bondo Branch)",
+        "Bondo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bondo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bondo",
+        "Bondo National Museum & Arts",
+        "Kenya Cultural Heritage Center in Bondo",
+        "Panoramic City Viewpoint - Bondo"
+      ]
+    },
+    "Chuka": {
+      "airports": [
+        "Chuka International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Chuka Branch)",
+        "Chuka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuka",
+        "Chuka National Museum & Arts",
+        "Kenya Cultural Heritage Center in Chuka",
+        "Panoramic City Viewpoint - Chuka"
+      ]
+    },
+    "Eldoret": {
+      "airports": [
+        "Eldoret International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Eldoret Branch)",
+        "Eldoret Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eldoret"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eldoret",
+        "Eldoret National Museum & Arts",
+        "Kenya Cultural Heritage Center in Eldoret",
+        "Panoramic City Viewpoint - Eldoret"
+      ]
+    },
+    "Kabete": {
+      "airports": [
+        "Kabete International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kabete Branch)",
+        "Kabete Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabete"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabete",
+        "Kabete National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kabete",
+        "Panoramic City Viewpoint - Kabete"
+      ]
+    },
+    "Kaiboi": {
+      "airports": [
+        "Kaiboi International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kaiboi Branch)",
+        "Kaiboi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaiboi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaiboi",
+        "Kaiboi National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kaiboi",
+        "Panoramic City Viewpoint - Kaiboi"
+      ]
+    },
+    "Karatina": {
+      "airports": [
+        "Karatina International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Karatina Branch)",
+        "Karatina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karatina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karatina",
+        "Karatina National Museum & Arts",
+        "Kenya Cultural Heritage Center in Karatina",
+        "Panoramic City Viewpoint - Karatina"
+      ]
+    },
+    "Kiambu": {
+      "airports": [
+        "Kiambu International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kiambu Branch)",
+        "Kiambu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiambu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiambu",
+        "Kiambu National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kiambu",
+        "Panoramic City Viewpoint - Kiambu"
+      ]
+    },
+    "Kikuyu": {
+      "airports": [
+        "Kikuyu International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kikuyu Branch)",
+        "Kikuyu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kikuyu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kikuyu",
+        "Kikuyu National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kikuyu",
+        "Panoramic City Viewpoint - Kikuyu"
+      ]
+    },
+    "Kisii": {
+      "airports": [
+        "Kisii International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kisii Branch)",
+        "Kisii Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kisii"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kisii",
+        "Kisii National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kisii",
+        "Panoramic City Viewpoint - Kisii"
+      ]
+    },
+    "Kisumu": {
+      "airports": [
+        "Kisumu International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kisumu Branch)",
+        "Kisumu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kisumu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kisumu",
+        "Kisumu National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kisumu",
+        "Panoramic City Viewpoint - Kisumu"
+      ]
+    },
+    "Kitale": {
+      "airports": [
+        "Kitale Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kitale Branch)",
+        "Kitale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kitale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kitale",
+        "Kitale National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kitale",
+        "Panoramic City Viewpoint - Kitale"
+      ]
+    },
+    "Kitui": {
+      "airports": [
+        "Kitui International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Kitui Branch)",
+        "Kitui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kitui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kitui",
+        "Kitui National Museum & Arts",
+        "Kenya Cultural Heritage Center in Kitui",
+        "Panoramic City Viewpoint - Kitui"
+      ]
+    },
+    "Machakos": {
+      "airports": [
+        "Machakos International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Machakos Branch)",
+        "Machakos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machakos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machakos",
+        "Machakos National Museum & Arts",
+        "Kenya Cultural Heritage Center in Machakos",
+        "Panoramic City Viewpoint - Machakos"
+      ]
+    },
+    "Maseno": {
+      "airports": [
+        "Maseno International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Maseno Branch)",
+        "Maseno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maseno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maseno",
+        "Maseno National Museum & Arts",
+        "Kenya Cultural Heritage Center in Maseno",
+        "Panoramic City Viewpoint - Maseno"
+      ]
+    },
+    "Mbita": {
+      "airports": [
+        "Mbita International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Mbita Branch)",
+        "Mbita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mbita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mbita",
+        "Mbita National Museum & Arts",
+        "Kenya Cultural Heritage Center in Mbita",
+        "Panoramic City Viewpoint - Mbita"
+      ]
+    },
+    "Mombasa": {
+      "airports": [
+        "Moi International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Mombasa Branch)",
+        "Mombasa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mombasa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mombasa",
+        "Mombasa National Museum & Arts",
+        "Kenya Cultural Heritage Center in Mombasa",
+        "Panoramic City Viewpoint - Mombasa"
+      ]
+    },
+    "Nairobi": {
+      "airports": [
+        "Jomo Kenyatta International Airport",
+        "Nairobi Wilson Airport",
+        "Moi Air Base"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Nairobi Branch)",
+        "Nairobi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nairobi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nairobi",
+        "Nairobi National Museum & Arts",
+        "Kenya Cultural Heritage Center in Nairobi",
+        "Panoramic City Viewpoint - Nairobi"
+      ]
+    },
+    "Nakuru": {
+      "airports": [
+        "Lanet Military Airstrip"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Nakuru Branch)",
+        "Nakuru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nakuru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nakuru",
+        "Nakuru National Museum & Arts",
+        "Kenya Cultural Heritage Center in Nakuru",
+        "Panoramic City Viewpoint - Nakuru"
+      ]
+    },
+    "Sawa Sawa": {
+      "airports": [
+        "Sawa Sawa International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Sawa Sawa Branch)",
+        "Sawa Sawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sawa Sawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sawa Sawa",
+        "Sawa Sawa National Museum & Arts",
+        "Kenya Cultural Heritage Center in Sawa Sawa",
+        "Panoramic City Viewpoint - Sawa Sawa"
+      ]
+    },
+    "Siaya": {
+      "airports": [
+        "Siaya International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Siaya Branch)",
+        "Siaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siaya",
+        "Siaya National Museum & Arts",
+        "Kenya Cultural Heritage Center in Siaya",
+        "Panoramic City Viewpoint - Siaya"
+      ]
+    },
+    "Thika": {
+      "airports": [
+        "Thika International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Thika Branch)",
+        "Thika Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thika"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thika",
+        "Thika National Museum & Arts",
+        "Kenya Cultural Heritage Center in Thika",
+        "Panoramic City Viewpoint - Thika"
+      ]
+    },
+    "Turbo": {
+      "airports": [
+        "Turbo International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Turbo Branch)",
+        "Turbo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turbo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turbo",
+        "Turbo National Museum & Arts",
+        "Kenya Cultural Heritage Center in Turbo",
+        "Panoramic City Viewpoint - Turbo"
+      ]
+    },
+    "Wote": {
+      "airports": [
+        "Wote International Airport"
+      ],
+      "borders": [
+        "Kenya Outbound Terminal (Wote Branch)",
+        "Wote Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wote"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wote",
+        "Wote National Museum & Arts",
+        "Kenya Cultural Heritage Center in Wote",
+        "Panoramic City Viewpoint - Wote"
+      ]
+    }
+  }
+}

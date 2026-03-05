@@ -1,0 +1,103 @@
+{
+  "country": "Albania",
+  "iso2": "AL",
+  "iso3": "ALB",
+  "cities": {
+    "Elbasan": {
+      "airports": [
+        "Elbasan International Airport"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Elbasan Branch)",
+        "Elbasan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elbasan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elbasan",
+        "Elbasan National Museum & Arts",
+        "Albania Cultural Heritage Center in Elbasan",
+        "Panoramic City Viewpoint - Elbasan"
+      ]
+    },
+    "Petran": {
+      "airports": [
+        "Petran International Airport"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Petran Branch)",
+        "Petran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petran",
+        "Petran National Museum & Arts",
+        "Albania Cultural Heritage Center in Petran",
+        "Panoramic City Viewpoint - Petran"
+      ]
+    },
+    "Pogradec": {
+      "airports": [
+        "Pogradec International Airport"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Pogradec Branch)",
+        "Pogradec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pogradec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pogradec",
+        "Pogradec National Museum & Arts",
+        "Albania Cultural Heritage Center in Pogradec",
+        "Panoramic City Viewpoint - Pogradec"
+      ]
+    },
+    "Shkoder": {
+      "airports": [
+        "Shkoder International Airport"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Shkoder Branch)",
+        "Shkoder Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shkoder"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shkoder",
+        "Shkoder National Museum & Arts",
+        "Albania Cultural Heritage Center in Shkoder",
+        "Panoramic City Viewpoint - Shkoder"
+      ]
+    },
+    "Tirana": {
+      "airports": [
+        "Tirana International Airport Mother Teresa"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Tirana Branch)",
+        "Tirana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tirana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tirana",
+        "Tirana National Museum & Arts",
+        "Albania Cultural Heritage Center in Tirana",
+        "Panoramic City Viewpoint - Tirana"
+      ]
+    },
+    "Ura Vajgurore": {
+      "airports": [
+        "Ura Vajgurore International Airport"
+      ],
+      "borders": [
+        "Albania Outbound Terminal (Ura Vajgurore Branch)",
+        "Ura Vajgurore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ura Vajgurore"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ura Vajgurore",
+        "Ura Vajgurore National Museum & Arts",
+        "Albania Cultural Heritage Center in Ura Vajgurore",
+        "Panoramic City Viewpoint - Ura Vajgurore"
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "country": "Timor-Leste",
+  "iso2": "TL",
+  "iso3": "TLS",
+  "cities": {
+    "Aileu": {
+      "airports": [
+        "Aileu International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Aileu Branch)",
+        "Aileu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aileu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aileu",
+        "Aileu National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Aileu",
+        "Panoramic City Viewpoint - Aileu"
+      ]
+    },
+    "Ainaro": {
+      "airports": [
+        "Ainaro International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Ainaro Branch)",
+        "Ainaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ainaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ainaro",
+        "Ainaro National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Ainaro",
+        "Panoramic City Viewpoint - Ainaro"
+      ]
+    },
+    "Baucau": {
+      "airports": [
+        "Baucau Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Baucau Branch)",
+        "Baucau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baucau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baucau",
+        "Baucau National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Baucau",
+        "Panoramic City Viewpoint - Baucau"
+      ]
+    },
+    "Bobonaro": {
+      "airports": [
+        "Bobonaro International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Bobonaro Branch)",
+        "Bobonaro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bobonaro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bobonaro",
+        "Bobonaro National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Bobonaro",
+        "Panoramic City Viewpoint - Bobonaro"
+      ]
+    },
+    "Cova-Lima": {
+      "airports": [
+        "Cova-Lima International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Cova-Lima Branch)",
+        "Cova-Lima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cova-Lima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cova-Lima",
+        "Cova-Lima National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Cova-Lima",
+        "Panoramic City Viewpoint - Cova-Lima"
+      ]
+    },
+    "Dili": {
+      "airports": [
+        "Presidente Nicolau Lobato International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Dili Branch)",
+        "Dili Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dili"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dili",
+        "Dili National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Dili",
+        "Panoramic City Viewpoint - Dili"
+      ]
+    },
+    "Ermera": {
+      "airports": [
+        "Ermera International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Ermera Branch)",
+        "Ermera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ermera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ermera",
+        "Ermera National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Ermera",
+        "Panoramic City Viewpoint - Ermera"
+      ]
+    },
+    "Lautem": {
+      "airports": [
+        "Lautem International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Lautem Branch)",
+        "Lautem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lautem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lautem",
+        "Lautem National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Lautem",
+        "Panoramic City Viewpoint - Lautem"
+      ]
+    },
+    "Liquica": {
+      "airports": [
+        "Liquica International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Liquica Branch)",
+        "Liquica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Liquica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Liquica",
+        "Liquica National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Liquica",
+        "Panoramic City Viewpoint - Liquica"
+      ]
+    },
+    "Manatuto": {
+      "airports": [
+        "Manatuto International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Manatuto Branch)",
+        "Manatuto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manatuto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manatuto",
+        "Manatuto National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Manatuto",
+        "Panoramic City Viewpoint - Manatuto"
+      ]
+    },
+    "Manufahi": {
+      "airports": [
+        "Manufahi International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Manufahi Branch)",
+        "Manufahi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manufahi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manufahi",
+        "Manufahi National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Manufahi",
+        "Panoramic City Viewpoint - Manufahi"
+      ]
+    },
+    "Oecussi": {
+      "airports": [
+        "Oecussi International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Oecussi Branch)",
+        "Oecussi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oecussi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oecussi",
+        "Oecussi National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Oecussi",
+        "Panoramic City Viewpoint - Oecussi"
+      ]
+    },
+    "Viqueque": {
+      "airports": [
+        "Viqueque International Airport"
+      ],
+      "borders": [
+        "Timor-Leste Outbound Terminal (Viqueque Branch)",
+        "Viqueque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Viqueque"
+      ],
+      "touristSpots": [
+        "Historic Downtown Viqueque",
+        "Viqueque National Museum & Arts",
+        "Timor-Leste Cultural Heritage Center in Viqueque",
+        "Panoramic City Viewpoint - Viqueque"
+      ]
+    }
+  }
+}

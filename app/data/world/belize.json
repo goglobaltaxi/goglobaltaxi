@@ -1,0 +1,120 @@
+{
+  "country": "Belize",
+  "iso2": "BZ",
+  "iso3": "BLZ",
+  "cities": {
+    "Belize City": {
+      "airports": [
+        "Sir Barry Bowen Municipal Airport",
+        "Philip S. W. Goldson International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (Belize City Branch)",
+        "Belize City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belize City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belize City",
+        "Belize City National Museum & Arts",
+        "Belize Cultural Heritage Center in Belize City",
+        "Panoramic City Viewpoint - Belize City"
+      ]
+    },
+    "Belmopan": {
+      "airports": [
+        "Belmopan International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (Belmopan Branch)",
+        "Belmopan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belmopan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belmopan",
+        "Belmopan National Museum & Arts",
+        "Belize Cultural Heritage Center in Belmopan",
+        "Panoramic City Viewpoint - Belmopan"
+      ]
+    },
+    "Benque Viejo del Carmen": {
+      "airports": [
+        "Benque Viejo del Carmen International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (Benque Viejo del Carmen Branch)",
+        "Benque Viejo del Carmen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benque Viejo del Carmen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benque Viejo del Carmen",
+        "Benque Viejo del Carmen National Museum & Arts",
+        "Belize Cultural Heritage Center in Benque Viejo del Carmen",
+        "Panoramic City Viewpoint - Benque Viejo del Carmen"
+      ]
+    },
+    "Freetown Sibun": {
+      "airports": [
+        "Freetown Sibun International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (Freetown Sibun Branch)",
+        "Freetown Sibun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Freetown Sibun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Freetown Sibun",
+        "Freetown Sibun National Museum & Arts",
+        "Belize Cultural Heritage Center in Freetown Sibun",
+        "Panoramic City Viewpoint - Freetown Sibun"
+      ]
+    },
+    "Ladyville": {
+      "airports": [
+        "Ladyville International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (Ladyville Branch)",
+        "Ladyville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ladyville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ladyville",
+        "Ladyville National Museum & Arts",
+        "Belize Cultural Heritage Center in Ladyville",
+        "Panoramic City Viewpoint - Ladyville"
+      ]
+    },
+    "San Ignacio": {
+      "airports": [
+        "San Ignacio International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (San Ignacio Branch)",
+        "San Ignacio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Ignacio"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Ignacio",
+        "San Ignacio National Museum & Arts",
+        "Belize Cultural Heritage Center in San Ignacio",
+        "Panoramic City Viewpoint - San Ignacio"
+      ]
+    },
+    "San Pedro Town": {
+      "airports": [
+        "San Pedro Town International Airport"
+      ],
+      "borders": [
+        "Belize Outbound Terminal (San Pedro Town Branch)",
+        "San Pedro Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Pedro Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Pedro Town",
+        "San Pedro Town National Museum & Arts",
+        "Belize Cultural Heritage Center in San Pedro Town",
+        "Panoramic City Viewpoint - San Pedro Town"
+      ]
+    }
+  }
+}

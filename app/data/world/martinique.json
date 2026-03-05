@@ -1,0 +1,295 @@
+{
+  "country": "Martinique",
+  "iso2": "MQ",
+  "iso3": "MTQ",
+  "cities": {
+    "Case-Pilote": {
+      "airports": [
+        "Case-Pilote International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Case-Pilote Branch)",
+        "Case-Pilote Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Case-Pilote"
+      ],
+      "touristSpots": [
+        "Historic Downtown Case-Pilote",
+        "Case-Pilote National Museum & Arts",
+        "Martinique Cultural Heritage Center in Case-Pilote",
+        "Panoramic City Viewpoint - Case-Pilote"
+      ]
+    },
+    "Ducos": {
+      "airports": [
+        "Ducos International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Ducos Branch)",
+        "Ducos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ducos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ducos",
+        "Ducos National Museum & Arts",
+        "Martinique Cultural Heritage Center in Ducos",
+        "Panoramic City Viewpoint - Ducos"
+      ]
+    },
+    "Fort-de-France": {
+      "airports": [
+        "Martinique Aimé Césaire International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Fort-de-France Branch)",
+        "Fort-de-France Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fort-de-France"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fort-de-France",
+        "Fort-de-France National Museum & Arts",
+        "Martinique Cultural Heritage Center in Fort-de-France",
+        "Panoramic City Viewpoint - Fort-de-France"
+      ]
+    },
+    "Le Carbet": {
+      "airports": [
+        "Le Carbet International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Carbet Branch)",
+        "Le Carbet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Carbet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Carbet",
+        "Le Carbet National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Carbet",
+        "Panoramic City Viewpoint - Le Carbet"
+      ]
+    },
+    "Le Diamant": {
+      "airports": [
+        "Le Diamant International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Diamant Branch)",
+        "Le Diamant Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Diamant"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Diamant",
+        "Le Diamant National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Diamant",
+        "Panoramic City Viewpoint - Le Diamant"
+      ]
+    },
+    "Le Francois": {
+      "airports": [
+        "Le Francois International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Francois Branch)",
+        "Le Francois Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Francois"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Francois",
+        "Le Francois National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Francois",
+        "Panoramic City Viewpoint - Le Francois"
+      ]
+    },
+    "Le Gros-Morne": {
+      "airports": [
+        "Le Gros-Morne International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Gros-Morne Branch)",
+        "Le Gros-Morne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Gros-Morne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Gros-Morne",
+        "Le Gros-Morne National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Gros-Morne",
+        "Panoramic City Viewpoint - Le Gros-Morne"
+      ]
+    },
+    "Le Lamentin": {
+      "airports": [
+        "Le Lamentin International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Lamentin Branch)",
+        "Le Lamentin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Lamentin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Lamentin",
+        "Le Lamentin National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Lamentin",
+        "Panoramic City Viewpoint - Le Lamentin"
+      ]
+    },
+    "Le Morne-Rouge": {
+      "airports": [
+        "Le Morne-Rouge International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Morne-Rouge Branch)",
+        "Le Morne-Rouge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Morne-Rouge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Morne-Rouge",
+        "Le Morne-Rouge National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Morne-Rouge",
+        "Panoramic City Viewpoint - Le Morne-Rouge"
+      ]
+    },
+    "Le Robert": {
+      "airports": [
+        "Le Robert International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Le Robert Branch)",
+        "Le Robert Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Robert"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Robert",
+        "Le Robert National Museum & Arts",
+        "Martinique Cultural Heritage Center in Le Robert",
+        "Panoramic City Viewpoint - Le Robert"
+      ]
+    },
+    "Les Trois-Ilets": {
+      "airports": [
+        "Les Trois-Ilets International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Les Trois-Ilets Branch)",
+        "Les Trois-Ilets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Les Trois-Ilets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Les Trois-Ilets",
+        "Les Trois-Ilets National Museum & Arts",
+        "Martinique Cultural Heritage Center in Les Trois-Ilets",
+        "Panoramic City Viewpoint - Les Trois-Ilets"
+      ]
+    },
+    "Riviere-Salee": {
+      "airports": [
+        "Riviere-Salee International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Riviere-Salee Branch)",
+        "Riviere-Salee Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riviere-Salee"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riviere-Salee",
+        "Riviere-Salee National Museum & Arts",
+        "Martinique Cultural Heritage Center in Riviere-Salee",
+        "Panoramic City Viewpoint - Riviere-Salee"
+      ]
+    },
+    "Saint-Esprit": {
+      "airports": [
+        "Saint-Esprit International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Saint-Esprit Branch)",
+        "Saint-Esprit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Esprit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Esprit",
+        "Saint-Esprit National Museum & Arts",
+        "Martinique Cultural Heritage Center in Saint-Esprit",
+        "Panoramic City Viewpoint - Saint-Esprit"
+      ]
+    },
+    "Saint-Joseph": {
+      "airports": [
+        "Saint-Joseph International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Saint-Joseph Branch)",
+        "Saint-Joseph Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint-Joseph"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint-Joseph",
+        "Saint-Joseph National Museum & Arts",
+        "Martinique Cultural Heritage Center in Saint-Joseph",
+        "Panoramic City Viewpoint - Saint-Joseph"
+      ]
+    },
+    "Sainte-Anne": {
+      "airports": [
+        "Sainte-Anne International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Sainte-Anne Branch)",
+        "Sainte-Anne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sainte-Anne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sainte-Anne",
+        "Sainte-Anne National Museum & Arts",
+        "Martinique Cultural Heritage Center in Sainte-Anne",
+        "Panoramic City Viewpoint - Sainte-Anne"
+      ]
+    },
+    "Sainte-Luce": {
+      "airports": [
+        "Sainte-Luce International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Sainte-Luce Branch)",
+        "Sainte-Luce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sainte-Luce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sainte-Luce",
+        "Sainte-Luce National Museum & Arts",
+        "Martinique Cultural Heritage Center in Sainte-Luce",
+        "Panoramic City Viewpoint - Sainte-Luce"
+      ]
+    },
+    "Sainte-Marie": {
+      "airports": [
+        "Sainte-Marie International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Sainte-Marie Branch)",
+        "Sainte-Marie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sainte-Marie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sainte-Marie",
+        "Sainte-Marie National Museum & Arts",
+        "Martinique Cultural Heritage Center in Sainte-Marie",
+        "Panoramic City Viewpoint - Sainte-Marie"
+      ]
+    },
+    "Schoelcher": {
+      "airports": [
+        "Schoelcher International Airport"
+      ],
+      "borders": [
+        "Martinique Outbound Terminal (Schoelcher Branch)",
+        "Schoelcher Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schoelcher"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schoelcher",
+        "Schoelcher National Museum & Arts",
+        "Martinique Cultural Heritage Center in Schoelcher",
+        "Panoramic City Viewpoint - Schoelcher"
+      ]
+    }
+  }
+}

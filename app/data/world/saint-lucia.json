@@ -1,0 +1,359 @@
+{
+  "country": "Saint Lucia",
+  "iso2": "LC",
+  "iso3": "LCA",
+  "cities": {
+    "Anse La Raye": {
+      "airports": [
+        "Anse La Raye International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Anse La Raye Branch)",
+        "Anse La Raye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anse La Raye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anse La Raye",
+        "Anse La Raye National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Anse La Raye",
+        "Panoramic City Viewpoint - Anse La Raye"
+      ]
+    },
+    "Au Tabor": {
+      "airports": [
+        "Au Tabor International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Au Tabor Branch)",
+        "Au Tabor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Au Tabor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Au Tabor",
+        "Au Tabor National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Au Tabor",
+        "Panoramic City Viewpoint - Au Tabor"
+      ]
+    },
+    "Babonneau": {
+      "airports": [
+        "Babonneau International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Babonneau Branch)",
+        "Babonneau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Babonneau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Babonneau",
+        "Babonneau National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Babonneau",
+        "Panoramic City Viewpoint - Babonneau"
+      ]
+    },
+    "Bocage": {
+      "airports": [
+        "Bocage International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Bocage Branch)",
+        "Bocage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bocage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bocage",
+        "Bocage National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Bocage",
+        "Panoramic City Viewpoint - Bocage"
+      ]
+    },
+    "Castries - Capital": {
+      "airports": [
+        "Castries - Capital International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Castries - Capital Branch)",
+        "Castries - Capital Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Castries - Capital"
+      ],
+      "touristSpots": [
+        "Historic Downtown Castries - Capital",
+        "Castries - Capital National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Castries - Capital",
+        "Panoramic City Viewpoint - Castries - Capital"
+      ]
+    },
+    "Canaries": {
+      "airports": [
+        "Canaries International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Canaries Branch)",
+        "Canaries Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canaries"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canaries",
+        "Canaries National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Canaries",
+        "Panoramic City Viewpoint - Canaries"
+      ]
+    },
+    "Choiseul": {
+      "airports": [
+        "Choiseul International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Choiseul Branch)",
+        "Choiseul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choiseul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choiseul",
+        "Choiseul National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Choiseul",
+        "Panoramic City Viewpoint - Choiseul"
+      ]
+    },
+    "Dennery": {
+      "airports": [
+        "Dennery International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Dennery Branch)",
+        "Dennery Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dennery"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dennery",
+        "Dennery National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Dennery",
+        "Panoramic City Viewpoint - Dennery"
+      ]
+    },
+    "Gros Islet": {
+      "airports": [
+        "Gros Islet International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Gros Islet Branch)",
+        "Gros Islet Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gros Islet"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gros Islet",
+        "Gros Islet National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Gros Islet",
+        "Panoramic City Viewpoint - Gros Islet"
+      ]
+    },
+    "Laborie": {
+      "airports": [
+        "Laborie International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Laborie Branch)",
+        "Laborie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laborie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laborie",
+        "Laborie National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Laborie",
+        "Panoramic City Viewpoint - Laborie"
+      ]
+    },
+    "Micoud": {
+      "airports": [
+        "Micoud International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Micoud Branch)",
+        "Micoud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Micoud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Micoud",
+        "Micoud National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Micoud",
+        "Panoramic City Viewpoint - Micoud"
+      ]
+    },
+    "Mon Repos": {
+      "airports": [
+        "Mon Repos International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Mon Repos Branch)",
+        "Mon Repos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mon Repos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mon Repos",
+        "Mon Repos National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Mon Repos",
+        "Panoramic City Viewpoint - Mon Repos"
+      ]
+    },
+    "Monchy": {
+      "airports": [
+        "Monchy International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Monchy Branch)",
+        "Monchy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monchy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monchy",
+        "Monchy National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Monchy",
+        "Panoramic City Viewpoint - Monchy"
+      ]
+    },
+    "Praslin": {
+      "airports": [
+        "Praslin International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Praslin Branch)",
+        "Praslin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Praslin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Praslin",
+        "Praslin National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Praslin",
+        "Panoramic City Viewpoint - Praslin"
+      ]
+    },
+    "Ravine Poisson": {
+      "airports": [
+        "Ravine Poisson International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Ravine Poisson Branch)",
+        "Ravine Poisson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ravine Poisson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ravine Poisson",
+        "Ravine Poisson National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Ravine Poisson",
+        "Panoramic City Viewpoint - Ravine Poisson"
+      ]
+    },
+    "Rodney Bay": {
+      "airports": [
+        "Rodney Bay International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Rodney Bay Branch)",
+        "Rodney Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rodney Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rodney Bay",
+        "Rodney Bay National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Rodney Bay",
+        "Panoramic City Viewpoint - Rodney Bay"
+      ]
+    },
+    "Roseau": {
+      "airports": [
+        "Roseau International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Roseau Branch)",
+        "Roseau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roseau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roseau",
+        "Roseau National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Roseau",
+        "Panoramic City Viewpoint - Roseau"
+      ]
+    },
+    "Soucis": {
+      "airports": [
+        "Soucis International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Soucis Branch)",
+        "Soucis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soucis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soucis",
+        "Soucis National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Soucis",
+        "Panoramic City Viewpoint - Soucis"
+      ]
+    },
+    "Soufrière": {
+      "airports": [
+        "Soufrière International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Soufrière Branch)",
+        "Soufrière Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soufrière"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soufrière",
+        "Soufrière National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Soufrière",
+        "Panoramic City Viewpoint - Soufrière"
+      ]
+    },
+    "Ti Rocher, Castries": {
+      "airports": [
+        "Ti Rocher, Castries International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Ti Rocher, Castries Branch)",
+        "Ti Rocher, Castries Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ti Rocher, Castries"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ti Rocher, Castries",
+        "Ti Rocher, Castries National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Ti Rocher, Castries",
+        "Panoramic City Viewpoint - Ti Rocher, Castries"
+      ]
+    },
+    "Ti Rocher, Micoud": {
+      "airports": [
+        "Ti Rocher, Micoud International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Ti Rocher, Micoud Branch)",
+        "Ti Rocher, Micoud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ti Rocher, Micoud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ti Rocher, Micoud",
+        "Ti Rocher, Micoud National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Ti Rocher, Micoud",
+        "Panoramic City Viewpoint - Ti Rocher, Micoud"
+      ]
+    },
+    "Vieux Fort": {
+      "airports": [
+        "Hewanorra International Airport"
+      ],
+      "borders": [
+        "Saint Lucia Outbound Terminal (Vieux Fort Branch)",
+        "Vieux Fort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vieux Fort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vieux Fort",
+        "Vieux Fort National Museum & Arts",
+        "Saint Lucia Cultural Heritage Center in Vieux Fort",
+        "Panoramic City Viewpoint - Vieux Fort"
+      ]
+    }
+  }
+}

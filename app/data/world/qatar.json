@@ -1,0 +1,167 @@
+{
+  "country": "Qatar",
+  "iso2": "QA",
+  "iso3": "QAT",
+  "cities": {
+    "Ad Dawhah": {
+      "airports": [
+        "Ad Dawhah International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Ad Dawhah Branch)",
+        "Ad Dawhah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ad Dawhah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ad Dawhah",
+        "Ad Dawhah National Museum & Arts",
+        "Qatar Cultural Heritage Center in Ad Dawhah",
+        "Panoramic City Viewpoint - Ad Dawhah"
+      ]
+    },
+    "Al Ghuwayriyah": {
+      "airports": [
+        "Al Ghuwayriyah International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Al Ghuwayriyah Branch)",
+        "Al Ghuwayriyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Ghuwayriyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Ghuwayriyah",
+        "Al Ghuwayriyah National Museum & Arts",
+        "Qatar Cultural Heritage Center in Al Ghuwayriyah",
+        "Panoramic City Viewpoint - Al Ghuwayriyah"
+      ]
+    },
+    "Al Jumayliyah": {
+      "airports": [
+        "Al Jumayliyah International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Al Jumayliyah Branch)",
+        "Al Jumayliyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Jumayliyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Jumayliyah",
+        "Al Jumayliyah National Museum & Arts",
+        "Qatar Cultural Heritage Center in Al Jumayliyah",
+        "Panoramic City Viewpoint - Al Jumayliyah"
+      ]
+    },
+    "Al Khawr": {
+      "airports": [
+        "Al Khawr International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Al Khawr Branch)",
+        "Al Khawr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Khawr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Khawr",
+        "Al Khawr National Museum & Arts",
+        "Qatar Cultural Heritage Center in Al Khawr",
+        "Panoramic City Viewpoint - Al Khawr"
+      ]
+    },
+    "Al Wakrah": {
+      "airports": [
+        "Al Wakrah International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Al Wakrah Branch)",
+        "Al Wakrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Wakrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Wakrah",
+        "Al Wakrah National Museum & Arts",
+        "Qatar Cultural Heritage Center in Al Wakrah",
+        "Panoramic City Viewpoint - Al Wakrah"
+      ]
+    },
+    "Ar Rayyan": {
+      "airports": [
+        "Al Udeid Air Base"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Ar Rayyan Branch)",
+        "Ar Rayyan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Rayyan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Rayyan",
+        "Ar Rayyan National Museum & Arts",
+        "Qatar Cultural Heritage Center in Ar Rayyan",
+        "Panoramic City Viewpoint - Ar Rayyan"
+      ]
+    },
+    "Jarayan al Batinah": {
+      "airports": [
+        "Jarayan al Batinah International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Jarayan al Batinah Branch)",
+        "Jarayan al Batinah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jarayan al Batinah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jarayan al Batinah",
+        "Jarayan al Batinah National Museum & Arts",
+        "Qatar Cultural Heritage Center in Jarayan al Batinah",
+        "Panoramic City Viewpoint - Jarayan al Batinah"
+      ]
+    },
+    "Madinat ash Shamal": {
+      "airports": [
+        "Madinat ash Shamal International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Madinat ash Shamal Branch)",
+        "Madinat ash Shamal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madinat ash Shamal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madinat ash Shamal",
+        "Madinat ash Shamal National Museum & Arts",
+        "Qatar Cultural Heritage Center in Madinat ash Shamal",
+        "Panoramic City Viewpoint - Madinat ash Shamal"
+      ]
+    },
+    "Umm Sa'id": {
+      "airports": [
+        "Umm Sa'id International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Umm Sa'id Branch)",
+        "Umm Sa'id Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umm Sa'id"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umm Sa'id",
+        "Umm Sa'id National Museum & Arts",
+        "Qatar Cultural Heritage Center in Umm Sa'id",
+        "Panoramic City Viewpoint - Umm Sa'id"
+      ]
+    },
+    "Umm Salal": {
+      "airports": [
+        "Umm Salal International Airport"
+      ],
+      "borders": [
+        "Qatar Outbound Terminal (Umm Salal Branch)",
+        "Umm Salal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Umm Salal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Umm Salal",
+        "Umm Salal National Museum & Arts",
+        "Qatar Cultural Heritage Center in Umm Salal",
+        "Panoramic City Viewpoint - Umm Salal"
+      ]
+    }
+  }
+}

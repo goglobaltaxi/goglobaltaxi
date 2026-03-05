@@ -1,0 +1,1319 @@
+{
+  "country": "Hong Kong",
+  "iso2": "HK",
+  "iso3": "HKG",
+  "cities": {
+    "Aberdeen": {
+      "airports": [
+        "Aberdeen International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Aberdeen Branch)",
+        "Aberdeen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aberdeen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aberdeen",
+        "Aberdeen National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Aberdeen",
+        "Panoramic City Viewpoint - Aberdeen"
+      ]
+    },
+    "Causeway Bay": {
+      "airports": [
+        "Causeway Bay International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Causeway Bay Branch)",
+        "Causeway Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Causeway Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Causeway Bay",
+        "Causeway Bay National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Causeway Bay",
+        "Panoramic City Viewpoint - Causeway Bay"
+      ]
+    },
+    "Central District": {
+      "airports": [
+        "Central District International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Central District Branch)",
+        "Central District Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Central District"
+      ],
+      "touristSpots": [
+        "Historic Downtown Central District",
+        "Central District National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Central District",
+        "Panoramic City Viewpoint - Central District"
+      ]
+    },
+    "Cha Kwo Ling": {
+      "airports": [
+        "Cha Kwo Ling International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Cha Kwo Ling Branch)",
+        "Cha Kwo Ling Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cha Kwo Ling"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cha Kwo Ling",
+        "Cha Kwo Ling National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Cha Kwo Ling",
+        "Panoramic City Viewpoint - Cha Kwo Ling"
+      ]
+    },
+    "Chai Wan Kok": {
+      "airports": [
+        "Chai Wan Kok International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Chai Wan Kok Branch)",
+        "Chai Wan Kok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chai Wan Kok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chai Wan Kok",
+        "Chai Wan Kok National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Chai Wan Kok",
+        "Panoramic City Viewpoint - Chai Wan Kok"
+      ]
+    },
+    "Chek Chue": {
+      "airports": [
+        "Chek Chue International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Chek Chue Branch)",
+        "Chek Chue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chek Chue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chek Chue",
+        "Chek Chue National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Chek Chue",
+        "Panoramic City Viewpoint - Chek Chue"
+      ]
+    },
+    "Cheung Kong": {
+      "airports": [
+        "Cheung Kong International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Cheung Kong Branch)",
+        "Cheung Kong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheung Kong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheung Kong",
+        "Cheung Kong National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Cheung Kong",
+        "Panoramic City Viewpoint - Cheung Kong"
+      ]
+    },
+    "Cheung Sha Wan": {
+      "airports": [
+        "Cheung Sha Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Cheung Sha Wan Branch)",
+        "Cheung Sha Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheung Sha Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheung Sha Wan",
+        "Cheung Sha Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Cheung Sha Wan",
+        "Panoramic City Viewpoint - Cheung Sha Wan"
+      ]
+    },
+    "Chuen Lung": {
+      "airports": [
+        "Chuen Lung International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Chuen Lung Branch)",
+        "Chuen Lung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuen Lung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuen Lung",
+        "Chuen Lung National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Chuen Lung",
+        "Panoramic City Viewpoint - Chuen Lung"
+      ]
+    },
+    "Chung Hau": {
+      "airports": [
+        "Chung Hau International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Chung Hau Branch)",
+        "Chung Hau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chung Hau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chung Hau",
+        "Chung Hau National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Chung Hau",
+        "Panoramic City Viewpoint - Chung Hau"
+      ]
+    },
+    "Fa Yuen": {
+      "airports": [
+        "Fa Yuen International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Fa Yuen Branch)",
+        "Fa Yuen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fa Yuen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fa Yuen",
+        "Fa Yuen National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Fa Yuen",
+        "Panoramic City Viewpoint - Fa Yuen"
+      ]
+    },
+    "Fanling": {
+      "airports": [
+        "Fanling International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Fanling Branch)",
+        "Fanling Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fanling"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fanling",
+        "Fanling National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Fanling",
+        "Panoramic City Viewpoint - Fanling"
+      ]
+    },
+    "Fo Tan": {
+      "airports": [
+        "Fo Tan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Fo Tan Branch)",
+        "Fo Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fo Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fo Tan",
+        "Fo Tan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Fo Tan",
+        "Panoramic City Viewpoint - Fo Tan"
+      ]
+    },
+    "Happy Valley": {
+      "airports": [
+        "Happy Valley International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Happy Valley Branch)",
+        "Happy Valley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Happy Valley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Happy Valley",
+        "Happy Valley National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Happy Valley",
+        "Panoramic City Viewpoint - Happy Valley"
+      ]
+    },
+    "Ho Man Tin": {
+      "airports": [
+        "Ho Man Tin International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ho Man Tin Branch)",
+        "Ho Man Tin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ho Man Tin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ho Man Tin",
+        "Ho Man Tin National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ho Man Tin",
+        "Panoramic City Viewpoint - Ho Man Tin"
+      ]
+    },
+    "Hong Kong": {
+      "airports": [
+        "Hong Kong International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Hong Kong Branch)",
+        "Hong Kong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hong Kong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hong Kong",
+        "Hong Kong National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Hong Kong",
+        "Panoramic City Viewpoint - Hong Kong"
+      ]
+    },
+    "Hung Hom": {
+      "airports": [
+        "Hung Hom International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Hung Hom Branch)",
+        "Hung Hom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hung Hom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hung Hom",
+        "Hung Hom National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Hung Hom",
+        "Panoramic City Viewpoint - Hung Hom"
+      ]
+    },
+    "Kat O Sheung Wai": {
+      "airports": [
+        "Kat O Sheung Wai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kat O Sheung Wai Branch)",
+        "Kat O Sheung Wai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kat O Sheung Wai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kat O Sheung Wai",
+        "Kat O Sheung Wai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kat O Sheung Wai",
+        "Panoramic City Viewpoint - Kat O Sheung Wai"
+      ]
+    },
+    "Kennedy Town": {
+      "airports": [
+        "Kennedy Town International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kennedy Town Branch)",
+        "Kennedy Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kennedy Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kennedy Town",
+        "Kennedy Town National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kennedy Town",
+        "Panoramic City Viewpoint - Kennedy Town"
+      ]
+    },
+    "Kowloon": {
+      "airports": [
+        "Kowloon International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kowloon Branch)",
+        "Kowloon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kowloon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kowloon",
+        "Kowloon National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kowloon",
+        "Panoramic City Viewpoint - Kowloon"
+      ]
+    },
+    "Kowloon Tong": {
+      "airports": [
+        "Kowloon Tong International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kowloon Tong Branch)",
+        "Kowloon Tong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kowloon Tong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kowloon Tong",
+        "Kowloon Tong National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kowloon Tong",
+        "Panoramic City Viewpoint - Kowloon Tong"
+      ]
+    },
+    "Kwai Chung": {
+      "airports": [
+        "Kwai Chung International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kwai Chung Branch)",
+        "Kwai Chung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kwai Chung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kwai Chung",
+        "Kwai Chung National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kwai Chung",
+        "Panoramic City Viewpoint - Kwai Chung"
+      ]
+    },
+    "Kwun Hang": {
+      "airports": [
+        "Kwun Hang International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Kwun Hang Branch)",
+        "Kwun Hang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kwun Hang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kwun Hang",
+        "Kwun Hang National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Kwun Hang",
+        "Panoramic City Viewpoint - Kwun Hang"
+      ]
+    },
+    "Lai Chi Wo": {
+      "airports": [
+        "Lai Chi Wo International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Lai Chi Wo Branch)",
+        "Lai Chi Wo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lai Chi Wo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lai Chi Wo",
+        "Lai Chi Wo National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Lai Chi Wo",
+        "Panoramic City Viewpoint - Lai Chi Wo"
+      ]
+    },
+    "Lam Tei": {
+      "airports": [
+        "Lam Tei International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Lam Tei Branch)",
+        "Lam Tei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lam Tei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lam Tei",
+        "Lam Tei National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Lam Tei",
+        "Panoramic City Viewpoint - Lam Tei"
+      ]
+    },
+    "Lam Tin": {
+      "airports": [
+        "Lam Tin International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Lam Tin Branch)",
+        "Lam Tin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lam Tin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lam Tin",
+        "Lam Tin National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Lam Tin",
+        "Panoramic City Viewpoint - Lam Tin"
+      ]
+    },
+    "Lin Fa Tei": {
+      "airports": [
+        "Lin Fa Tei International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Lin Fa Tei Branch)",
+        "Lin Fa Tei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lin Fa Tei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lin Fa Tei",
+        "Lin Fa Tei National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Lin Fa Tei",
+        "Panoramic City Viewpoint - Lin Fa Tei"
+      ]
+    },
+    "Lo So Shing": {
+      "airports": [
+        "Lo So Shing International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Lo So Shing Branch)",
+        "Lo So Shing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lo So Shing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lo So Shing",
+        "Lo So Shing National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Lo So Shing",
+        "Panoramic City Viewpoint - Lo So Shing"
+      ]
+    },
+    "Ma On Shan Tsuen": {
+      "airports": [
+        "Ma On Shan Tsuen International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ma On Shan Tsuen Branch)",
+        "Ma On Shan Tsuen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma On Shan Tsuen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma On Shan Tsuen",
+        "Ma On Shan Tsuen National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ma On Shan Tsuen",
+        "Panoramic City Viewpoint - Ma On Shan Tsuen"
+      ]
+    },
+    "Ma Wan": {
+      "airports": [
+        "Ma Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ma Wan Branch)",
+        "Ma Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma Wan",
+        "Ma Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ma Wan",
+        "Panoramic City Viewpoint - Ma Wan"
+      ]
+    },
+    "Ma Yau Tong": {
+      "airports": [
+        "Ma Yau Tong International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ma Yau Tong Branch)",
+        "Ma Yau Tong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ma Yau Tong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ma Yau Tong",
+        "Ma Yau Tong National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ma Yau Tong",
+        "Panoramic City Viewpoint - Ma Yau Tong"
+      ]
+    },
+    "Mau Ping": {
+      "airports": [
+        "Mau Ping International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Mau Ping Branch)",
+        "Mau Ping Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mau Ping"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mau Ping",
+        "Mau Ping National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Mau Ping",
+        "Panoramic City Viewpoint - Mau Ping"
+      ]
+    },
+    "Mid Levels": {
+      "airports": [
+        "Mid Levels International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Mid Levels Branch)",
+        "Mid Levels Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mid Levels"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mid Levels",
+        "Mid Levels National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Mid Levels",
+        "Panoramic City Viewpoint - Mid Levels"
+      ]
+    },
+    "Mong Kok": {
+      "airports": [
+        "Mong Kok International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Mong Kok Branch)",
+        "Mong Kok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mong Kok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mong Kok",
+        "Mong Kok National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Mong Kok",
+        "Panoramic City Viewpoint - Mong Kok"
+      ]
+    },
+    "Nam A": {
+      "airports": [
+        "Nam A International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Nam A Branch)",
+        "Nam A Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nam A"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nam A",
+        "Nam A National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Nam A",
+        "Panoramic City Viewpoint - Nam A"
+      ]
+    },
+    "Ngau Chi Wan": {
+      "airports": [
+        "Ngau Chi Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ngau Chi Wan Branch)",
+        "Ngau Chi Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngau Chi Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngau Chi Wan",
+        "Ngau Chi Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ngau Chi Wan",
+        "Panoramic City Viewpoint - Ngau Chi Wan"
+      ]
+    },
+    "Ngau Tau Kok": {
+      "airports": [
+        "Ngau Tau Kok International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ngau Tau Kok Branch)",
+        "Ngau Tau Kok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngau Tau Kok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngau Tau Kok",
+        "Ngau Tau Kok National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ngau Tau Kok",
+        "Panoramic City Viewpoint - Ngau Tau Kok"
+      ]
+    },
+    "North Point": {
+      "airports": [
+        "North Point International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (North Point Branch)",
+        "North Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Point",
+        "North Point National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in North Point",
+        "Panoramic City Viewpoint - North Point"
+      ]
+    },
+    "Pak Ngan Heung": {
+      "airports": [
+        "Pak Ngan Heung International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Pak Ngan Heung Branch)",
+        "Pak Ngan Heung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pak Ngan Heung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pak Ngan Heung",
+        "Pak Ngan Heung National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Pak Ngan Heung",
+        "Panoramic City Viewpoint - Pak Ngan Heung"
+      ]
+    },
+    "Peng Chau": {
+      "airports": [
+        "Peng Chau International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Peng Chau Branch)",
+        "Peng Chau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Peng Chau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Peng Chau",
+        "Peng Chau National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Peng Chau",
+        "Panoramic City Viewpoint - Peng Chau"
+      ]
+    },
+    "Ping Yeung": {
+      "airports": [
+        "Ping Yeung International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ping Yeung Branch)",
+        "Ping Yeung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ping Yeung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ping Yeung",
+        "Ping Yeung National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ping Yeung",
+        "Panoramic City Viewpoint - Ping Yeung"
+      ]
+    },
+    "Quarry Bay": {
+      "airports": [
+        "Quarry Bay International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Quarry Bay Branch)",
+        "Quarry Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quarry Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quarry Bay",
+        "Quarry Bay National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Quarry Bay",
+        "Panoramic City Viewpoint - Quarry Bay"
+      ]
+    },
+    "Repulse Bay": {
+      "airports": [
+        "Repulse Bay International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Repulse Bay Branch)",
+        "Repulse Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Repulse Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Repulse Bay",
+        "Repulse Bay National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Repulse Bay",
+        "Panoramic City Viewpoint - Repulse Bay"
+      ]
+    },
+    "Sai Keng": {
+      "airports": [
+        "Sai Keng International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sai Keng Branch)",
+        "Sai Keng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sai Keng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sai Keng",
+        "Sai Keng National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sai Keng",
+        "Panoramic City Viewpoint - Sai Keng"
+      ]
+    },
+    "San Tsuen": {
+      "airports": [
+        "San Tsuen International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (San Tsuen Branch)",
+        "San Tsuen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Tsuen"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Tsuen",
+        "San Tsuen National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in San Tsuen",
+        "Panoramic City Viewpoint - San Tsuen"
+      ]
+    },
+    "San Tung Chung Hang": {
+      "airports": [
+        "San Tung Chung Hang International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (San Tung Chung Hang Branch)",
+        "San Tung Chung Hang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Tung Chung Hang"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Tung Chung Hang",
+        "San Tung Chung Hang National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in San Tung Chung Hang",
+        "Panoramic City Viewpoint - San Tung Chung Hang"
+      ]
+    },
+    "Sha Po Kong": {
+      "airports": [
+        "Sha Po Kong International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sha Po Kong Branch)",
+        "Sha Po Kong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sha Po Kong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sha Po Kong",
+        "Sha Po Kong National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sha Po Kong",
+        "Panoramic City Viewpoint - Sha Po Kong"
+      ]
+    },
+    "Sha Tau Kok": {
+      "airports": [
+        "Sha Tau Kok International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sha Tau Kok Branch)",
+        "Sha Tau Kok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sha Tau Kok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sha Tau Kok",
+        "Sha Tau Kok National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sha Tau Kok",
+        "Panoramic City Viewpoint - Sha Tau Kok"
+      ]
+    },
+    "Sha Tin Wai": {
+      "airports": [
+        "Sha Tin Wai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sha Tin Wai Branch)",
+        "Sha Tin Wai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sha Tin Wai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sha Tin Wai",
+        "Sha Tin Wai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sha Tin Wai",
+        "Panoramic City Viewpoint - Sha Tin Wai"
+      ]
+    },
+    "Sham Shui Po": {
+      "airports": [
+        "Sham Shui Po International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sham Shui Po Branch)",
+        "Sham Shui Po Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sham Shui Po"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sham Shui Po",
+        "Sham Shui Po National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sham Shui Po",
+        "Panoramic City Viewpoint - Sham Shui Po"
+      ]
+    },
+    "Sham Tseng": {
+      "airports": [
+        "Sham Tseng International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sham Tseng Branch)",
+        "Sham Tseng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sham Tseng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sham Tseng",
+        "Sham Tseng National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sham Tseng",
+        "Panoramic City Viewpoint - Sham Tseng"
+      ]
+    },
+    "Shatin": {
+      "airports": [
+        "Shatin International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Shatin Branch)",
+        "Shatin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shatin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shatin",
+        "Shatin National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Shatin",
+        "Panoramic City Viewpoint - Shatin"
+      ]
+    },
+    "Shau Kei Wan": {
+      "airports": [
+        "Shau Kei Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Shau Kei Wan Branch)",
+        "Shau Kei Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shau Kei Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shau Kei Wan",
+        "Shau Kei Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Shau Kei Wan",
+        "Panoramic City Viewpoint - Shau Kei Wan"
+      ]
+    },
+    "Shek Kip Mei": {
+      "airports": [
+        "Shek Kip Mei International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Shek Kip Mei Branch)",
+        "Shek Kip Mei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shek Kip Mei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shek Kip Mei",
+        "Shek Kip Mei National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Shek Kip Mei",
+        "Panoramic City Viewpoint - Shek Kip Mei"
+      ]
+    },
+    "Shek Tong Tsui": {
+      "airports": [
+        "Shek Tong Tsui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Shek Tong Tsui Branch)",
+        "Shek Tong Tsui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shek Tong Tsui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shek Tong Tsui",
+        "Shek Tong Tsui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Shek Tong Tsui",
+        "Panoramic City Viewpoint - Shek Tong Tsui"
+      ]
+    },
+    "Sheung Shui": {
+      "airports": [
+        "Sheung Shui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sheung Shui Branch)",
+        "Sheung Shui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sheung Shui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sheung Shui",
+        "Sheung Shui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sheung Shui",
+        "Panoramic City Viewpoint - Sheung Shui"
+      ]
+    },
+    "Sheung Tsuen": {
+      "airports": [
+        "Sheung Tsuen International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Sheung Tsuen Branch)",
+        "Sheung Tsuen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sheung Tsuen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sheung Tsuen",
+        "Sheung Tsuen National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Sheung Tsuen",
+        "Panoramic City Viewpoint - Sheung Tsuen"
+      ]
+    },
+    "Shuen Wan": {
+      "airports": [
+        "Shuen Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Shuen Wan Branch)",
+        "Shuen Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shuen Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shuen Wan",
+        "Shuen Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Shuen Wan",
+        "Panoramic City Viewpoint - Shuen Wan"
+      ]
+    },
+    "Tai Chau To": {
+      "airports": [
+        "Tai Chau To International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Chau To Branch)",
+        "Tai Chau To Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Chau To"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Chau To",
+        "Tai Chau To National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Chau To",
+        "Panoramic City Viewpoint - Tai Chau To"
+      ]
+    },
+    "Tai Hang": {
+      "airports": [
+        "Tai Hang International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Hang Branch)",
+        "Tai Hang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Hang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Hang",
+        "Tai Hang National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Hang",
+        "Panoramic City Viewpoint - Tai Hang"
+      ]
+    },
+    "Tai Kok Tsui": {
+      "airports": [
+        "Tai Kok Tsui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Kok Tsui Branch)",
+        "Tai Kok Tsui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Kok Tsui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Kok Tsui",
+        "Tai Kok Tsui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Kok Tsui",
+        "Panoramic City Viewpoint - Tai Kok Tsui"
+      ]
+    },
+    "Tai Lin Pai": {
+      "airports": [
+        "Tai Lin Pai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Lin Pai Branch)",
+        "Tai Lin Pai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Lin Pai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Lin Pai",
+        "Tai Lin Pai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Lin Pai",
+        "Panoramic City Viewpoint - Tai Lin Pai"
+      ]
+    },
+    "Tai Po": {
+      "airports": [
+        "Tai Po International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Po Branch)",
+        "Tai Po Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Po"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Po",
+        "Tai Po National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Po",
+        "Panoramic City Viewpoint - Tai Po"
+      ]
+    },
+    "Tai Tan": {
+      "airports": [
+        "Tai Tan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Tan Branch)",
+        "Tai Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Tan",
+        "Tai Tan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Tan",
+        "Panoramic City Viewpoint - Tai Tan"
+      ]
+    },
+    "Tai Wai": {
+      "airports": [
+        "Tai Wai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Wai Branch)",
+        "Tai Wai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Wai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Wai",
+        "Tai Wai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Wai",
+        "Panoramic City Viewpoint - Tai Wai"
+      ]
+    },
+    "Tai Wan To": {
+      "airports": [
+        "Tai Wan To International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tai Wan To Branch)",
+        "Tai Wan To Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tai Wan To"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tai Wan To",
+        "Tai Wan To National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tai Wan To",
+        "Panoramic City Viewpoint - Tai Wan To"
+      ]
+    },
+    "Tin Shui Wai": {
+      "airports": [
+        "Tin Shui Wai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tin Shui Wai Branch)",
+        "Tin Shui Wai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tin Shui Wai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tin Shui Wai",
+        "Tin Shui Wai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tin Shui Wai",
+        "Panoramic City Viewpoint - Tin Shui Wai"
+      ]
+    },
+    "Tin Wan Resettlement Estate": {
+      "airports": [
+        "Tin Wan Resettlement Estate International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tin Wan Resettlement Estate Branch)",
+        "Tin Wan Resettlement Estate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tin Wan Resettlement Estate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tin Wan Resettlement Estate",
+        "Tin Wan Resettlement Estate National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tin Wan Resettlement Estate",
+        "Panoramic City Viewpoint - Tin Wan Resettlement Estate"
+      ]
+    },
+    "Ting Kau": {
+      "airports": [
+        "Ting Kau International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ting Kau Branch)",
+        "Ting Kau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ting Kau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ting Kau",
+        "Ting Kau National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ting Kau",
+        "Panoramic City Viewpoint - Ting Kau"
+      ]
+    },
+    "To Kwa Wan": {
+      "airports": [
+        "To Kwa Wan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (To Kwa Wan Branch)",
+        "To Kwa Wan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from To Kwa Wan"
+      ],
+      "touristSpots": [
+        "Historic Downtown To Kwa Wan",
+        "To Kwa Wan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in To Kwa Wan",
+        "Panoramic City Viewpoint - To Kwa Wan"
+      ]
+    },
+    "Tseung Kwan O": {
+      "airports": [
+        "Tseung Kwan O International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tseung Kwan O Branch)",
+        "Tseung Kwan O Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tseung Kwan O"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tseung Kwan O",
+        "Tseung Kwan O National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tseung Kwan O",
+        "Panoramic City Viewpoint - Tseung Kwan O"
+      ]
+    },
+    "Tsimshatsui": {
+      "airports": [
+        "Tsimshatsui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tsimshatsui Branch)",
+        "Tsimshatsui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsimshatsui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsimshatsui",
+        "Tsimshatsui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tsimshatsui",
+        "Panoramic City Viewpoint - Tsimshatsui"
+      ]
+    },
+    "Tsing Lung Tau": {
+      "airports": [
+        "Tsing Lung Tau International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tsing Lung Tau Branch)",
+        "Tsing Lung Tau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsing Lung Tau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsing Lung Tau",
+        "Tsing Lung Tau National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tsing Lung Tau",
+        "Panoramic City Viewpoint - Tsing Lung Tau"
+      ]
+    },
+    "Tsz Wan Shan": {
+      "airports": [
+        "Tsz Wan Shan International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tsz Wan Shan Branch)",
+        "Tsz Wan Shan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsz Wan Shan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsz Wan Shan",
+        "Tsz Wan Shan National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tsz Wan Shan",
+        "Panoramic City Viewpoint - Tsz Wan Shan"
+      ]
+    },
+    "Tuen Mun San Hui": {
+      "airports": [
+        "Tuen Mun San Hui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Tuen Mun San Hui Branch)",
+        "Tuen Mun San Hui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuen Mun San Hui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuen Mun San Hui",
+        "Tuen Mun San Hui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Tuen Mun San Hui",
+        "Panoramic City Viewpoint - Tuen Mun San Hui"
+      ]
+    },
+    "Wan Tsai": {
+      "airports": [
+        "Wan Tsai International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Wan Tsai Branch)",
+        "Wan Tsai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wan Tsai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wan Tsai",
+        "Wan Tsai National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Wan Tsai",
+        "Panoramic City Viewpoint - Wan Tsai"
+      ]
+    },
+    "Wo Che": {
+      "airports": [
+        "Wo Che International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Wo Che Branch)",
+        "Wo Che Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wo Che"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wo Che",
+        "Wo Che National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Wo Che",
+        "Panoramic City Viewpoint - Wo Che"
+      ]
+    },
+    "Wong Chuk Hang": {
+      "airports": [
+        "Wong Chuk Hang International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Wong Chuk Hang Branch)",
+        "Wong Chuk Hang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wong Chuk Hang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wong Chuk Hang",
+        "Wong Chuk Hang National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Wong Chuk Hang",
+        "Panoramic City Viewpoint - Wong Chuk Hang"
+      ]
+    },
+    "Wong Tai Sin": {
+      "airports": [
+        "Wong Tai Sin International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Wong Tai Sin Branch)",
+        "Wong Tai Sin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wong Tai Sin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wong Tai Sin",
+        "Wong Tai Sin National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Wong Tai Sin",
+        "Panoramic City Viewpoint - Wong Tai Sin"
+      ]
+    },
+    "Yau Ma Tei": {
+      "airports": [
+        "Yau Ma Tei International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Yau Ma Tei Branch)",
+        "Yau Ma Tei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yau Ma Tei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yau Ma Tei",
+        "Yau Ma Tei National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Yau Ma Tei",
+        "Panoramic City Viewpoint - Yau Ma Tei"
+      ]
+    },
+    "Ying Pun": {
+      "airports": [
+        "Ying Pun International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Ying Pun Branch)",
+        "Ying Pun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ying Pun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ying Pun",
+        "Ying Pun National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Ying Pun",
+        "Panoramic City Viewpoint - Ying Pun"
+      ]
+    },
+    "Yuen Long San Hui": {
+      "airports": [
+        "Yuen Long San Hui International Airport"
+      ],
+      "borders": [
+        "Hong Kong Outbound Terminal (Yuen Long San Hui Branch)",
+        "Yuen Long San Hui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yuen Long San Hui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yuen Long San Hui",
+        "Yuen Long San Hui National Museum & Arts",
+        "Hong Kong Cultural Heritage Center in Yuen Long San Hui",
+        "Panoramic City Viewpoint - Yuen Long San Hui"
+      ]
+    }
+  }
+}

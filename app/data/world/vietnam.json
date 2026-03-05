@@ -1,0 +1,1800 @@
+{
+  "country": "Vietnam",
+  "iso2": "VN",
+  "iso3": "VNM",
+  "cities": {
+    "An Dinh": {
+      "airports": [
+        "An Dinh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (An Dinh Branch)",
+        "An Dinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from An Dinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown An Dinh",
+        "An Dinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in An Dinh",
+        "Panoramic City Viewpoint - An Dinh"
+      ]
+    },
+    "An Giang": {
+      "airports": [
+        "An Giang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (An Giang Branch)",
+        "An Giang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from An Giang"
+      ],
+      "touristSpots": [
+        "Historic Downtown An Giang",
+        "An Giang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in An Giang",
+        "Panoramic City Viewpoint - An Giang"
+      ]
+    },
+    "An Nhon": {
+      "airports": [
+        "An Nhon International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (An Nhon Branch)",
+        "An Nhon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from An Nhon"
+      ],
+      "touristSpots": [
+        "Historic Downtown An Nhon",
+        "An Nhon National Museum & Arts",
+        "Vietnam Cultural Heritage Center in An Nhon",
+        "Panoramic City Viewpoint - An Nhon"
+      ]
+    },
+    "An Tam": {
+      "airports": [
+        "An Tam International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (An Tam Branch)",
+        "An Tam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from An Tam"
+      ],
+      "touristSpots": [
+        "Historic Downtown An Tam",
+        "An Tam National Museum & Arts",
+        "Vietnam Cultural Heritage Center in An Tam",
+        "Panoramic City Viewpoint - An Tam"
+      ]
+    },
+    "An Thanh": {
+      "airports": [
+        "An Thanh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (An Thanh Branch)",
+        "An Thanh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from An Thanh"
+      ],
+      "touristSpots": [
+        "Historic Downtown An Thanh",
+        "An Thanh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in An Thanh",
+        "Panoramic City Viewpoint - An Thanh"
+      ]
+    },
+    "Ap Sai Gon": {
+      "airports": [
+        "Ap Sai Gon International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ap Sai Gon Branch)",
+        "Ap Sai Gon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ap Sai Gon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ap Sai Gon",
+        "Ap Sai Gon National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ap Sai Gon",
+        "Panoramic City Viewpoint - Ap Sai Gon"
+      ]
+    },
+    "Ap Trung": {
+      "airports": [
+        "Ap Trung International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ap Trung Branch)",
+        "Ap Trung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ap Trung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ap Trung",
+        "Ap Trung National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ap Trung",
+        "Panoramic City Viewpoint - Ap Trung"
+      ]
+    },
+    "Bac Giang": {
+      "airports": [
+        "Bac Giang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bac Giang Branch)",
+        "Bac Giang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bac Giang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bac Giang",
+        "Bac Giang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bac Giang",
+        "Panoramic City Viewpoint - Bac Giang"
+      ]
+    },
+    "Bac Kan": {
+      "airports": [
+        "Bac Kan International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bac Kan Branch)",
+        "Bac Kan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bac Kan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bac Kan",
+        "Bac Kan National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bac Kan",
+        "Panoramic City Viewpoint - Bac Kan"
+      ]
+    },
+    "Bac Ninh": {
+      "airports": [
+        "Bac Ninh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bac Ninh Branch)",
+        "Bac Ninh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bac Ninh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bac Ninh",
+        "Bac Ninh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bac Ninh",
+        "Panoramic City Viewpoint - Bac Ninh"
+      ]
+    },
+    "Bach Ma": {
+      "airports": [
+        "Bach Ma International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bach Ma Branch)",
+        "Bach Ma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bach Ma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bach Ma",
+        "Bach Ma National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bach Ma",
+        "Panoramic City Viewpoint - Bach Ma"
+      ]
+    },
+    "Bang": {
+      "airports": [
+        "Bang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bang Branch)",
+        "Bang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bang",
+        "Bang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bang",
+        "Panoramic City Viewpoint - Bang"
+      ]
+    },
+    "Ben Nghe": {
+      "airports": [
+        "Ben Nghe International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ben Nghe Branch)",
+        "Ben Nghe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ben Nghe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ben Nghe",
+        "Ben Nghe National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ben Nghe",
+        "Panoramic City Viewpoint - Ben Nghe"
+      ]
+    },
+    "Ben Than": {
+      "airports": [
+        "Ben Than International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ben Than Branch)",
+        "Ben Than Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ben Than"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ben Than",
+        "Ben Than National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ben Than",
+        "Panoramic City Viewpoint - Ben Than"
+      ]
+    },
+    "Bien Hoa": {
+      "airports": [
+        "Bien Hoa International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Bien Hoa Branch)",
+        "Bien Hoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bien Hoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bien Hoa",
+        "Bien Hoa National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Bien Hoa",
+        "Panoramic City Viewpoint - Bien Hoa"
+      ]
+    },
+    "Binh Phuoc": {
+      "airports": [
+        "Binh Phuoc International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Binh Phuoc Branch)",
+        "Binh Phuoc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binh Phuoc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binh Phuoc",
+        "Binh Phuoc National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Binh Phuoc",
+        "Panoramic City Viewpoint - Binh Phuoc"
+      ]
+    },
+    "Binh Thanh": {
+      "airports": [
+        "Binh Thanh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Binh Thanh Branch)",
+        "Binh Thanh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binh Thanh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binh Thanh",
+        "Binh Thanh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Binh Thanh",
+        "Panoramic City Viewpoint - Binh Thanh"
+      ]
+    },
+    "Binh Thoai": {
+      "airports": [
+        "Binh Thoai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Binh Thoai Branch)",
+        "Binh Thoai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Binh Thoai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Binh Thoai",
+        "Binh Thoai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Binh Thoai",
+        "Panoramic City Viewpoint - Binh Thoai"
+      ]
+    },
+    "Buon Ma Thuot": {
+      "airports": [
+        "Buon Ma Thuot Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Buon Ma Thuot Branch)",
+        "Buon Ma Thuot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buon Ma Thuot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buon Ma Thuot",
+        "Buon Ma Thuot National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Buon Ma Thuot",
+        "Panoramic City Viewpoint - Buon Ma Thuot"
+      ]
+    },
+    "Ca Mau": {
+      "airports": [
+        "Ca Mau International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ca Mau Branch)",
+        "Ca Mau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ca Mau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ca Mau",
+        "Ca Mau National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ca Mau",
+        "Panoramic City Viewpoint - Ca Mau"
+      ]
+    },
+    "Cam Pha": {
+      "airports": [
+        "Cam Pha International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Cam Pha Branch)",
+        "Cam Pha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cam Pha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cam Pha",
+        "Cam Pha National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Cam Pha",
+        "Panoramic City Viewpoint - Cam Pha"
+      ]
+    },
+    "Can Tho": {
+      "airports": [
+        "Can Tho International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Can Tho Branch)",
+        "Can Tho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Can Tho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Can Tho",
+        "Can Tho National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Can Tho",
+        "Panoramic City Viewpoint - Can Tho"
+      ]
+    },
+    "Cho Ha": {
+      "airports": [
+        "Cho Ha International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Cho Ha Branch)",
+        "Cho Ha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cho Ha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cho Ha",
+        "Cho Ha National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Cho Ha",
+        "Panoramic City Viewpoint - Cho Ha"
+      ]
+    },
+    "Chuong Duong": {
+      "airports": [
+        "Chuong Duong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Chuong Duong Branch)",
+        "Chuong Duong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuong Duong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuong Duong",
+        "Chuong Duong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Chuong Duong",
+        "Panoramic City Viewpoint - Chuong Duong"
+      ]
+    },
+    "Co Giang": {
+      "airports": [
+        "Co Giang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Co Giang Branch)",
+        "Co Giang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Co Giang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Co Giang",
+        "Co Giang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Co Giang",
+        "Panoramic City Viewpoint - Co Giang"
+      ]
+    },
+    "Da Lat": {
+      "airports": [
+        "Lien Khuong Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Da Lat Branch)",
+        "Da Lat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Da Lat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Da Lat",
+        "Da Lat National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Da Lat",
+        "Panoramic City Viewpoint - Da Lat"
+      ]
+    },
+    "Da Nang": {
+      "airports": [
+        "Da Nang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Da Nang Branch)",
+        "Da Nang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Da Nang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Da Nang",
+        "Da Nang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Da Nang",
+        "Panoramic City Viewpoint - Da Nang"
+      ]
+    },
+    "Dac Loc": {
+      "airports": [
+        "Dac Loc International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dac Loc Branch)",
+        "Dac Loc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dac Loc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dac Loc",
+        "Dac Loc National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dac Loc",
+        "Panoramic City Viewpoint - Dac Loc"
+      ]
+    },
+    "Di An": {
+      "airports": [
+        "Di An International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Di An Branch)",
+        "Di An Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Di An"
+      ],
+      "touristSpots": [
+        "Historic Downtown Di An",
+        "Di An National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Di An",
+        "Panoramic City Viewpoint - Di An"
+      ]
+    },
+    "Dien Bien Phu": {
+      "airports": [
+        "Dien Bien Phu Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dien Bien Phu Branch)",
+        "Dien Bien Phu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dien Bien Phu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dien Bien Phu",
+        "Dien Bien Phu National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dien Bien Phu",
+        "Panoramic City Viewpoint - Dien Bien Phu"
+      ]
+    },
+    "Dinh Long": {
+      "airports": [
+        "Dinh Long International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dinh Long Branch)",
+        "Dinh Long Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dinh Long"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dinh Long",
+        "Dinh Long National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dinh Long",
+        "Panoramic City Viewpoint - Dinh Long"
+      ]
+    },
+    "Dong": {
+      "airports": [
+        "Dong Hoi Airport",
+        "Dong Tac Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dong Branch)",
+        "Dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dong",
+        "Dong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dong",
+        "Panoramic City Viewpoint - Dong"
+      ]
+    },
+    "Dong Nai": {
+      "airports": [
+        "Dong Nai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dong Nai Branch)",
+        "Dong Nai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dong Nai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dong Nai",
+        "Dong Nai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dong Nai",
+        "Panoramic City Viewpoint - Dong Nai"
+      ]
+    },
+    "Dong Thap": {
+      "airports": [
+        "Dong Thap International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Dong Thap Branch)",
+        "Dong Thap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dong Thap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dong Thap",
+        "Dong Thap National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Dong Thap",
+        "Panoramic City Viewpoint - Dong Thap"
+      ]
+    },
+    "Duc Thang": {
+      "airports": [
+        "Duc Thang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Duc Thang Branch)",
+        "Duc Thang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duc Thang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duc Thang",
+        "Duc Thang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Duc Thang",
+        "Panoramic City Viewpoint - Duc Thang"
+      ]
+    },
+    "Giong Ngai": {
+      "airports": [
+        "Giong Ngai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Giong Ngai Branch)",
+        "Giong Ngai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giong Ngai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giong Ngai",
+        "Giong Ngai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Giong Ngai",
+        "Panoramic City Viewpoint - Giong Ngai"
+      ]
+    },
+    "Giong Truong": {
+      "airports": [
+        "Giong Truong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Giong Truong Branch)",
+        "Giong Truong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giong Truong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giong Truong",
+        "Giong Truong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Giong Truong",
+        "Panoramic City Viewpoint - Giong Truong"
+      ]
+    },
+    "Go Vap": {
+      "airports": [
+        "Go Vap International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Go Vap Branch)",
+        "Go Vap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Go Vap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Go Vap",
+        "Go Vap National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Go Vap",
+        "Panoramic City Viewpoint - Go Vap"
+      ]
+    },
+    "Ha Dong": {
+      "airports": [
+        "Ha Dong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ha Dong Branch)",
+        "Ha Dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ha Dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ha Dong",
+        "Ha Dong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ha Dong",
+        "Panoramic City Viewpoint - Ha Dong"
+      ]
+    },
+    "Ha Long": {
+      "airports": [
+        "Ha Long International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ha Long Branch)",
+        "Ha Long Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ha Long"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ha Long",
+        "Ha Long National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ha Long",
+        "Panoramic City Viewpoint - Ha Long"
+      ]
+    },
+    "Ha Nam": {
+      "airports": [
+        "Ha Nam International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ha Nam Branch)",
+        "Ha Nam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ha Nam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ha Nam",
+        "Ha Nam National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ha Nam",
+        "Panoramic City Viewpoint - Ha Nam"
+      ]
+    },
+    "Ha Tinh": {
+      "airports": [
+        "Ha Tinh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ha Tinh Branch)",
+        "Ha Tinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ha Tinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ha Tinh",
+        "Ha Tinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ha Tinh",
+        "Panoramic City Viewpoint - Ha Tinh"
+      ]
+    },
+    "Haiphong": {
+      "airports": [
+        "Haiphong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Haiphong Branch)",
+        "Haiphong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haiphong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haiphong",
+        "Haiphong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Haiphong",
+        "Panoramic City Viewpoint - Haiphong"
+      ]
+    },
+    "Hanoi": {
+      "airports": [
+        "Hanoi International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Hanoi Branch)",
+        "Hanoi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hanoi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hanoi",
+        "Hanoi National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Hanoi",
+        "Panoramic City Viewpoint - Hanoi"
+      ]
+    },
+    "Ho Chi Minh City": {
+      "airports": [
+        "Tan Son Nhat International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Ho Chi Minh City Branch)",
+        "Ho Chi Minh City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ho Chi Minh City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ho Chi Minh City",
+        "Ho Chi Minh City National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Ho Chi Minh City",
+        "Panoramic City Viewpoint - Ho Chi Minh City"
+      ]
+    },
+    "Hoang Mai": {
+      "airports": [
+        "Hoang Mai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Hoang Mai Branch)",
+        "Hoang Mai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hoang Mai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hoang Mai",
+        "Hoang Mai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Hoang Mai",
+        "Panoramic City Viewpoint - Hoang Mai"
+      ]
+    },
+    "Hung Yen": {
+      "airports": [
+        "Hung Yen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Hung Yen Branch)",
+        "Hung Yen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hung Yen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hung Yen",
+        "Hung Yen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Hung Yen",
+        "Panoramic City Viewpoint - Hung Yen"
+      ]
+    },
+    "Huong Tinh": {
+      "airports": [
+        "Huong Tinh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Huong Tinh Branch)",
+        "Huong Tinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Huong Tinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Huong Tinh",
+        "Huong Tinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Huong Tinh",
+        "Panoramic City Viewpoint - Huong Tinh"
+      ]
+    },
+    "Khanh Hoa": {
+      "airports": [
+        "Khanh Hoa International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Khanh Hoa Branch)",
+        "Khanh Hoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khanh Hoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khanh Hoa",
+        "Khanh Hoa National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Khanh Hoa",
+        "Panoramic City Viewpoint - Khanh Hoa"
+      ]
+    },
+    "Kon Tum": {
+      "airports": [
+        "Kon Tum International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Kon Tum Branch)",
+        "Kon Tum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kon Tum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kon Tum",
+        "Kon Tum National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Kon Tum",
+        "Panoramic City Viewpoint - Kon Tum"
+      ]
+    },
+    "Lang Dung": {
+      "airports": [
+        "Lang Dung International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Lang Dung Branch)",
+        "Lang Dung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lang Dung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lang Dung",
+        "Lang Dung National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Lang Dung",
+        "Panoramic City Viewpoint - Lang Dung"
+      ]
+    },
+    "Lang Hong": {
+      "airports": [
+        "Lang Hong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Lang Hong Branch)",
+        "Lang Hong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lang Hong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lang Hong",
+        "Lang Hong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Lang Hong",
+        "Panoramic City Viewpoint - Lang Hong"
+      ]
+    },
+    "Lang Son": {
+      "airports": [
+        "Lang Son International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Lang Son Branch)",
+        "Lang Son Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lang Son"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lang Son",
+        "Lang Son National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Lang Son",
+        "Panoramic City Viewpoint - Lang Son"
+      ]
+    },
+    "Lao Cai": {
+      "airports": [
+        "Lao Cai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Lao Cai Branch)",
+        "Lao Cai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lao Cai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lao Cai",
+        "Lao Cai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Lao Cai",
+        "Panoramic City Viewpoint - Lao Cai"
+      ]
+    },
+    "Le Loi": {
+      "airports": [
+        "Le Loi International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Le Loi Branch)",
+        "Le Loi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Loi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Loi",
+        "Le Loi National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Le Loi",
+        "Panoramic City Viewpoint - Le Loi"
+      ]
+    },
+    "Long An": {
+      "airports": [
+        "Long An International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Long An Branch)",
+        "Long An Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Long An"
+      ],
+      "touristSpots": [
+        "Historic Downtown Long An",
+        "Long An National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Long An",
+        "Panoramic City Viewpoint - Long An"
+      ]
+    },
+    "Long Tan": {
+      "airports": [
+        "Long Tan International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Long Tan Branch)",
+        "Long Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Long Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Long Tan",
+        "Long Tan National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Long Tan",
+        "Panoramic City Viewpoint - Long Tan"
+      ]
+    },
+    "Long Van": {
+      "airports": [
+        "Long Van International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Long Van Branch)",
+        "Long Van Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Long Van"
+      ],
+      "touristSpots": [
+        "Historic Downtown Long Van",
+        "Long Van National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Long Van",
+        "Panoramic City Viewpoint - Long Van"
+      ]
+    },
+    "Luong Hoi": {
+      "airports": [
+        "Luong Hoi International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Luong Hoi Branch)",
+        "Luong Hoi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luong Hoi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luong Hoi",
+        "Luong Hoi National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Luong Hoi",
+        "Panoramic City Viewpoint - Luong Hoi"
+      ]
+    },
+    "Minh Khai": {
+      "airports": [
+        "Minh Khai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Minh Khai Branch)",
+        "Minh Khai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Minh Khai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Minh Khai",
+        "Minh Khai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Minh Khai",
+        "Panoramic City Viewpoint - Minh Khai"
+      ]
+    },
+    "Nghi Loc": {
+      "airports": [
+        "Nghi Loc International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Nghi Loc Branch)",
+        "Nghi Loc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nghi Loc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nghi Loc",
+        "Nghi Loc National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Nghi Loc",
+        "Panoramic City Viewpoint - Nghi Loc"
+      ]
+    },
+    "Nha Be": {
+      "airports": [
+        "Nha Be International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Nha Be Branch)",
+        "Nha Be Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nha Be"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nha Be",
+        "Nha Be National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Nha Be",
+        "Panoramic City Viewpoint - Nha Be"
+      ]
+    },
+    "Nha Trang": {
+      "airports": [
+        "Nha Trang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Nha Trang Branch)",
+        "Nha Trang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nha Trang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nha Trang",
+        "Nha Trang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Nha Trang",
+        "Panoramic City Viewpoint - Nha Trang"
+      ]
+    },
+    "Phan Thon": {
+      "airports": [
+        "Phan Thon International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phan Thon Branch)",
+        "Phan Thon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phan Thon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phan Thon",
+        "Phan Thon National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phan Thon",
+        "Panoramic City Viewpoint - Phan Thon"
+      ]
+    },
+    "Phu Nhuan": {
+      "airports": [
+        "Phu Nhuan International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phu Nhuan Branch)",
+        "Phu Nhuan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phu Nhuan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phu Nhuan",
+        "Phu Nhuan National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phu Nhuan",
+        "Panoramic City Viewpoint - Phu Nhuan"
+      ]
+    },
+    "Phu Tho": {
+      "airports": [
+        "Phu Tho International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phu Tho Branch)",
+        "Phu Tho Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phu Tho"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phu Tho",
+        "Phu Tho National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phu Tho",
+        "Panoramic City Viewpoint - Phu Tho"
+      ]
+    },
+    "Phu Xuyen": {
+      "airports": [
+        "Phu Xuyen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phu Xuyen Branch)",
+        "Phu Xuyen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phu Xuyen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phu Xuyen",
+        "Phu Xuyen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phu Xuyen",
+        "Panoramic City Viewpoint - Phu Xuyen"
+      ]
+    },
+    "Phu Yen": {
+      "airports": [
+        "Phu Yen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phu Yen Branch)",
+        "Phu Yen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phu Yen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phu Yen",
+        "Phu Yen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phu Yen",
+        "Panoramic City Viewpoint - Phu Yen"
+      ]
+    },
+    "Phuong Tan": {
+      "airports": [
+        "Phuong Tan International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Phuong Tan Branch)",
+        "Phuong Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phuong Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phuong Tan",
+        "Phuong Tan National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Phuong Tan",
+        "Panoramic City Viewpoint - Phuong Tan"
+      ]
+    },
+    "Pleiku": {
+      "airports": [
+        "Pleiku Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Pleiku Branch)",
+        "Pleiku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pleiku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pleiku",
+        "Pleiku National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Pleiku",
+        "Panoramic City Viewpoint - Pleiku"
+      ]
+    },
+    "Quan Ngoc": {
+      "airports": [
+        "Quan Ngoc International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Quan Ngoc Branch)",
+        "Quan Ngoc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quan Ngoc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quan Ngoc",
+        "Quan Ngoc National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Quan Ngoc",
+        "Panoramic City Viewpoint - Quan Ngoc"
+      ]
+    },
+    "Quan Trang": {
+      "airports": [
+        "Quan Trang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Quan Trang Branch)",
+        "Quan Trang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quan Trang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quan Trang",
+        "Quan Trang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Quan Trang",
+        "Panoramic City Viewpoint - Quan Trang"
+      ]
+    },
+    "Quang Nam": {
+      "airports": [
+        "Quang Nam International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Quang Nam Branch)",
+        "Quang Nam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quang Nam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quang Nam",
+        "Quang Nam National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Quang Nam",
+        "Panoramic City Viewpoint - Quang Nam"
+      ]
+    },
+    "Quang Tri": {
+      "airports": [
+        "Quang Tri International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Quang Tri Branch)",
+        "Quang Tri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quang Tri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quang Tri",
+        "Quang Tri National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Quang Tri",
+        "Panoramic City Viewpoint - Quang Tri"
+      ]
+    },
+    "Quang Trung": {
+      "airports": [
+        "Quang Trung International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Quang Trung Branch)",
+        "Quang Trung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quang Trung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quang Trung",
+        "Quang Trung National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Quang Trung",
+        "Panoramic City Viewpoint - Quang Trung"
+      ]
+    },
+    "Qui Nhon": {
+      "airports": [
+        "Qui Nhon International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Qui Nhon Branch)",
+        "Qui Nhon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qui Nhon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qui Nhon",
+        "Qui Nhon National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Qui Nhon",
+        "Panoramic City Viewpoint - Qui Nhon"
+      ]
+    },
+    "Soc Trang": {
+      "airports": [
+        "Soc Trang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Soc Trang Branch)",
+        "Soc Trang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soc Trang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soc Trang",
+        "Soc Trang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Soc Trang",
+        "Panoramic City Viewpoint - Soc Trang"
+      ]
+    },
+    "Tam Ky": {
+      "airports": [
+        "Tam Ky International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tam Ky Branch)",
+        "Tam Ky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tam Ky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tam Ky",
+        "Tam Ky National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tam Ky",
+        "Panoramic City Viewpoint - Tam Ky"
+      ]
+    },
+    "Tan Binh": {
+      "airports": [
+        "Tan Binh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tan Binh Branch)",
+        "Tan Binh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tan Binh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tan Binh",
+        "Tan Binh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tan Binh",
+        "Panoramic City Viewpoint - Tan Binh"
+      ]
+    },
+    "Tan Thuan Dong": {
+      "airports": [
+        "Tan Thuan Dong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tan Thuan Dong Branch)",
+        "Tan Thuan Dong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tan Thuan Dong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tan Thuan Dong",
+        "Tan Thuan Dong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tan Thuan Dong",
+        "Panoramic City Viewpoint - Tan Thuan Dong"
+      ]
+    },
+    "Tang": {
+      "airports": [
+        "Tang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tang Branch)",
+        "Tang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tang",
+        "Tang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tang",
+        "Panoramic City Viewpoint - Tang"
+      ]
+    },
+    "Tay Ninh": {
+      "airports": [
+        "Tay Ninh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tay Ninh Branch)",
+        "Tay Ninh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tay Ninh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tay Ninh",
+        "Tay Ninh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tay Ninh",
+        "Panoramic City Viewpoint - Tay Ninh"
+      ]
+    },
+    "Thach That": {
+      "airports": [
+        "Thach That International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thach That Branch)",
+        "Thach That Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thach That"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thach That",
+        "Thach That National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thach That",
+        "Panoramic City Viewpoint - Thach That"
+      ]
+    },
+    "Thanh Nguyen": {
+      "airports": [
+        "Thanh Nguyen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Nguyen Branch)",
+        "Thanh Nguyen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Nguyen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Nguyen",
+        "Thanh Nguyen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Nguyen",
+        "Panoramic City Viewpoint - Thanh Nguyen"
+      ]
+    },
+    "Thanh Pho Ha Giang": {
+      "airports": [
+        "Thanh Pho Ha Giang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Ha Giang Branch)",
+        "Thanh Pho Ha Giang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Ha Giang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Ha Giang",
+        "Thanh Pho Ha Giang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Ha Giang",
+        "Panoramic City Viewpoint - Thanh Pho Ha Giang"
+      ]
+    },
+    "Thanh Pho Hai Duong": {
+      "airports": [
+        "Thanh Pho Hai Duong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Hai Duong Branch)",
+        "Thanh Pho Hai Duong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Hai Duong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Hai Duong",
+        "Thanh Pho Hai Duong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Hai Duong",
+        "Panoramic City Viewpoint - Thanh Pho Hai Duong"
+      ]
+    },
+    "Thanh Pho Hoa Binh": {
+      "airports": [
+        "Thanh Pho Hoa Binh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Hoa Binh Branch)",
+        "Thanh Pho Hoa Binh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Hoa Binh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Hoa Binh",
+        "Thanh Pho Hoa Binh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Hoa Binh",
+        "Panoramic City Viewpoint - Thanh Pho Hoa Binh"
+      ]
+    },
+    "Thanh Pho Ninh Binh": {
+      "airports": [
+        "Thanh Pho Ninh Binh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Ninh Binh Branch)",
+        "Thanh Pho Ninh Binh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Ninh Binh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Ninh Binh",
+        "Thanh Pho Ninh Binh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Ninh Binh",
+        "Panoramic City Viewpoint - Thanh Pho Ninh Binh"
+      ]
+    },
+    "Thanh Pho Thai Binh": {
+      "airports": [
+        "Thanh Pho Thai Binh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Thai Binh Branch)",
+        "Thanh Pho Thai Binh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Thai Binh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Thai Binh",
+        "Thanh Pho Thai Binh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Thai Binh",
+        "Panoramic City Viewpoint - Thanh Pho Thai Binh"
+      ]
+    },
+    "Thanh Pho Thai Nguyen": {
+      "airports": [
+        "Thanh Pho Thai Nguyen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Thai Nguyen Branch)",
+        "Thanh Pho Thai Nguyen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Thai Nguyen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Thai Nguyen",
+        "Thanh Pho Thai Nguyen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Thai Nguyen",
+        "Panoramic City Viewpoint - Thanh Pho Thai Nguyen"
+      ]
+    },
+    "Thanh Pho Tuyen Quang": {
+      "airports": [
+        "Thanh Pho Tuyen Quang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thanh Pho Tuyen Quang Branch)",
+        "Thanh Pho Tuyen Quang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thanh Pho Tuyen Quang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thanh Pho Tuyen Quang",
+        "Thanh Pho Tuyen Quang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thanh Pho Tuyen Quang",
+        "Panoramic City Viewpoint - Thanh Pho Tuyen Quang"
+      ]
+    },
+    "Thon Bao An": {
+      "airports": [
+        "Thon Bao An International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thon Bao An Branch)",
+        "Thon Bao An Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thon Bao An"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thon Bao An",
+        "Thon Bao An National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thon Bao An",
+        "Panoramic City Viewpoint - Thon Bao An"
+      ]
+    },
+    "Thong Nhat": {
+      "airports": [
+        "Thong Nhat International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thong Nhat Branch)",
+        "Thong Nhat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thong Nhat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thong Nhat",
+        "Thong Nhat National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thong Nhat",
+        "Panoramic City Viewpoint - Thong Nhat"
+      ]
+    },
+    "Thu Dau Mot": {
+      "airports": [
+        "Thu Dau Mot International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thu Dau Mot Branch)",
+        "Thu Dau Mot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thu Dau Mot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thu Dau Mot",
+        "Thu Dau Mot National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thu Dau Mot",
+        "Panoramic City Viewpoint - Thu Dau Mot"
+      ]
+    },
+    "Thu Duc": {
+      "airports": [
+        "Thu Duc International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thu Duc Branch)",
+        "Thu Duc Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thu Duc"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thu Duc",
+        "Thu Duc National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thu Duc",
+        "Panoramic City Viewpoint - Thu Duc"
+      ]
+    },
+    "Thuan An": {
+      "airports": [
+        "Thuan An International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thuan An Branch)",
+        "Thuan An Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thuan An"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thuan An",
+        "Thuan An National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thuan An",
+        "Panoramic City Viewpoint - Thuan An"
+      ]
+    },
+    "Thuan Cong": {
+      "airports": [
+        "Thuan Cong International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Thuan Cong Branch)",
+        "Thuan Cong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thuan Cong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thuan Cong",
+        "Thuan Cong National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Thuan Cong",
+        "Panoramic City Viewpoint - Thuan Cong"
+      ]
+    },
+    "Tra Vinh": {
+      "airports": [
+        "Tra Vinh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Tra Vinh Branch)",
+        "Tra Vinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tra Vinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tra Vinh",
+        "Tra Vinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Tra Vinh",
+        "Panoramic City Viewpoint - Tra Vinh"
+      ]
+    },
+    "Trao": {
+      "airports": [
+        "Trao International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Trao Branch)",
+        "Trao Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trao"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trao",
+        "Trao National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Trao",
+        "Panoramic City Viewpoint - Trao"
+      ]
+    },
+    "Truong Lam": {
+      "airports": [
+        "Truong Lam International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Truong Lam Branch)",
+        "Truong Lam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Truong Lam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Truong Lam",
+        "Truong Lam National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Truong Lam",
+        "Panoramic City Viewpoint - Truong Lam"
+      ]
+    },
+    "Truong Son": {
+      "airports": [
+        "Truong Son International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Truong Son Branch)",
+        "Truong Son Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Truong Son"
+      ],
+      "touristSpots": [
+        "Historic Downtown Truong Son",
+        "Truong Son National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Truong Son",
+        "Panoramic City Viewpoint - Truong Son"
+      ]
+    },
+    "Van Hai": {
+      "airports": [
+        "Van Hai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Van Hai Branch)",
+        "Van Hai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Van Hai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Van Hai",
+        "Van Hai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Van Hai",
+        "Panoramic City Viewpoint - Van Hai"
+      ]
+    },
+    "Van Tan": {
+      "airports": [
+        "Van Tan International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Van Tan Branch)",
+        "Van Tan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Van Tan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Van Tan",
+        "Van Tan National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Van Tan",
+        "Panoramic City Viewpoint - Van Tan"
+      ]
+    },
+    "Vi Thanh": {
+      "airports": [
+        "Vi Thanh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Vi Thanh Branch)",
+        "Vi Thanh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vi Thanh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vi Thanh",
+        "Vi Thanh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Vi Thanh",
+        "Panoramic City Viewpoint - Vi Thanh"
+      ]
+    },
+    "Vinh": {
+      "airports": [
+        "Vinh Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Vinh Branch)",
+        "Vinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinh",
+        "Vinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Vinh",
+        "Panoramic City Viewpoint - Vinh"
+      ]
+    },
+    "Vinh Long": {
+      "airports": [
+        "Vinh Long International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Vinh Long Branch)",
+        "Vinh Long Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinh Long"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinh Long",
+        "Vinh Long National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Vinh Long",
+        "Panoramic City Viewpoint - Vinh Long"
+      ]
+    },
+    "Vinh Yen": {
+      "airports": [
+        "Vinh Yen International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Vinh Yen Branch)",
+        "Vinh Yen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinh Yen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinh Yen",
+        "Vinh Yen National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Vinh Yen",
+        "Panoramic City Viewpoint - Vinh Yen"
+      ]
+    },
+    "Xom Phuoc My": {
+      "airports": [
+        "Xom Phuoc My International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Xom Phuoc My Branch)",
+        "Xom Phuoc My Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xom Phuoc My"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xom Phuoc My",
+        "Xom Phuoc My National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Xom Phuoc My",
+        "Panoramic City Viewpoint - Xom Phuoc My"
+      ]
+    },
+    "Xom Thang": {
+      "airports": [
+        "Xom Thang International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Xom Thang Branch)",
+        "Xom Thang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xom Thang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xom Thang",
+        "Xom Thang National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Xom Thang",
+        "Panoramic City Viewpoint - Xom Thang"
+      ]
+    },
+    "Xom Truong Dinh": {
+      "airports": [
+        "Xom Truong Dinh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Xom Truong Dinh Branch)",
+        "Xom Truong Dinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xom Truong Dinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xom Truong Dinh",
+        "Xom Truong Dinh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Xom Truong Dinh",
+        "Panoramic City Viewpoint - Xom Truong Dinh"
+      ]
+    },
+    "Yen Bai": {
+      "airports": [
+        "Yen Bai International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Yen Bai Branch)",
+        "Yen Bai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yen Bai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yen Bai",
+        "Yen Bai National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Yen Bai",
+        "Panoramic City Viewpoint - Yen Bai"
+      ]
+    },
+    "Yen Thanh": {
+      "airports": [
+        "Yen Thanh International Airport"
+      ],
+      "borders": [
+        "Vietnam Outbound Terminal (Yen Thanh Branch)",
+        "Yen Thanh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yen Thanh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yen Thanh",
+        "Yen Thanh National Museum & Arts",
+        "Vietnam Cultural Heritage Center in Yen Thanh",
+        "Panoramic City Viewpoint - Yen Thanh"
+      ]
+    }
+  }
+}

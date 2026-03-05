@@ -1,0 +1,167 @@
+{
+  "country": "Nauru",
+  "iso2": "NR",
+  "iso3": "NRU",
+  "cities": {
+    "Arijejen": {
+      "airports": [
+        "Arijejen International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Arijejen Branch)",
+        "Arijejen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arijejen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arijejen",
+        "Arijejen National Museum & Arts",
+        "Nauru Cultural Heritage Center in Arijejen",
+        "Panoramic City Viewpoint - Arijejen"
+      ]
+    },
+    "Denigomodu": {
+      "airports": [
+        "Denigomodu International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Denigomodu Branch)",
+        "Denigomodu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Denigomodu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Denigomodu",
+        "Denigomodu National Museum & Arts",
+        "Nauru Cultural Heritage Center in Denigomodu",
+        "Panoramic City Viewpoint - Denigomodu"
+      ]
+    },
+    "Menen": {
+      "airports": [
+        "Menen International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Menen Branch)",
+        "Menen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menen",
+        "Menen National Museum & Arts",
+        "Nauru Cultural Heritage Center in Menen",
+        "Panoramic City Viewpoint - Menen"
+      ]
+    },
+    "Yaren District": {
+      "airports": [
+        "Yaren District International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Yaren District Branch)",
+        "Yaren District Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yaren District"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yaren District",
+        "Yaren District National Museum & Arts",
+        "Nauru Cultural Heritage Center in Yaren District",
+        "Panoramic City Viewpoint - Yaren District"
+      ]
+    },
+    "Boe": {
+      "airports": [
+        "Boe International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Boe Branch)",
+        "Boe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boe",
+        "Boe National Museum & Arts",
+        "Nauru Cultural Heritage Center in Boe",
+        "Panoramic City Viewpoint - Boe"
+      ]
+    },
+    "Baitsi District": {
+      "airports": [
+        "Baitsi District International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Baitsi District Branch)",
+        "Baitsi District Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baitsi District"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baitsi District",
+        "Baitsi District National Museum & Arts",
+        "Nauru Cultural Heritage Center in Baitsi District",
+        "Panoramic City Viewpoint - Baitsi District"
+      ]
+    },
+    "Nibok": {
+      "airports": [
+        "Nibok International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Nibok Branch)",
+        "Nibok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nibok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nibok",
+        "Nibok National Museum & Arts",
+        "Nauru Cultural Heritage Center in Nibok",
+        "Panoramic City Viewpoint - Nibok"
+      ]
+    },
+    "Anabar": {
+      "airports": [
+        "Anabar International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Anabar Branch)",
+        "Anabar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anabar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anabar",
+        "Anabar National Museum & Arts",
+        "Nauru Cultural Heritage Center in Anabar",
+        "Panoramic City Viewpoint - Anabar"
+      ]
+    },
+    "Uaboe": {
+      "airports": [
+        "Uaboe International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Uaboe Branch)",
+        "Uaboe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uaboe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uaboe",
+        "Uaboe National Museum & Arts",
+        "Nauru Cultural Heritage Center in Uaboe",
+        "Panoramic City Viewpoint - Uaboe"
+      ]
+    },
+    "Ijuw": {
+      "airports": [
+        "Ijuw International Airport"
+      ],
+      "borders": [
+        "Nauru Outbound Terminal (Ijuw Branch)",
+        "Ijuw Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ijuw"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ijuw",
+        "Ijuw National Museum & Arts",
+        "Nauru Cultural Heritage Center in Ijuw",
+        "Panoramic City Viewpoint - Ijuw"
+      ]
+    }
+  }
+}

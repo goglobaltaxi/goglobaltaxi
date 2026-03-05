@@ -1,0 +1,87 @@
+{
+  "country": "Fiji",
+  "iso2": "FJ",
+  "iso3": "FJI",
+  "cities": {
+    "Central (Suva)": {
+      "airports": [
+        "Central (Suva) International Airport"
+      ],
+      "borders": [
+        "Fiji Outbound Terminal (Central (Suva) Branch)",
+        "Central (Suva) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Central (Suva)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Central (Suva)",
+        "Central (Suva) National Museum & Arts",
+        "Fiji Cultural Heritage Center in Central (Suva)",
+        "Panoramic City Viewpoint - Central (Suva)"
+      ]
+    },
+    "Eastern (Levuka)": {
+      "airports": [
+        "Eastern (Levuka) International Airport"
+      ],
+      "borders": [
+        "Fiji Outbound Terminal (Eastern (Levuka) Branch)",
+        "Eastern (Levuka) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eastern (Levuka)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eastern (Levuka)",
+        "Eastern (Levuka) National Museum & Arts",
+        "Fiji Cultural Heritage Center in Eastern (Levuka)",
+        "Panoramic City Viewpoint - Eastern (Levuka)"
+      ]
+    },
+    "Northern (Labasa)": {
+      "airports": [
+        "Northern (Labasa) International Airport"
+      ],
+      "borders": [
+        "Fiji Outbound Terminal (Northern (Labasa) Branch)",
+        "Northern (Labasa) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Northern (Labasa)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Northern (Labasa)",
+        "Northern (Labasa) National Museum & Arts",
+        "Fiji Cultural Heritage Center in Northern (Labasa)",
+        "Panoramic City Viewpoint - Northern (Labasa)"
+      ]
+    },
+    "Rotuma": {
+      "airports": [
+        "Rotuma International Airport"
+      ],
+      "borders": [
+        "Fiji Outbound Terminal (Rotuma Branch)",
+        "Rotuma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rotuma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rotuma",
+        "Rotuma National Museum & Arts",
+        "Fiji Cultural Heritage Center in Rotuma",
+        "Panoramic City Viewpoint - Rotuma"
+      ]
+    },
+    "Western (Lautoka)": {
+      "airports": [
+        "Western (Lautoka) International Airport"
+      ],
+      "borders": [
+        "Fiji Outbound Terminal (Western (Lautoka) Branch)",
+        "Western (Lautoka) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Western (Lautoka)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Western (Lautoka)",
+        "Western (Lautoka) National Museum & Arts",
+        "Fiji Cultural Heritage Center in Western (Lautoka)",
+        "Panoramic City Viewpoint - Western (Lautoka)"
+      ]
+    }
+  }
+}

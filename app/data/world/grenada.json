@@ -1,0 +1,119 @@
+{
+  "country": "Grenada",
+  "iso2": "GD",
+  "iso3": "GRD",
+  "cities": {
+    "Carriacou and Petit Martinique": {
+      "airports": [
+        "Carriacou and Petit Martinique International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Carriacou and Petit Martinique Branch)",
+        "Carriacou and Petit Martinique Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carriacou and Petit Martinique"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carriacou and Petit Martinique",
+        "Carriacou and Petit Martinique National Museum & Arts",
+        "Grenada Cultural Heritage Center in Carriacou and Petit Martinique",
+        "Panoramic City Viewpoint - Carriacou and Petit Martinique"
+      ]
+    },
+    "Saint Andrew": {
+      "airports": [
+        "Saint Andrew International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint Andrew Branch)",
+        "Saint Andrew Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Andrew"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Andrew",
+        "Saint Andrew National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint Andrew",
+        "Panoramic City Viewpoint - Saint Andrew"
+      ]
+    },
+    "Saint David": {
+      "airports": [
+        "Saint David International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint David Branch)",
+        "Saint David Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint David"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint David",
+        "Saint David National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint David",
+        "Panoramic City Viewpoint - Saint David"
+      ]
+    },
+    "Saint George": {
+      "airports": [
+        "Saint George International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint George Branch)",
+        "Saint George Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint George"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint George",
+        "Saint George National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint George",
+        "Panoramic City Viewpoint - Saint George"
+      ]
+    },
+    "Saint John": {
+      "airports": [
+        "Saint John International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint John Branch)",
+        "Saint John Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint John"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint John",
+        "Saint John National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint John",
+        "Panoramic City Viewpoint - Saint John"
+      ]
+    },
+    "Saint Mark": {
+      "airports": [
+        "Saint Mark International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint Mark Branch)",
+        "Saint Mark Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Mark"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Mark",
+        "Saint Mark National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint Mark",
+        "Panoramic City Viewpoint - Saint Mark"
+      ]
+    },
+    "Saint Patrick": {
+      "airports": [
+        "Saint Patrick International Airport"
+      ],
+      "borders": [
+        "Grenada Outbound Terminal (Saint Patrick Branch)",
+        "Saint Patrick Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Patrick"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Patrick",
+        "Saint Patrick National Museum & Arts",
+        "Grenada Cultural Heritage Center in Saint Patrick",
+        "Panoramic City Viewpoint - Saint Patrick"
+      ]
+    }
+  }
+}

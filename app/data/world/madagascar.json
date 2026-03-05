@@ -1,0 +1,119 @@
+{
+  "country": "Madagascar",
+  "iso2": "MG",
+  "iso3": "MDG",
+  "cities": {
+    "Ambanja": {
+      "airports": [
+        "Ambanja International Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Ambanja Branch)",
+        "Ambanja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambanja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambanja",
+        "Ambanja National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Ambanja",
+        "Panoramic City Viewpoint - Ambanja"
+      ]
+    },
+    "Antananarivo": {
+      "airports": [
+        "Ivato International Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Antananarivo Branch)",
+        "Antananarivo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antananarivo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antananarivo",
+        "Antananarivo National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Antananarivo",
+        "Panoramic City Viewpoint - Antananarivo"
+      ]
+    },
+    "Antsirabe": {
+      "airports": [
+        "Antsirabe Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Antsirabe Branch)",
+        "Antsirabe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antsirabe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antsirabe",
+        "Antsirabe National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Antsirabe",
+        "Panoramic City Viewpoint - Antsirabe"
+      ]
+    },
+    "Antsiranana": {
+      "airports": [
+        "Antsiranana International Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Antsiranana Branch)",
+        "Antsiranana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antsiranana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antsiranana",
+        "Antsiranana National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Antsiranana",
+        "Panoramic City Viewpoint - Antsiranana"
+      ]
+    },
+    "Fianarantsoa": {
+      "airports": [
+        "Fianarantsoa Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Fianarantsoa Branch)",
+        "Fianarantsoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fianarantsoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fianarantsoa",
+        "Fianarantsoa National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Fianarantsoa",
+        "Panoramic City Viewpoint - Fianarantsoa"
+      ]
+    },
+    "Toamasina": {
+      "airports": [
+        "Toamasina Ambalamanasy Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Toamasina Branch)",
+        "Toamasina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toamasina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toamasina",
+        "Toamasina National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Toamasina",
+        "Panoramic City Viewpoint - Toamasina"
+      ]
+    },
+    "Toliara": {
+      "airports": [
+        "Toliara Airport"
+      ],
+      "borders": [
+        "Madagascar Outbound Terminal (Toliara Branch)",
+        "Toliara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toliara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toliara",
+        "Toliara National Museum & Arts",
+        "Madagascar Cultural Heritage Center in Toliara",
+        "Panoramic City Viewpoint - Toliara"
+      ]
+    }
+  }
+}

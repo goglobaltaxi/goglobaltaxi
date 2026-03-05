@@ -1,0 +1,4456 @@
+{
+  "country": "New Zealand",
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "cities": {
+    "Ahaura": {
+      "airports": [
+        "Ahaura International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ahaura Branch)",
+        "Ahaura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahaura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahaura",
+        "Ahaura National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ahaura",
+        "Panoramic City Viewpoint - Ahaura"
+      ]
+    },
+    "Albany": {
+      "airports": [
+        "Albany International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Albany Branch)",
+        "Albany Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Albany"
+      ],
+      "touristSpots": [
+        "Historic Downtown Albany",
+        "Albany National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Albany",
+        "Panoramic City Viewpoint - Albany"
+      ]
+    },
+    "Amberley": {
+      "airports": [
+        "Amberley International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Amberley Branch)",
+        "Amberley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amberley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amberley",
+        "Amberley National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Amberley",
+        "Panoramic City Viewpoint - Amberley"
+      ]
+    },
+    "Ashhurst": {
+      "airports": [
+        "Ashhurst International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ashhurst Branch)",
+        "Ashhurst Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ashhurst"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ashhurst",
+        "Ashhurst National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ashhurst",
+        "Panoramic City Viewpoint - Ashhurst"
+      ]
+    },
+    "Auckland": {
+      "airports": [
+        "Auckland International Airport",
+        "RNZAF Base Auckland-Whenuapai"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Auckland Branch)",
+        "Auckland Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Auckland"
+      ],
+      "touristSpots": [
+        "Historic Downtown Auckland",
+        "Auckland National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Auckland",
+        "Panoramic City Viewpoint - Auckland"
+      ]
+    },
+    "Avondale": {
+      "airports": [
+        "Avondale International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Avondale Branch)",
+        "Avondale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avondale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avondale",
+        "Avondale National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Avondale",
+        "Panoramic City Viewpoint - Avondale"
+      ]
+    },
+    "Awanui": {
+      "airports": [
+        "Kaitaia Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Awanui Branch)",
+        "Awanui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Awanui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Awanui",
+        "Awanui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Awanui",
+        "Panoramic City Viewpoint - Awanui"
+      ]
+    },
+    "Balclutha": {
+      "airports": [
+        "Balclutha International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Balclutha Branch)",
+        "Balclutha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balclutha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balclutha",
+        "Balclutha National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Balclutha",
+        "Panoramic City Viewpoint - Balclutha"
+      ]
+    },
+    "Balfour": {
+      "airports": [
+        "Balfour International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Balfour Branch)",
+        "Balfour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balfour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balfour",
+        "Balfour National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Balfour",
+        "Panoramic City Viewpoint - Balfour"
+      ]
+    },
+    "Beachlands": {
+      "airports": [
+        "Beachlands International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Beachlands Branch)",
+        "Beachlands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beachlands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beachlands",
+        "Beachlands National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Beachlands",
+        "Panoramic City Viewpoint - Beachlands"
+      ]
+    },
+    "Belmont": {
+      "airports": [
+        "Belmont International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Belmont Branch)",
+        "Belmont Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belmont"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belmont",
+        "Belmont National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Belmont",
+        "Panoramic City Viewpoint - Belmont"
+      ]
+    },
+    "Bethlehem": {
+      "airports": [
+        "Bethlehem International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Bethlehem Branch)",
+        "Bethlehem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bethlehem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bethlehem",
+        "Bethlehem National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Bethlehem",
+        "Panoramic City Viewpoint - Bethlehem"
+      ]
+    },
+    "Blackburn": {
+      "airports": [
+        "Blackburn International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Blackburn Branch)",
+        "Blackburn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blackburn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blackburn",
+        "Blackburn National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Blackburn",
+        "Panoramic City Viewpoint - Blackburn"
+      ]
+    },
+    "Bombay": {
+      "airports": [
+        "Bombay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Bombay Branch)",
+        "Bombay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bombay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bombay",
+        "Bombay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Bombay",
+        "Panoramic City Viewpoint - Bombay"
+      ]
+    },
+    "Brightwater": {
+      "airports": [
+        "Brightwater International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Brightwater Branch)",
+        "Brightwater Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brightwater"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brightwater",
+        "Brightwater National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Brightwater",
+        "Panoramic City Viewpoint - Brightwater"
+      ]
+    },
+    "Browns Bay": {
+      "airports": [
+        "Browns Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Browns Bay Branch)",
+        "Browns Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Browns Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Browns Bay",
+        "Browns Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Browns Bay",
+        "Panoramic City Viewpoint - Browns Bay"
+      ]
+    },
+    "Bulls": {
+      "airports": [
+        "Bulls International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Bulls Branch)",
+        "Bulls Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bulls"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bulls",
+        "Bulls National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Bulls",
+        "Panoramic City Viewpoint - Bulls"
+      ]
+    },
+    "Campbells Bay": {
+      "airports": [
+        "Campbells Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Campbells Bay Branch)",
+        "Campbells Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Campbells Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Campbells Bay",
+        "Campbells Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Campbells Bay",
+        "Panoramic City Viewpoint - Campbells Bay"
+      ]
+    },
+    "Cashmere Hills": {
+      "airports": [
+        "Cashmere Hills International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Cashmere Hills Branch)",
+        "Cashmere Hills Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cashmere Hills"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cashmere Hills",
+        "Cashmere Hills National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Cashmere Hills",
+        "Panoramic City Viewpoint - Cashmere Hills"
+      ]
+    },
+    "Cave": {
+      "airports": [
+        "Cave International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Cave Branch)",
+        "Cave Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cave"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cave",
+        "Cave National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Cave",
+        "Panoramic City Viewpoint - Cave"
+      ]
+    },
+    "Cheviot": {
+      "airports": [
+        "Cheviot International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Cheviot Branch)",
+        "Cheviot Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheviot"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheviot",
+        "Cheviot National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Cheviot",
+        "Panoramic City Viewpoint - Cheviot"
+      ]
+    },
+    "Christchurch": {
+      "airports": [
+        "Christchurch International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Christchurch Branch)",
+        "Christchurch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Christchurch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Christchurch",
+        "Christchurch National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Christchurch",
+        "Panoramic City Viewpoint - Christchurch"
+      ]
+    },
+    "Clarks": {
+      "airports": [
+        "Clarks International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Clarks Branch)",
+        "Clarks Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clarks"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clarks",
+        "Clarks National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Clarks",
+        "Panoramic City Viewpoint - Clarks"
+      ]
+    },
+    "Clevedon": {
+      "airports": [
+        "Clevedon International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Clevedon Branch)",
+        "Clevedon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clevedon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clevedon",
+        "Clevedon National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Clevedon",
+        "Panoramic City Viewpoint - Clevedon"
+      ]
+    },
+    "Clinton": {
+      "airports": [
+        "Clinton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Clinton Branch)",
+        "Clinton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clinton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clinton",
+        "Clinton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Clinton",
+        "Panoramic City Viewpoint - Clinton"
+      ]
+    },
+    "Clive": {
+      "airports": [
+        "Clive International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Clive Branch)",
+        "Clive Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clive"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clive",
+        "Clive National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Clive",
+        "Panoramic City Viewpoint - Clive"
+      ]
+    },
+    "Clyde": {
+      "airports": [
+        "Clyde International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Clyde Branch)",
+        "Clyde Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clyde"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clyde",
+        "Clyde National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Clyde",
+        "Panoramic City Viewpoint - Clyde"
+      ]
+    },
+    "Coalgate": {
+      "airports": [
+        "Coalgate International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Coalgate Branch)",
+        "Coalgate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coalgate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coalgate",
+        "Coalgate National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Coalgate",
+        "Panoramic City Viewpoint - Coalgate"
+      ]
+    },
+    "Coatesville": {
+      "airports": [
+        "Coatesville International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Coatesville Branch)",
+        "Coatesville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coatesville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coatesville",
+        "Coatesville National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Coatesville",
+        "Panoramic City Viewpoint - Coatesville"
+      ]
+    },
+    "Collingwood": {
+      "airports": [
+        "Collingwood International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Collingwood Branch)",
+        "Collingwood Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Collingwood"
+      ],
+      "touristSpots": [
+        "Historic Downtown Collingwood",
+        "Collingwood National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Collingwood",
+        "Panoramic City Viewpoint - Collingwood"
+      ]
+    },
+    "Colville": {
+      "airports": [
+        "Colville International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Colville Branch)",
+        "Colville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colville",
+        "Colville National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Colville",
+        "Panoramic City Viewpoint - Colville"
+      ]
+    },
+    "Coromandel": {
+      "airports": [
+        "Coromandel International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Coromandel Branch)",
+        "Coromandel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coromandel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coromandel",
+        "Coromandel National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Coromandel",
+        "Panoramic City Viewpoint - Coromandel"
+      ]
+    },
+    "Darfield": {
+      "airports": [
+        "Darfield International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Darfield Branch)",
+        "Darfield Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darfield"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darfield",
+        "Darfield National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Darfield",
+        "Panoramic City Viewpoint - Darfield"
+      ]
+    },
+    "Dargaville": {
+      "airports": [
+        "Dargaville International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Dargaville Branch)",
+        "Dargaville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dargaville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dargaville",
+        "Dargaville National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Dargaville",
+        "Panoramic City Viewpoint - Dargaville"
+      ]
+    },
+    "Douglas": {
+      "airports": [
+        "Douglas International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Douglas Branch)",
+        "Douglas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Douglas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Douglas",
+        "Douglas National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Douglas",
+        "Panoramic City Viewpoint - Douglas"
+      ]
+    },
+    "Doyleston": {
+      "airports": [
+        "Doyleston International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Doyleston Branch)",
+        "Doyleston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Doyleston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Doyleston",
+        "Doyleston National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Doyleston",
+        "Panoramic City Viewpoint - Doyleston"
+      ]
+    },
+    "Drury": {
+      "airports": [
+        "Drury International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Drury Branch)",
+        "Drury Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drury"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drury",
+        "Drury National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Drury",
+        "Panoramic City Viewpoint - Drury"
+      ]
+    },
+    "Dunedin": {
+      "airports": [
+        "Dunedin International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Dunedin Branch)",
+        "Dunedin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dunedin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dunedin",
+        "Dunedin National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Dunedin",
+        "Panoramic City Viewpoint - Dunedin"
+      ]
+    },
+    "Duvauchelle": {
+      "airports": [
+        "Duvauchelle International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Duvauchelle Branch)",
+        "Duvauchelle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duvauchelle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duvauchelle",
+        "Duvauchelle National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Duvauchelle",
+        "Panoramic City Viewpoint - Duvauchelle"
+      ]
+    },
+    "East Tamaki": {
+      "airports": [
+        "East Tamaki International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (East Tamaki Branch)",
+        "East Tamaki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from East Tamaki"
+      ],
+      "touristSpots": [
+        "Historic Downtown East Tamaki",
+        "East Tamaki National Museum & Arts",
+        "New Zealand Cultural Heritage Center in East Tamaki",
+        "Panoramic City Viewpoint - East Tamaki"
+      ]
+    },
+    "Eastbourne": {
+      "airports": [
+        "Eastbourne International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Eastbourne Branch)",
+        "Eastbourne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eastbourne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eastbourne",
+        "Eastbourne National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Eastbourne",
+        "Panoramic City Viewpoint - Eastbourne"
+      ]
+    },
+    "Edendale": {
+      "airports": [
+        "Edendale International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Edendale Branch)",
+        "Edendale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Edendale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Edendale",
+        "Edendale National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Edendale",
+        "Panoramic City Viewpoint - Edendale"
+      ]
+    },
+    "Eltham": {
+      "airports": [
+        "Eltham International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Eltham Branch)",
+        "Eltham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eltham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eltham",
+        "Eltham National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Eltham",
+        "Panoramic City Viewpoint - Eltham"
+      ]
+    },
+    "Fairlie": {
+      "airports": [
+        "Fairlie International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Fairlie Branch)",
+        "Fairlie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fairlie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fairlie",
+        "Fairlie National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Fairlie",
+        "Panoramic City Viewpoint - Fairlie"
+      ]
+    },
+    "Favona": {
+      "airports": [
+        "Favona International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Favona Branch)",
+        "Favona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Favona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Favona",
+        "Favona National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Favona",
+        "Panoramic City Viewpoint - Favona"
+      ]
+    },
+    "Foxton": {
+      "airports": [
+        "Foxton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Foxton Branch)",
+        "Foxton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Foxton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Foxton",
+        "Foxton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Foxton",
+        "Panoramic City Viewpoint - Foxton"
+      ]
+    },
+    "Foxton Beach": {
+      "airports": [
+        "Foxton Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Foxton Beach Branch)",
+        "Foxton Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Foxton Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Foxton Beach",
+        "Foxton Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Foxton Beach",
+        "Panoramic City Viewpoint - Foxton Beach"
+      ]
+    },
+    "Franz Josef": {
+      "airports": [
+        "Franz Josef International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Franz Josef Branch)",
+        "Franz Josef Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Franz Josef"
+      ],
+      "touristSpots": [
+        "Historic Downtown Franz Josef",
+        "Franz Josef National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Franz Josef",
+        "Panoramic City Viewpoint - Franz Josef"
+      ]
+    },
+    "Gisborne": {
+      "airports": [
+        "Gisborne Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Gisborne Branch)",
+        "Gisborne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gisborne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gisborne",
+        "Gisborne National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Gisborne",
+        "Panoramic City Viewpoint - Gisborne"
+      ]
+    },
+    "Glen Eden": {
+      "airports": [
+        "Glen Eden International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Glen Eden Branch)",
+        "Glen Eden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glen Eden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glen Eden",
+        "Glen Eden National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Glen Eden",
+        "Panoramic City Viewpoint - Glen Eden"
+      ]
+    },
+    "Glenbrook": {
+      "airports": [
+        "Glenbrook International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Glenbrook Branch)",
+        "Glenbrook Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Glenbrook"
+      ],
+      "touristSpots": [
+        "Historic Downtown Glenbrook",
+        "Glenbrook National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Glenbrook",
+        "Panoramic City Viewpoint - Glenbrook"
+      ]
+    },
+    "Greenhithe": {
+      "airports": [
+        "Greenhithe International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Greenhithe Branch)",
+        "Greenhithe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Greenhithe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Greenhithe",
+        "Greenhithe National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Greenhithe",
+        "Panoramic City Viewpoint - Greenhithe"
+      ]
+    },
+    "Greerton": {
+      "airports": [
+        "Greerton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Greerton Branch)",
+        "Greerton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Greerton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Greerton",
+        "Greerton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Greerton",
+        "Panoramic City Viewpoint - Greerton"
+      ]
+    },
+    "Greymouth": {
+      "airports": [
+        "Greymouth International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Greymouth Branch)",
+        "Greymouth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Greymouth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Greymouth",
+        "Greymouth National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Greymouth",
+        "Panoramic City Viewpoint - Greymouth"
+      ]
+    },
+    "Haast": {
+      "airports": [
+        "Haast International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Haast Branch)",
+        "Haast Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haast"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haast",
+        "Haast National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Haast",
+        "Panoramic City Viewpoint - Haast"
+      ]
+    },
+    "Halswell": {
+      "airports": [
+        "Halswell International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Halswell Branch)",
+        "Halswell Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Halswell"
+      ],
+      "touristSpots": [
+        "Historic Downtown Halswell",
+        "Halswell National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Halswell",
+        "Panoramic City Viewpoint - Halswell"
+      ]
+    },
+    "Hamilton": {
+      "airports": [
+        "Hamilton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hamilton Branch)",
+        "Hamilton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hamilton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hamilton",
+        "Hamilton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hamilton",
+        "Panoramic City Viewpoint - Hamilton"
+      ]
+    },
+    "Hastings": {
+      "airports": [
+        "Hastings International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hastings Branch)",
+        "Hastings Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hastings"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hastings",
+        "Hastings National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hastings",
+        "Panoramic City Viewpoint - Hastings"
+      ]
+    },
+    "Havelock North": {
+      "airports": [
+        "Havelock North International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Havelock North Branch)",
+        "Havelock North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Havelock North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Havelock North",
+        "Havelock North National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Havelock North",
+        "Panoramic City Viewpoint - Havelock North"
+      ]
+    },
+    "Hawarden": {
+      "airports": [
+        "Hawarden International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hawarden Branch)",
+        "Hawarden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hawarden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hawarden",
+        "Hawarden National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hawarden",
+        "Panoramic City Viewpoint - Hawarden"
+      ]
+    },
+    "Hawera": {
+      "airports": [
+        "Hawera International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hawera Branch)",
+        "Hawera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hawera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hawera",
+        "Hawera National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hawera",
+        "Panoramic City Viewpoint - Hawera"
+      ]
+    },
+    "Herne Bay": {
+      "airports": [
+        "Herne Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Herne Bay Branch)",
+        "Herne Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Herne Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Herne Bay",
+        "Herne Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Herne Bay",
+        "Panoramic City Viewpoint - Herne Bay"
+      ]
+    },
+    "Hikuai": {
+      "airports": [
+        "Hikuai International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hikuai Branch)",
+        "Hikuai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hikuai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hikuai",
+        "Hikuai National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hikuai",
+        "Panoramic City Viewpoint - Hikuai"
+      ]
+    },
+    "Hokitika": {
+      "airports": [
+        "Hokitika Airfield"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hokitika Branch)",
+        "Hokitika Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hokitika"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hokitika",
+        "Hokitika National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hokitika",
+        "Panoramic City Viewpoint - Hokitika"
+      ]
+    },
+    "Howick": {
+      "airports": [
+        "Howick International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Howick Branch)",
+        "Howick Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Howick"
+      ],
+      "touristSpots": [
+        "Historic Downtown Howick",
+        "Howick National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Howick",
+        "Panoramic City Viewpoint - Howick"
+      ]
+    },
+    "Hunterville": {
+      "airports": [
+        "Hunterville International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Hunterville Branch)",
+        "Hunterville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hunterville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hunterville",
+        "Hunterville National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Hunterville",
+        "Panoramic City Viewpoint - Hunterville"
+      ]
+    },
+    "Invercargill": {
+      "airports": [
+        "Invercargill Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Invercargill Branch)",
+        "Invercargill Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Invercargill"
+      ],
+      "touristSpots": [
+        "Historic Downtown Invercargill",
+        "Invercargill National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Invercargill",
+        "Panoramic City Viewpoint - Invercargill"
+      ]
+    },
+    "Johnsonville": {
+      "airports": [
+        "Johnsonville International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Johnsonville Branch)",
+        "Johnsonville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Johnsonville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Johnsonville",
+        "Johnsonville National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Johnsonville",
+        "Panoramic City Viewpoint - Johnsonville"
+      ]
+    },
+    "Kaeo": {
+      "airports": [
+        "Kaeo International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaeo Branch)",
+        "Kaeo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaeo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaeo",
+        "Kaeo National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaeo",
+        "Panoramic City Viewpoint - Kaeo"
+      ]
+    },
+    "Kaiata": {
+      "airports": [
+        "Kaiata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaiata Branch)",
+        "Kaiata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaiata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaiata",
+        "Kaiata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaiata",
+        "Panoramic City Viewpoint - Kaiata"
+      ]
+    },
+    "Kaikoura": {
+      "airports": [
+        "Kaikoura International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaikoura Branch)",
+        "Kaikoura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaikoura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaikoura",
+        "Kaikoura National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaikoura",
+        "Panoramic City Viewpoint - Kaikoura"
+      ]
+    },
+    "Kaitangata": {
+      "airports": [
+        "Kaitangata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaitangata Branch)",
+        "Kaitangata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaitangata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaitangata",
+        "Kaitangata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaitangata",
+        "Panoramic City Viewpoint - Kaitangata"
+      ]
+    },
+    "Kaiwaka": {
+      "airports": [
+        "Kaiwaka International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaiwaka Branch)",
+        "Kaiwaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaiwaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaiwaka",
+        "Kaiwaka National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaiwaka",
+        "Panoramic City Viewpoint - Kaiwaka"
+      ]
+    },
+    "Kaiwharawhara": {
+      "airports": [
+        "Kaiwharawhara International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kaiwharawhara Branch)",
+        "Kaiwharawhara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaiwharawhara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaiwharawhara",
+        "Kaiwharawhara National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kaiwharawhara",
+        "Panoramic City Viewpoint - Kaiwharawhara"
+      ]
+    },
+    "Kamo": {
+      "airports": [
+        "Kamo International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kamo Branch)",
+        "Kamo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamo",
+        "Kamo National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kamo",
+        "Panoramic City Viewpoint - Kamo"
+      ]
+    },
+    "Karamea": {
+      "airports": [
+        "Karamea International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Karamea Branch)",
+        "Karamea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karamea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karamea",
+        "Karamea National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Karamea",
+        "Panoramic City Viewpoint - Karamea"
+      ]
+    },
+    "Katikati": {
+      "airports": [
+        "Katikati International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Katikati Branch)",
+        "Katikati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katikati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katikati",
+        "Katikati National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Katikati",
+        "Panoramic City Viewpoint - Katikati"
+      ]
+    },
+    "Kawakawa": {
+      "airports": [
+        "Kawakawa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kawakawa Branch)",
+        "Kawakawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kawakawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kawakawa",
+        "Kawakawa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kawakawa",
+        "Panoramic City Viewpoint - Kawakawa"
+      ]
+    },
+    "Kawerau": {
+      "airports": [
+        "Kawerau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kawerau Branch)",
+        "Kawerau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kawerau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kawerau",
+        "Kawerau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kawerau",
+        "Panoramic City Viewpoint - Kawerau"
+      ]
+    },
+    "Kawhia": {
+      "airports": [
+        "Kawhia International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kawhia Branch)",
+        "Kawhia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kawhia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kawhia",
+        "Kawhia National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kawhia",
+        "Panoramic City Viewpoint - Kawhia"
+      ]
+    },
+    "Kerikeri": {
+      "airports": [
+        "Kerikeri Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kerikeri Branch)",
+        "Kerikeri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerikeri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerikeri",
+        "Kerikeri National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kerikeri",
+        "Panoramic City Viewpoint - Kerikeri"
+      ]
+    },
+    "Khandallah": {
+      "airports": [
+        "Khandallah International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Khandallah Branch)",
+        "Khandallah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khandallah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khandallah",
+        "Khandallah National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Khandallah",
+        "Panoramic City Viewpoint - Khandallah"
+      ]
+    },
+    "Kimbolton": {
+      "airports": [
+        "Kimbolton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kimbolton Branch)",
+        "Kimbolton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kimbolton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kimbolton",
+        "Kimbolton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kimbolton",
+        "Panoramic City Viewpoint - Kimbolton"
+      ]
+    },
+    "Kirwee": {
+      "airports": [
+        "Kirwee International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kirwee Branch)",
+        "Kirwee Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirwee"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirwee",
+        "Kirwee National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kirwee",
+        "Panoramic City Viewpoint - Kirwee"
+      ]
+    },
+    "Kohukohu": {
+      "airports": [
+        "Kohukohu International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kohukohu Branch)",
+        "Kohukohu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kohukohu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kohukohu",
+        "Kohukohu National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kohukohu",
+        "Panoramic City Viewpoint - Kohukohu"
+      ]
+    },
+    "Kumeu": {
+      "airports": [
+        "Kumeu International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kumeu Branch)",
+        "Kumeu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kumeu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kumeu",
+        "Kumeu National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kumeu",
+        "Panoramic City Viewpoint - Kumeu"
+      ]
+    },
+    "Kurow": {
+      "airports": [
+        "Kurow International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Kurow Branch)",
+        "Kurow Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kurow"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kurow",
+        "Kurow National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Kurow",
+        "Panoramic City Viewpoint - Kurow"
+      ]
+    },
+    "Lake Tekapo": {
+      "airports": [
+        "Lake Tekapo International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Lake Tekapo Branch)",
+        "Lake Tekapo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lake Tekapo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lake Tekapo",
+        "Lake Tekapo National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Lake Tekapo",
+        "Panoramic City Viewpoint - Lake Tekapo"
+      ]
+    },
+    "Leamington": {
+      "airports": [
+        "Leamington International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Leamington Branch)",
+        "Leamington Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leamington"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leamington",
+        "Leamington National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Leamington",
+        "Panoramic City Viewpoint - Leamington"
+      ]
+    },
+    "Leeston": {
+      "airports": [
+        "Leeston International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Leeston Branch)",
+        "Leeston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leeston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leeston",
+        "Leeston National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Leeston",
+        "Panoramic City Viewpoint - Leeston"
+      ]
+    },
+    "Levels": {
+      "airports": [
+        "Levels International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Levels Branch)",
+        "Levels Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Levels"
+      ],
+      "touristSpots": [
+        "Historic Downtown Levels",
+        "Levels National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Levels",
+        "Panoramic City Viewpoint - Levels"
+      ]
+    },
+    "Levin": {
+      "airports": [
+        "Levin International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Levin Branch)",
+        "Levin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Levin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Levin",
+        "Levin National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Levin",
+        "Panoramic City Viewpoint - Levin"
+      ]
+    },
+    "Lincoln": {
+      "airports": [
+        "Lincoln International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Lincoln Branch)",
+        "Lincoln Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lincoln"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lincoln",
+        "Lincoln National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Lincoln",
+        "Panoramic City Viewpoint - Lincoln"
+      ]
+    },
+    "Linwood": {
+      "airports": [
+        "Linwood International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Linwood Branch)",
+        "Linwood Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Linwood"
+      ],
+      "touristSpots": [
+        "Historic Downtown Linwood",
+        "Linwood National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Linwood",
+        "Panoramic City Viewpoint - Linwood"
+      ]
+    },
+    "Longburn": {
+      "airports": [
+        "Longburn International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Longburn Branch)",
+        "Longburn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Longburn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Longburn",
+        "Longburn National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Longburn",
+        "Panoramic City Viewpoint - Longburn"
+      ]
+    },
+    "Lower Hutt": {
+      "airports": [
+        "Lower Hutt International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Lower Hutt Branch)",
+        "Lower Hutt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lower Hutt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lower Hutt",
+        "Lower Hutt National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Lower Hutt",
+        "Panoramic City Viewpoint - Lower Hutt"
+      ]
+    },
+    "Lumsden": {
+      "airports": [
+        "Lumsden International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Lumsden Branch)",
+        "Lumsden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lumsden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lumsden",
+        "Lumsden National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Lumsden",
+        "Panoramic City Viewpoint - Lumsden"
+      ]
+    },
+    "Mangaroa": {
+      "airports": [
+        "Mangaroa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mangaroa Branch)",
+        "Mangaroa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangaroa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangaroa",
+        "Mangaroa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mangaroa",
+        "Panoramic City Viewpoint - Mangaroa"
+      ]
+    },
+    "Mangawhai Heads": {
+      "airports": [
+        "Mangawhai Heads International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mangawhai Heads Branch)",
+        "Mangawhai Heads Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangawhai Heads"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangawhai Heads",
+        "Mangawhai Heads National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mangawhai Heads",
+        "Panoramic City Viewpoint - Mangawhai Heads"
+      ]
+    },
+    "Mangere": {
+      "airports": [
+        "Mangere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mangere Branch)",
+        "Mangere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangere",
+        "Mangere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mangere",
+        "Panoramic City Viewpoint - Mangere"
+      ]
+    },
+    "Mangonui": {
+      "airports": [
+        "Mangonui International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mangonui Branch)",
+        "Mangonui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangonui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangonui",
+        "Mangonui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mangonui",
+        "Panoramic City Viewpoint - Mangonui"
+      ]
+    },
+    "Manukau": {
+      "airports": [
+        "Manukau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Manukau Branch)",
+        "Manukau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manukau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manukau",
+        "Manukau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Manukau",
+        "Panoramic City Viewpoint - Manukau"
+      ]
+    },
+    "Manunui": {
+      "airports": [
+        "Manunui International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Manunui Branch)",
+        "Manunui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manunui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manunui",
+        "Manunui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Manunui",
+        "Panoramic City Viewpoint - Manunui"
+      ]
+    },
+    "Marua": {
+      "airports": [
+        "Marua International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Marua Branch)",
+        "Marua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marua",
+        "Marua National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Marua",
+        "Panoramic City Viewpoint - Marua"
+      ]
+    },
+    "Masterton": {
+      "airports": [
+        "Hood Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Masterton Branch)",
+        "Masterton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masterton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masterton",
+        "Masterton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Masterton",
+        "Panoramic City Viewpoint - Masterton"
+      ]
+    },
+    "Matakana": {
+      "airports": [
+        "Matakana International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Matakana Branch)",
+        "Matakana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matakana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matakana",
+        "Matakana National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Matakana",
+        "Panoramic City Viewpoint - Matakana"
+      ]
+    },
+    "Maungatapere": {
+      "airports": [
+        "Maungatapere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Maungatapere Branch)",
+        "Maungatapere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maungatapere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maungatapere",
+        "Maungatapere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Maungatapere",
+        "Panoramic City Viewpoint - Maungatapere"
+      ]
+    },
+    "Maungaturoto": {
+      "airports": [
+        "Maungaturoto International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Maungaturoto Branch)",
+        "Maungaturoto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maungaturoto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maungaturoto",
+        "Maungaturoto National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Maungaturoto",
+        "Panoramic City Viewpoint - Maungaturoto"
+      ]
+    },
+    "Menzies Ferry": {
+      "airports": [
+        "Menzies Ferry International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Menzies Ferry Branch)",
+        "Menzies Ferry Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menzies Ferry"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menzies Ferry",
+        "Menzies Ferry National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Menzies Ferry",
+        "Panoramic City Viewpoint - Menzies Ferry"
+      ]
+    },
+    "Methven": {
+      "airports": [
+        "Methven International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Methven Branch)",
+        "Methven Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Methven"
+      ],
+      "touristSpots": [
+        "Historic Downtown Methven",
+        "Methven National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Methven",
+        "Panoramic City Viewpoint - Methven"
+      ]
+    },
+    "Milton": {
+      "airports": [
+        "Hamilton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Milton Branch)",
+        "Milton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Milton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Milton",
+        "Milton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Milton",
+        "Panoramic City Viewpoint - Milton"
+      ]
+    },
+    "Mission Bay": {
+      "airports": [
+        "Mission Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mission Bay Branch)",
+        "Mission Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mission Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mission Bay",
+        "Mission Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mission Bay",
+        "Panoramic City Viewpoint - Mission Bay"
+      ]
+    },
+    "Moerewa": {
+      "airports": [
+        "Moerewa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Moerewa Branch)",
+        "Moerewa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moerewa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moerewa",
+        "Moerewa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Moerewa",
+        "Panoramic City Viewpoint - Moerewa"
+      ]
+    },
+    "Mosgiel": {
+      "airports": [
+        "Mosgiel International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mosgiel Branch)",
+        "Mosgiel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mosgiel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mosgiel",
+        "Mosgiel National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mosgiel",
+        "Panoramic City Viewpoint - Mosgiel"
+      ]
+    },
+    "Mossburn": {
+      "airports": [
+        "Mossburn International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mossburn Branch)",
+        "Mossburn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mossburn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mossburn",
+        "Mossburn National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mossburn",
+        "Panoramic City Viewpoint - Mossburn"
+      ]
+    },
+    "Mount Maunganui": {
+      "airports": [
+        "Mount Maunganui International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Mount Maunganui Branch)",
+        "Mount Maunganui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mount Maunganui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mount Maunganui",
+        "Mount Maunganui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Mount Maunganui",
+        "Panoramic City Viewpoint - Mount Maunganui"
+      ]
+    },
+    "Murupara": {
+      "airports": [
+        "Murupara International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Murupara Branch)",
+        "Murupara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Murupara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Murupara",
+        "Murupara National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Murupara",
+        "Panoramic City Viewpoint - Murupara"
+      ]
+    },
+    "Myross Bush": {
+      "airports": [
+        "Myross Bush International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Myross Bush Branch)",
+        "Myross Bush Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Myross Bush"
+      ],
+      "touristSpots": [
+        "Historic Downtown Myross Bush",
+        "Myross Bush National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Myross Bush",
+        "Panoramic City Viewpoint - Myross Bush"
+      ]
+    },
+    "Napier City": {
+      "airports": [
+        "Napier City International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Napier City Branch)",
+        "Napier City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Napier City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Napier City",
+        "Napier City National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Napier City",
+        "Panoramic City Viewpoint - Napier City"
+      ]
+    },
+    "Nelson": {
+      "airports": [
+        "Nelson Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Nelson Branch)",
+        "Nelson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nelson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nelson",
+        "Nelson National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Nelson",
+        "Panoramic City Viewpoint - Nelson"
+      ]
+    },
+    "New Plymouth": {
+      "airports": [
+        "New Plymouth Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (New Plymouth Branch)",
+        "New Plymouth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from New Plymouth"
+      ],
+      "touristSpots": [
+        "Historic Downtown New Plymouth",
+        "New Plymouth National Museum & Arts",
+        "New Zealand Cultural Heritage Center in New Plymouth",
+        "Panoramic City Viewpoint - New Plymouth"
+      ]
+    },
+    "Ngaio": {
+      "airports": [
+        "Ngaio International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ngaio Branch)",
+        "Ngaio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngaio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngaio",
+        "Ngaio National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ngaio",
+        "Panoramic City Viewpoint - Ngaio"
+      ]
+    },
+    "Ngatea": {
+      "airports": [
+        "Ngatea International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ngatea Branch)",
+        "Ngatea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ngatea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ngatea",
+        "Ngatea National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ngatea",
+        "Panoramic City Viewpoint - Ngatea"
+      ]
+    },
+    "North Shore": {
+      "airports": [
+        "North Shore International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (North Shore Branch)",
+        "North Shore Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from North Shore"
+      ],
+      "touristSpots": [
+        "Historic Downtown North Shore",
+        "North Shore National Museum & Arts",
+        "New Zealand Cultural Heritage Center in North Shore",
+        "Panoramic City Viewpoint - North Shore"
+      ]
+    },
+    "Northcote Point": {
+      "airports": [
+        "Northcote Point International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Northcote Point Branch)",
+        "Northcote Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Northcote Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Northcote Point",
+        "Northcote Point National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Northcote Point",
+        "Panoramic City Viewpoint - Northcote Point"
+      ]
+    },
+    "Northland": {
+      "airports": [
+        "Northland International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Northland Branch)",
+        "Northland Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Northland"
+      ],
+      "touristSpots": [
+        "Historic Downtown Northland",
+        "Northland National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Northland",
+        "Panoramic City Viewpoint - Northland"
+      ]
+    },
+    "Oakura": {
+      "airports": [
+        "Oakura International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oakura Branch)",
+        "Oakura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oakura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oakura",
+        "Oakura National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oakura",
+        "Panoramic City Viewpoint - Oakura"
+      ]
+    },
+    "Oamaru": {
+      "airports": [
+        "Oamaru Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oamaru Branch)",
+        "Oamaru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oamaru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oamaru",
+        "Oamaru National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oamaru",
+        "Panoramic City Viewpoint - Oamaru"
+      ]
+    },
+    "Oban": {
+      "airports": [
+        "Oban International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oban Branch)",
+        "Oban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oban",
+        "Oban National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oban",
+        "Panoramic City Viewpoint - Oban"
+      ]
+    },
+    "Ohaupo": {
+      "airports": [
+        "Ohaupo International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ohaupo Branch)",
+        "Ohaupo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ohaupo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ohaupo",
+        "Ohaupo National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ohaupo",
+        "Panoramic City Viewpoint - Ohaupo"
+      ]
+    },
+    "Ohura": {
+      "airports": [
+        "Ohura International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ohura Branch)",
+        "Ohura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ohura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ohura",
+        "Ohura National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ohura",
+        "Panoramic City Viewpoint - Ohura"
+      ]
+    },
+    "Okaiawa": {
+      "airports": [
+        "Okaiawa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Okaiawa Branch)",
+        "Okaiawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okaiawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okaiawa",
+        "Okaiawa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Okaiawa",
+        "Panoramic City Viewpoint - Okaiawa"
+      ]
+    },
+    "Okaihau": {
+      "airports": [
+        "Okaihau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Okaihau Branch)",
+        "Okaihau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okaihau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okaihau",
+        "Okaihau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Okaihau",
+        "Panoramic City Viewpoint - Okaihau"
+      ]
+    },
+    "Okato": {
+      "airports": [
+        "Okato International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Okato Branch)",
+        "Okato Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Okato"
+      ],
+      "touristSpots": [
+        "Historic Downtown Okato",
+        "Okato National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Okato",
+        "Panoramic City Viewpoint - Okato"
+      ]
+    },
+    "Onga Onga": {
+      "airports": [
+        "Onga Onga International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Onga Onga Branch)",
+        "Onga Onga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Onga Onga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Onga Onga",
+        "Onga Onga National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Onga Onga",
+        "Panoramic City Viewpoint - Onga Onga"
+      ]
+    },
+    "Opaheke": {
+      "airports": [
+        "Opaheke International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Opaheke Branch)",
+        "Opaheke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opaheke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opaheke",
+        "Opaheke National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Opaheke",
+        "Panoramic City Viewpoint - Opaheke"
+      ]
+    },
+    "Opotiki": {
+      "airports": [
+        "Opotiki International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Opotiki Branch)",
+        "Opotiki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opotiki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opotiki",
+        "Opotiki National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Opotiki",
+        "Panoramic City Viewpoint - Opotiki"
+      ]
+    },
+    "Opunake": {
+      "airports": [
+        "Opunake International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Opunake Branch)",
+        "Opunake Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Opunake"
+      ],
+      "touristSpots": [
+        "Historic Downtown Opunake",
+        "Opunake National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Opunake",
+        "Panoramic City Viewpoint - Opunake"
+      ]
+    },
+    "Orakei": {
+      "airports": [
+        "Orakei International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Orakei Branch)",
+        "Orakei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orakei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orakei",
+        "Orakei National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Orakei",
+        "Panoramic City Viewpoint - Orakei"
+      ]
+    },
+    "Oratia": {
+      "airports": [
+        "Oratia International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oratia Branch)",
+        "Oratia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oratia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oratia",
+        "Oratia National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oratia",
+        "Panoramic City Viewpoint - Oratia"
+      ]
+    },
+    "Orewa": {
+      "airports": [
+        "Orewa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Orewa Branch)",
+        "Orewa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Orewa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Orewa",
+        "Orewa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Orewa",
+        "Panoramic City Viewpoint - Orewa"
+      ]
+    },
+    "Otaki": {
+      "airports": [
+        "Otaki International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otaki Branch)",
+        "Otaki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otaki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otaki",
+        "Otaki National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otaki",
+        "Panoramic City Viewpoint - Otaki"
+      ]
+    },
+    "Otaki Beach": {
+      "airports": [
+        "Otaki Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otaki Beach Branch)",
+        "Otaki Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otaki Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otaki Beach",
+        "Otaki Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otaki Beach",
+        "Panoramic City Viewpoint - Otaki Beach"
+      ]
+    },
+    "Otane": {
+      "airports": [
+        "Otane International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otane Branch)",
+        "Otane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otane",
+        "Otane National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otane",
+        "Panoramic City Viewpoint - Otane"
+      ]
+    },
+    "Otautau": {
+      "airports": [
+        "Otautau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otautau Branch)",
+        "Otautau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otautau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otautau",
+        "Otautau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otautau",
+        "Panoramic City Viewpoint - Otautau"
+      ]
+    },
+    "Otematata": {
+      "airports": [
+        "Otematata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otematata Branch)",
+        "Otematata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otematata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otematata",
+        "Otematata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otematata",
+        "Panoramic City Viewpoint - Otematata"
+      ]
+    },
+    "Otorohanga": {
+      "airports": [
+        "Otorohanga International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Otorohanga Branch)",
+        "Otorohanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otorohanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otorohanga",
+        "Otorohanga National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Otorohanga",
+        "Panoramic City Viewpoint - Otorohanga"
+      ]
+    },
+    "Oturehua": {
+      "airports": [
+        "Oturehua International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oturehua Branch)",
+        "Oturehua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oturehua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oturehua",
+        "Oturehua National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oturehua",
+        "Panoramic City Viewpoint - Oturehua"
+      ]
+    },
+    "Outram": {
+      "airports": [
+        "Outram International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Outram Branch)",
+        "Outram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Outram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Outram",
+        "Outram National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Outram",
+        "Panoramic City Viewpoint - Outram"
+      ]
+    },
+    "Owaka": {
+      "airports": [
+        "Owaka International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Owaka Branch)",
+        "Owaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Owaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Owaka",
+        "Owaka National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Owaka",
+        "Panoramic City Viewpoint - Owaka"
+      ]
+    },
+    "Oxford": {
+      "airports": [
+        "Oxford International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Oxford Branch)",
+        "Oxford Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oxford"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oxford",
+        "Oxford National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Oxford",
+        "Panoramic City Viewpoint - Oxford"
+      ]
+    },
+    "Paekakariki": {
+      "airports": [
+        "Paekakariki International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paekakariki Branch)",
+        "Paekakariki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paekakariki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paekakariki",
+        "Paekakariki National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paekakariki",
+        "Panoramic City Viewpoint - Paekakariki"
+      ]
+    },
+    "Paeroa": {
+      "airports": [
+        "Paeroa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paeroa Branch)",
+        "Paeroa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paeroa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paeroa",
+        "Paeroa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paeroa",
+        "Panoramic City Viewpoint - Paeroa"
+      ]
+    },
+    "Paihia": {
+      "airports": [
+        "Paihia International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paihia Branch)",
+        "Paihia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paihia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paihia",
+        "Paihia National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paihia",
+        "Panoramic City Viewpoint - Paihia"
+      ]
+    },
+    "Pakuranga": {
+      "airports": [
+        "Pakuranga International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Pakuranga Branch)",
+        "Pakuranga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pakuranga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pakuranga",
+        "Pakuranga National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Pakuranga",
+        "Panoramic City Viewpoint - Pakuranga"
+      ]
+    },
+    "Palmerston North": {
+      "airports": [
+        "Palmerston North Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Palmerston North Branch)",
+        "Palmerston North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palmerston North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palmerston North",
+        "Palmerston North National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Palmerston North",
+        "Panoramic City Viewpoint - Palmerston North"
+      ]
+    },
+    "Panmure": {
+      "airports": [
+        "Panmure International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Panmure Branch)",
+        "Panmure Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panmure"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panmure",
+        "Panmure National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Panmure",
+        "Panoramic City Viewpoint - Panmure"
+      ]
+    },
+    "Papakura": {
+      "airports": [
+        "Papakura International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Papakura Branch)",
+        "Papakura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Papakura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Papakura",
+        "Papakura National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Papakura",
+        "Panoramic City Viewpoint - Papakura"
+      ]
+    },
+    "Papamoa": {
+      "airports": [
+        "Papamoa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Papamoa Branch)",
+        "Papamoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Papamoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Papamoa",
+        "Papamoa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Papamoa",
+        "Panoramic City Viewpoint - Papamoa"
+      ]
+    },
+    "Paradise": {
+      "airports": [
+        "Paradise International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paradise Branch)",
+        "Paradise Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paradise"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paradise",
+        "Paradise National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paradise",
+        "Panoramic City Viewpoint - Paradise"
+      ]
+    },
+    "Paraparaumu": {
+      "airports": [
+        "Paraparaumu Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paraparaumu Branch)",
+        "Paraparaumu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paraparaumu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paraparaumu",
+        "Paraparaumu National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paraparaumu",
+        "Panoramic City Viewpoint - Paraparaumu"
+      ]
+    },
+    "Paraparaumu Beach": {
+      "airports": [
+        "Paraparaumu Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paraparaumu Beach Branch)",
+        "Paraparaumu Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paraparaumu Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paraparaumu Beach",
+        "Paraparaumu Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paraparaumu Beach",
+        "Panoramic City Viewpoint - Paraparaumu Beach"
+      ]
+    },
+    "Paremata": {
+      "airports": [
+        "Paremata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Paremata Branch)",
+        "Paremata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paremata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paremata",
+        "Paremata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Paremata",
+        "Panoramic City Viewpoint - Paremata"
+      ]
+    },
+    "Parnell": {
+      "airports": [
+        "Parnell International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Parnell Branch)",
+        "Parnell Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parnell"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parnell",
+        "Parnell National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Parnell",
+        "Panoramic City Viewpoint - Parnell"
+      ]
+    },
+    "Penrose": {
+      "airports": [
+        "Penrose International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Penrose Branch)",
+        "Penrose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penrose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penrose",
+        "Penrose National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Penrose",
+        "Panoramic City Viewpoint - Penrose"
+      ]
+    },
+    "Petone": {
+      "airports": [
+        "Petone International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Petone Branch)",
+        "Petone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petone",
+        "Petone National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Petone",
+        "Panoramic City Viewpoint - Petone"
+      ]
+    },
+    "Piopio": {
+      "airports": [
+        "Piopio International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Piopio Branch)",
+        "Piopio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piopio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piopio",
+        "Piopio National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Piopio",
+        "Panoramic City Viewpoint - Piopio"
+      ]
+    },
+    "Pirongia": {
+      "airports": [
+        "Pirongia International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Pirongia Branch)",
+        "Pirongia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pirongia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pirongia",
+        "Pirongia National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Pirongia",
+        "Panoramic City Viewpoint - Pirongia"
+      ]
+    },
+    "Pleasant Point": {
+      "airports": [
+        "Pleasant Point International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Pleasant Point Branch)",
+        "Pleasant Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pleasant Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pleasant Point",
+        "Pleasant Point National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Pleasant Point",
+        "Panoramic City Viewpoint - Pleasant Point"
+      ]
+    },
+    "Pokeno": {
+      "airports": [
+        "Pokeno International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Pokeno Branch)",
+        "Pokeno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pokeno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pokeno",
+        "Pokeno National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Pokeno",
+        "Panoramic City Viewpoint - Pokeno"
+      ]
+    },
+    "Ponsonby": {
+      "airports": [
+        "Ponsonby International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ponsonby Branch)",
+        "Ponsonby Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ponsonby"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ponsonby",
+        "Ponsonby National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ponsonby",
+        "Panoramic City Viewpoint - Ponsonby"
+      ]
+    },
+    "Porangahau": {
+      "airports": [
+        "Porangahau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Porangahau Branch)",
+        "Porangahau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porangahau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porangahau",
+        "Porangahau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Porangahau",
+        "Panoramic City Viewpoint - Porangahau"
+      ]
+    },
+    "Porirua": {
+      "airports": [
+        "Porirua International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Porirua Branch)",
+        "Porirua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porirua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porirua",
+        "Porirua National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Porirua",
+        "Panoramic City Viewpoint - Porirua"
+      ]
+    },
+    "Port Chalmers": {
+      "airports": [
+        "Port Chalmers International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Port Chalmers Branch)",
+        "Port Chalmers Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Chalmers"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Chalmers",
+        "Port Chalmers National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Port Chalmers",
+        "Panoramic City Viewpoint - Port Chalmers"
+      ]
+    },
+    "Portland": {
+      "airports": [
+        "Portland International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Portland Branch)",
+        "Portland Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Portland"
+      ],
+      "touristSpots": [
+        "Historic Downtown Portland",
+        "Portland National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Portland",
+        "Panoramic City Viewpoint - Portland"
+      ]
+    },
+    "Puhoi": {
+      "airports": [
+        "Puhoi International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Puhoi Branch)",
+        "Puhoi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puhoi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puhoi",
+        "Puhoi National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Puhoi",
+        "Panoramic City Viewpoint - Puhoi"
+      ]
+    },
+    "Pukeatua": {
+      "airports": [
+        "Pukeatua International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Pukeatua Branch)",
+        "Pukeatua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pukeatua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pukeatua",
+        "Pukeatua National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Pukeatua",
+        "Panoramic City Viewpoint - Pukeatua"
+      ]
+    },
+    "Punakaiki": {
+      "airports": [
+        "Punakaiki International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Punakaiki Branch)",
+        "Punakaiki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punakaiki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punakaiki",
+        "Punakaiki National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Punakaiki",
+        "Panoramic City Viewpoint - Punakaiki"
+      ]
+    },
+    "Queenstown": {
+      "airports": [
+        "Queenstown Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Queenstown Branch)",
+        "Queenstown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Queenstown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Queenstown",
+        "Queenstown National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Queenstown",
+        "Panoramic City Viewpoint - Queenstown"
+      ]
+    },
+    "Raglan": {
+      "airports": [
+        "Raglan International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Raglan Branch)",
+        "Raglan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Raglan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Raglan",
+        "Raglan National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Raglan",
+        "Panoramic City Viewpoint - Raglan"
+      ]
+    },
+    "Rakaia": {
+      "airports": [
+        "Rakaia International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Rakaia Branch)",
+        "Rakaia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakaia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakaia",
+        "Rakaia National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Rakaia",
+        "Panoramic City Viewpoint - Rakaia"
+      ]
+    },
+    "Rakaia Gorge": {
+      "airports": [
+        "Rakaia Gorge International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Rakaia Gorge Branch)",
+        "Rakaia Gorge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakaia Gorge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakaia Gorge",
+        "Rakaia Gorge National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Rakaia Gorge",
+        "Panoramic City Viewpoint - Rakaia Gorge"
+      ]
+    },
+    "Ranfurly": {
+      "airports": [
+        "Ranfurly International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ranfurly Branch)",
+        "Ranfurly Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ranfurly"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ranfurly",
+        "Ranfurly National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ranfurly",
+        "Panoramic City Viewpoint - Ranfurly"
+      ]
+    },
+    "Red Beach": {
+      "airports": [
+        "Red Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Red Beach Branch)",
+        "Red Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Red Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Red Beach",
+        "Red Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Red Beach",
+        "Panoramic City Viewpoint - Red Beach"
+      ]
+    },
+    "Renwick": {
+      "airports": [
+        "Renwick International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Renwick Branch)",
+        "Renwick Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Renwick"
+      ],
+      "touristSpots": [
+        "Historic Downtown Renwick",
+        "Renwick National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Renwick",
+        "Panoramic City Viewpoint - Renwick"
+      ]
+    },
+    "Reporoa": {
+      "airports": [
+        "Reporoa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Reporoa Branch)",
+        "Reporoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Reporoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Reporoa",
+        "Reporoa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Reporoa",
+        "Panoramic City Viewpoint - Reporoa"
+      ]
+    },
+    "Riverhead": {
+      "airports": [
+        "Riverhead International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Riverhead Branch)",
+        "Riverhead Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riverhead"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riverhead",
+        "Riverhead National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Riverhead",
+        "Panoramic City Viewpoint - Riverhead"
+      ]
+    },
+    "Riversdale": {
+      "airports": [
+        "Riversdale International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Riversdale Branch)",
+        "Riversdale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riversdale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riversdale",
+        "Riversdale National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Riversdale",
+        "Panoramic City Viewpoint - Riversdale"
+      ]
+    },
+    "Riverton": {
+      "airports": [
+        "Riverton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Riverton Branch)",
+        "Riverton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riverton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riverton",
+        "Riverton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Riverton",
+        "Panoramic City Viewpoint - Riverton"
+      ]
+    },
+    "Rolleston": {
+      "airports": [
+        "Rolleston International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Rolleston Branch)",
+        "Rolleston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rolleston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rolleston",
+        "Rolleston National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Rolleston",
+        "Panoramic City Viewpoint - Rolleston"
+      ]
+    },
+    "Rotherham": {
+      "airports": [
+        "Rotherham International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Rotherham Branch)",
+        "Rotherham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rotherham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rotherham",
+        "Rotherham National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Rotherham",
+        "Panoramic City Viewpoint - Rotherham"
+      ]
+    },
+    "Rotorua": {
+      "airports": [
+        "Rotorua Regional Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Rotorua Branch)",
+        "Rotorua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rotorua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rotorua",
+        "Rotorua National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Rotorua",
+        "Panoramic City Viewpoint - Rotorua"
+      ]
+    },
+    "Ruawai": {
+      "airports": [
+        "Ruawai International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Ruawai Branch)",
+        "Ruawai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruawai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruawai",
+        "Ruawai National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Ruawai",
+        "Panoramic City Viewpoint - Ruawai"
+      ]
+    },
+    "Russell": {
+      "airports": [
+        "Russell International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Russell Branch)",
+        "Russell Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Russell"
+      ],
+      "touristSpots": [
+        "Historic Downtown Russell",
+        "Russell National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Russell",
+        "Panoramic City Viewpoint - Russell"
+      ]
+    },
+    "Saint Heliers": {
+      "airports": [
+        "Saint Heliers International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Saint Heliers Branch)",
+        "Saint Heliers Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Heliers"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Heliers",
+        "Saint Heliers National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Saint Heliers",
+        "Panoramic City Viewpoint - Saint Heliers"
+      ]
+    },
+    "Sawyers Bay": {
+      "airports": [
+        "Sawyers Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Sawyers Bay Branch)",
+        "Sawyers Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sawyers Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sawyers Bay",
+        "Sawyers Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Sawyers Bay",
+        "Panoramic City Viewpoint - Sawyers Bay"
+      ]
+    },
+    "Sefton": {
+      "airports": [
+        "Sefton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Sefton Branch)",
+        "Sefton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sefton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sefton",
+        "Sefton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Sefton",
+        "Panoramic City Viewpoint - Sefton"
+      ]
+    },
+    "Silverdale": {
+      "airports": [
+        "Silverdale International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Silverdale Branch)",
+        "Silverdale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Silverdale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Silverdale",
+        "Silverdale National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Silverdale",
+        "Panoramic City Viewpoint - Silverdale"
+      ]
+    },
+    "Springs Junction": {
+      "airports": [
+        "Springs Junction International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Springs Junction Branch)",
+        "Springs Junction Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Springs Junction"
+      ],
+      "touristSpots": [
+        "Historic Downtown Springs Junction",
+        "Springs Junction National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Springs Junction",
+        "Panoramic City Viewpoint - Springs Junction"
+      ]
+    },
+    "Stanmore Bay": {
+      "airports": [
+        "Stanmore Bay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Stanmore Bay Branch)",
+        "Stanmore Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stanmore Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stanmore Bay",
+        "Stanmore Bay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Stanmore Bay",
+        "Panoramic City Viewpoint - Stanmore Bay"
+      ]
+    },
+    "Swanson": {
+      "airports": [
+        "Swanson International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Swanson Branch)",
+        "Swanson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Swanson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Swanson",
+        "Swanson National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Swanson",
+        "Panoramic City Viewpoint - Swanson"
+      ]
+    },
+    "Tahoraiti": {
+      "airports": [
+        "Tahoraiti International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tahoraiti Branch)",
+        "Tahoraiti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tahoraiti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tahoraiti",
+        "Tahoraiti National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tahoraiti",
+        "Panoramic City Viewpoint - Tahoraiti"
+      ]
+    },
+    "Takaka": {
+      "airports": [
+        "Takaka International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Takaka Branch)",
+        "Takaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takaka",
+        "Takaka National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Takaka",
+        "Panoramic City Viewpoint - Takaka"
+      ]
+    },
+    "Takanini": {
+      "airports": [
+        "Takanini International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Takanini Branch)",
+        "Takanini Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takanini"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takanini",
+        "Takanini National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Takanini",
+        "Panoramic City Viewpoint - Takanini"
+      ]
+    },
+    "Takapau": {
+      "airports": [
+        "Takapau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Takapau Branch)",
+        "Takapau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takapau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takapau",
+        "Takapau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Takapau",
+        "Panoramic City Viewpoint - Takapau"
+      ]
+    },
+    "Takapuna": {
+      "airports": [
+        "Takapuna International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Takapuna Branch)",
+        "Takapuna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Takapuna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Takapuna",
+        "Takapuna National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Takapuna",
+        "Panoramic City Viewpoint - Takapuna"
+      ]
+    },
+    "Tamahere": {
+      "airports": [
+        "Tamahere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tamahere Branch)",
+        "Tamahere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamahere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamahere",
+        "Tamahere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tamahere",
+        "Panoramic City Viewpoint - Tamahere"
+      ]
+    },
+    "Taradale": {
+      "airports": [
+        "Taradale International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Taradale Branch)",
+        "Taradale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taradale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taradale",
+        "Taradale National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Taradale",
+        "Panoramic City Viewpoint - Taradale"
+      ]
+    },
+    "Tasman": {
+      "airports": [
+        "Tasman International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tasman Branch)",
+        "Tasman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tasman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tasman",
+        "Tasman National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tasman",
+        "Panoramic City Viewpoint - Tasman"
+      ]
+    },
+    "Taupiri": {
+      "airports": [
+        "Taupiri International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Taupiri Branch)",
+        "Taupiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taupiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taupiri",
+        "Taupiri National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Taupiri",
+        "Panoramic City Viewpoint - Taupiri"
+      ]
+    },
+    "Taupo": {
+      "airports": [
+        "Taupo Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Taupo Branch)",
+        "Taupo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taupo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taupo",
+        "Taupo National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Taupo",
+        "Panoramic City Viewpoint - Taupo"
+      ]
+    },
+    "Tauranga": {
+      "airports": [
+        "Tauranga Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tauranga Branch)",
+        "Tauranga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tauranga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tauranga",
+        "Tauranga National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tauranga",
+        "Panoramic City Viewpoint - Tauranga"
+      ]
+    },
+    "Te Anau": {
+      "airports": [
+        "Te Anau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Te Anau Branch)",
+        "Te Anau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Te Anau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Te Anau",
+        "Te Anau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Te Anau",
+        "Panoramic City Viewpoint - Te Anau"
+      ]
+    },
+    "Te Atatu": {
+      "airports": [
+        "Te Atatu International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Te Atatu Branch)",
+        "Te Atatu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Te Atatu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Te Atatu",
+        "Te Atatu National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Te Atatu",
+        "Panoramic City Viewpoint - Te Atatu"
+      ]
+    },
+    "Te Kauwhata": {
+      "airports": [
+        "Te Kauwhata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Te Kauwhata Branch)",
+        "Te Kauwhata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Te Kauwhata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Te Kauwhata",
+        "Te Kauwhata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Te Kauwhata",
+        "Panoramic City Viewpoint - Te Kauwhata"
+      ]
+    },
+    "Te Roti": {
+      "airports": [
+        "Te Roti International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Te Roti Branch)",
+        "Te Roti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Te Roti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Te Roti",
+        "Te Roti National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Te Roti",
+        "Panoramic City Viewpoint - Te Roti"
+      ]
+    },
+    "Templeton": {
+      "airports": [
+        "Templeton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Templeton Branch)",
+        "Templeton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Templeton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Templeton",
+        "Templeton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Templeton",
+        "Panoramic City Viewpoint - Templeton"
+      ]
+    },
+    "Thames": {
+      "airports": [
+        "Thames International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Thames Branch)",
+        "Thames Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thames"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thames",
+        "Thames National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Thames",
+        "Panoramic City Viewpoint - Thames"
+      ]
+    },
+    "Timaru": {
+      "airports": [
+        "Timaru Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Timaru Branch)",
+        "Timaru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Timaru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Timaru",
+        "Timaru National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Timaru",
+        "Panoramic City Viewpoint - Timaru"
+      ]
+    },
+    "Tinwald": {
+      "airports": [
+        "Tinwald International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tinwald Branch)",
+        "Tinwald Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tinwald"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tinwald",
+        "Tinwald National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tinwald",
+        "Panoramic City Viewpoint - Tinwald"
+      ]
+    },
+    "Tirau": {
+      "airports": [
+        "Tirau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tirau Branch)",
+        "Tirau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tirau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tirau",
+        "Tirau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tirau",
+        "Panoramic City Viewpoint - Tirau"
+      ]
+    },
+    "Titirangi North": {
+      "airports": [
+        "Titirangi North International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Titirangi North Branch)",
+        "Titirangi North Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Titirangi North"
+      ],
+      "touristSpots": [
+        "Historic Downtown Titirangi North",
+        "Titirangi North National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Titirangi North",
+        "Panoramic City Viewpoint - Titirangi North"
+      ]
+    },
+    "Tokomaru": {
+      "airports": [
+        "Tokomaru International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tokomaru Branch)",
+        "Tokomaru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tokomaru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tokomaru",
+        "Tokomaru National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tokomaru",
+        "Panoramic City Viewpoint - Tokomaru"
+      ]
+    },
+    "Tokoroa": {
+      "airports": [
+        "Tokoroa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tokoroa Branch)",
+        "Tokoroa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tokoroa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tokoroa",
+        "Tokoroa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tokoroa",
+        "Panoramic City Viewpoint - Tokoroa"
+      ]
+    },
+    "Torbay": {
+      "airports": [
+        "Torbay International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Torbay Branch)",
+        "Torbay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torbay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torbay",
+        "Torbay National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Torbay",
+        "Panoramic City Viewpoint - Torbay"
+      ]
+    },
+    "Tuakau": {
+      "airports": [
+        "Tuakau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tuakau Branch)",
+        "Tuakau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuakau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuakau",
+        "Tuakau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tuakau",
+        "Panoramic City Viewpoint - Tuakau"
+      ]
+    },
+    "Tuatapere": {
+      "airports": [
+        "Tuatapere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Tuatapere Branch)",
+        "Tuatapere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuatapere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuatapere",
+        "Tuatapere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Tuatapere",
+        "Panoramic City Viewpoint - Tuatapere"
+      ]
+    },
+    "Turangi": {
+      "airports": [
+        "Turangi International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Turangi Branch)",
+        "Turangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turangi",
+        "Turangi National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Turangi",
+        "Panoramic City Viewpoint - Turangi"
+      ]
+    },
+    "Upper Moutere": {
+      "airports": [
+        "Upper Moutere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Upper Moutere Branch)",
+        "Upper Moutere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Upper Moutere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Upper Moutere",
+        "Upper Moutere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Upper Moutere",
+        "Panoramic City Viewpoint - Upper Moutere"
+      ]
+    },
+    "Urenui": {
+      "airports": [
+        "Urenui International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Urenui Branch)",
+        "Urenui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Urenui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Urenui",
+        "Urenui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Urenui",
+        "Panoramic City Viewpoint - Urenui"
+      ]
+    },
+    "Waiau": {
+      "airports": [
+        "Waiau International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waiau Branch)",
+        "Waiau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waiau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waiau",
+        "Waiau National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waiau",
+        "Panoramic City Viewpoint - Waiau"
+      ]
+    },
+    "Waiau Pa": {
+      "airports": [
+        "Waiau Pa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waiau Pa Branch)",
+        "Waiau Pa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waiau Pa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waiau Pa",
+        "Waiau Pa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waiau Pa",
+        "Panoramic City Viewpoint - Waiau Pa"
+      ]
+    },
+    "Waihi": {
+      "airports": [
+        "Waihi International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waihi Branch)",
+        "Waihi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waihi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waihi",
+        "Waihi National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waihi",
+        "Panoramic City Viewpoint - Waihi"
+      ]
+    },
+    "Waihi Beach": {
+      "airports": [
+        "Waihi Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waihi Beach Branch)",
+        "Waihi Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waihi Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waihi Beach",
+        "Waihi Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waihi Beach",
+        "Panoramic City Viewpoint - Waihi Beach"
+      ]
+    },
+    "Waikanae": {
+      "airports": [
+        "Waikanae International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waikanae Branch)",
+        "Waikanae Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waikanae"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waikanae",
+        "Waikanae National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waikanae",
+        "Panoramic City Viewpoint - Waikanae"
+      ]
+    },
+    "Waikari": {
+      "airports": [
+        "Waikari International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waikari Branch)",
+        "Waikari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waikari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waikari",
+        "Waikari National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waikari",
+        "Panoramic City Viewpoint - Waikari"
+      ]
+    },
+    "Waikawa": {
+      "airports": [
+        "Waikawa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waikawa Branch)",
+        "Waikawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waikawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waikawa",
+        "Waikawa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waikawa",
+        "Panoramic City Viewpoint - Waikawa"
+      ]
+    },
+    "Waikuku": {
+      "airports": [
+        "Waikuku International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waikuku Branch)",
+        "Waikuku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waikuku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waikuku",
+        "Waikuku National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waikuku",
+        "Panoramic City Viewpoint - Waikuku"
+      ]
+    },
+    "Waikuku Beach": {
+      "airports": [
+        "Waikuku Beach International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waikuku Beach Branch)",
+        "Waikuku Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waikuku Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waikuku Beach",
+        "Waikuku Beach National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waikuku Beach",
+        "Panoramic City Viewpoint - Waikuku Beach"
+      ]
+    },
+    "Waimana": {
+      "airports": [
+        "Waimana International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waimana Branch)",
+        "Waimana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waimana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waimana",
+        "Waimana National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waimana",
+        "Panoramic City Viewpoint - Waimana"
+      ]
+    },
+    "Waimauku": {
+      "airports": [
+        "Waimauku International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waimauku Branch)",
+        "Waimauku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waimauku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waimauku",
+        "Waimauku National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waimauku",
+        "Panoramic City Viewpoint - Waimauku"
+      ]
+    },
+    "Wainuiomata": {
+      "airports": [
+        "Wainuiomata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wainuiomata Branch)",
+        "Wainuiomata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wainuiomata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wainuiomata",
+        "Wainuiomata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wainuiomata",
+        "Panoramic City Viewpoint - Wainuiomata"
+      ]
+    },
+    "Waiouru": {
+      "airports": [
+        "Waiouru International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waiouru Branch)",
+        "Waiouru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waiouru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waiouru",
+        "Waiouru National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waiouru",
+        "Panoramic City Viewpoint - Waiouru"
+      ]
+    },
+    "Waipara": {
+      "airports": [
+        "Waipara International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waipara Branch)",
+        "Waipara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waipara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waipara",
+        "Waipara National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waipara",
+        "Panoramic City Viewpoint - Waipara"
+      ]
+    },
+    "Waipawa": {
+      "airports": [
+        "Waipawa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waipawa Branch)",
+        "Waipawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waipawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waipawa",
+        "Waipawa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waipawa",
+        "Panoramic City Viewpoint - Waipawa"
+      ]
+    },
+    "Waipu": {
+      "airports": [
+        "Waipu International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waipu Branch)",
+        "Waipu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waipu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waipu",
+        "Waipu National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waipu",
+        "Panoramic City Viewpoint - Waipu"
+      ]
+    },
+    "Wairoa": {
+      "airports": [
+        "Wairoa Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wairoa Branch)",
+        "Wairoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wairoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wairoa",
+        "Wairoa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wairoa",
+        "Panoramic City Viewpoint - Wairoa"
+      ]
+    },
+    "Waitakere City": {
+      "airports": [
+        "Waitakere City International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waitakere City Branch)",
+        "Waitakere City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waitakere City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waitakere City",
+        "Waitakere City National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waitakere City",
+        "Panoramic City Viewpoint - Waitakere City"
+      ]
+    },
+    "Waitangi": {
+      "airports": [
+        "Waitangi International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waitangi Branch)",
+        "Waitangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waitangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waitangi",
+        "Waitangi National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waitangi",
+        "Panoramic City Viewpoint - Waitangi"
+      ]
+    },
+    "Waitara": {
+      "airports": [
+        "Waitara International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waitara Branch)",
+        "Waitara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waitara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waitara",
+        "Waitara National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waitara",
+        "Panoramic City Viewpoint - Waitara"
+      ]
+    },
+    "Waitati": {
+      "airports": [
+        "Waitati International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waitati Branch)",
+        "Waitati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waitati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waitati",
+        "Waitati National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waitati",
+        "Panoramic City Viewpoint - Waitati"
+      ]
+    },
+    "Waitoa": {
+      "airports": [
+        "Waitoa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waitoa Branch)",
+        "Waitoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waitoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waitoa",
+        "Waitoa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waitoa",
+        "Panoramic City Viewpoint - Waitoa"
+      ]
+    },
+    "Waiuku": {
+      "airports": [
+        "Waiuku International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waiuku Branch)",
+        "Waiuku Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waiuku"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waiuku",
+        "Waiuku National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waiuku",
+        "Panoramic City Viewpoint - Waiuku"
+      ]
+    },
+    "Wakefield": {
+      "airports": [
+        "Wakefield International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wakefield Branch)",
+        "Wakefield Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wakefield"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wakefield",
+        "Wakefield National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wakefield",
+        "Panoramic City Viewpoint - Wakefield"
+      ]
+    },
+    "Walton": {
+      "airports": [
+        "Walton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Walton Branch)",
+        "Walton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walton",
+        "Walton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Walton",
+        "Panoramic City Viewpoint - Walton"
+      ]
+    },
+    "Wanaka": {
+      "airports": [
+        "Wanaka Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wanaka Branch)",
+        "Wanaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wanaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wanaka",
+        "Wanaka National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wanaka",
+        "Panoramic City Viewpoint - Wanaka"
+      ]
+    },
+    "Wanganui": {
+      "airports": [
+        "Wanganui Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wanganui Branch)",
+        "Wanganui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wanganui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wanganui",
+        "Wanganui National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wanganui",
+        "Panoramic City Viewpoint - Wanganui"
+      ]
+    },
+    "Warkworth": {
+      "airports": [
+        "Warkworth International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Warkworth Branch)",
+        "Warkworth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Warkworth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Warkworth",
+        "Warkworth National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Warkworth",
+        "Panoramic City Viewpoint - Warkworth"
+      ]
+    },
+    "Waverley": {
+      "airports": [
+        "Waverley International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Waverley Branch)",
+        "Waverley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Waverley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Waverley",
+        "Waverley National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Waverley",
+        "Panoramic City Viewpoint - Waverley"
+      ]
+    },
+    "Wellington": {
+      "airports": [
+        "Wellington International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wellington Branch)",
+        "Wellington Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wellington"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wellington",
+        "Wellington National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wellington",
+        "Panoramic City Viewpoint - Wellington"
+      ]
+    },
+    "Wellsford": {
+      "airports": [
+        "Wellsford International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wellsford Branch)",
+        "Wellsford Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wellsford"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wellsford",
+        "Wellsford National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wellsford",
+        "Panoramic City Viewpoint - Wellsford"
+      ]
+    },
+    "Wendon Valley": {
+      "airports": [
+        "Wendon Valley International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wendon Valley Branch)",
+        "Wendon Valley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wendon Valley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wendon Valley",
+        "Wendon Valley National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wendon Valley",
+        "Panoramic City Viewpoint - Wendon Valley"
+      ]
+    },
+    "West Melton": {
+      "airports": [
+        "West Melton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (West Melton Branch)",
+        "West Melton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from West Melton"
+      ],
+      "touristSpots": [
+        "Historic Downtown West Melton",
+        "West Melton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in West Melton",
+        "Panoramic City Viewpoint - West Melton"
+      ]
+    },
+    "Weston": {
+      "airports": [
+        "Weston International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Weston Branch)",
+        "Weston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Weston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Weston",
+        "Weston National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Weston",
+        "Panoramic City Viewpoint - Weston"
+      ]
+    },
+    "Westport": {
+      "airports": [
+        "Westport Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Westport Branch)",
+        "Westport Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Westport"
+      ],
+      "touristSpots": [
+        "Historic Downtown Westport",
+        "Westport National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Westport",
+        "Panoramic City Viewpoint - Westport"
+      ]
+    },
+    "Weymouth": {
+      "airports": [
+        "Weymouth International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Weymouth Branch)",
+        "Weymouth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Weymouth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Weymouth",
+        "Weymouth National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Weymouth",
+        "Panoramic City Viewpoint - Weymouth"
+      ]
+    },
+    "Whakatane": {
+      "airports": [
+        "Whakatane International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Whakatane Branch)",
+        "Whakatane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Whakatane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Whakatane",
+        "Whakatane National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Whakatane",
+        "Panoramic City Viewpoint - Whakatane"
+      ]
+    },
+    "Whangamata": {
+      "airports": [
+        "Whangamata International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Whangamata Branch)",
+        "Whangamata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Whangamata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Whangamata",
+        "Whangamata National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Whangamata",
+        "Panoramic City Viewpoint - Whangamata"
+      ]
+    },
+    "Whangaparaoa": {
+      "airports": [
+        "Whangaparaoa International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Whangaparaoa Branch)",
+        "Whangaparaoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Whangaparaoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Whangaparaoa",
+        "Whangaparaoa National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Whangaparaoa",
+        "Panoramic City Viewpoint - Whangaparaoa"
+      ]
+    },
+    "Whangarei": {
+      "airports": [
+        "Whangarei Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Whangarei Branch)",
+        "Whangarei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Whangarei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Whangarei",
+        "Whangarei National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Whangarei",
+        "Panoramic City Viewpoint - Whangarei"
+      ]
+    },
+    "Whitianga": {
+      "airports": [
+        "Whitianga International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Whitianga Branch)",
+        "Whitianga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Whitianga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Whitianga",
+        "Whitianga National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Whitianga",
+        "Panoramic City Viewpoint - Whitianga"
+      ]
+    },
+    "Winchester": {
+      "airports": [
+        "Winchester International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Winchester Branch)",
+        "Winchester Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Winchester"
+      ],
+      "touristSpots": [
+        "Historic Downtown Winchester",
+        "Winchester National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Winchester",
+        "Panoramic City Viewpoint - Winchester"
+      ]
+    },
+    "Windermere": {
+      "airports": [
+        "Windermere International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Windermere Branch)",
+        "Windermere Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Windermere"
+      ],
+      "touristSpots": [
+        "Historic Downtown Windermere",
+        "Windermere National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Windermere",
+        "Panoramic City Viewpoint - Windermere"
+      ]
+    },
+    "Winton": {
+      "airports": [
+        "Winton International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Winton Branch)",
+        "Winton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Winton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Winton",
+        "Winton National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Winton",
+        "Panoramic City Viewpoint - Winton"
+      ]
+    },
+    "Woodend": {
+      "airports": [
+        "Woodend International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Woodend Branch)",
+        "Woodend Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woodend"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woodend",
+        "Woodend National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Woodend",
+        "Panoramic City Viewpoint - Woodend"
+      ]
+    },
+    "Woolston": {
+      "airports": [
+        "Woolston International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Woolston Branch)",
+        "Woolston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woolston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woolston",
+        "Woolston National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Woolston",
+        "Panoramic City Viewpoint - Woolston"
+      ]
+    },
+    "Wyndham": {
+      "airports": [
+        "Wyndham International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Wyndham Branch)",
+        "Wyndham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wyndham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wyndham",
+        "Wyndham National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Wyndham",
+        "Panoramic City Viewpoint - Wyndham"
+      ]
+    },
+    "Yaldhurst": {
+      "airports": [
+        "Yaldhurst International Airport"
+      ],
+      "borders": [
+        "New Zealand Outbound Terminal (Yaldhurst Branch)",
+        "Yaldhurst Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yaldhurst"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yaldhurst",
+        "Yaldhurst National Museum & Arts",
+        "New Zealand Cultural Heritage Center in Yaldhurst",
+        "Panoramic City Viewpoint - Yaldhurst"
+      ]
+    }
+  }
+}

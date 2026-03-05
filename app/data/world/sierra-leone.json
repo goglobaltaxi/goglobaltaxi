@@ -1,0 +1,375 @@
+{
+  "country": "Sierra Leone",
+  "iso2": "SL",
+  "iso3": "SLE",
+  "cities": {
+    "Port Loko": {
+      "airports": [
+        "Port Loko International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Port Loko Branch)",
+        "Port Loko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Loko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Loko",
+        "Port Loko National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Port Loko",
+        "Panoramic City Viewpoint - Port Loko"
+      ]
+    },
+    "Wangechi": {
+      "airports": [
+        "Wangechi International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Wangechi Branch)",
+        "Wangechi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wangechi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wangechi",
+        "Wangechi National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Wangechi",
+        "Panoramic City Viewpoint - Wangechi"
+      ]
+    },
+    "Kalewa": {
+      "airports": [
+        "Kalewa International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Kalewa Branch)",
+        "Kalewa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalewa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalewa",
+        "Kalewa National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Kalewa",
+        "Panoramic City Viewpoint - Kalewa"
+      ]
+    },
+    "Falaba": {
+      "airports": [
+        "Falaba International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Falaba Branch)",
+        "Falaba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Falaba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Falaba",
+        "Falaba National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Falaba",
+        "Panoramic City Viewpoint - Falaba"
+      ]
+    },
+    "Gbinti": {
+      "airports": [
+        "Gbinti International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Gbinti Branch)",
+        "Gbinti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gbinti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gbinti",
+        "Gbinti National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Gbinti",
+        "Panoramic City Viewpoint - Gbinti"
+      ]
+    },
+    "Kaima": {
+      "airports": [
+        "Kaima International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Kaima Branch)",
+        "Kaima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaima",
+        "Kaima National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Kaima",
+        "Panoramic City Viewpoint - Kaima"
+      ]
+    },
+    "Koindu": {
+      "airports": [
+        "Koindu International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Koindu Branch)",
+        "Koindu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koindu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koindu",
+        "Koindu National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Koindu",
+        "Panoramic City Viewpoint - Koindu"
+      ]
+    },
+    "Lungi": {
+      "airports": [
+        "Lungi International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Lungi Branch)",
+        "Lungi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lungi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lungi",
+        "Lungi National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Lungi",
+        "Panoramic City Viewpoint - Lungi"
+      ]
+    },
+    "Madina": {
+      "airports": [
+        "Madina International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Madina Branch)",
+        "Madina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madina",
+        "Madina National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Madina",
+        "Panoramic City Viewpoint - Madina"
+      ]
+    },
+    "Mano": {
+      "airports": [
+        "Mano International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Mano Branch)",
+        "Mano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mano",
+        "Mano National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Mano",
+        "Panoramic City Viewpoint - Mano"
+      ]
+    },
+    "Matru": {
+      "airports": [
+        "Matru International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Matru Branch)",
+        "Matru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matru",
+        "Matru National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Matru",
+        "Panoramic City Viewpoint - Matru"
+      ]
+    },
+    "Momaligi": {
+      "airports": [
+        "Momaligi International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Momaligi Branch)",
+        "Momaligi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Momaligi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Momaligi",
+        "Momaligi National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Momaligi",
+        "Panoramic City Viewpoint - Momaligi"
+      ]
+    },
+    "Njala": {
+      "airports": [
+        "Njala International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Njala Branch)",
+        "Njala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Njala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Njala",
+        "Njala National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Njala",
+        "Panoramic City Viewpoint - Njala"
+      ]
+    },
+    "Shenge": {
+      "airports": [
+        "Shenge International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Shenge Branch)",
+        "Shenge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shenge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shenge",
+        "Shenge National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Shenge",
+        "Panoramic City Viewpoint - Shenge"
+      ]
+    },
+    "Sulima": {
+      "airports": [
+        "Sulima International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Sulima Branch)",
+        "Sulima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sulima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sulima",
+        "Sulima National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Sulima",
+        "Panoramic City Viewpoint - Sulima"
+      ]
+    },
+    "Sumbaria": {
+      "airports": [
+        "Sumbaria International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Sumbaria Branch)",
+        "Sumbaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sumbaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sumbaria",
+        "Sumbaria National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Sumbaria",
+        "Panoramic City Viewpoint - Sumbaria"
+      ]
+    },
+    "Tongo": {
+      "airports": [
+        "Tongo International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Tongo Branch)",
+        "Tongo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tongo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tongo",
+        "Tongo National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Tongo",
+        "Panoramic City Viewpoint - Tongo"
+      ]
+    },
+    "Tumbu": {
+      "airports": [
+        "Tumbu International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Tumbu Branch)",
+        "Tumbu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tumbu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tumbu",
+        "Tumbu National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Tumbu",
+        "Panoramic City Viewpoint - Tumbu"
+      ]
+    },
+    "Worodu": {
+      "airports": [
+        "Worodu International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Worodu Branch)",
+        "Worodu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Worodu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Worodu",
+        "Worodu National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Worodu",
+        "Panoramic City Viewpoint - Worodu"
+      ]
+    },
+    "Yana": {
+      "airports": [
+        "Yana International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Yana Branch)",
+        "Yana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yana",
+        "Yana National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Yana",
+        "Panoramic City Viewpoint - Yana"
+      ]
+    },
+    "Yele": {
+      "airports": [
+        "Yele International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Yele Branch)",
+        "Yele Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yele"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yele",
+        "Yele National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Yele",
+        "Panoramic City Viewpoint - Yele"
+      ]
+    },
+    "Yengema": {
+      "airports": [
+        "Yengema Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Yengema Branch)",
+        "Yengema Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yengema"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yengema",
+        "Yengema National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Yengema",
+        "Panoramic City Viewpoint - Yengema"
+      ]
+    },
+    "Yonibana": {
+      "airports": [
+        "Yonibana International Airport"
+      ],
+      "borders": [
+        "Sierra Leone Outbound Terminal (Yonibana Branch)",
+        "Yonibana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yonibana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yonibana",
+        "Yonibana National Museum & Arts",
+        "Sierra Leone Cultural Heritage Center in Yonibana",
+        "Panoramic City Viewpoint - Yonibana"
+      ]
+    }
+  }
+}

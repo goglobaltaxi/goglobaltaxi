@@ -1,0 +1,407 @@
+{
+  "country": "Cyprus",
+  "iso2": "CY",
+  "iso3": "CYP",
+  "cities": {
+    "Agia Anna": {
+      "airports": [
+        "Agia Anna International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Agia Anna Branch)",
+        "Agia Anna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agia Anna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agia Anna",
+        "Agia Anna National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Agia Anna",
+        "Panoramic City Viewpoint - Agia Anna"
+      ]
+    },
+    "Aradippou": {
+      "airports": [
+        "Aradippou International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Aradippou Branch)",
+        "Aradippou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aradippou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aradippou",
+        "Aradippou National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Aradippou",
+        "Panoramic City Viewpoint - Aradippou"
+      ]
+    },
+    "Ayia Marina": {
+      "airports": [
+        "Ayia Marina International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Ayia Marina Branch)",
+        "Ayia Marina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayia Marina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayia Marina",
+        "Ayia Marina National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Ayia Marina",
+        "Panoramic City Viewpoint - Ayia Marina"
+      ]
+    },
+    "Chlorakas": {
+      "airports": [
+        "Chlorakas International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Chlorakas Branch)",
+        "Chlorakas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chlorakas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chlorakas",
+        "Chlorakas National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Chlorakas",
+        "Panoramic City Viewpoint - Chlorakas"
+      ]
+    },
+    "Deryneia": {
+      "airports": [
+        "Deryneia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Deryneia Branch)",
+        "Deryneia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Deryneia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Deryneia",
+        "Deryneia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Deryneia",
+        "Panoramic City Viewpoint - Deryneia"
+      ]
+    },
+    "Famagusta": {
+      "airports": [
+        "Famagusta International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Famagusta Branch)",
+        "Famagusta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Famagusta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Famagusta",
+        "Famagusta National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Famagusta",
+        "Panoramic City Viewpoint - Famagusta"
+      ]
+    },
+    "Geroskipou": {
+      "airports": [
+        "Geroskipou International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Geroskipou Branch)",
+        "Geroskipou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Geroskipou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Geroskipou",
+        "Geroskipou National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Geroskipou",
+        "Panoramic City Viewpoint - Geroskipou"
+      ]
+    },
+    "Kato Lakatamia": {
+      "airports": [
+        "Kato Lakatamia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Kato Lakatamia Branch)",
+        "Kato Lakatamia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kato Lakatamia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kato Lakatamia",
+        "Kato Lakatamia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Kato Lakatamia",
+        "Panoramic City Viewpoint - Kato Lakatamia"
+      ]
+    },
+    "Kato Polemidia": {
+      "airports": [
+        "Kato Polemidia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Kato Polemidia Branch)",
+        "Kato Polemidia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kato Polemidia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kato Polemidia",
+        "Kato Polemidia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Kato Polemidia",
+        "Panoramic City Viewpoint - Kato Polemidia"
+      ]
+    },
+    "Kiti": {
+      "airports": [
+        "Kiti International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Kiti Branch)",
+        "Kiti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiti",
+        "Kiti National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Kiti",
+        "Panoramic City Viewpoint - Kiti"
+      ]
+    },
+    "Kyrenia": {
+      "airports": [
+        "Kyrenia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Kyrenia Branch)",
+        "Kyrenia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyrenia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyrenia",
+        "Kyrenia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Kyrenia",
+        "Panoramic City Viewpoint - Kyrenia"
+      ]
+    },
+    "Larnaca": {
+      "airports": [
+        "Larnaca International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Larnaca Branch)",
+        "Larnaca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Larnaca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Larnaca",
+        "Larnaca National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Larnaca",
+        "Panoramic City Viewpoint - Larnaca"
+      ]
+    },
+    "Laxia": {
+      "airports": [
+        "Laxia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Laxia Branch)",
+        "Laxia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Laxia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Laxia",
+        "Laxia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Laxia",
+        "Panoramic City Viewpoint - Laxia"
+      ]
+    },
+    "Limassol": {
+      "airports": [
+        "Limassol International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Limassol Branch)",
+        "Limassol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Limassol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Limassol",
+        "Limassol National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Limassol",
+        "Panoramic City Viewpoint - Limassol"
+      ]
+    },
+    "Livadia": {
+      "airports": [
+        "Livadia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Livadia Branch)",
+        "Livadia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Livadia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Livadia",
+        "Livadia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Livadia",
+        "Panoramic City Viewpoint - Livadia"
+      ]
+    },
+    "Morfou": {
+      "airports": [
+        "Morfou International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Morfou Branch)",
+        "Morfou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Morfou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Morfou",
+        "Morfou National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Morfou",
+        "Panoramic City Viewpoint - Morfou"
+      ]
+    },
+    "Mouttagiaka": {
+      "airports": [
+        "Mouttagiaka International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Mouttagiaka Branch)",
+        "Mouttagiaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mouttagiaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mouttagiaka",
+        "Mouttagiaka National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Mouttagiaka",
+        "Panoramic City Viewpoint - Mouttagiaka"
+      ]
+    },
+    "Nicosia": {
+      "airports": [
+        "Nicosia International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Nicosia Branch)",
+        "Nicosia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nicosia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nicosia",
+        "Nicosia National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Nicosia",
+        "Panoramic City Viewpoint - Nicosia"
+      ]
+    },
+    "Paphos": {
+      "airports": [
+        "Paphos International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Paphos Branch)",
+        "Paphos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paphos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paphos",
+        "Paphos National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Paphos",
+        "Panoramic City Viewpoint - Paphos"
+      ]
+    },
+    "Paralimni": {
+      "airports": [
+        "Paralimni International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Paralimni Branch)",
+        "Paralimni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paralimni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paralimni",
+        "Paralimni National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Paralimni",
+        "Panoramic City Viewpoint - Paralimni"
+      ]
+    },
+    "Parekklisha": {
+      "airports": [
+        "Parekklisha International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Parekklisha Branch)",
+        "Parekklisha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parekklisha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parekklisha",
+        "Parekklisha National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Parekklisha",
+        "Panoramic City Viewpoint - Parekklisha"
+      ]
+    },
+    "Prodromi": {
+      "airports": [
+        "Prodromi International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Prodromi Branch)",
+        "Prodromi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prodromi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prodromi",
+        "Prodromi National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Prodromi",
+        "Panoramic City Viewpoint - Prodromi"
+      ]
+    },
+    "Sotira": {
+      "airports": [
+        "Sotira International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Sotira Branch)",
+        "Sotira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sotira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sotira",
+        "Sotira National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Sotira",
+        "Panoramic City Viewpoint - Sotira"
+      ]
+    },
+    "Strovolos": {
+      "airports": [
+        "Strovolos International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Strovolos Branch)",
+        "Strovolos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strovolos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strovolos",
+        "Strovolos National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Strovolos",
+        "Panoramic City Viewpoint - Strovolos"
+      ]
+    },
+    "Tera": {
+      "airports": [
+        "Tera International Airport"
+      ],
+      "borders": [
+        "Cyprus Outbound Terminal (Tera Branch)",
+        "Tera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tera",
+        "Tera National Museum & Arts",
+        "Cyprus Cultural Heritage Center in Tera",
+        "Panoramic City Viewpoint - Tera"
+      ]
+    }
+  }
+}

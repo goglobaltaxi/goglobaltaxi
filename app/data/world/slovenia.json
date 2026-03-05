@@ -1,0 +1,2439 @@
+{
+  "country": "Slovenia",
+  "iso2": "SI",
+  "iso3": "SVN",
+  "cities": {
+    "Ankaran": {
+      "airports": [
+        "Ankaran International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ankaran Branch)",
+        "Ankaran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ankaran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ankaran",
+        "Ankaran National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ankaran",
+        "Panoramic City Viewpoint - Ankaran"
+      ]
+    },
+    "Begunje na Gorenjskem": {
+      "airports": [
+        "Begunje na Gorenjskem International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Begunje na Gorenjskem Branch)",
+        "Begunje na Gorenjskem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Begunje na Gorenjskem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Begunje na Gorenjskem",
+        "Begunje na Gorenjskem National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Begunje na Gorenjskem",
+        "Panoramic City Viewpoint - Begunje na Gorenjskem"
+      ]
+    },
+    "Beltinci": {
+      "airports": [
+        "Beltinci International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Beltinci Branch)",
+        "Beltinci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beltinci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beltinci",
+        "Beltinci National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Beltinci",
+        "Panoramic City Viewpoint - Beltinci"
+      ]
+    },
+    "Besnica": {
+      "airports": [
+        "Besnica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Besnica Branch)",
+        "Besnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Besnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Besnica",
+        "Besnica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Besnica",
+        "Panoramic City Viewpoint - Besnica"
+      ]
+    },
+    "Bevke": {
+      "airports": [
+        "Bevke International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Bevke Branch)",
+        "Bevke Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bevke"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bevke",
+        "Bevke National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Bevke",
+        "Panoramic City Viewpoint - Bevke"
+      ]
+    },
+    "Bistrica pri Rusah": {
+      "airports": [
+        "Bistrica pri Rusah International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Bistrica pri Rusah Branch)",
+        "Bistrica pri Rusah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bistrica pri Rusah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bistrica pri Rusah",
+        "Bistrica pri Rusah National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Bistrica pri Rusah",
+        "Panoramic City Viewpoint - Bistrica pri Rusah"
+      ]
+    },
+    "Bled": {
+      "airports": [
+        "Bled International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Bled Branch)",
+        "Bled Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bled"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bled",
+        "Bled National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Bled",
+        "Panoramic City Viewpoint - Bled"
+      ]
+    },
+    "Bohinjska Bela": {
+      "airports": [
+        "Bohinjska Bela International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Bohinjska Bela Branch)",
+        "Bohinjska Bela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bohinjska Bela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bohinjska Bela",
+        "Bohinjska Bela National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Bohinjska Bela",
+        "Panoramic City Viewpoint - Bohinjska Bela"
+      ]
+    },
+    "Borovnica": {
+      "airports": [
+        "Borovnica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Borovnica Branch)",
+        "Borovnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borovnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borovnica",
+        "Borovnica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Borovnica",
+        "Panoramic City Viewpoint - Borovnica"
+      ]
+    },
+    "Breginj": {
+      "airports": [
+        "Breginj International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Breginj Branch)",
+        "Breginj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Breginj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Breginj",
+        "Breginj National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Breginj",
+        "Panoramic City Viewpoint - Breginj"
+      ]
+    },
+    "Brestanica": {
+      "airports": [
+        "Brestanica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Brestanica Branch)",
+        "Brestanica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brestanica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brestanica",
+        "Brestanica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Brestanica",
+        "Panoramic City Viewpoint - Brestanica"
+      ]
+    },
+    "Breznica": {
+      "airports": [
+        "Breznica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Breznica Branch)",
+        "Breznica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Breznica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Breznica",
+        "Breznica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Breznica",
+        "Panoramic City Viewpoint - Breznica"
+      ]
+    },
+    "Cemsenik": {
+      "airports": [
+        "Cemsenik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Cemsenik Branch)",
+        "Cemsenik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cemsenik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cemsenik",
+        "Cemsenik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Cemsenik",
+        "Panoramic City Viewpoint - Cemsenik"
+      ]
+    },
+    "Cerklje ob Krki": {
+      "airports": [
+        "Cerklje ob Krki Air Base"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Cerklje ob Krki Branch)",
+        "Cerklje ob Krki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerklje ob Krki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerklje ob Krki",
+        "Cerklje ob Krki National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Cerklje ob Krki",
+        "Panoramic City Viewpoint - Cerklje ob Krki"
+      ]
+    },
+    "Cerknica": {
+      "airports": [
+        "Cerknica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Cerknica Branch)",
+        "Cerknica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cerknica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cerknica",
+        "Cerknica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Cerknica",
+        "Panoramic City Viewpoint - Cerknica"
+      ]
+    },
+    "Cersak": {
+      "airports": [
+        "Cersak International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Cersak Branch)",
+        "Cersak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cersak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cersak",
+        "Cersak National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Cersak",
+        "Panoramic City Viewpoint - Cersak"
+      ]
+    },
+    "Cirkovce": {
+      "airports": [
+        "Cirkovce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Cirkovce Branch)",
+        "Cirkovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cirkovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cirkovce",
+        "Cirkovce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Cirkovce",
+        "Panoramic City Viewpoint - Cirkovce"
+      ]
+    },
+    "Crensovci": {
+      "airports": [
+        "Crensovci International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Crensovci Branch)",
+        "Crensovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Crensovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Crensovci",
+        "Crensovci National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Crensovci",
+        "Panoramic City Viewpoint - Crensovci"
+      ]
+    },
+    "Dekani": {
+      "airports": [
+        "Dekani International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dekani Branch)",
+        "Dekani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dekani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dekani",
+        "Dekani National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dekani",
+        "Panoramic City Viewpoint - Dekani"
+      ]
+    },
+    "Dob": {
+      "airports": [
+        "Dob International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dob Branch)",
+        "Dob Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dob"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dob",
+        "Dob National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dob",
+        "Panoramic City Viewpoint - Dob"
+      ]
+    },
+    "Dobravlje": {
+      "airports": [
+        "Dobravlje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dobravlje Branch)",
+        "Dobravlje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dobravlje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dobravlje",
+        "Dobravlje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dobravlje",
+        "Panoramic City Viewpoint - Dobravlje"
+      ]
+    },
+    "Dobrova": {
+      "airports": [
+        "Dobrova International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dobrova Branch)",
+        "Dobrova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dobrova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dobrova",
+        "Dobrova National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dobrova",
+        "Panoramic City Viewpoint - Dobrova"
+      ]
+    },
+    "Dobrunje": {
+      "airports": [
+        "Dobrunje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dobrunje Branch)",
+        "Dobrunje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dobrunje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dobrunje",
+        "Dobrunje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dobrunje",
+        "Panoramic City Viewpoint - Dobrunje"
+      ]
+    },
+    "Dol pri Ljubljani": {
+      "airports": [
+        "Dol pri Ljubljani International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dol pri Ljubljani Branch)",
+        "Dol pri Ljubljani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dol pri Ljubljani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dol pri Ljubljani",
+        "Dol pri Ljubljani National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dol pri Ljubljani",
+        "Panoramic City Viewpoint - Dol pri Ljubljani"
+      ]
+    },
+    "Dolenjske Toplice": {
+      "airports": [
+        "Dolenjske Toplice International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dolenjske Toplice Branch)",
+        "Dolenjske Toplice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dolenjske Toplice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dolenjske Toplice",
+        "Dolenjske Toplice National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dolenjske Toplice",
+        "Panoramic City Viewpoint - Dolenjske Toplice"
+      ]
+    },
+    "Dornava": {
+      "airports": [
+        "Dornava International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dornava Branch)",
+        "Dornava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dornava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dornava",
+        "Dornava National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dornava",
+        "Panoramic City Viewpoint - Dornava"
+      ]
+    },
+    "Dravograd": {
+      "airports": [
+        "Dravograd International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Dravograd Branch)",
+        "Dravograd Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dravograd"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dravograd",
+        "Dravograd National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Dravograd",
+        "Panoramic City Viewpoint - Dravograd"
+      ]
+    },
+    "Globoko": {
+      "airports": [
+        "Globoko International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Globoko Branch)",
+        "Globoko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Globoko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Globoko",
+        "Globoko National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Globoko",
+        "Panoramic City Viewpoint - Globoko"
+      ]
+    },
+    "Gmajnica": {
+      "airports": [
+        "Gmajnica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Gmajnica Branch)",
+        "Gmajnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gmajnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gmajnica",
+        "Gmajnica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Gmajnica",
+        "Panoramic City Viewpoint - Gmajnica"
+      ]
+    },
+    "Gorenja Vas": {
+      "airports": [
+        "Gorenja Vas International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Gorenja Vas Branch)",
+        "Gorenja Vas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorenja Vas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorenja Vas",
+        "Gorenja Vas National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Gorenja Vas",
+        "Panoramic City Viewpoint - Gorenja Vas"
+      ]
+    },
+    "Gorisnica": {
+      "airports": [
+        "Gorisnica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Gorisnica Branch)",
+        "Gorisnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorisnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorisnica",
+        "Gorisnica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Gorisnica",
+        "Panoramic City Viewpoint - Gorisnica"
+      ]
+    },
+    "Gornja Radgona": {
+      "airports": [
+        "Gornja Radgona International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Gornja Radgona Branch)",
+        "Gornja Radgona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gornja Radgona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gornja Radgona",
+        "Gornja Radgona National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Gornja Radgona",
+        "Panoramic City Viewpoint - Gornja Radgona"
+      ]
+    },
+    "Grize": {
+      "airports": [
+        "Grize International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Grize Branch)",
+        "Grize Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grize"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grize",
+        "Grize National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Grize",
+        "Panoramic City Viewpoint - Grize"
+      ]
+    },
+    "Grosuplje": {
+      "airports": [
+        "Grosuplje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Grosuplje Branch)",
+        "Grosuplje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grosuplje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grosuplje",
+        "Grosuplje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Grosuplje",
+        "Panoramic City Viewpoint - Grosuplje"
+      ]
+    },
+    "Horjul": {
+      "airports": [
+        "Horjul International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Horjul Branch)",
+        "Horjul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horjul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horjul",
+        "Horjul National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Horjul",
+        "Panoramic City Viewpoint - Horjul"
+      ]
+    },
+    "Hotedrsica": {
+      "airports": [
+        "Hotedrsica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Hotedrsica Branch)",
+        "Hotedrsica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hotedrsica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hotedrsica",
+        "Hotedrsica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Hotedrsica",
+        "Panoramic City Viewpoint - Hotedrsica"
+      ]
+    },
+    "Hrastnik": {
+      "airports": [
+        "Hrastnik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Hrastnik Branch)",
+        "Hrastnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrastnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrastnik",
+        "Hrastnik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Hrastnik",
+        "Panoramic City Viewpoint - Hrastnik"
+      ]
+    },
+    "Hrusica": {
+      "airports": [
+        "Hrusica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Hrusica Branch)",
+        "Hrusica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrusica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrusica",
+        "Hrusica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Hrusica",
+        "Panoramic City Viewpoint - Hrusica"
+      ]
+    },
+    "Idrija": {
+      "airports": [
+        "Idrija International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Idrija Branch)",
+        "Idrija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Idrija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Idrija",
+        "Idrija National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Idrija",
+        "Panoramic City Viewpoint - Idrija"
+      ]
+    },
+    "Ig": {
+      "airports": [
+        "Ig International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ig Branch)",
+        "Ig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ig",
+        "Ig National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ig",
+        "Panoramic City Viewpoint - Ig"
+      ]
+    },
+    "Ilirska Bistrica": {
+      "airports": [
+        "Ilirska Bistrica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ilirska Bistrica Branch)",
+        "Ilirska Bistrica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ilirska Bistrica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ilirska Bistrica",
+        "Ilirska Bistrica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ilirska Bistrica",
+        "Panoramic City Viewpoint - Ilirska Bistrica"
+      ]
+    },
+    "Izola": {
+      "airports": [
+        "Izola International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Izola Branch)",
+        "Izola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Izola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Izola",
+        "Izola National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Izola",
+        "Panoramic City Viewpoint - Izola"
+      ]
+    },
+    "Jesenice": {
+      "airports": [
+        "Jesenice International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Jesenice Branch)",
+        "Jesenice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jesenice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jesenice",
+        "Jesenice National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Jesenice",
+        "Panoramic City Viewpoint - Jesenice"
+      ]
+    },
+    "Kamnik": {
+      "airports": [
+        "Kamnik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kamnik Branch)",
+        "Kamnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamnik",
+        "Kamnik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kamnik",
+        "Panoramic City Viewpoint - Kamnik"
+      ]
+    },
+    "Kidricevo": {
+      "airports": [
+        "Kidricevo International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kidricevo Branch)",
+        "Kidricevo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kidricevo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kidricevo",
+        "Kidricevo National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kidricevo",
+        "Panoramic City Viewpoint - Kidricevo"
+      ]
+    },
+    "Knezak": {
+      "airports": [
+        "Knezak International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Knezak Branch)",
+        "Knezak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Knezak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Knezak",
+        "Knezak National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Knezak",
+        "Panoramic City Viewpoint - Knezak"
+      ]
+    },
+    "Kobarid": {
+      "airports": [
+        "Kobarid International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kobarid Branch)",
+        "Kobarid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kobarid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kobarid",
+        "Kobarid National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kobarid",
+        "Panoramic City Viewpoint - Kobarid"
+      ]
+    },
+    "Kojsko": {
+      "airports": [
+        "Kojsko International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kojsko Branch)",
+        "Kojsko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kojsko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kojsko",
+        "Kojsko National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kojsko",
+        "Panoramic City Viewpoint - Kojsko"
+      ]
+    },
+    "Komenda": {
+      "airports": [
+        "Komenda International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Komenda Branch)",
+        "Komenda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Komenda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Komenda",
+        "Komenda National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Komenda",
+        "Panoramic City Viewpoint - Komenda"
+      ]
+    },
+    "Koper": {
+      "airports": [
+        "Koper International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Koper Branch)",
+        "Koper Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koper"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koper",
+        "Koper National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Koper",
+        "Panoramic City Viewpoint - Koper"
+      ]
+    },
+    "Krajna": {
+      "airports": [
+        "Krajna International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Krajna Branch)",
+        "Krajna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krajna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krajna",
+        "Krajna National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Krajna",
+        "Panoramic City Viewpoint - Krajna"
+      ]
+    },
+    "Kranj": {
+      "airports": [
+        "Kranj International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kranj Branch)",
+        "Kranj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kranj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kranj",
+        "Kranj National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kranj",
+        "Panoramic City Viewpoint - Kranj"
+      ]
+    },
+    "Kranjska Gora": {
+      "airports": [
+        "Kranjska Gora International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Kranjska Gora Branch)",
+        "Kranjska Gora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kranjska Gora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kranjska Gora",
+        "Kranjska Gora National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Kranjska Gora",
+        "Panoramic City Viewpoint - Kranjska Gora"
+      ]
+    },
+    "Lenart v Slov. Goricah": {
+      "airports": [
+        "Lenart v Slov. Goricah International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lenart v Slov. Goricah Branch)",
+        "Lenart v Slov. Goricah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lenart v Slov. Goricah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lenart v Slov. Goricah",
+        "Lenart v Slov. Goricah National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lenart v Slov. Goricah",
+        "Panoramic City Viewpoint - Lenart v Slov. Goricah"
+      ]
+    },
+    "Lendava": {
+      "airports": [
+        "Lendava International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lendava Branch)",
+        "Lendava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lendava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lendava",
+        "Lendava National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lendava",
+        "Panoramic City Viewpoint - Lendava"
+      ]
+    },
+    "Lesce": {
+      "airports": [
+        "Lesce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lesce Branch)",
+        "Lesce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lesce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lesce",
+        "Lesce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lesce",
+        "Panoramic City Viewpoint - Lesce"
+      ]
+    },
+    "Limbus": {
+      "airports": [
+        "Limbus International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Limbus Branch)",
+        "Limbus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Limbus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Limbus",
+        "Limbus National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Limbus",
+        "Panoramic City Viewpoint - Limbus"
+      ]
+    },
+    "Litija": {
+      "airports": [
+        "Litija International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Litija Branch)",
+        "Litija Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Litija"
+      ],
+      "touristSpots": [
+        "Historic Downtown Litija",
+        "Litija National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Litija",
+        "Panoramic City Viewpoint - Litija"
+      ]
+    },
+    "Ljubecna": {
+      "airports": [
+        "Ljubecna International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ljubecna Branch)",
+        "Ljubecna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ljubecna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ljubecna",
+        "Ljubecna National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ljubecna",
+        "Panoramic City Viewpoint - Ljubecna"
+      ]
+    },
+    "Ljubljana": {
+      "airports": [
+        "Ljubljana Jože Pučnik Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ljubljana Branch)",
+        "Ljubljana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ljubljana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ljubljana",
+        "Ljubljana National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ljubljana",
+        "Panoramic City Viewpoint - Ljubljana"
+      ]
+    },
+    "Log pri Brezovici": {
+      "airports": [
+        "Log pri Brezovici International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Log pri Brezovici Branch)",
+        "Log pri Brezovici Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Log pri Brezovici"
+      ],
+      "touristSpots": [
+        "Historic Downtown Log pri Brezovici",
+        "Log pri Brezovici National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Log pri Brezovici",
+        "Panoramic City Viewpoint - Log pri Brezovici"
+      ]
+    },
+    "Logatec": {
+      "airports": [
+        "Logatec International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Logatec Branch)",
+        "Logatec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Logatec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Logatec",
+        "Logatec National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Logatec",
+        "Panoramic City Viewpoint - Logatec"
+      ]
+    },
+    "Lokev": {
+      "airports": [
+        "Lokev International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lokev Branch)",
+        "Lokev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lokev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lokev",
+        "Lokev National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lokev",
+        "Panoramic City Viewpoint - Lokev"
+      ]
+    },
+    "Lovrenc na Dravskem Polju": {
+      "airports": [
+        "Lovrenc na Dravskem Polju International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lovrenc na Dravskem Polju Branch)",
+        "Lovrenc na Dravskem Polju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lovrenc na Dravskem Polju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lovrenc na Dravskem Polju",
+        "Lovrenc na Dravskem Polju National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lovrenc na Dravskem Polju",
+        "Panoramic City Viewpoint - Lovrenc na Dravskem Polju"
+      ]
+    },
+    "Lovrenc na Pohorju": {
+      "airports": [
+        "Lovrenc na Pohorju International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Lovrenc na Pohorju Branch)",
+        "Lovrenc na Pohorju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lovrenc na Pohorju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lovrenc na Pohorju",
+        "Lovrenc na Pohorju National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Lovrenc na Pohorju",
+        "Panoramic City Viewpoint - Lovrenc na Pohorju"
+      ]
+    },
+    "Maribor": {
+      "airports": [
+        "Maribor Edvard Rusjan Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Maribor Branch)",
+        "Maribor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maribor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maribor",
+        "Maribor National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Maribor",
+        "Panoramic City Viewpoint - Maribor"
+      ]
+    },
+    "Markovci": {
+      "airports": [
+        "Markovci International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Markovci Branch)",
+        "Markovci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Markovci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Markovci",
+        "Markovci National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Markovci",
+        "Panoramic City Viewpoint - Markovci"
+      ]
+    },
+    "Medvode": {
+      "airports": [
+        "Medvode International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Medvode Branch)",
+        "Medvode Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medvode"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medvode",
+        "Medvode National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Medvode",
+        "Panoramic City Viewpoint - Medvode"
+      ]
+    },
+    "Menges": {
+      "airports": [
+        "Menges International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Menges Branch)",
+        "Menges Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menges"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menges",
+        "Menges National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Menges",
+        "Panoramic City Viewpoint - Menges"
+      ]
+    },
+    "Mezica": {
+      "airports": [
+        "Mezica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Mezica Branch)",
+        "Mezica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mezica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mezica",
+        "Mezica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Mezica",
+        "Panoramic City Viewpoint - Mezica"
+      ]
+    },
+    "Miklavz na Dravskem Polju": {
+      "airports": [
+        "Miklavz na Dravskem Polju International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Miklavz na Dravskem Polju Branch)",
+        "Miklavz na Dravskem Polju Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miklavz na Dravskem Polju"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miklavz na Dravskem Polju",
+        "Miklavz na Dravskem Polju National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Miklavz na Dravskem Polju",
+        "Panoramic City Viewpoint - Miklavz na Dravskem Polju"
+      ]
+    },
+    "Miren": {
+      "airports": [
+        "Miren International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Miren Branch)",
+        "Miren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miren",
+        "Miren National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Miren",
+        "Panoramic City Viewpoint - Miren"
+      ]
+    },
+    "Mirna": {
+      "airports": [
+        "Mirna International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Mirna Branch)",
+        "Mirna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mirna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mirna",
+        "Mirna National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Mirna",
+        "Panoramic City Viewpoint - Mirna"
+      ]
+    },
+    "Mojstrana": {
+      "airports": [
+        "Mojstrana International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Mojstrana Branch)",
+        "Mojstrana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mojstrana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mojstrana",
+        "Mojstrana National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Mojstrana",
+        "Panoramic City Viewpoint - Mojstrana"
+      ]
+    },
+    "Moravce": {
+      "airports": [
+        "Moravce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Moravce Branch)",
+        "Moravce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moravce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moravce",
+        "Moravce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Moravce",
+        "Panoramic City Viewpoint - Moravce"
+      ]
+    },
+    "Mozirje": {
+      "airports": [
+        "Mozirje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Mozirje Branch)",
+        "Mozirje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mozirje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mozirje",
+        "Mozirje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Mozirje",
+        "Panoramic City Viewpoint - Mozirje"
+      ]
+    },
+    "Murska Sobota": {
+      "airports": [
+        "Murska Sobota International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Murska Sobota Branch)",
+        "Murska Sobota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Murska Sobota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Murska Sobota",
+        "Murska Sobota National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Murska Sobota",
+        "Panoramic City Viewpoint - Murska Sobota"
+      ]
+    },
+    "Naklo": {
+      "airports": [
+        "Naklo International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Naklo Branch)",
+        "Naklo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naklo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naklo",
+        "Naklo National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Naklo",
+        "Panoramic City Viewpoint - Naklo"
+      ]
+    },
+    "Notranje Gorice": {
+      "airports": [
+        "Notranje Gorice International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Notranje Gorice Branch)",
+        "Notranje Gorice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Notranje Gorice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Notranje Gorice",
+        "Notranje Gorice National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Notranje Gorice",
+        "Panoramic City Viewpoint - Notranje Gorice"
+      ]
+    },
+    "Nova Cerkev": {
+      "airports": [
+        "Nova Cerkev International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Nova Cerkev Branch)",
+        "Nova Cerkev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Cerkev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Cerkev",
+        "Nova Cerkev National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Nova Cerkev",
+        "Panoramic City Viewpoint - Nova Cerkev"
+      ]
+    },
+    "Nova Gorica": {
+      "airports": [
+        "Nova Gorica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Nova Gorica Branch)",
+        "Nova Gorica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nova Gorica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nova Gorica",
+        "Nova Gorica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Nova Gorica",
+        "Panoramic City Viewpoint - Nova Gorica"
+      ]
+    },
+    "Novo Mesto": {
+      "airports": [
+        "Novo Mesto International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Novo Mesto Branch)",
+        "Novo Mesto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novo Mesto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novo Mesto",
+        "Novo Mesto National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Novo Mesto",
+        "Panoramic City Viewpoint - Novo Mesto"
+      ]
+    },
+    "Pernica": {
+      "airports": [
+        "Pernica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Pernica Branch)",
+        "Pernica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pernica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pernica",
+        "Pernica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Pernica",
+        "Panoramic City Viewpoint - Pernica"
+      ]
+    },
+    "Pesnica pri Mariboru": {
+      "airports": [
+        "Pesnica pri Mariboru International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Pesnica pri Mariboru Branch)",
+        "Pesnica pri Mariboru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pesnica pri Mariboru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pesnica pri Mariboru",
+        "Pesnica pri Mariboru National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Pesnica pri Mariboru",
+        "Panoramic City Viewpoint - Pesnica pri Mariboru"
+      ]
+    },
+    "Petrovce": {
+      "airports": [
+        "Petrovce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Petrovce Branch)",
+        "Petrovce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrovce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrovce",
+        "Petrovce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Petrovce",
+        "Panoramic City Viewpoint - Petrovce"
+      ]
+    },
+    "Piran": {
+      "airports": [
+        "Piran International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Piran Branch)",
+        "Piran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piran",
+        "Piran National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Piran",
+        "Panoramic City Viewpoint - Piran"
+      ]
+    },
+    "Pobegi": {
+      "airports": [
+        "Pobegi International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Pobegi Branch)",
+        "Pobegi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pobegi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pobegi",
+        "Pobegi National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Pobegi",
+        "Panoramic City Viewpoint - Pobegi"
+      ]
+    },
+    "Podbocje": {
+      "airports": [
+        "Podbocje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Podbocje Branch)",
+        "Podbocje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podbocje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podbocje",
+        "Podbocje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Podbocje",
+        "Panoramic City Viewpoint - Podbocje"
+      ]
+    },
+    "Polhov Gradec": {
+      "airports": [
+        "Polhov Gradec International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Polhov Gradec Branch)",
+        "Polhov Gradec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polhov Gradec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polhov Gradec",
+        "Polhov Gradec National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Polhov Gradec",
+        "Panoramic City Viewpoint - Polhov Gradec"
+      ]
+    },
+    "Poljcane": {
+      "airports": [
+        "Poljcane International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Poljcane Branch)",
+        "Poljcane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poljcane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poljcane",
+        "Poljcane National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Poljcane",
+        "Panoramic City Viewpoint - Poljcane"
+      ]
+    },
+    "Polzela": {
+      "airports": [
+        "Polzela International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Polzela Branch)",
+        "Polzela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Polzela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Polzela",
+        "Polzela National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Polzela",
+        "Panoramic City Viewpoint - Polzela"
+      ]
+    },
+    "Postojna": {
+      "airports": [
+        "Postojna International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Postojna Branch)",
+        "Postojna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Postojna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Postojna",
+        "Postojna National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Postojna",
+        "Panoramic City Viewpoint - Postojna"
+      ]
+    },
+    "Prebold": {
+      "airports": [
+        "Prebold International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Prebold Branch)",
+        "Prebold Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prebold"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prebold",
+        "Prebold National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Prebold",
+        "Panoramic City Viewpoint - Prebold"
+      ]
+    },
+    "Preserje": {
+      "airports": [
+        "Preserje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Preserje Branch)",
+        "Preserje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Preserje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Preserje",
+        "Preserje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Preserje",
+        "Panoramic City Viewpoint - Preserje"
+      ]
+    },
+    "Prestranek": {
+      "airports": [
+        "Prestranek International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Prestranek Branch)",
+        "Prestranek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prestranek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prestranek",
+        "Prestranek National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Prestranek",
+        "Panoramic City Viewpoint - Prestranek"
+      ]
+    },
+    "Prevalje": {
+      "airports": [
+        "Prevalje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Prevalje Branch)",
+        "Prevalje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Prevalje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Prevalje",
+        "Prevalje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Prevalje",
+        "Panoramic City Viewpoint - Prevalje"
+      ]
+    },
+    "Ptuj": {
+      "airports": [
+        "Ptuj International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ptuj Branch)",
+        "Ptuj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ptuj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ptuj",
+        "Ptuj National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ptuj",
+        "Panoramic City Viewpoint - Ptuj"
+      ]
+    },
+    "Puconci": {
+      "airports": [
+        "Puconci International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Puconci Branch)",
+        "Puconci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puconci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puconci",
+        "Puconci National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Puconci",
+        "Panoramic City Viewpoint - Puconci"
+      ]
+    },
+    "Radlje ob Dravi": {
+      "airports": [
+        "Radlje ob Dravi International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Radlje ob Dravi Branch)",
+        "Radlje ob Dravi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radlje ob Dravi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radlje ob Dravi",
+        "Radlje ob Dravi National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Radlje ob Dravi",
+        "Panoramic City Viewpoint - Radlje ob Dravi"
+      ]
+    },
+    "Radomlje": {
+      "airports": [
+        "Radomlje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Radomlje Branch)",
+        "Radomlje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radomlje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radomlje",
+        "Radomlje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Radomlje",
+        "Panoramic City Viewpoint - Radomlje"
+      ]
+    },
+    "Radovljica": {
+      "airports": [
+        "Radovljica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Radovljica Branch)",
+        "Radovljica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Radovljica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Radovljica",
+        "Radovljica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Radovljica",
+        "Panoramic City Viewpoint - Radovljica"
+      ]
+    },
+    "Rakek": {
+      "airports": [
+        "Rakek International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Rakek Branch)",
+        "Rakek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rakek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rakek",
+        "Rakek National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Rakek",
+        "Panoramic City Viewpoint - Rakek"
+      ]
+    },
+    "Ravne": {
+      "airports": [
+        "Ravne International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ravne Branch)",
+        "Ravne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ravne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ravne",
+        "Ravne National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ravne",
+        "Panoramic City Viewpoint - Ravne"
+      ]
+    },
+    "Ravne na Koroskem": {
+      "airports": [
+        "Ravne na Koroskem International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ravne na Koroskem Branch)",
+        "Ravne na Koroskem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ravne na Koroskem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ravne na Koroskem",
+        "Ravne na Koroskem National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ravne na Koroskem",
+        "Panoramic City Viewpoint - Ravne na Koroskem"
+      ]
+    },
+    "Rocinj": {
+      "airports": [
+        "Rocinj International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Rocinj Branch)",
+        "Rocinj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rocinj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rocinj",
+        "Rocinj National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Rocinj",
+        "Panoramic City Viewpoint - Rocinj"
+      ]
+    },
+    "Secovlje": {
+      "airports": [
+        "Secovlje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Secovlje Branch)",
+        "Secovlje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Secovlje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Secovlje",
+        "Secovlje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Secovlje",
+        "Panoramic City Viewpoint - Secovlje"
+      ]
+    },
+    "Selnica ob Dravi": {
+      "airports": [
+        "Selnica ob Dravi International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Selnica ob Dravi Branch)",
+        "Selnica ob Dravi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selnica ob Dravi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selnica ob Dravi",
+        "Selnica ob Dravi National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Selnica ob Dravi",
+        "Panoramic City Viewpoint - Selnica ob Dravi"
+      ]
+    },
+    "Sempeter pri Gorici": {
+      "airports": [
+        "Sempeter pri Gorici International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sempeter pri Gorici Branch)",
+        "Sempeter pri Gorici Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sempeter pri Gorici"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sempeter pri Gorici",
+        "Sempeter pri Gorici National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sempeter pri Gorici",
+        "Panoramic City Viewpoint - Sempeter pri Gorici"
+      ]
+    },
+    "Sencur": {
+      "airports": [
+        "Sencur International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sencur Branch)",
+        "Sencur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sencur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sencur",
+        "Sencur National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sencur",
+        "Panoramic City Viewpoint - Sencur"
+      ]
+    },
+    "Sentjanz": {
+      "airports": [
+        "Sentjanz International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sentjanz Branch)",
+        "Sentjanz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sentjanz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sentjanz",
+        "Sentjanz National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sentjanz",
+        "Panoramic City Viewpoint - Sentjanz"
+      ]
+    },
+    "Sentvid pri Sticni": {
+      "airports": [
+        "Sentvid pri Sticni International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sentvid pri Sticni Branch)",
+        "Sentvid pri Sticni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sentvid pri Sticni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sentvid pri Sticni",
+        "Sentvid pri Sticni National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sentvid pri Sticni",
+        "Panoramic City Viewpoint - Sentvid pri Sticni"
+      ]
+    },
+    "Sevnica": {
+      "airports": [
+        "Sevnica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sevnica Branch)",
+        "Sevnica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sevnica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sevnica",
+        "Sevnica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sevnica",
+        "Panoramic City Viewpoint - Sevnica"
+      ]
+    },
+    "Skofljica": {
+      "airports": [
+        "Skofljica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Skofljica Branch)",
+        "Skofljica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Skofljica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Skofljica",
+        "Skofljica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Skofljica",
+        "Panoramic City Viewpoint - Skofljica"
+      ]
+    },
+    "Slovenj Gradec": {
+      "airports": [
+        "Slovenj Gradec International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Slovenj Gradec Branch)",
+        "Slovenj Gradec Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slovenj Gradec"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slovenj Gradec",
+        "Slovenj Gradec National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Slovenj Gradec",
+        "Panoramic City Viewpoint - Slovenj Gradec"
+      ]
+    },
+    "Slovenska Bistrica": {
+      "airports": [
+        "Slovenska Bistrica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Slovenska Bistrica Branch)",
+        "Slovenska Bistrica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slovenska Bistrica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slovenska Bistrica",
+        "Slovenska Bistrica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Slovenska Bistrica",
+        "Panoramic City Viewpoint - Slovenska Bistrica"
+      ]
+    },
+    "Slovenske Konjice": {
+      "airports": [
+        "Slovenske Konjice International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Slovenske Konjice Branch)",
+        "Slovenske Konjice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slovenske Konjice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slovenske Konjice",
+        "Slovenske Konjice National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Slovenske Konjice",
+        "Panoramic City Viewpoint - Slovenske Konjice"
+      ]
+    },
+    "Smarje": {
+      "airports": [
+        "Smarje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Smarje Branch)",
+        "Smarje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smarje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smarje",
+        "Smarje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Smarje",
+        "Panoramic City Viewpoint - Smarje"
+      ]
+    },
+    "Smarje pri Jelsah": {
+      "airports": [
+        "Smarje pri Jelsah International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Smarje pri Jelsah Branch)",
+        "Smarje pri Jelsah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smarje pri Jelsah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smarje pri Jelsah",
+        "Smarje pri Jelsah National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Smarje pri Jelsah",
+        "Panoramic City Viewpoint - Smarje pri Jelsah"
+      ]
+    },
+    "Smarje-Sap": {
+      "airports": [
+        "Smarje-Sap International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Smarje-Sap Branch)",
+        "Smarje-Sap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smarje-Sap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smarje-Sap",
+        "Smarje-Sap National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Smarje-Sap",
+        "Panoramic City Viewpoint - Smarje-Sap"
+      ]
+    },
+    "Smartno ob Paki": {
+      "airports": [
+        "Smartno ob Paki International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Smartno ob Paki Branch)",
+        "Smartno ob Paki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smartno ob Paki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smartno ob Paki",
+        "Smartno ob Paki National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Smartno ob Paki",
+        "Panoramic City Viewpoint - Smartno ob Paki"
+      ]
+    },
+    "Smlednik": {
+      "airports": [
+        "Smlednik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Smlednik Branch)",
+        "Smlednik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smlednik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smlednik",
+        "Smlednik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Smlednik",
+        "Panoramic City Viewpoint - Smlednik"
+      ]
+    },
+    "Sostanj": {
+      "airports": [
+        "Sostanj International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sostanj Branch)",
+        "Sostanj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sostanj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sostanj",
+        "Sostanj National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sostanj",
+        "Panoramic City Viewpoint - Sostanj"
+      ]
+    },
+    "Spodnje Hoce": {
+      "airports": [
+        "Spodnje Hoce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Spodnje Hoce Branch)",
+        "Spodnje Hoce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spodnje Hoce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spodnje Hoce",
+        "Spodnje Hoce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Spodnje Hoce",
+        "Panoramic City Viewpoint - Spodnje Hoce"
+      ]
+    },
+    "Spodnji Brnik": {
+      "airports": [
+        "Spodnji Brnik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Spodnji Brnik Branch)",
+        "Spodnji Brnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spodnji Brnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spodnji Brnik",
+        "Spodnji Brnik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Spodnji Brnik",
+        "Panoramic City Viewpoint - Spodnji Brnik"
+      ]
+    },
+    "Spodnji Duplek": {
+      "airports": [
+        "Spodnji Duplek International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Spodnji Duplek Branch)",
+        "Spodnji Duplek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spodnji Duplek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spodnji Duplek",
+        "Spodnji Duplek National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Spodnji Duplek",
+        "Panoramic City Viewpoint - Spodnji Duplek"
+      ]
+    },
+    "Spodnji Ivanjci": {
+      "airports": [
+        "Spodnji Ivanjci International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Spodnji Ivanjci Branch)",
+        "Spodnji Ivanjci Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spodnji Ivanjci"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spodnji Ivanjci",
+        "Spodnji Ivanjci National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Spodnji Ivanjci",
+        "Panoramic City Viewpoint - Spodnji Ivanjci"
+      ]
+    },
+    "Sredisce ob Dravi": {
+      "airports": [
+        "Sredisce ob Dravi International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Sredisce ob Dravi Branch)",
+        "Sredisce ob Dravi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sredisce ob Dravi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sredisce ob Dravi",
+        "Sredisce ob Dravi National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Sredisce ob Dravi",
+        "Panoramic City Viewpoint - Sredisce ob Dravi"
+      ]
+    },
+    "Stahovica": {
+      "airports": [
+        "Stahovica International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Stahovica Branch)",
+        "Stahovica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stahovica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stahovica",
+        "Stahovica National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Stahovica",
+        "Panoramic City Viewpoint - Stahovica"
+      ]
+    },
+    "Stara Cerkev": {
+      "airports": [
+        "Stara Cerkev International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Stara Cerkev Branch)",
+        "Stara Cerkev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stara Cerkev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stara Cerkev",
+        "Stara Cerkev National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Stara Cerkev",
+        "Panoramic City Viewpoint - Stara Cerkev"
+      ]
+    },
+    "Stari Trg pri Lozu": {
+      "airports": [
+        "Stari Trg pri Lozu International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Stari Trg pri Lozu Branch)",
+        "Stari Trg pri Lozu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stari Trg pri Lozu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stari Trg pri Lozu",
+        "Stari Trg pri Lozu National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Stari Trg pri Lozu",
+        "Panoramic City Viewpoint - Stari Trg pri Lozu"
+      ]
+    },
+    "Starse": {
+      "airports": [
+        "Starse International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Starse Branch)",
+        "Starse Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Starse"
+      ],
+      "touristSpots": [
+        "Historic Downtown Starse",
+        "Starse National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Starse",
+        "Panoramic City Viewpoint - Starse"
+      ]
+    },
+    "Tisina": {
+      "airports": [
+        "Tisina International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Tisina Branch)",
+        "Tisina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tisina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tisina",
+        "Tisina National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Tisina",
+        "Panoramic City Viewpoint - Tisina"
+      ]
+    },
+    "Tolmin": {
+      "airports": [
+        "Tolmin International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Tolmin Branch)",
+        "Tolmin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tolmin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tolmin",
+        "Tolmin National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Tolmin",
+        "Panoramic City Viewpoint - Tolmin"
+      ]
+    },
+    "Trbovlje": {
+      "airports": [
+        "Trbovlje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Trbovlje Branch)",
+        "Trbovlje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trbovlje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trbovlje",
+        "Trbovlje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Trbovlje",
+        "Panoramic City Viewpoint - Trbovlje"
+      ]
+    },
+    "Trzic": {
+      "airports": [
+        "Trzic International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Trzic Branch)",
+        "Trzic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trzic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trzic",
+        "Trzic National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Trzic",
+        "Panoramic City Viewpoint - Trzic"
+      ]
+    },
+    "Trzin": {
+      "airports": [
+        "Trzin International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Trzin Branch)",
+        "Trzin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trzin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trzin",
+        "Trzin National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Trzin",
+        "Panoramic City Viewpoint - Trzin"
+      ]
+    },
+    "Velenje": {
+      "airports": [
+        "Velenje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Velenje Branch)",
+        "Velenje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velenje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velenje",
+        "Velenje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Velenje",
+        "Panoramic City Viewpoint - Velenje"
+      ]
+    },
+    "Velika Loka": {
+      "airports": [
+        "Velika Loka International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Velika Loka Branch)",
+        "Velika Loka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Velika Loka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Velika Loka",
+        "Velika Loka National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Velika Loka",
+        "Panoramic City Viewpoint - Velika Loka"
+      ]
+    },
+    "Verzej": {
+      "airports": [
+        "Verzej International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Verzej Branch)",
+        "Verzej Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Verzej"
+      ],
+      "touristSpots": [
+        "Historic Downtown Verzej",
+        "Verzej National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Verzej",
+        "Panoramic City Viewpoint - Verzej"
+      ]
+    },
+    "Videm": {
+      "airports": [
+        "Videm International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Videm Branch)",
+        "Videm Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Videm"
+      ],
+      "touristSpots": [
+        "Historic Downtown Videm",
+        "Videm National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Videm",
+        "Panoramic City Viewpoint - Videm"
+      ]
+    },
+    "Vipava": {
+      "airports": [
+        "Vipava International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Vipava Branch)",
+        "Vipava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vipava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vipava",
+        "Vipava National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Vipava",
+        "Panoramic City Viewpoint - Vipava"
+      ]
+    },
+    "Vodice": {
+      "airports": [
+        "Vodice International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Vodice Branch)",
+        "Vodice Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vodice"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vodice",
+        "Vodice National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Vodice",
+        "Panoramic City Viewpoint - Vodice"
+      ]
+    },
+    "Vojnik": {
+      "airports": [
+        "Vojnik International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Vojnik Branch)",
+        "Vojnik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vojnik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vojnik",
+        "Vojnik National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Vojnik",
+        "Panoramic City Viewpoint - Vojnik"
+      ]
+    },
+    "Vrhnika": {
+      "airports": [
+        "Vrhnika International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Vrhnika Branch)",
+        "Vrhnika Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vrhnika"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vrhnika",
+        "Vrhnika National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Vrhnika",
+        "Panoramic City Viewpoint - Vrhnika"
+      ]
+    },
+    "Zagorje ob Savi": {
+      "airports": [
+        "Zagorje ob Savi International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zagorje ob Savi Branch)",
+        "Zagorje ob Savi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zagorje ob Savi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zagorje ob Savi",
+        "Zagorje ob Savi National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zagorje ob Savi",
+        "Panoramic City Viewpoint - Zagorje ob Savi"
+      ]
+    },
+    "Zelezniki": {
+      "airports": [
+        "Zelezniki International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zelezniki Branch)",
+        "Zelezniki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zelezniki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zelezniki",
+        "Zelezniki National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zelezniki",
+        "Panoramic City Viewpoint - Zelezniki"
+      ]
+    },
+    "Zgornja Polskava": {
+      "airports": [
+        "Zgornja Polskava International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zgornja Polskava Branch)",
+        "Zgornja Polskava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zgornja Polskava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zgornja Polskava",
+        "Zgornja Polskava National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zgornja Polskava",
+        "Panoramic City Viewpoint - Zgornja Polskava"
+      ]
+    },
+    "Zgornje Gorje": {
+      "airports": [
+        "Zgornje Gorje International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zgornje Gorje Branch)",
+        "Zgornje Gorje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zgornje Gorje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zgornje Gorje",
+        "Zgornje Gorje National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zgornje Gorje",
+        "Panoramic City Viewpoint - Zgornje Gorje"
+      ]
+    },
+    "Zgornje Hoce": {
+      "airports": [
+        "Zgornje Hoce International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zgornje Hoce Branch)",
+        "Zgornje Hoce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zgornje Hoce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zgornje Hoce",
+        "Zgornje Hoce National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zgornje Hoce",
+        "Panoramic City Viewpoint - Zgornje Hoce"
+      ]
+    },
+    "Zgornje Skofije": {
+      "airports": [
+        "Zgornje Skofije International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zgornje Skofije Branch)",
+        "Zgornje Skofije Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zgornje Skofije"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zgornje Skofije",
+        "Zgornje Skofije National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zgornje Skofije",
+        "Panoramic City Viewpoint - Zgornje Skofije"
+      ]
+    },
+    "Zidani Most": {
+      "airports": [
+        "Zidani Most International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Zidani Most Branch)",
+        "Zidani Most Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zidani Most"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zidani Most",
+        "Zidani Most National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Zidani Most",
+        "Panoramic City Viewpoint - Zidani Most"
+      ]
+    },
+    "Ziri": {
+      "airports": [
+        "Ziri International Airport"
+      ],
+      "borders": [
+        "Slovenia Outbound Terminal (Ziri Branch)",
+        "Ziri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ziri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ziri",
+        "Ziri National Museum & Arts",
+        "Slovenia Cultural Heritage Center in Ziri",
+        "Panoramic City Viewpoint - Ziri"
+      ]
+    }
+  }
+}

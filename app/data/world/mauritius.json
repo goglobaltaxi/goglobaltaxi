@@ -1,0 +1,215 @@
+{
+  "country": "Mauritius",
+  "iso2": "MU",
+  "iso3": "MUS",
+  "cities": {
+    "Beau Bassin": {
+      "airports": [
+        "Beau Bassin International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Beau Bassin Branch)",
+        "Beau Bassin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beau Bassin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beau Bassin",
+        "Beau Bassin National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Beau Bassin",
+        "Panoramic City Viewpoint - Beau Bassin"
+      ]
+    },
+    "Chemin Grenier": {
+      "airports": [
+        "Chemin Grenier International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Chemin Grenier Branch)",
+        "Chemin Grenier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chemin Grenier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chemin Grenier",
+        "Chemin Grenier National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Chemin Grenier",
+        "Panoramic City Viewpoint - Chemin Grenier"
+      ]
+    },
+    "Ebene CyberCity": {
+      "airports": [
+        "Ebene CyberCity International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Ebene CyberCity Branch)",
+        "Ebene CyberCity Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ebene CyberCity"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ebene CyberCity",
+        "Ebene CyberCity National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Ebene CyberCity",
+        "Panoramic City Viewpoint - Ebene CyberCity"
+      ]
+    },
+    "Floreal": {
+      "airports": [
+        "Floreal International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Floreal Branch)",
+        "Floreal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Floreal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Floreal",
+        "Floreal National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Floreal",
+        "Panoramic City Viewpoint - Floreal"
+      ]
+    },
+    "Goodlands": {
+      "airports": [
+        "Goodlands International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Goodlands Branch)",
+        "Goodlands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goodlands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goodlands",
+        "Goodlands National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Goodlands",
+        "Panoramic City Viewpoint - Goodlands"
+      ]
+    },
+    "Le Reduit": {
+      "airports": [
+        "Le Reduit International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Le Reduit Branch)",
+        "Le Reduit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Le Reduit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Le Reduit",
+        "Le Reduit National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Le Reduit",
+        "Panoramic City Viewpoint - Le Reduit"
+      ]
+    },
+    "Port Louis": {
+      "airports": [
+        "Port Louis International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Port Louis Branch)",
+        "Port Louis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Louis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Louis",
+        "Port Louis National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Port Louis",
+        "Panoramic City Viewpoint - Port Louis"
+      ]
+    },
+    "Port Mathurin": {
+      "airports": [
+        "Sir Charles Gaetan Duval Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Port Mathurin Branch)",
+        "Port Mathurin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Mathurin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Mathurin",
+        "Port Mathurin National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Port Mathurin",
+        "Panoramic City Viewpoint - Port Mathurin"
+      ]
+    },
+    "Quatre Bornes": {
+      "airports": [
+        "Quatre Bornes International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Quatre Bornes Branch)",
+        "Quatre Bornes Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quatre Bornes"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quatre Bornes",
+        "Quatre Bornes National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Quatre Bornes",
+        "Panoramic City Viewpoint - Quatre Bornes"
+      ]
+    },
+    "Rose Hill": {
+      "airports": [
+        "Rose Hill International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Rose Hill Branch)",
+        "Rose Hill Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rose Hill"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rose Hill",
+        "Rose Hill National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Rose Hill",
+        "Panoramic City Viewpoint - Rose Hill"
+      ]
+    },
+    "Saint Jean": {
+      "airports": [
+        "Saint Jean International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Saint Jean Branch)",
+        "Saint Jean Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Jean"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Jean",
+        "Saint Jean National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Saint Jean",
+        "Panoramic City Viewpoint - Saint Jean"
+      ]
+    },
+    "Tamarin": {
+      "airports": [
+        "Tamarin International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Tamarin Branch)",
+        "Tamarin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamarin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamarin",
+        "Tamarin National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Tamarin",
+        "Panoramic City Viewpoint - Tamarin"
+      ]
+    },
+    "Vacoas": {
+      "airports": [
+        "Vacoas International Airport"
+      ],
+      "borders": [
+        "Mauritius Outbound Terminal (Vacoas Branch)",
+        "Vacoas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vacoas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vacoas",
+        "Vacoas National Museum & Arts",
+        "Mauritius Cultural Heritage Center in Vacoas",
+        "Panoramic City Viewpoint - Vacoas"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1448 @@
+{
+  "country": "Venezuela",
+  "iso2": "VE",
+  "iso3": "VEN",
+  "cities": {
+    "Acarigua": {
+      "airports": [
+        "Oswaldo Guevara Mujica Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Acarigua Branch)",
+        "Acarigua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Acarigua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Acarigua",
+        "Acarigua National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Acarigua",
+        "Panoramic City Viewpoint - Acarigua"
+      ]
+    },
+    "Anaco": {
+      "airports": [
+        "Anaco Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Anaco Branch)",
+        "Anaco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anaco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anaco",
+        "Anaco National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Anaco",
+        "Panoramic City Viewpoint - Anaco"
+      ]
+    },
+    "Araure": {
+      "airports": [
+        "Araure International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Araure Branch)",
+        "Araure Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Araure"
+      ],
+      "touristSpots": [
+        "Historic Downtown Araure",
+        "Araure National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Araure",
+        "Panoramic City Viewpoint - Araure"
+      ]
+    },
+    "Bachaquero": {
+      "airports": [
+        "Bachaquero International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Bachaquero Branch)",
+        "Bachaquero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bachaquero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bachaquero",
+        "Bachaquero National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Bachaquero",
+        "Panoramic City Viewpoint - Bachaquero"
+      ]
+    },
+    "Barcelona": {
+      "airports": [
+        "General José Antonio Anzoategui International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Barcelona Branch)",
+        "Barcelona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barcelona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barcelona",
+        "Barcelona National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Barcelona",
+        "Panoramic City Viewpoint - Barcelona"
+      ]
+    },
+    "Barinas": {
+      "airports": [
+        "Barinas Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Barinas Branch)",
+        "Barinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barinas",
+        "Barinas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Barinas",
+        "Panoramic City Viewpoint - Barinas"
+      ]
+    },
+    "Barquisimeto": {
+      "airports": [
+        "Jacinto Lara International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Barquisimeto Branch)",
+        "Barquisimeto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barquisimeto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barquisimeto",
+        "Barquisimeto National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Barquisimeto",
+        "Panoramic City Viewpoint - Barquisimeto"
+      ]
+    },
+    "Bejuma": {
+      "airports": [
+        "Bejuma International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Bejuma Branch)",
+        "Bejuma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bejuma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bejuma",
+        "Bejuma National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Bejuma",
+        "Panoramic City Viewpoint - Bejuma"
+      ]
+    },
+    "Bolivar": {
+      "airports": [
+        "El Dorado Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Bolivar Branch)",
+        "Bolivar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolivar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolivar",
+        "Bolivar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Bolivar",
+        "Panoramic City Viewpoint - Bolivar"
+      ]
+    },
+    "Cabimas": {
+      "airports": [
+        "Cabimas International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Cabimas Branch)",
+        "Cabimas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabimas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabimas",
+        "Cabimas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Cabimas",
+        "Panoramic City Viewpoint - Cabimas"
+      ]
+    },
+    "Cabudare": {
+      "airports": [
+        "Cabudare International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Cabudare Branch)",
+        "Cabudare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabudare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabudare",
+        "Cabudare National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Cabudare",
+        "Panoramic City Viewpoint - Cabudare"
+      ]
+    },
+    "Cagua": {
+      "airports": [
+        "Cagua International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Cagua Branch)",
+        "Cagua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cagua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cagua",
+        "Cagua National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Cagua",
+        "Panoramic City Viewpoint - Cagua"
+      ]
+    },
+    "Caja de Agua": {
+      "airports": [
+        "Caja de Agua International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Caja de Agua Branch)",
+        "Caja de Agua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caja de Agua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caja de Agua",
+        "Caja de Agua National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Caja de Agua",
+        "Panoramic City Viewpoint - Caja de Agua"
+      ]
+    },
+    "Calabozo": {
+      "airports": [
+        "Calabozo Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Calabozo Branch)",
+        "Calabozo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calabozo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calabozo",
+        "Calabozo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Calabozo",
+        "Panoramic City Viewpoint - Calabozo"
+      ]
+    },
+    "Campo de Carabobo": {
+      "airports": [
+        "Campo de Carabobo International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Campo de Carabobo Branch)",
+        "Campo de Carabobo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Campo de Carabobo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Campo de Carabobo",
+        "Campo de Carabobo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Campo de Carabobo",
+        "Panoramic City Viewpoint - Campo de Carabobo"
+      ]
+    },
+    "Caraballeda": {
+      "airports": [
+        "Caraballeda International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Caraballeda Branch)",
+        "Caraballeda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caraballeda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caraballeda",
+        "Caraballeda National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Caraballeda",
+        "Panoramic City Viewpoint - Caraballeda"
+      ]
+    },
+    "Caracas": {
+      "airports": [
+        "Caracas Óscar Machado Zuloaga International Airport",
+        "Generalissimo Francisco de Miranda Air Base"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Caracas Branch)",
+        "Caracas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caracas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caracas",
+        "Caracas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Caracas",
+        "Panoramic City Viewpoint - Caracas"
+      ]
+    },
+    "Caripe": {
+      "airports": [
+        "Caripe International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Caripe Branch)",
+        "Caripe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Caripe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Caripe",
+        "Caripe National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Caripe",
+        "Panoramic City Viewpoint - Caripe"
+      ]
+    },
+    "Carrizal": {
+      "airports": [
+        "Carrizal International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Carrizal Branch)",
+        "Carrizal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Carrizal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Carrizal",
+        "Carrizal National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Carrizal",
+        "Panoramic City Viewpoint - Carrizal"
+      ]
+    },
+    "Catia La Mar": {
+      "airports": [
+        "Catia La Mar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Catia La Mar Branch)",
+        "Catia La Mar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Catia La Mar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Catia La Mar",
+        "Catia La Mar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Catia La Mar",
+        "Panoramic City Viewpoint - Catia La Mar"
+      ]
+    },
+    "Charallave": {
+      "airports": [
+        "Caracas Óscar Machado Zuloaga International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Charallave Branch)",
+        "Charallave Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Charallave"
+      ],
+      "touristSpots": [
+        "Historic Downtown Charallave",
+        "Charallave National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Charallave",
+        "Panoramic City Viewpoint - Charallave"
+      ]
+    },
+    "Chivacoa": {
+      "airports": [
+        "Chivacoa International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Chivacoa Branch)",
+        "Chivacoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chivacoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chivacoa",
+        "Chivacoa National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Chivacoa",
+        "Panoramic City Viewpoint - Chivacoa"
+      ]
+    },
+    "Ciudad Guayana": {
+      "airports": [
+        "Ciudad Guayana International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Ciudad Guayana Branch)",
+        "Ciudad Guayana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciudad Guayana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciudad Guayana",
+        "Ciudad Guayana National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Ciudad Guayana",
+        "Panoramic City Viewpoint - Ciudad Guayana"
+      ]
+    },
+    "Ciudad Ojeda": {
+      "airports": [
+        "Ciudad Ojeda International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Ciudad Ojeda Branch)",
+        "Ciudad Ojeda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciudad Ojeda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciudad Ojeda",
+        "Ciudad Ojeda National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Ciudad Ojeda",
+        "Panoramic City Viewpoint - Ciudad Ojeda"
+      ]
+    },
+    "Ciudad Piar": {
+      "airports": [
+        "Ciudad Piar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Ciudad Piar Branch)",
+        "Ciudad Piar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ciudad Piar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ciudad Piar",
+        "Ciudad Piar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Ciudad Piar",
+        "Panoramic City Viewpoint - Ciudad Piar"
+      ]
+    },
+    "Colonia Tovar": {
+      "airports": [
+        "Colonia Tovar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Colonia Tovar Branch)",
+        "Colonia Tovar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colonia Tovar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colonia Tovar",
+        "Colonia Tovar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Colonia Tovar",
+        "Panoramic City Viewpoint - Colonia Tovar"
+      ]
+    },
+    "Coro": {
+      "airports": [
+        "José Leonardo Chirinos Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Coro Branch)",
+        "Coro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coro",
+        "Coro National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Coro",
+        "Panoramic City Viewpoint - Coro"
+      ]
+    },
+    "Cua": {
+      "airports": [
+        "Valle de La Pascua Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Cua Branch)",
+        "Cua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cua",
+        "Cua National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Cua",
+        "Panoramic City Viewpoint - Cua"
+      ]
+    },
+    "Curazaito": {
+      "airports": [
+        "Curazaito International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Curazaito Branch)",
+        "Curazaito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Curazaito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Curazaito",
+        "Curazaito National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Curazaito",
+        "Panoramic City Viewpoint - Curazaito"
+      ]
+    },
+    "El Chorro": {
+      "airports": [
+        "El Chorro International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Chorro Branch)",
+        "El Chorro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Chorro"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Chorro",
+        "El Chorro National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Chorro",
+        "Panoramic City Viewpoint - El Chorro"
+      ]
+    },
+    "El Recreo": {
+      "airports": [
+        "El Recreo International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Recreo Branch)",
+        "El Recreo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Recreo"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Recreo",
+        "El Recreo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Recreo",
+        "Panoramic City Viewpoint - El Recreo"
+      ]
+    },
+    "El Roque": {
+      "airports": [
+        "El Roque International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Roque Branch)",
+        "El Roque Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Roque"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Roque",
+        "El Roque National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Roque",
+        "Panoramic City Viewpoint - El Roque"
+      ]
+    },
+    "El Rosal": {
+      "airports": [
+        "El Rosal International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Rosal Branch)",
+        "El Rosal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Rosal"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Rosal",
+        "El Rosal National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Rosal",
+        "Panoramic City Viewpoint - El Rosal"
+      ]
+    },
+    "El Tigre": {
+      "airports": [
+        "San Tomé Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Tigre Branch)",
+        "El Tigre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Tigre"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Tigre",
+        "El Tigre National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Tigre",
+        "Panoramic City Viewpoint - El Tigre"
+      ]
+    },
+    "El Vigia": {
+      "airports": [
+        "El Vigia International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (El Vigia Branch)",
+        "El Vigia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Vigia"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Vigia",
+        "El Vigia National Museum & Arts",
+        "Venezuela Cultural Heritage Center in El Vigia",
+        "Panoramic City Viewpoint - El Vigia"
+      ]
+    },
+    "Guachara": {
+      "airports": [
+        "Guachara International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Guachara Branch)",
+        "Guachara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guachara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guachara",
+        "Guachara National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Guachara",
+        "Panoramic City Viewpoint - Guachara"
+      ]
+    },
+    "Guanare": {
+      "airports": [
+        "Guanare Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Guanare Branch)",
+        "Guanare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guanare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guanare",
+        "Guanare National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Guanare",
+        "Panoramic City Viewpoint - Guanare"
+      ]
+    },
+    "Guarenas": {
+      "airports": [
+        "Guarenas International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Guarenas Branch)",
+        "Guarenas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guarenas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guarenas",
+        "Guarenas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Guarenas",
+        "Panoramic City Viewpoint - Guarenas"
+      ]
+    },
+    "Guatire": {
+      "airports": [
+        "Guatire International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Guatire Branch)",
+        "Guatire Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guatire"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guatire",
+        "Guatire National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Guatire",
+        "Panoramic City Viewpoint - Guatire"
+      ]
+    },
+    "Guayana": {
+      "airports": [
+        "Guayana International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Guayana Branch)",
+        "Guayana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayana",
+        "Guayana National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Guayana",
+        "Panoramic City Viewpoint - Guayana"
+      ]
+    },
+    "Gueiria": {
+      "airports": [
+        "Gueiria International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Gueiria Branch)",
+        "Gueiria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gueiria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gueiria",
+        "Gueiria National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Gueiria",
+        "Panoramic City Viewpoint - Gueiria"
+      ]
+    },
+    "La Castellana": {
+      "airports": [
+        "La Castellana International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Castellana Branch)",
+        "La Castellana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Castellana"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Castellana",
+        "La Castellana National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Castellana",
+        "Panoramic City Viewpoint - La Castellana"
+      ]
+    },
+    "La Cruz": {
+      "airports": [
+        "La Cruz International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Cruz Branch)",
+        "La Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Cruz",
+        "La Cruz National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Cruz",
+        "Panoramic City Viewpoint - La Cruz"
+      ]
+    },
+    "La Guaira": {
+      "airports": [
+        "La Guaira International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Guaira Branch)",
+        "La Guaira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Guaira"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Guaira",
+        "La Guaira National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Guaira",
+        "Panoramic City Viewpoint - La Guaira"
+      ]
+    },
+    "La Urbina": {
+      "airports": [
+        "La Urbina International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Urbina Branch)",
+        "La Urbina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Urbina"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Urbina",
+        "La Urbina National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Urbina",
+        "Panoramic City Viewpoint - La Urbina"
+      ]
+    },
+    "La Verdad": {
+      "airports": [
+        "La Verdad International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Verdad Branch)",
+        "La Verdad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Verdad"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Verdad",
+        "La Verdad National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Verdad",
+        "Panoramic City Viewpoint - La Verdad"
+      ]
+    },
+    "La Victoria": {
+      "airports": [
+        "La Victoria International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Victoria Branch)",
+        "La Victoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Victoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Victoria",
+        "La Victoria National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Victoria",
+        "Panoramic City Viewpoint - La Victoria"
+      ]
+    },
+    "La Villa del Rosario": {
+      "airports": [
+        "La Villa del Rosario International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (La Villa del Rosario Branch)",
+        "La Villa del Rosario Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Villa del Rosario"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Villa del Rosario",
+        "La Villa del Rosario National Museum & Arts",
+        "Venezuela Cultural Heritage Center in La Villa del Rosario",
+        "Panoramic City Viewpoint - La Villa del Rosario"
+      ]
+    },
+    "Londres": {
+      "airports": [
+        "Londres International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Londres Branch)",
+        "Londres Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Londres"
+      ],
+      "touristSpots": [
+        "Historic Downtown Londres",
+        "Londres National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Londres",
+        "Panoramic City Viewpoint - Londres"
+      ]
+    },
+    "Los Chorros": {
+      "airports": [
+        "Los Chorros International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Los Chorros Branch)",
+        "Los Chorros Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Chorros"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Chorros",
+        "Los Chorros National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Los Chorros",
+        "Panoramic City Viewpoint - Los Chorros"
+      ]
+    },
+    "Los Teques": {
+      "airports": [
+        "Los Teques International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Los Teques Branch)",
+        "Los Teques Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Teques"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Teques",
+        "Los Teques National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Los Teques",
+        "Panoramic City Viewpoint - Los Teques"
+      ]
+    },
+    "Macuto": {
+      "airports": [
+        "Macuto International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Macuto Branch)",
+        "Macuto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macuto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macuto",
+        "Macuto National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Macuto",
+        "Panoramic City Viewpoint - Macuto"
+      ]
+    },
+    "Maiquetia": {
+      "airports": [
+        "Maiquetia International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Maiquetia Branch)",
+        "Maiquetia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maiquetia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maiquetia",
+        "Maiquetia National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Maiquetia",
+        "Panoramic City Viewpoint - Maiquetia"
+      ]
+    },
+    "Maracaibo": {
+      "airports": [
+        "La Chinita International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Maracaibo Branch)",
+        "Maracaibo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maracaibo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maracaibo",
+        "Maracaibo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Maracaibo",
+        "Panoramic City Viewpoint - Maracaibo"
+      ]
+    },
+    "Maracay": {
+      "airports": [
+        "Escuela Mariscal Sucre Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Maracay Branch)",
+        "Maracay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maracay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maracay",
+        "Maracay National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Maracay",
+        "Panoramic City Viewpoint - Maracay"
+      ]
+    },
+    "Maria": {
+      "airports": [
+        "Maria International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Maria Branch)",
+        "Maria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maria",
+        "Maria National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Maria",
+        "Panoramic City Viewpoint - Maria"
+      ]
+    },
+    "Mariguitar": {
+      "airports": [
+        "Mariguitar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Mariguitar Branch)",
+        "Mariguitar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mariguitar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mariguitar",
+        "Mariguitar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Mariguitar",
+        "Panoramic City Viewpoint - Mariguitar"
+      ]
+    },
+    "Matanzas": {
+      "airports": [
+        "Matanzas International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Matanzas Branch)",
+        "Matanzas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matanzas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matanzas",
+        "Matanzas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Matanzas",
+        "Panoramic City Viewpoint - Matanzas"
+      ]
+    },
+    "Miranda": {
+      "airports": [
+        "Generalissimo Francisco de Miranda Air Base"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Miranda Branch)",
+        "Miranda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miranda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miranda",
+        "Miranda National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Miranda",
+        "Panoramic City Viewpoint - Miranda"
+      ]
+    },
+    "Monte Cristo": {
+      "airports": [
+        "Monte Cristo International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Monte Cristo Branch)",
+        "Monte Cristo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monte Cristo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monte Cristo",
+        "Monte Cristo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Monte Cristo",
+        "Panoramic City Viewpoint - Monte Cristo"
+      ]
+    },
+    "Naguanagua": {
+      "airports": [
+        "Naguanagua International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Naguanagua Branch)",
+        "Naguanagua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naguanagua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naguanagua",
+        "Naguanagua National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Naguanagua",
+        "Panoramic City Viewpoint - Naguanagua"
+      ]
+    },
+    "Ocumare": {
+      "airports": [
+        "Ocumare International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Ocumare Branch)",
+        "Ocumare Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ocumare"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ocumare",
+        "Ocumare National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Ocumare",
+        "Panoramic City Viewpoint - Ocumare"
+      ]
+    },
+    "Pampatar": {
+      "airports": [
+        "Pampatar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Pampatar Branch)",
+        "Pampatar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pampatar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pampatar",
+        "Pampatar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Pampatar",
+        "Panoramic City Viewpoint - Pampatar"
+      ]
+    },
+    "Porlamar": {
+      "airports": [
+        "Porlamar International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Porlamar Branch)",
+        "Porlamar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porlamar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porlamar",
+        "Porlamar National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Porlamar",
+        "Panoramic City Viewpoint - Porlamar"
+      ]
+    },
+    "Puerto Cabello": {
+      "airports": [
+        "General Bartolome Salom International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Puerto Cabello Branch)",
+        "Puerto Cabello Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Cabello"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Cabello",
+        "Puerto Cabello National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Puerto Cabello",
+        "Panoramic City Viewpoint - Puerto Cabello"
+      ]
+    },
+    "Puerto La Cruz": {
+      "airports": [
+        "Puerto La Cruz International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Puerto La Cruz Branch)",
+        "Puerto La Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto La Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto La Cruz",
+        "Puerto La Cruz National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Puerto La Cruz",
+        "Panoramic City Viewpoint - Puerto La Cruz"
+      ]
+    },
+    "Puerto Ordaz and San Felix": {
+      "airports": [
+        "Puerto Ordaz and San Felix International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Puerto Ordaz and San Felix Branch)",
+        "Puerto Ordaz and San Felix Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Ordaz and San Felix"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Ordaz and San Felix",
+        "Puerto Ordaz and San Felix National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Puerto Ordaz and San Felix",
+        "Panoramic City Viewpoint - Puerto Ordaz and San Felix"
+      ]
+    },
+    "Punto Fijo": {
+      "airports": [
+        "Punto Fijo International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Punto Fijo Branch)",
+        "Punto Fijo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Punto Fijo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Punto Fijo",
+        "Punto Fijo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Punto Fijo",
+        "Panoramic City Viewpoint - Punto Fijo"
+      ]
+    },
+    "Sabaneta": {
+      "airports": [
+        "Sabaneta International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Sabaneta Branch)",
+        "Sabaneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabaneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabaneta",
+        "Sabaneta National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Sabaneta",
+        "Panoramic City Viewpoint - Sabaneta"
+      ]
+    },
+    "San Antonio": {
+      "airports": [
+        "San Antonio International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Antonio Branch)",
+        "San Antonio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Antonio"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Antonio",
+        "San Antonio National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Antonio",
+        "Panoramic City Viewpoint - San Antonio"
+      ]
+    },
+    "San Antonio de Los Altos": {
+      "airports": [
+        "San Antonio de Los Altos International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Antonio de Los Altos Branch)",
+        "San Antonio de Los Altos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Antonio de Los Altos"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Antonio de Los Altos",
+        "San Antonio de Los Altos National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Antonio de Los Altos",
+        "Panoramic City Viewpoint - San Antonio de Los Altos"
+      ]
+    },
+    "San Diego": {
+      "airports": [
+        "San Diego International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Diego Branch)",
+        "San Diego Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Diego"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Diego",
+        "San Diego National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Diego",
+        "Panoramic City Viewpoint - San Diego"
+      ]
+    },
+    "San Felipe": {
+      "airports": [
+        "Sub Teniente Nestor Arias Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Felipe Branch)",
+        "San Felipe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Felipe"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Felipe",
+        "San Felipe National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Felipe",
+        "Panoramic City Viewpoint - San Felipe"
+      ]
+    },
+    "San Felix": {
+      "airports": [
+        "San Felix International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Felix Branch)",
+        "San Felix Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Felix"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Felix",
+        "San Felix National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Felix",
+        "Panoramic City Viewpoint - San Felix"
+      ]
+    },
+    "San Francisco": {
+      "airports": [
+        "San Francisco International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Francisco Branch)",
+        "San Francisco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Francisco"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Francisco",
+        "San Francisco National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Francisco",
+        "Panoramic City Viewpoint - San Francisco"
+      ]
+    },
+    "San Joaquin": {
+      "airports": [
+        "San Joaquin International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Joaquin Branch)",
+        "San Joaquin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Joaquin"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Joaquin",
+        "San Joaquin National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Joaquin",
+        "Panoramic City Viewpoint - San Joaquin"
+      ]
+    },
+    "San Jose de Guanipa": {
+      "airports": [
+        "San Jose de Guanipa International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (San Jose de Guanipa Branch)",
+        "San Jose de Guanipa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Jose de Guanipa"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Jose de Guanipa",
+        "San Jose de Guanipa National Museum & Arts",
+        "Venezuela Cultural Heritage Center in San Jose de Guanipa",
+        "Panoramic City Viewpoint - San Jose de Guanipa"
+      ]
+    },
+    "Santa Cruz del Zulia": {
+      "airports": [
+        "Santa Cruz del Zulia International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Santa Cruz del Zulia Branch)",
+        "Santa Cruz del Zulia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz del Zulia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz del Zulia",
+        "Santa Cruz del Zulia National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Santa Cruz del Zulia",
+        "Panoramic City Viewpoint - Santa Cruz del Zulia"
+      ]
+    },
+    "Santa Fe": {
+      "airports": [
+        "Santa Fe International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Santa Fe Branch)",
+        "Santa Fe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Fe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Fe",
+        "Santa Fe National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Santa Fe",
+        "Panoramic City Viewpoint - Santa Fe"
+      ]
+    },
+    "Santa Teresa": {
+      "airports": [
+        "Santa Teresa International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Santa Teresa Branch)",
+        "Santa Teresa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Teresa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Teresa",
+        "Santa Teresa National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Santa Teresa",
+        "Panoramic City Viewpoint - Santa Teresa"
+      ]
+    },
+    "Solano": {
+      "airports": [
+        "Solano International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Solano Branch)",
+        "Solano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Solano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Solano",
+        "Solano National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Solano",
+        "Panoramic City Viewpoint - Solano"
+      ]
+    },
+    "Tariba": {
+      "airports": [
+        "Tariba International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Tariba Branch)",
+        "Tariba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tariba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tariba",
+        "Tariba National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Tariba",
+        "Panoramic City Viewpoint - Tariba"
+      ]
+    },
+    "Torre": {
+      "airports": [
+        "Torre International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Torre Branch)",
+        "Torre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torre",
+        "Torre National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Torre",
+        "Panoramic City Viewpoint - Torre"
+      ]
+    },
+    "Trujillo": {
+      "airports": [
+        "Trujillo International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Trujillo Branch)",
+        "Trujillo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trujillo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trujillo",
+        "Trujillo National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Trujillo",
+        "Panoramic City Viewpoint - Trujillo"
+      ]
+    },
+    "Tucupita": {
+      "airports": [
+        "Tucupita Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Tucupita Branch)",
+        "Tucupita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tucupita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tucupita",
+        "Tucupita National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Tucupita",
+        "Panoramic City Viewpoint - Tucupita"
+      ]
+    },
+    "Turmero": {
+      "airports": [
+        "Turmero International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Turmero Branch)",
+        "Turmero Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turmero"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turmero",
+        "Turmero National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Turmero",
+        "Panoramic City Viewpoint - Turmero"
+      ]
+    },
+    "Valencia": {
+      "airports": [
+        "Arturo Michelena International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Valencia Branch)",
+        "Valencia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valencia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valencia",
+        "Valencia National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Valencia",
+        "Panoramic City Viewpoint - Valencia"
+      ]
+    },
+    "Valera": {
+      "airports": [
+        "Dr. Antonio Nicolás Briceño Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Valera Branch)",
+        "Valera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valera",
+        "Valera National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Valera",
+        "Panoramic City Viewpoint - Valera"
+      ]
+    },
+    "Valle": {
+      "airports": [
+        "Valle de La Pascua Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Valle Branch)",
+        "Valle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Valle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Valle",
+        "Valle National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Valle",
+        "Panoramic City Viewpoint - Valle"
+      ]
+    },
+    "Vargas": {
+      "airports": [
+        "Vargas International Airport"
+      ],
+      "borders": [
+        "Venezuela Outbound Terminal (Vargas Branch)",
+        "Vargas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vargas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vargas",
+        "Vargas National Museum & Arts",
+        "Venezuela Cultural Heritage Center in Vargas",
+        "Panoramic City Viewpoint - Vargas"
+      ]
+    }
+  }
+}

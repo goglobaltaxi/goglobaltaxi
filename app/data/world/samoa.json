@@ -1,0 +1,183 @@
+{
+  "country": "Samoa",
+  "iso2": "WS",
+  "iso3": "WSM",
+  "cities": {
+    "A'ana": {
+      "airports": [
+        "A'ana International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (A'ana Branch)",
+        "A'ana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from A'ana"
+      ],
+      "touristSpots": [
+        "Historic Downtown A'ana",
+        "A'ana National Museum & Arts",
+        "Samoa Cultural Heritage Center in A'ana",
+        "Panoramic City Viewpoint - A'ana"
+      ]
+    },
+    "Aiga-i-le-Tai": {
+      "airports": [
+        "Aiga-i-le-Tai International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Aiga-i-le-Tai Branch)",
+        "Aiga-i-le-Tai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aiga-i-le-Tai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aiga-i-le-Tai",
+        "Aiga-i-le-Tai National Museum & Arts",
+        "Samoa Cultural Heritage Center in Aiga-i-le-Tai",
+        "Panoramic City Viewpoint - Aiga-i-le-Tai"
+      ]
+    },
+    "Atua": {
+      "airports": [
+        "Atua International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Atua Branch)",
+        "Atua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atua",
+        "Atua National Museum & Arts",
+        "Samoa Cultural Heritage Center in Atua",
+        "Panoramic City Viewpoint - Atua"
+      ]
+    },
+    "Fa'asaleleaga": {
+      "airports": [
+        "Fa'asaleleaga International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Fa'asaleleaga Branch)",
+        "Fa'asaleleaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fa'asaleleaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fa'asaleleaga",
+        "Fa'asaleleaga National Museum & Arts",
+        "Samoa Cultural Heritage Center in Fa'asaleleaga",
+        "Panoramic City Viewpoint - Fa'asaleleaga"
+      ]
+    },
+    "Gaga'emauga": {
+      "airports": [
+        "Gaga'emauga International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Gaga'emauga Branch)",
+        "Gaga'emauga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaga'emauga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaga'emauga",
+        "Gaga'emauga National Museum & Arts",
+        "Samoa Cultural Heritage Center in Gaga'emauga",
+        "Panoramic City Viewpoint - Gaga'emauga"
+      ]
+    },
+    "Gagaifomauga": {
+      "airports": [
+        "Gagaifomauga International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Gagaifomauga Branch)",
+        "Gagaifomauga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gagaifomauga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gagaifomauga",
+        "Gagaifomauga National Museum & Arts",
+        "Samoa Cultural Heritage Center in Gagaifomauga",
+        "Panoramic City Viewpoint - Gagaifomauga"
+      ]
+    },
+    "Palauli": {
+      "airports": [
+        "Palauli International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Palauli Branch)",
+        "Palauli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palauli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palauli",
+        "Palauli National Museum & Arts",
+        "Samoa Cultural Heritage Center in Palauli",
+        "Panoramic City Viewpoint - Palauli"
+      ]
+    },
+    "Satupa'itea": {
+      "airports": [
+        "Satupa'itea International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Satupa'itea Branch)",
+        "Satupa'itea Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Satupa'itea"
+      ],
+      "touristSpots": [
+        "Historic Downtown Satupa'itea",
+        "Satupa'itea National Museum & Arts",
+        "Samoa Cultural Heritage Center in Satupa'itea",
+        "Panoramic City Viewpoint - Satupa'itea"
+      ]
+    },
+    "Tuamasaga": {
+      "airports": [
+        "Tuamasaga International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Tuamasaga Branch)",
+        "Tuamasaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuamasaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuamasaga",
+        "Tuamasaga National Museum & Arts",
+        "Samoa Cultural Heritage Center in Tuamasaga",
+        "Panoramic City Viewpoint - Tuamasaga"
+      ]
+    },
+    "Va'a-o-Fonoti": {
+      "airports": [
+        "Va'a-o-Fonoti International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Va'a-o-Fonoti Branch)",
+        "Va'a-o-Fonoti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Va'a-o-Fonoti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Va'a-o-Fonoti",
+        "Va'a-o-Fonoti National Museum & Arts",
+        "Samoa Cultural Heritage Center in Va'a-o-Fonoti",
+        "Panoramic City Viewpoint - Va'a-o-Fonoti"
+      ]
+    },
+    "Vaisigano": {
+      "airports": [
+        "Vaisigano International Airport"
+      ],
+      "borders": [
+        "Samoa Outbound Terminal (Vaisigano Branch)",
+        "Vaisigano Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaisigano"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaisigano",
+        "Vaisigano National Museum & Arts",
+        "Samoa Cultural Heritage Center in Vaisigano",
+        "Panoramic City Viewpoint - Vaisigano"
+      ]
+    }
+  }
+}

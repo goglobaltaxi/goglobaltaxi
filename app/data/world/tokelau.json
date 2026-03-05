@@ -1,0 +1,71 @@
+{
+  "country": "Tokelau",
+  "iso2": "TK",
+  "iso3": "TKL",
+  "cities": {
+    "Atafu Village (village)": {
+      "airports": [
+        "Atafu Village (village) International Airport"
+      ],
+      "borders": [
+        "Tokelau Outbound Terminal (Atafu Village (village) Branch)",
+        "Atafu Village (village) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atafu Village (village)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atafu Village (village)",
+        "Atafu Village (village) National Museum & Arts",
+        "Tokelau Cultural Heritage Center in Atafu Village (village)",
+        "Panoramic City Viewpoint - Atafu Village (village)"
+      ]
+    },
+    "Nukunonu (village)": {
+      "airports": [
+        "Nukunonu (village) International Airport"
+      ],
+      "borders": [
+        "Tokelau Outbound Terminal (Nukunonu (village) Branch)",
+        "Nukunonu (village) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nukunonu (village)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nukunonu (village)",
+        "Nukunonu (village) National Museum & Arts",
+        "Tokelau Cultural Heritage Center in Nukunonu (village)",
+        "Panoramic City Viewpoint - Nukunonu (village)"
+      ]
+    },
+    "Fakaofo (village)": {
+      "airports": [
+        "Fakaofo (village) International Airport"
+      ],
+      "borders": [
+        "Tokelau Outbound Terminal (Fakaofo (village) Branch)",
+        "Fakaofo (village) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fakaofo (village)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fakaofo (village)",
+        "Fakaofo (village) National Museum & Arts",
+        "Tokelau Cultural Heritage Center in Fakaofo (village)",
+        "Panoramic City Viewpoint - Fakaofo (village)"
+      ]
+    },
+    "Fale (village)": {
+      "airports": [
+        "Fale (village) International Airport"
+      ],
+      "borders": [
+        "Tokelau Outbound Terminal (Fale (village) Branch)",
+        "Fale (village) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fale (village)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fale (village)",
+        "Fale (village) National Museum & Arts",
+        "Tokelau Cultural Heritage Center in Fale (village)",
+        "Panoramic City Viewpoint - Fale (village)"
+      ]
+    }
+  }
+}

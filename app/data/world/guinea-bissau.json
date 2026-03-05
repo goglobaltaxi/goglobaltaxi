@@ -1,0 +1,151 @@
+{
+  "country": "Guinea-Bissau",
+  "iso2": "GW",
+  "iso3": "GNB",
+  "cities": {
+    "Bafata": {
+      "airports": [
+        "Bafata International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Bafata Branch)",
+        "Bafata Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bafata"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bafata",
+        "Bafata National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Bafata",
+        "Panoramic City Viewpoint - Bafata"
+      ]
+    },
+    "Biombo": {
+      "airports": [
+        "Biombo International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Biombo Branch)",
+        "Biombo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Biombo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Biombo",
+        "Biombo National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Biombo",
+        "Panoramic City Viewpoint - Biombo"
+      ]
+    },
+    "Bissau": {
+      "airports": [
+        "Osvaldo Vieira International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Bissau Branch)",
+        "Bissau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bissau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bissau",
+        "Bissau National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Bissau",
+        "Panoramic City Viewpoint - Bissau"
+      ]
+    },
+    "Bolama": {
+      "airports": [
+        "Bolama International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Bolama Branch)",
+        "Bolama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolama",
+        "Bolama National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Bolama",
+        "Panoramic City Viewpoint - Bolama"
+      ]
+    },
+    "Cacheu": {
+      "airports": [
+        "Cacheu International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Cacheu Branch)",
+        "Cacheu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cacheu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cacheu",
+        "Cacheu National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Cacheu",
+        "Panoramic City Viewpoint - Cacheu"
+      ]
+    },
+    "Gabu": {
+      "airports": [
+        "Gabu International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Gabu Branch)",
+        "Gabu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gabu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gabu",
+        "Gabu National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Gabu",
+        "Panoramic City Viewpoint - Gabu"
+      ]
+    },
+    "Oio": {
+      "airports": [
+        "Oio International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Oio Branch)",
+        "Oio Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oio"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oio",
+        "Oio National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Oio",
+        "Panoramic City Viewpoint - Oio"
+      ]
+    },
+    "Quinara": {
+      "airports": [
+        "Quinara International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Quinara Branch)",
+        "Quinara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quinara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quinara",
+        "Quinara National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Quinara",
+        "Panoramic City Viewpoint - Quinara"
+      ]
+    },
+    "Tombali": {
+      "airports": [
+        "Tombali International Airport"
+      ],
+      "borders": [
+        "Guinea-Bissau Outbound Terminal (Tombali Branch)",
+        "Tombali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tombali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tombali",
+        "Tombali National Museum & Arts",
+        "Guinea-Bissau Cultural Heritage Center in Tombali",
+        "Panoramic City Viewpoint - Tombali"
+      ]
+    }
+  }
+}

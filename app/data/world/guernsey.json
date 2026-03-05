@@ -1,0 +1,135 @@
+{
+  "country": "Guernsey",
+  "iso2": "GG",
+  "iso3": "GGY",
+  "cities": {
+    "Saint Peter Port": {
+      "airports": [
+        "Guernsey Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (Saint Peter Port Branch)",
+        "Saint Peter Port Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Peter Port"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Peter Port",
+        "Saint Peter Port National Museum & Arts",
+        "Guernsey Cultural Heritage Center in Saint Peter Port",
+        "Panoramic City Viewpoint - Saint Peter Port"
+      ]
+    },
+    "St Martin": {
+      "airports": [
+        "St Martin International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (St Martin Branch)",
+        "St Martin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from St Martin"
+      ],
+      "touristSpots": [
+        "Historic Downtown St Martin",
+        "St Martin National Museum & Arts",
+        "Guernsey Cultural Heritage Center in St Martin",
+        "Panoramic City Viewpoint - St Martin"
+      ]
+    },
+    "St. Andrew`s": {
+      "airports": [
+        "St. Andrew`s International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (St. Andrew`s Branch)",
+        "St. Andrew`s Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from St. Andrew`s"
+      ],
+      "touristSpots": [
+        "Historic Downtown St. Andrew`s",
+        "St. Andrew`s National Museum & Arts",
+        "Guernsey Cultural Heritage Center in St. Andrew`s",
+        "Panoramic City Viewpoint - St. Andrew`s"
+      ]
+    },
+    "Castel": {
+      "airports": [
+        "Castel International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (Castel Branch)",
+        "Castel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Castel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Castel",
+        "Castel National Museum & Arts",
+        "Guernsey Cultural Heritage Center in Castel",
+        "Panoramic City Viewpoint - Castel"
+      ]
+    },
+    "Saint Saviour": {
+      "airports": [
+        "Saint Saviour International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (Saint Saviour Branch)",
+        "Saint Saviour Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Saviour"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Saviour",
+        "Saint Saviour National Museum & Arts",
+        "Guernsey Cultural Heritage Center in Saint Saviour",
+        "Panoramic City Viewpoint - Saint Saviour"
+      ]
+    },
+    "St Anne": {
+      "airports": [
+        "St Anne International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (St Anne Branch)",
+        "St Anne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from St Anne"
+      ],
+      "touristSpots": [
+        "Historic Downtown St Anne",
+        "St Anne National Museum & Arts",
+        "Guernsey Cultural Heritage Center in St Anne",
+        "Panoramic City Viewpoint - St Anne"
+      ]
+    },
+    "Saint Sampson": {
+      "airports": [
+        "Saint Sampson International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (Saint Sampson Branch)",
+        "Saint Sampson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saint Sampson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saint Sampson",
+        "Saint Sampson National Museum & Arts",
+        "Guernsey Cultural Heritage Center in Saint Sampson",
+        "Panoramic City Viewpoint - Saint Sampson"
+      ]
+    },
+    "Torteval": {
+      "airports": [
+        "Torteval International Airport"
+      ],
+      "borders": [
+        "Guernsey Outbound Terminal (Torteval Branch)",
+        "Torteval Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torteval"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torteval",
+        "Torteval National Museum & Arts",
+        "Guernsey Cultural Heritage Center in Torteval",
+        "Panoramic City Viewpoint - Torteval"
+      ]
+    }
+  }
+}

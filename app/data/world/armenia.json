@@ -1,0 +1,232 @@
+{
+  "country": "Armenia",
+  "iso2": "AM",
+  "iso3": "ARM",
+  "cities": {
+    "Abovyan": {
+      "airports": [
+        "Abovyan International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Abovyan Branch)",
+        "Abovyan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abovyan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abovyan",
+        "Abovyan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Abovyan",
+        "Panoramic City Viewpoint - Abovyan"
+      ]
+    },
+    "Agarak": {
+      "airports": [
+        "Agarak International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Agarak Branch)",
+        "Agarak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agarak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agarak",
+        "Agarak National Museum & Arts",
+        "Armenia Cultural Heritage Center in Agarak",
+        "Panoramic City Viewpoint - Agarak"
+      ]
+    },
+    "Apaga": {
+      "airports": [
+        "Apaga International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Apaga Branch)",
+        "Apaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Apaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Apaga",
+        "Apaga National Museum & Arts",
+        "Armenia Cultural Heritage Center in Apaga",
+        "Panoramic City Viewpoint - Apaga"
+      ]
+    },
+    "Aparan": {
+      "airports": [
+        "Aparan International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Aparan Branch)",
+        "Aparan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aparan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aparan",
+        "Aparan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Aparan",
+        "Panoramic City Viewpoint - Aparan"
+      ]
+    },
+    "Arabkir": {
+      "airports": [
+        "Arabkir International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Arabkir Branch)",
+        "Arabkir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arabkir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arabkir",
+        "Arabkir National Museum & Arts",
+        "Armenia Cultural Heritage Center in Arabkir",
+        "Panoramic City Viewpoint - Arabkir"
+      ]
+    },
+    "Ashtarak": {
+      "airports": [
+        "Ashtarak International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Ashtarak Branch)",
+        "Ashtarak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ashtarak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ashtarak",
+        "Ashtarak National Museum & Arts",
+        "Armenia Cultural Heritage Center in Ashtarak",
+        "Panoramic City Viewpoint - Ashtarak"
+      ]
+    },
+    "Erebuni Fortress": {
+      "airports": [
+        "Erebuni Fortress International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Erebuni Fortress Branch)",
+        "Erebuni Fortress Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erebuni Fortress"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erebuni Fortress",
+        "Erebuni Fortress National Museum & Arts",
+        "Armenia Cultural Heritage Center in Erebuni Fortress",
+        "Panoramic City Viewpoint - Erebuni Fortress"
+      ]
+    },
+    "Hrazdan": {
+      "airports": [
+        "Hrazdan International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Hrazdan Branch)",
+        "Hrazdan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hrazdan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hrazdan",
+        "Hrazdan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Hrazdan",
+        "Panoramic City Viewpoint - Hrazdan"
+      ]
+    },
+    "Ijevan": {
+      "airports": [
+        "Ijevan International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Ijevan Branch)",
+        "Ijevan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ijevan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ijevan",
+        "Ijevan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Ijevan",
+        "Panoramic City Viewpoint - Ijevan"
+      ]
+    },
+    "Jermuk": {
+      "airports": [
+        "Jermuk International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Jermuk Branch)",
+        "Jermuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jermuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jermuk",
+        "Jermuk National Museum & Arts",
+        "Armenia Cultural Heritage Center in Jermuk",
+        "Panoramic City Viewpoint - Jermuk"
+      ]
+    },
+    "Kapan": {
+      "airports": [
+        "Kapan International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Kapan Branch)",
+        "Kapan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kapan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kapan",
+        "Kapan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Kapan",
+        "Panoramic City Viewpoint - Kapan"
+      ]
+    },
+    "Tsaghkadzor": {
+      "airports": [
+        "Tsaghkadzor International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Tsaghkadzor Branch)",
+        "Tsaghkadzor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsaghkadzor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsaghkadzor",
+        "Tsaghkadzor National Museum & Arts",
+        "Armenia Cultural Heritage Center in Tsaghkadzor",
+        "Panoramic City Viewpoint - Tsaghkadzor"
+      ]
+    },
+    "Vanadzor": {
+      "airports": [
+        "Vanadzor International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Vanadzor Branch)",
+        "Vanadzor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vanadzor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vanadzor",
+        "Vanadzor National Museum & Arts",
+        "Armenia Cultural Heritage Center in Vanadzor",
+        "Panoramic City Viewpoint - Vanadzor"
+      ]
+    },
+    "Yerevan": {
+      "airports": [
+        "Erebuni Airport",
+        "Zvartnots International Airport"
+      ],
+      "borders": [
+        "Armenia Outbound Terminal (Yerevan Branch)",
+        "Yerevan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yerevan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yerevan",
+        "Yerevan National Museum & Arts",
+        "Armenia Cultural Heritage Center in Yerevan",
+        "Panoramic City Viewpoint - Yerevan"
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "country": "Kyrgyzstan",
+  "iso2": "KG",
+  "iso3": "KGZ",
+  "cities": {
+    "Batken Oblasty": {
+      "airports": [
+        "Batken Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Batken Oblasty Branch)",
+        "Batken Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batken Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batken Oblasty",
+        "Batken Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Batken Oblasty",
+        "Panoramic City Viewpoint - Batken Oblasty"
+      ]
+    },
+    "Bishkek Shaary": {
+      "airports": [
+        "Bishkek Shaary International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Bishkek Shaary Branch)",
+        "Bishkek Shaary Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bishkek Shaary"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bishkek Shaary",
+        "Bishkek Shaary National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Bishkek Shaary",
+        "Panoramic City Viewpoint - Bishkek Shaary"
+      ]
+    },
+    "Chuy Oblasty": {
+      "airports": [
+        "Chuy Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Chuy Oblasty Branch)",
+        "Chuy Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chuy Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chuy Oblasty",
+        "Chuy Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Chuy Oblasty",
+        "Panoramic City Viewpoint - Chuy Oblasty"
+      ]
+    },
+    "Jalal-Abad Oblasty": {
+      "airports": [
+        "Jalal-Abad Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Jalal-Abad Oblasty Branch)",
+        "Jalal-Abad Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jalal-Abad Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jalal-Abad Oblasty",
+        "Jalal-Abad Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Jalal-Abad Oblasty",
+        "Panoramic City Viewpoint - Jalal-Abad Oblasty"
+      ]
+    },
+    "Naryn Oblasty": {
+      "airports": [
+        "Naryn Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Naryn Oblasty Branch)",
+        "Naryn Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Naryn Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Naryn Oblasty",
+        "Naryn Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Naryn Oblasty",
+        "Panoramic City Viewpoint - Naryn Oblasty"
+      ]
+    },
+    "Osh Oblasty": {
+      "airports": [
+        "Osh Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Osh Oblasty Branch)",
+        "Osh Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osh Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osh Oblasty",
+        "Osh Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Osh Oblasty",
+        "Panoramic City Viewpoint - Osh Oblasty"
+      ]
+    },
+    "Talas Oblasty": {
+      "airports": [
+        "Talas Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Talas Oblasty Branch)",
+        "Talas Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talas Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talas Oblasty",
+        "Talas Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Talas Oblasty",
+        "Panoramic City Viewpoint - Talas Oblasty"
+      ]
+    },
+    "Ysyk-Kol Oblasty": {
+      "airports": [
+        "Ysyk-Kol Oblasty International Airport"
+      ],
+      "borders": [
+        "Kyrgyzstan Outbound Terminal (Ysyk-Kol Oblasty Branch)",
+        "Ysyk-Kol Oblasty Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ysyk-Kol Oblasty"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ysyk-Kol Oblasty",
+        "Ysyk-Kol Oblasty National Museum & Arts",
+        "Kyrgyzstan Cultural Heritage Center in Ysyk-Kol Oblasty",
+        "Panoramic City Viewpoint - Ysyk-Kol Oblasty"
+      ]
+    }
+  }
+}

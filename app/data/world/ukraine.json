@@ -1,0 +1,3639 @@
+{
+  "country": "Ukraine",
+  "iso2": "UA",
+  "iso3": "UKR",
+  "cities": {
+    "Aleksandriya": {
+      "airports": [
+        "Aleksandriya International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Aleksandriya Branch)",
+        "Aleksandriya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aleksandriya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aleksandriya",
+        "Aleksandriya National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Aleksandriya",
+        "Panoramic City Viewpoint - Aleksandriya"
+      ]
+    },
+    "Aleksandrovka": {
+      "airports": [
+        "Aleksandrovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Aleksandrovka Branch)",
+        "Aleksandrovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aleksandrovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aleksandrovka",
+        "Aleksandrovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Aleksandrovka",
+        "Panoramic City Viewpoint - Aleksandrovka"
+      ]
+    },
+    "Alekseyevo-Druzhkovka": {
+      "airports": [
+        "Alekseyevo-Druzhkovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Alekseyevo-Druzhkovka Branch)",
+        "Alekseyevo-Druzhkovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alekseyevo-Druzhkovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alekseyevo-Druzhkovka",
+        "Alekseyevo-Druzhkovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Alekseyevo-Druzhkovka",
+        "Panoramic City Viewpoint - Alekseyevo-Druzhkovka"
+      ]
+    },
+    "Alupka": {
+      "airports": [
+        "Alupka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Alupka Branch)",
+        "Alupka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alupka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alupka",
+        "Alupka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Alupka",
+        "Panoramic City Viewpoint - Alupka"
+      ]
+    },
+    "Alushta": {
+      "airports": [
+        "Alushta International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Alushta Branch)",
+        "Alushta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alushta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alushta",
+        "Alushta National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Alushta",
+        "Panoramic City Viewpoint - Alushta"
+      ]
+    },
+    "Babin": {
+      "airports": [
+        "Babin International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Babin Branch)",
+        "Babin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Babin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Babin",
+        "Babin National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Babin",
+        "Panoramic City Viewpoint - Babin"
+      ]
+    },
+    "Barashivka": {
+      "airports": [
+        "Barashivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Barashivka Branch)",
+        "Barashivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Barashivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Barashivka",
+        "Barashivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Barashivka",
+        "Panoramic City Viewpoint - Barashivka"
+      ]
+    },
+    "Baryshivka": {
+      "airports": [
+        "Baryshivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Baryshivka Branch)",
+        "Baryshivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baryshivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baryshivka",
+        "Baryshivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Baryshivka",
+        "Panoramic City Viewpoint - Baryshivka"
+      ]
+    },
+    "Belaya": {
+      "airports": [
+        "Belaya International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Belaya Branch)",
+        "Belaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belaya",
+        "Belaya National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Belaya",
+        "Panoramic City Viewpoint - Belaya"
+      ]
+    },
+    "Berdychiv": {
+      "airports": [
+        "Berdychiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Berdychiv Branch)",
+        "Berdychiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berdychiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berdychiv",
+        "Berdychiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Berdychiv",
+        "Panoramic City Viewpoint - Berdychiv"
+      ]
+    },
+    "Berehove": {
+      "airports": [
+        "Berehove International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Berehove Branch)",
+        "Berehove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berehove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berehove",
+        "Berehove National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Berehove",
+        "Panoramic City Viewpoint - Berehove"
+      ]
+    },
+    "Bila Hora": {
+      "airports": [
+        "Bila Hora International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bila Hora Branch)",
+        "Bila Hora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bila Hora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bila Hora",
+        "Bila Hora National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bila Hora",
+        "Panoramic City Viewpoint - Bila Hora"
+      ]
+    },
+    "Bila Tserkva": {
+      "airports": [
+        "Bila Tserkva Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bila Tserkva Branch)",
+        "Bila Tserkva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bila Tserkva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bila Tserkva",
+        "Bila Tserkva National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bila Tserkva",
+        "Panoramic City Viewpoint - Bila Tserkva"
+      ]
+    },
+    "Bolekhiv": {
+      "airports": [
+        "Bolekhiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bolekhiv Branch)",
+        "Bolekhiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolekhiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolekhiv",
+        "Bolekhiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bolekhiv",
+        "Panoramic City Viewpoint - Bolekhiv"
+      ]
+    },
+    "Borodyanka": {
+      "airports": [
+        "Borodyanka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Borodyanka Branch)",
+        "Borodyanka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Borodyanka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Borodyanka",
+        "Borodyanka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Borodyanka",
+        "Panoramic City Viewpoint - Borodyanka"
+      ]
+    },
+    "Bortnychi": {
+      "airports": [
+        "Bortnychi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bortnychi Branch)",
+        "Bortnychi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bortnychi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bortnychi",
+        "Bortnychi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bortnychi",
+        "Panoramic City Viewpoint - Bortnychi"
+      ]
+    },
+    "Boryslav": {
+      "airports": [
+        "Boryslav International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Boryslav Branch)",
+        "Boryslav Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boryslav"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boryslav",
+        "Boryslav National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Boryslav",
+        "Panoramic City Viewpoint - Boryslav"
+      ]
+    },
+    "Boryspil": {
+      "airports": [
+        "Boryspil International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Boryspil Branch)",
+        "Boryspil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boryspil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boryspil",
+        "Boryspil National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Boryspil",
+        "Panoramic City Viewpoint - Boryspil"
+      ]
+    },
+    "Boryspil Raion": {
+      "airports": [
+        "Boryspil Raion International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Boryspil Raion Branch)",
+        "Boryspil Raion Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boryspil Raion"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boryspil Raion",
+        "Boryspil Raion National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Boryspil Raion",
+        "Panoramic City Viewpoint - Boryspil Raion"
+      ]
+    },
+    "Boyarka": {
+      "airports": [
+        "Boyarka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Boyarka Branch)",
+        "Boyarka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Boyarka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Boyarka",
+        "Boyarka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Boyarka",
+        "Panoramic City Viewpoint - Boyarka"
+      ]
+    },
+    "Bozhenka": {
+      "airports": [
+        "Bozhenka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bozhenka Branch)",
+        "Bozhenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bozhenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bozhenka",
+        "Bozhenka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bozhenka",
+        "Panoramic City Viewpoint - Bozhenka"
+      ]
+    },
+    "Brody": {
+      "airports": [
+        "Brody International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Brody Branch)",
+        "Brody Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brody"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brody",
+        "Brody National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Brody",
+        "Panoramic City Viewpoint - Brody"
+      ]
+    },
+    "Brovary": {
+      "airports": [
+        "Brovary International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Brovary Branch)",
+        "Brovary Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Brovary"
+      ],
+      "touristSpots": [
+        "Historic Downtown Brovary",
+        "Brovary National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Brovary",
+        "Panoramic City Viewpoint - Brovary"
+      ]
+    },
+    "Bryanka": {
+      "airports": [
+        "Bryanka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bryanka Branch)",
+        "Bryanka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bryanka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bryanka",
+        "Bryanka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bryanka",
+        "Panoramic City Viewpoint - Bryanka"
+      ]
+    },
+    "Bucha": {
+      "airports": [
+        "Bucha International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bucha Branch)",
+        "Bucha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bucha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bucha",
+        "Bucha National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bucha",
+        "Panoramic City Viewpoint - Bucha"
+      ]
+    },
+    "Buchach": {
+      "airports": [
+        "Buchach International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Buchach Branch)",
+        "Buchach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buchach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buchach",
+        "Buchach National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Buchach",
+        "Panoramic City Viewpoint - Buchach"
+      ]
+    },
+    "Bukova": {
+      "airports": [
+        "Bukova International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bukova Branch)",
+        "Bukova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukova",
+        "Bukova National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bukova",
+        "Panoramic City Viewpoint - Bukova"
+      ]
+    },
+    "Bushtyno": {
+      "airports": [
+        "Bushtyno International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Bushtyno Branch)",
+        "Bushtyno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bushtyno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bushtyno",
+        "Bushtyno National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Bushtyno",
+        "Panoramic City Viewpoint - Bushtyno"
+      ]
+    },
+    "Cherkasy": {
+      "airports": [
+        "Cherkasy International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Cherkasy Branch)",
+        "Cherkasy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cherkasy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cherkasy",
+        "Cherkasy National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Cherkasy",
+        "Panoramic City Viewpoint - Cherkasy"
+      ]
+    },
+    "Chernev": {
+      "airports": [
+        "Chernev International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chernev Branch)",
+        "Chernev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chernev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chernev",
+        "Chernev National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chernev",
+        "Panoramic City Viewpoint - Chernev"
+      ]
+    },
+    "Chernihiv": {
+      "airports": [
+        "Chernihiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chernihiv Branch)",
+        "Chernihiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chernihiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chernihiv",
+        "Chernihiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chernihiv",
+        "Panoramic City Viewpoint - Chernihiv"
+      ]
+    },
+    "Chernivtsi": {
+      "airports": [
+        "Chernivtsi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chernivtsi Branch)",
+        "Chernivtsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chernivtsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chernivtsi",
+        "Chernivtsi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chernivtsi",
+        "Panoramic City Viewpoint - Chernivtsi"
+      ]
+    },
+    "Chervona Hirka": {
+      "airports": [
+        "Chervona Hirka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chervona Hirka Branch)",
+        "Chervona Hirka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chervona Hirka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chervona Hirka",
+        "Chervona Hirka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chervona Hirka",
+        "Panoramic City Viewpoint - Chervona Hirka"
+      ]
+    },
+    "Chervonohrad": {
+      "airports": [
+        "Chervonohrad International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chervonohrad Branch)",
+        "Chervonohrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chervonohrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chervonohrad",
+        "Chervonohrad National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chervonohrad",
+        "Panoramic City Viewpoint - Chervonohrad"
+      ]
+    },
+    "Chop": {
+      "airports": [
+        "Chop International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Chop Branch)",
+        "Chop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chop",
+        "Chop National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Chop",
+        "Panoramic City Viewpoint - Chop"
+      ]
+    },
+    "Darakhov": {
+      "airports": [
+        "Darakhov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Darakhov Branch)",
+        "Darakhov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Darakhov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Darakhov",
+        "Darakhov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Darakhov",
+        "Panoramic City Viewpoint - Darakhov"
+      ]
+    },
+    "Davydov": {
+      "airports": [
+        "Davydov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Davydov Branch)",
+        "Davydov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Davydov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Davydov",
+        "Davydov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Davydov",
+        "Panoramic City Viewpoint - Davydov"
+      ]
+    },
+    "Desna": {
+      "airports": [
+        "Desna International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Desna Branch)",
+        "Desna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Desna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Desna",
+        "Desna National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Desna",
+        "Panoramic City Viewpoint - Desna"
+      ]
+    },
+    "Dimitrov": {
+      "airports": [
+        "Dimitrov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Dimitrov Branch)",
+        "Dimitrov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dimitrov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dimitrov",
+        "Dimitrov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Dimitrov",
+        "Panoramic City Viewpoint - Dimitrov"
+      ]
+    },
+    "Dmitrovichi": {
+      "airports": [
+        "Dmitrovichi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Dmitrovichi Branch)",
+        "Dmitrovichi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dmitrovichi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dmitrovichi",
+        "Dmitrovichi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Dmitrovichi",
+        "Panoramic City Viewpoint - Dmitrovichi"
+      ]
+    },
+    "Dnipropetrovsk": {
+      "airports": [
+        "Dnipropetrovsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Dnipropetrovsk Branch)",
+        "Dnipropetrovsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dnipropetrovsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dnipropetrovsk",
+        "Dnipropetrovsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Dnipropetrovsk",
+        "Panoramic City Viewpoint - Dnipropetrovsk"
+      ]
+    },
+    "Donetsk": {
+      "airports": [
+        "Donetsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Donetsk Branch)",
+        "Donetsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Donetsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Donetsk",
+        "Donetsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Donetsk",
+        "Panoramic City Viewpoint - Donetsk"
+      ]
+    },
+    "Drohobych": {
+      "airports": [
+        "Drohobych International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Drohobych Branch)",
+        "Drohobych Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Drohobych"
+      ],
+      "touristSpots": [
+        "Historic Downtown Drohobych",
+        "Drohobych National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Drohobych",
+        "Panoramic City Viewpoint - Drohobych"
+      ]
+    },
+    "Druzhkovka": {
+      "airports": [
+        "Druzhkovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Druzhkovka Branch)",
+        "Druzhkovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Druzhkovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Druzhkovka",
+        "Druzhkovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Druzhkovka",
+        "Panoramic City Viewpoint - Druzhkovka"
+      ]
+    },
+    "Dubno": {
+      "airports": [
+        "Dubno International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Dubno Branch)",
+        "Dubno Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dubno"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dubno",
+        "Dubno National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Dubno",
+        "Panoramic City Viewpoint - Dubno"
+      ]
+    },
+    "Dzhankoy": {
+      "airports": [
+        "Dzhankoy Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Dzhankoy Branch)",
+        "Dzhankoy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dzhankoy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dzhankoy",
+        "Dzhankoy National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Dzhankoy",
+        "Panoramic City Viewpoint - Dzhankoy"
+      ]
+    },
+    "Energodar": {
+      "airports": [
+        "Energodar International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Energodar Branch)",
+        "Energodar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Energodar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Energodar",
+        "Energodar National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Energodar",
+        "Panoramic City Viewpoint - Energodar"
+      ]
+    },
+    "Fastiv": {
+      "airports": [
+        "Fastiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Fastiv Branch)",
+        "Fastiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fastiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fastiv",
+        "Fastiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Fastiv",
+        "Panoramic City Viewpoint - Fastiv"
+      ]
+    },
+    "Feodosiya": {
+      "airports": [
+        "Feodosiya International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Feodosiya Branch)",
+        "Feodosiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Feodosiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Feodosiya",
+        "Feodosiya National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Feodosiya",
+        "Panoramic City Viewpoint - Feodosiya"
+      ]
+    },
+    "Fontanka": {
+      "airports": [
+        "Fontanka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Fontanka Branch)",
+        "Fontanka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Fontanka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Fontanka",
+        "Fontanka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Fontanka",
+        "Panoramic City Viewpoint - Fontanka"
+      ]
+    },
+    "Frunze": {
+      "airports": [
+        "Frunze International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Frunze Branch)",
+        "Frunze Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Frunze"
+      ],
+      "touristSpots": [
+        "Historic Downtown Frunze",
+        "Frunze National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Frunze",
+        "Panoramic City Viewpoint - Frunze"
+      ]
+    },
+    "German": {
+      "airports": [
+        "German International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (German Branch)",
+        "German Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from German"
+      ],
+      "touristSpots": [
+        "Historic Downtown German",
+        "German National Museum & Arts",
+        "Ukraine Cultural Heritage Center in German",
+        "Panoramic City Viewpoint - German"
+      ]
+    },
+    "Goncharov": {
+      "airports": [
+        "Goncharov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Goncharov Branch)",
+        "Goncharov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goncharov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goncharov",
+        "Goncharov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Goncharov",
+        "Panoramic City Viewpoint - Goncharov"
+      ]
+    },
+    "Gorlovka": {
+      "airports": [
+        "Gorlovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Gorlovka Branch)",
+        "Gorlovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gorlovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gorlovka",
+        "Gorlovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Gorlovka",
+        "Panoramic City Viewpoint - Gorlovka"
+      ]
+    },
+    "Grebenyuk": {
+      "airports": [
+        "Grebenyuk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Grebenyuk Branch)",
+        "Grebenyuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grebenyuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grebenyuk",
+        "Grebenyuk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Grebenyuk",
+        "Panoramic City Viewpoint - Grebenyuk"
+      ]
+    },
+    "Haysyn": {
+      "airports": [
+        "Haysyn International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Haysyn Branch)",
+        "Haysyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haysyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haysyn",
+        "Haysyn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Haysyn",
+        "Panoramic City Viewpoint - Haysyn"
+      ]
+    },
+    "Hlukhiv": {
+      "airports": [
+        "Hlukhiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Hlukhiv Branch)",
+        "Hlukhiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hlukhiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hlukhiv",
+        "Hlukhiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Hlukhiv",
+        "Panoramic City Viewpoint - Hlukhiv"
+      ]
+    },
+    "Horlivka": {
+      "airports": [
+        "Horlivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Horlivka Branch)",
+        "Horlivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horlivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horlivka",
+        "Horlivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Horlivka",
+        "Panoramic City Viewpoint - Horlivka"
+      ]
+    },
+    "Horodenka": {
+      "airports": [
+        "Horodenka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Horodenka Branch)",
+        "Horodenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Horodenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Horodenka",
+        "Horodenka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Horodenka",
+        "Panoramic City Viewpoint - Horodenka"
+      ]
+    },
+    "Hoshiv": {
+      "airports": [
+        "Hoshiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Hoshiv Branch)",
+        "Hoshiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hoshiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hoshiv",
+        "Hoshiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Hoshiv",
+        "Panoramic City Viewpoint - Hoshiv"
+      ]
+    },
+    "Illintsi": {
+      "airports": [
+        "Illintsi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Illintsi Branch)",
+        "Illintsi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Illintsi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Illintsi",
+        "Illintsi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Illintsi",
+        "Panoramic City Viewpoint - Illintsi"
+      ]
+    },
+    "Irpin": {
+      "airports": [
+        "Irpin International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Irpin Branch)",
+        "Irpin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Irpin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Irpin",
+        "Irpin National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Irpin",
+        "Panoramic City Viewpoint - Irpin"
+      ]
+    },
+    "Ivankov": {
+      "airports": [
+        "Ivankov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ivankov Branch)",
+        "Ivankov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivankov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivankov",
+        "Ivankov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ivankov",
+        "Panoramic City Viewpoint - Ivankov"
+      ]
+    },
+    "Ivanov": {
+      "airports": [
+        "Ivanov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ivanov Branch)",
+        "Ivanov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ivanov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ivanov",
+        "Ivanov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ivanov",
+        "Panoramic City Viewpoint - Ivanov"
+      ]
+    },
+    "Izmail": {
+      "airports": [
+        "Izmail International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Izmail Branch)",
+        "Izmail Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Izmail"
+      ],
+      "touristSpots": [
+        "Historic Downtown Izmail",
+        "Izmail National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Izmail",
+        "Panoramic City Viewpoint - Izmail"
+      ]
+    },
+    "Kakhovka": {
+      "airports": [
+        "Kakhovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kakhovka Branch)",
+        "Kakhovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kakhovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kakhovka",
+        "Kakhovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kakhovka",
+        "Panoramic City Viewpoint - Kakhovka"
+      ]
+    },
+    "Kalush": {
+      "airports": [
+        "Kalush International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kalush Branch)",
+        "Kalush Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalush"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalush",
+        "Kalush National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kalush",
+        "Panoramic City Viewpoint - Kalush"
+      ]
+    },
+    "Kalynivka": {
+      "airports": [
+        "Kalynivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kalynivka Branch)",
+        "Kalynivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalynivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalynivka",
+        "Kalynivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kalynivka",
+        "Panoramic City Viewpoint - Kalynivka"
+      ]
+    },
+    "Kaniv": {
+      "airports": [
+        "Kaniv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kaniv Branch)",
+        "Kaniv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaniv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaniv",
+        "Kaniv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kaniv",
+        "Panoramic City Viewpoint - Kaniv"
+      ]
+    },
+    "Kerch": {
+      "airports": [
+        "Kerch International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kerch Branch)",
+        "Kerch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerch",
+        "Kerch National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kerch",
+        "Panoramic City Viewpoint - Kerch"
+      ]
+    },
+    "Kharkiv": {
+      "airports": [
+        "Kharkiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kharkiv Branch)",
+        "Kharkiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kharkiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kharkiv",
+        "Kharkiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kharkiv",
+        "Panoramic City Viewpoint - Kharkiv"
+      ]
+    },
+    "Kherson": {
+      "airports": [
+        "Kherson International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kherson Branch)",
+        "Kherson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kherson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kherson",
+        "Kherson National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kherson",
+        "Panoramic City Viewpoint - Kherson"
+      ]
+    },
+    "Khust": {
+      "airports": [
+        "Khust International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Khust Branch)",
+        "Khust Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khust"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khust",
+        "Khust National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Khust",
+        "Panoramic City Viewpoint - Khust"
+      ]
+    },
+    "Khyzha": {
+      "airports": [
+        "Khyzha International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Khyzha Branch)",
+        "Khyzha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Khyzha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Khyzha",
+        "Khyzha National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Khyzha",
+        "Panoramic City Viewpoint - Khyzha"
+      ]
+    },
+    "Kiev": {
+      "airports": [
+        "Hostomel Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kiev Branch)",
+        "Kiev Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kiev"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kiev",
+        "Kiev National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kiev",
+        "Panoramic City Viewpoint - Kiev"
+      ]
+    },
+    "Kirovohrad": {
+      "airports": [
+        "Kirovohrad International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kirovohrad Branch)",
+        "Kirovohrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirovohrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirovohrad",
+        "Kirovohrad National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kirovohrad",
+        "Panoramic City Viewpoint - Kirovohrad"
+      ]
+    },
+    "Kirovsk": {
+      "airports": [
+        "Kirovskoe Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kirovsk Branch)",
+        "Kirovsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kirovsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kirovsk",
+        "Kirovsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kirovsk",
+        "Panoramic City Viewpoint - Kirovsk"
+      ]
+    },
+    "Knyazhychi": {
+      "airports": [
+        "Knyazhychi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Knyazhychi Branch)",
+        "Knyazhychi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Knyazhychi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Knyazhychi",
+        "Knyazhychi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Knyazhychi",
+        "Panoramic City Viewpoint - Knyazhychi"
+      ]
+    },
+    "Kolomyia": {
+      "airports": [
+        "Kolomyia International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kolomyia Branch)",
+        "Kolomyia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kolomyia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kolomyia",
+        "Kolomyia National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kolomyia",
+        "Panoramic City Viewpoint - Kolomyia"
+      ]
+    },
+    "Komsomolsk": {
+      "airports": [
+        "Komsomolsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Komsomolsk Branch)",
+        "Komsomolsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Komsomolsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Komsomolsk",
+        "Komsomolsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Komsomolsk",
+        "Panoramic City Viewpoint - Komsomolsk"
+      ]
+    },
+    "Konotop": {
+      "airports": [
+        "Konotop International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Konotop Branch)",
+        "Konotop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Konotop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Konotop",
+        "Konotop National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Konotop",
+        "Panoramic City Viewpoint - Konotop"
+      ]
+    },
+    "Korosten": {
+      "airports": [
+        "Korosten International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Korosten Branch)",
+        "Korosten Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Korosten"
+      ],
+      "touristSpots": [
+        "Historic Downtown Korosten",
+        "Korosten National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Korosten",
+        "Panoramic City Viewpoint - Korosten"
+      ]
+    },
+    "Korostyshiv": {
+      "airports": [
+        "Korostyshiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Korostyshiv Branch)",
+        "Korostyshiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Korostyshiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Korostyshiv",
+        "Korostyshiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Korostyshiv",
+        "Panoramic City Viewpoint - Korostyshiv"
+      ]
+    },
+    "Kovel": {
+      "airports": [
+        "Kovel International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kovel Branch)",
+        "Kovel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kovel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kovel",
+        "Kovel National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kovel",
+        "Panoramic City Viewpoint - Kovel"
+      ]
+    },
+    "Kozyatyn": {
+      "airports": [
+        "Kozyatyn International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kozyatyn Branch)",
+        "Kozyatyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kozyatyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kozyatyn",
+        "Kozyatyn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kozyatyn",
+        "Panoramic City Viewpoint - Kozyatyn"
+      ]
+    },
+    "Kramatorsk": {
+      "airports": [
+        "Kramatorsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kramatorsk Branch)",
+        "Kramatorsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kramatorsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kramatorsk",
+        "Kramatorsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kramatorsk",
+        "Panoramic City Viewpoint - Kramatorsk"
+      ]
+    },
+    "Krasnodon": {
+      "airports": [
+        "Krasnodon International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Krasnodon Branch)",
+        "Krasnodon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krasnodon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krasnodon",
+        "Krasnodon National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Krasnodon",
+        "Panoramic City Viewpoint - Krasnodon"
+      ]
+    },
+    "Krasnohrad": {
+      "airports": [
+        "Krasnohrad International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Krasnohrad Branch)",
+        "Krasnohrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Krasnohrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Krasnohrad",
+        "Krasnohrad National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Krasnohrad",
+        "Panoramic City Viewpoint - Krasnohrad"
+      ]
+    },
+    "Kremenchuk": {
+      "airports": [
+        "Kremenchuk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kremenchuk Branch)",
+        "Kremenchuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kremenchuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kremenchuk",
+        "Kremenchuk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kremenchuk",
+        "Panoramic City Viewpoint - Kremenchuk"
+      ]
+    },
+    "Kremenets": {
+      "airports": [
+        "Kremenets International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kremenets Branch)",
+        "Kremenets Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kremenets"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kremenets",
+        "Kremenets National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kremenets",
+        "Panoramic City Viewpoint - Kremenets"
+      ]
+    },
+    "Kreminna": {
+      "airports": [
+        "Kreminna International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kreminna Branch)",
+        "Kreminna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kreminna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kreminna",
+        "Kreminna National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kreminna",
+        "Panoramic City Viewpoint - Kreminna"
+      ]
+    },
+    "Kryvyy Rih": {
+      "airports": [
+        "Kryvyy Rih International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kryvyy Rih Branch)",
+        "Kryvyy Rih Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kryvyy Rih"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kryvyy Rih",
+        "Kryvyy Rih National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kryvyy Rih",
+        "Panoramic City Viewpoint - Kryvyy Rih"
+      ]
+    },
+    "Kuna": {
+      "airports": [
+        "Kuna International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kuna Branch)",
+        "Kuna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuna",
+        "Kuna National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kuna",
+        "Panoramic City Viewpoint - Kuna"
+      ]
+    },
+    "Kurakhovo": {
+      "airports": [
+        "Kurakhovo International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kurakhovo Branch)",
+        "Kurakhovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kurakhovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kurakhovo",
+        "Kurakhovo National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kurakhovo",
+        "Panoramic City Viewpoint - Kurakhovo"
+      ]
+    },
+    "Kurylivka": {
+      "airports": [
+        "Kurylivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kurylivka Branch)",
+        "Kurylivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kurylivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kurylivka",
+        "Kurylivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kurylivka",
+        "Panoramic City Viewpoint - Kurylivka"
+      ]
+    },
+    "Kuznetsovsk": {
+      "airports": [
+        "Kuznetsovsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kuznetsovsk Branch)",
+        "Kuznetsovsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuznetsovsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuznetsovsk",
+        "Kuznetsovsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kuznetsovsk",
+        "Panoramic City Viewpoint - Kuznetsovsk"
+      ]
+    },
+    "Kvasyliv": {
+      "airports": [
+        "Kvasyliv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kvasyliv Branch)",
+        "Kvasyliv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kvasyliv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kvasyliv",
+        "Kvasyliv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kvasyliv",
+        "Panoramic City Viewpoint - Kvasyliv"
+      ]
+    },
+    "Kyseliv": {
+      "airports": [
+        "Kyseliv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kyseliv Branch)",
+        "Kyseliv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyseliv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyseliv",
+        "Kyseliv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kyseliv",
+        "Panoramic City Viewpoint - Kyseliv"
+      ]
+    },
+    "Kyyiv": {
+      "airports": [
+        "Kyyiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Kyyiv Branch)",
+        "Kyyiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kyyiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kyyiv",
+        "Kyyiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Kyyiv",
+        "Panoramic City Viewpoint - Kyyiv"
+      ]
+    },
+    "Lanovka": {
+      "airports": [
+        "Lanovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lanovka Branch)",
+        "Lanovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lanovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lanovka",
+        "Lanovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lanovka",
+        "Panoramic City Viewpoint - Lanovka"
+      ]
+    },
+    "Lenina": {
+      "airports": [
+        "Lenina International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lenina Branch)",
+        "Lenina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lenina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lenina",
+        "Lenina National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lenina",
+        "Panoramic City Viewpoint - Lenina"
+      ]
+    },
+    "Letychiv": {
+      "airports": [
+        "Letychiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Letychiv Branch)",
+        "Letychiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Letychiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Letychiv",
+        "Letychiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Letychiv",
+        "Panoramic City Viewpoint - Letychiv"
+      ]
+    },
+    "Lisichansk": {
+      "airports": [
+        "Lisichansk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lisichansk Branch)",
+        "Lisichansk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lisichansk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lisichansk",
+        "Lisichansk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lisichansk",
+        "Panoramic City Viewpoint - Lisichansk"
+      ]
+    },
+    "Lityn": {
+      "airports": [
+        "Lityn International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lityn Branch)",
+        "Lityn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lityn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lityn",
+        "Lityn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lityn",
+        "Panoramic City Viewpoint - Lityn"
+      ]
+    },
+    "Lohvynove": {
+      "airports": [
+        "Lohvynove International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lohvynove Branch)",
+        "Lohvynove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lohvynove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lohvynove",
+        "Lohvynove National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lohvynove",
+        "Panoramic City Viewpoint - Lohvynove"
+      ]
+    },
+    "Lubny": {
+      "airports": [
+        "Lubny International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lubny Branch)",
+        "Lubny Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubny"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubny",
+        "Lubny National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lubny",
+        "Panoramic City Viewpoint - Lubny"
+      ]
+    },
+    "Lugansk": {
+      "airports": [
+        "Lugansk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lugansk Branch)",
+        "Lugansk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lugansk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lugansk",
+        "Lugansk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lugansk",
+        "Panoramic City Viewpoint - Lugansk"
+      ]
+    },
+    "Luganskoye": {
+      "airports": [
+        "Luganskoye International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Luganskoye Branch)",
+        "Luganskoye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luganskoye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luganskoye",
+        "Luganskoye National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Luganskoye",
+        "Panoramic City Viewpoint - Luganskoye"
+      ]
+    },
+    "Luhansk": {
+      "airports": [
+        "Luhansk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Luhansk Branch)",
+        "Luhansk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luhansk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luhansk",
+        "Luhansk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Luhansk",
+        "Panoramic City Viewpoint - Luhansk"
+      ]
+    },
+    "Lutsk": {
+      "airports": [
+        "Lutsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lutsk Branch)",
+        "Lutsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lutsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lutsk",
+        "Lutsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lutsk",
+        "Panoramic City Viewpoint - Lutsk"
+      ]
+    },
+    "Lutugino": {
+      "airports": [
+        "Lutugino International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lutugino Branch)",
+        "Lutugino Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lutugino"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lutugino",
+        "Lutugino National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lutugino",
+        "Panoramic City Viewpoint - Lutugino"
+      ]
+    },
+    "Lviv": {
+      "airports": [
+        "Lviv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Lviv Branch)",
+        "Lviv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lviv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lviv",
+        "Lviv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Lviv",
+        "Panoramic City Viewpoint - Lviv"
+      ]
+    },
+    "Makariv": {
+      "airports": [
+        "Makariv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Makariv Branch)",
+        "Makariv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makariv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makariv",
+        "Makariv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Makariv",
+        "Panoramic City Viewpoint - Makariv"
+      ]
+    },
+    "Makiyivka": {
+      "airports": [
+        "Makiyivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Makiyivka Branch)",
+        "Makiyivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makiyivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makiyivka",
+        "Makiyivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Makiyivka",
+        "Panoramic City Viewpoint - Makiyivka"
+      ]
+    },
+    "Maksim": {
+      "airports": [
+        "Maksim International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Maksim Branch)",
+        "Maksim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maksim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maksim",
+        "Maksim National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Maksim",
+        "Panoramic City Viewpoint - Maksim"
+      ]
+    },
+    "Mala Tokmachka": {
+      "airports": [
+        "Mala Tokmachka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mala Tokmachka Branch)",
+        "Mala Tokmachka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mala Tokmachka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mala Tokmachka",
+        "Mala Tokmachka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mala Tokmachka",
+        "Panoramic City Viewpoint - Mala Tokmachka"
+      ]
+    },
+    "Malyn": {
+      "airports": [
+        "Malyn International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Malyn Branch)",
+        "Malyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malyn",
+        "Malyn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Malyn",
+        "Panoramic City Viewpoint - Malyn"
+      ]
+    },
+    "Mariupol": {
+      "airports": [
+        "Mariupol International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mariupol Branch)",
+        "Mariupol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mariupol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mariupol",
+        "Mariupol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mariupol",
+        "Panoramic City Viewpoint - Mariupol"
+      ]
+    },
+    "Markova": {
+      "airports": [
+        "Markova International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Markova Branch)",
+        "Markova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Markova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Markova",
+        "Markova National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Markova",
+        "Panoramic City Viewpoint - Markova"
+      ]
+    },
+    "Mega": {
+      "airports": [
+        "Mega International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mega Branch)",
+        "Mega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mega",
+        "Mega National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mega",
+        "Panoramic City Viewpoint - Mega"
+      ]
+    },
+    "Melitopol": {
+      "airports": [
+        "Melitopol Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Melitopol Branch)",
+        "Melitopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melitopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melitopol",
+        "Melitopol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Melitopol",
+        "Panoramic City Viewpoint - Melitopol"
+      ]
+    },
+    "Merefa": {
+      "airports": [
+        "Merefa International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Merefa Branch)",
+        "Merefa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merefa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merefa",
+        "Merefa National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Merefa",
+        "Panoramic City Viewpoint - Merefa"
+      ]
+    },
+    "Monastyryshche": {
+      "airports": [
+        "Monastyryshche International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Monastyryshche Branch)",
+        "Monastyryshche Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Monastyryshche"
+      ],
+      "touristSpots": [
+        "Historic Downtown Monastyryshche",
+        "Monastyryshche National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Monastyryshche",
+        "Panoramic City Viewpoint - Monastyryshche"
+      ]
+    },
+    "Mukacheve": {
+      "airports": [
+        "Mukacheve International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mukacheve Branch)",
+        "Mukacheve Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mukacheve"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mukacheve",
+        "Mukacheve National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mukacheve",
+        "Panoramic City Viewpoint - Mukacheve"
+      ]
+    },
+    "Mykolayiv": {
+      "airports": [
+        "Mykolayiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mykolayiv Branch)",
+        "Mykolayiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mykolayiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mykolayiv",
+        "Mykolayiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mykolayiv",
+        "Panoramic City Viewpoint - Mykolayiv"
+      ]
+    },
+    "Mylove": {
+      "airports": [
+        "Mylove International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Mylove Branch)",
+        "Mylove Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mylove"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mylove",
+        "Mylove National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Mylove",
+        "Panoramic City Viewpoint - Mylove"
+      ]
+    },
+    "Nadezhda": {
+      "airports": [
+        "Nadezhda International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Nadezhda Branch)",
+        "Nadezhda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nadezhda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nadezhda",
+        "Nadezhda National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Nadezhda",
+        "Panoramic City Viewpoint - Nadezhda"
+      ]
+    },
+    "Netishyn": {
+      "airports": [
+        "Netishyn International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Netishyn Branch)",
+        "Netishyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Netishyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Netishyn",
+        "Netishyn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Netishyn",
+        "Panoramic City Viewpoint - Netishyn"
+      ]
+    },
+    "Nizhyn": {
+      "airports": [
+        "Nizhyn Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Nizhyn Branch)",
+        "Nizhyn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nizhyn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nizhyn",
+        "Nizhyn National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Nizhyn",
+        "Panoramic City Viewpoint - Nizhyn"
+      ]
+    },
+    "Nosivka": {
+      "airports": [
+        "Nosivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Nosivka Branch)",
+        "Nosivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nosivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nosivka",
+        "Nosivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Nosivka",
+        "Panoramic City Viewpoint - Nosivka"
+      ]
+    },
+    "Novi Sanzhary": {
+      "airports": [
+        "Novi Sanzhary International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Novi Sanzhary Branch)",
+        "Novi Sanzhary Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novi Sanzhary"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novi Sanzhary",
+        "Novi Sanzhary National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Novi Sanzhary",
+        "Panoramic City Viewpoint - Novi Sanzhary"
+      ]
+    },
+    "Novomoskovsk": {
+      "airports": [
+        "Novomoskovsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Novomoskovsk Branch)",
+        "Novomoskovsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novomoskovsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novomoskovsk",
+        "Novomoskovsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Novomoskovsk",
+        "Panoramic City Viewpoint - Novomoskovsk"
+      ]
+    },
+    "Novyy Buh": {
+      "airports": [
+        "Novyy Buh International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Novyy Buh Branch)",
+        "Novyy Buh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Novyy Buh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Novyy Buh",
+        "Novyy Buh National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Novyy Buh",
+        "Panoramic City Viewpoint - Novyy Buh"
+      ]
+    },
+    "Obukhov": {
+      "airports": [
+        "Obukhov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Obukhov Branch)",
+        "Obukhov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Obukhov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Obukhov",
+        "Obukhov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Obukhov",
+        "Panoramic City Viewpoint - Obukhov"
+      ]
+    },
+    "Odesa": {
+      "airports": [
+        "Odesa International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Odesa Branch)",
+        "Odesa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Odesa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Odesa",
+        "Odesa National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Odesa",
+        "Panoramic City Viewpoint - Odesa"
+      ]
+    },
+    "Oleh": {
+      "airports": [
+        "Oleh International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Oleh Branch)",
+        "Oleh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oleh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oleh",
+        "Oleh National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Oleh",
+        "Panoramic City Viewpoint - Oleh"
+      ]
+    },
+    "Oreanda": {
+      "airports": [
+        "Oreanda International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Oreanda Branch)",
+        "Oreanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oreanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oreanda",
+        "Oreanda National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Oreanda",
+        "Panoramic City Viewpoint - Oreanda"
+      ]
+    },
+    "Osnova": {
+      "airports": [
+        "Osnova International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Osnova Branch)",
+        "Osnova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osnova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osnova",
+        "Osnova National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Osnova",
+        "Panoramic City Viewpoint - Osnova"
+      ]
+    },
+    "Osypenko": {
+      "airports": [
+        "Osypenko International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Osypenko Branch)",
+        "Osypenko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osypenko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osypenko",
+        "Osypenko National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Osypenko",
+        "Panoramic City Viewpoint - Osypenko"
+      ]
+    },
+    "Pavlograd": {
+      "airports": [
+        "Pavlograd International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Pavlograd Branch)",
+        "Pavlograd Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavlograd"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavlograd",
+        "Pavlograd National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Pavlograd",
+        "Panoramic City Viewpoint - Pavlograd"
+      ]
+    },
+    "Pavlohrad": {
+      "airports": [
+        "Pavlohrad International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Pavlohrad Branch)",
+        "Pavlohrad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pavlohrad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pavlohrad",
+        "Pavlohrad National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Pavlohrad",
+        "Panoramic City Viewpoint - Pavlohrad"
+      ]
+    },
+    "Petranka": {
+      "airports": [
+        "Petranka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Petranka Branch)",
+        "Petranka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petranka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petranka",
+        "Petranka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Petranka",
+        "Panoramic City Viewpoint - Petranka"
+      ]
+    },
+    "Petrenky": {
+      "airports": [
+        "Petrenky International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Petrenky Branch)",
+        "Petrenky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petrenky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petrenky",
+        "Petrenky National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Petrenky",
+        "Panoramic City Viewpoint - Petrenky"
+      ]
+    },
+    "Pobeda": {
+      "airports": [
+        "Pobeda International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Pobeda Branch)",
+        "Pobeda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pobeda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pobeda",
+        "Pobeda National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Pobeda",
+        "Panoramic City Viewpoint - Pobeda"
+      ]
+    },
+    "Podol": {
+      "airports": [
+        "Podol International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Podol Branch)",
+        "Podol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podol",
+        "Podol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Podol",
+        "Panoramic City Viewpoint - Podol"
+      ]
+    },
+    "Poltava": {
+      "airports": [
+        "Poltava International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Poltava Branch)",
+        "Poltava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poltava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poltava",
+        "Poltava National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Poltava",
+        "Panoramic City Viewpoint - Poltava"
+      ]
+    },
+    "Poplavy": {
+      "airports": [
+        "Poplavy International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Poplavy Branch)",
+        "Poplavy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Poplavy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Poplavy",
+        "Poplavy National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Poplavy",
+        "Panoramic City Viewpoint - Poplavy"
+      ]
+    },
+    "Pyrohiv": {
+      "airports": [
+        "Pyrohiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Pyrohiv Branch)",
+        "Pyrohiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pyrohiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pyrohiv",
+        "Pyrohiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Pyrohiv",
+        "Panoramic City Viewpoint - Pyrohiv"
+      ]
+    },
+    "Rayhorodka": {
+      "airports": [
+        "Rayhorodka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Rayhorodka Branch)",
+        "Rayhorodka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rayhorodka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rayhorodka",
+        "Rayhorodka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Rayhorodka",
+        "Panoramic City Viewpoint - Rayhorodka"
+      ]
+    },
+    "Rivne": {
+      "airports": [
+        "Rivne International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Rivne Branch)",
+        "Rivne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rivne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rivne",
+        "Rivne National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Rivne",
+        "Panoramic City Viewpoint - Rivne"
+      ]
+    },
+    "Rodinskoye": {
+      "airports": [
+        "Rodinskoye International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Rodinskoye Branch)",
+        "Rodinskoye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rodinskoye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rodinskoye",
+        "Rodinskoye National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Rodinskoye",
+        "Panoramic City Viewpoint - Rodinskoye"
+      ]
+    },
+    "Romaniv": {
+      "airports": [
+        "Romaniv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Romaniv Branch)",
+        "Romaniv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Romaniv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Romaniv",
+        "Romaniv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Romaniv",
+        "Panoramic City Viewpoint - Romaniv"
+      ]
+    },
+    "Romny": {
+      "airports": [
+        "Romny International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Romny Branch)",
+        "Romny Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Romny"
+      ],
+      "touristSpots": [
+        "Historic Downtown Romny",
+        "Romny National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Romny",
+        "Panoramic City Viewpoint - Romny"
+      ]
+    },
+    "Rovenki": {
+      "airports": [
+        "Rovenki International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Rovenki Branch)",
+        "Rovenki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rovenki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rovenki",
+        "Rovenki National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Rovenki",
+        "Panoramic City Viewpoint - Rovenki"
+      ]
+    },
+    "Rubizhne": {
+      "airports": [
+        "Rubizhne International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Rubizhne Branch)",
+        "Rubizhne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rubizhne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rubizhne",
+        "Rubizhne National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Rubizhne",
+        "Panoramic City Viewpoint - Rubizhne"
+      ]
+    },
+    "Saky": {
+      "airports": [
+        "Saky Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Saky Branch)",
+        "Saky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saky",
+        "Saky National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Saky",
+        "Panoramic City Viewpoint - Saky"
+      ]
+    },
+    "Selidovo": {
+      "airports": [
+        "Selidovo International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Selidovo Branch)",
+        "Selidovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selidovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selidovo",
+        "Selidovo National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Selidovo",
+        "Panoramic City Viewpoint - Selidovo"
+      ]
+    },
+    "Semen": {
+      "airports": [
+        "Semen International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Semen Branch)",
+        "Semen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semen",
+        "Semen National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Semen",
+        "Panoramic City Viewpoint - Semen"
+      ]
+    },
+    "Sencha": {
+      "airports": [
+        "Sencha International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sencha Branch)",
+        "Sencha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sencha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sencha",
+        "Sencha National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sencha",
+        "Panoramic City Viewpoint - Sencha"
+      ]
+    },
+    "Serhiyi": {
+      "airports": [
+        "Serhiyi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Serhiyi Branch)",
+        "Serhiyi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serhiyi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serhiyi",
+        "Serhiyi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Serhiyi",
+        "Panoramic City Viewpoint - Serhiyi"
+      ]
+    },
+    "Sevastopol": {
+      "airports": [
+        "Sevastopol International Airport / Belbek Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sevastopol Branch)",
+        "Sevastopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sevastopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sevastopol",
+        "Sevastopol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sevastopol",
+        "Panoramic City Viewpoint - Sevastopol"
+      ]
+    },
+    "Shepetivka": {
+      "airports": [
+        "Shepetivka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Shepetivka Branch)",
+        "Shepetivka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shepetivka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shepetivka",
+        "Shepetivka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Shepetivka",
+        "Panoramic City Viewpoint - Shepetivka"
+      ]
+    },
+    "Shevchenka": {
+      "airports": [
+        "Shevchenka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Shevchenka Branch)",
+        "Shevchenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shevchenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shevchenka",
+        "Shevchenka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Shevchenka",
+        "Panoramic City Viewpoint - Shevchenka"
+      ]
+    },
+    "Shevchenko": {
+      "airports": [
+        "Shevchenko International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Shevchenko Branch)",
+        "Shevchenko Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shevchenko"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shevchenko",
+        "Shevchenko National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Shevchenko",
+        "Panoramic City Viewpoint - Shevchenko"
+      ]
+    },
+    "Shostka": {
+      "airports": [
+        "Shostka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Shostka Branch)",
+        "Shostka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shostka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shostka",
+        "Shostka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Shostka",
+        "Panoramic City Viewpoint - Shostka"
+      ]
+    },
+    "Shpola": {
+      "airports": [
+        "Shpola International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Shpola Branch)",
+        "Shpola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shpola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shpola",
+        "Shpola National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Shpola",
+        "Panoramic City Viewpoint - Shpola"
+      ]
+    },
+    "Simferopol": {
+      "airports": [
+        "Simferopol International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Simferopol Branch)",
+        "Simferopol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simferopol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simferopol",
+        "Simferopol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Simferopol",
+        "Panoramic City Viewpoint - Simferopol"
+      ]
+    },
+    "Slavuta": {
+      "airports": [
+        "Slavuta International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Slavuta Branch)",
+        "Slavuta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slavuta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slavuta",
+        "Slavuta National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Slavuta",
+        "Panoramic City Viewpoint - Slavuta"
+      ]
+    },
+    "Sloviansk": {
+      "airports": [
+        "Sloviansk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sloviansk Branch)",
+        "Sloviansk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sloviansk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sloviansk",
+        "Sloviansk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sloviansk",
+        "Panoramic City Viewpoint - Sloviansk"
+      ]
+    },
+    "Slynkivshchyna": {
+      "airports": [
+        "Slynkivshchyna International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Slynkivshchyna Branch)",
+        "Slynkivshchyna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slynkivshchyna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slynkivshchyna",
+        "Slynkivshchyna National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Slynkivshchyna",
+        "Panoramic City Viewpoint - Slynkivshchyna"
+      ]
+    },
+    "Smila": {
+      "airports": [
+        "Smila International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Smila Branch)",
+        "Smila Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Smila"
+      ],
+      "touristSpots": [
+        "Historic Downtown Smila",
+        "Smila National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Smila",
+        "Panoramic City Viewpoint - Smila"
+      ]
+    },
+    "Sokol": {
+      "airports": [
+        "Sokol International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sokol Branch)",
+        "Sokol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sokol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sokol",
+        "Sokol National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sokol",
+        "Panoramic City Viewpoint - Sokol"
+      ]
+    },
+    "Sokoliv": {
+      "airports": [
+        "Sokoliv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sokoliv Branch)",
+        "Sokoliv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sokoliv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sokoliv",
+        "Sokoliv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sokoliv",
+        "Panoramic City Viewpoint - Sokoliv"
+      ]
+    },
+    "Soroka": {
+      "airports": [
+        "Soroka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Soroka Branch)",
+        "Soroka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soroka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soroka",
+        "Soroka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Soroka",
+        "Panoramic City Viewpoint - Soroka"
+      ]
+    },
+    "Soroki": {
+      "airports": [
+        "Soroki International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Soroki Branch)",
+        "Soroki Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soroki"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soroki",
+        "Soroki National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Soroki",
+        "Panoramic City Viewpoint - Soroki"
+      ]
+    },
+    "Sorotskoye": {
+      "airports": [
+        "Sorotskoye International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sorotskoye Branch)",
+        "Sorotskoye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sorotskoye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sorotskoye",
+        "Sorotskoye National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sorotskoye",
+        "Panoramic City Viewpoint - Sorotskoye"
+      ]
+    },
+    "Spas": {
+      "airports": [
+        "Spas International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Spas Branch)",
+        "Spas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spas",
+        "Spas National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Spas",
+        "Panoramic City Viewpoint - Spas"
+      ]
+    },
+    "Stakhanov": {
+      "airports": [
+        "Stakhanov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Stakhanov Branch)",
+        "Stakhanov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stakhanov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stakhanov",
+        "Stakhanov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Stakhanov",
+        "Panoramic City Viewpoint - Stakhanov"
+      ]
+    },
+    "Stanislav": {
+      "airports": [
+        "Stanislav International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Stanislav Branch)",
+        "Stanislav Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stanislav"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stanislav",
+        "Stanislav National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Stanislav",
+        "Panoramic City Viewpoint - Stanislav"
+      ]
+    },
+    "Stat": {
+      "airports": [
+        "Stat International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Stat Branch)",
+        "Stat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stat",
+        "Stat National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Stat",
+        "Panoramic City Viewpoint - Stat"
+      ]
+    },
+    "Stryi": {
+      "airports": [
+        "Stryi International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Stryi Branch)",
+        "Stryi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stryi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stryi",
+        "Stryi National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Stryi",
+        "Panoramic City Viewpoint - Stryi"
+      ]
+    },
+    "Sudak": {
+      "airports": [
+        "Sudak International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sudak Branch)",
+        "Sudak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sudak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sudak",
+        "Sudak National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sudak",
+        "Panoramic City Viewpoint - Sudak"
+      ]
+    },
+    "Sumy": {
+      "airports": [
+        "Sumy International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Sumy Branch)",
+        "Sumy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sumy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sumy",
+        "Sumy National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Sumy",
+        "Panoramic City Viewpoint - Sumy"
+      ]
+    },
+    "Svalyava": {
+      "airports": [
+        "Svalyava International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Svalyava Branch)",
+        "Svalyava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svalyava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svalyava",
+        "Svalyava National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Svalyava",
+        "Panoramic City Viewpoint - Svalyava"
+      ]
+    },
+    "Svessa": {
+      "airports": [
+        "Svessa International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Svessa Branch)",
+        "Svessa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Svessa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Svessa",
+        "Svessa National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Svessa",
+        "Panoramic City Viewpoint - Svessa"
+      ]
+    },
+    "Teplodar": {
+      "airports": [
+        "Teplodar International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Teplodar Branch)",
+        "Teplodar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teplodar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teplodar",
+        "Teplodar National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Teplodar",
+        "Panoramic City Viewpoint - Teplodar"
+      ]
+    },
+    "Teremky": {
+      "airports": [
+        "Teremky International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Teremky Branch)",
+        "Teremky Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teremky"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teremky",
+        "Teremky National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Teremky",
+        "Panoramic City Viewpoint - Teremky"
+      ]
+    },
+    "Ternopil": {
+      "airports": [
+        "Ternopil International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ternopil Branch)",
+        "Ternopil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ternopil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ternopil",
+        "Ternopil National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ternopil",
+        "Panoramic City Viewpoint - Ternopil"
+      ]
+    },
+    "Ternovka": {
+      "airports": [
+        "Ternovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ternovka Branch)",
+        "Ternovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ternovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ternovka",
+        "Ternovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ternovka",
+        "Panoramic City Viewpoint - Ternovka"
+      ]
+    },
+    "Tkachenka": {
+      "airports": [
+        "Tkachenka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Tkachenka Branch)",
+        "Tkachenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tkachenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tkachenka",
+        "Tkachenka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Tkachenka",
+        "Panoramic City Viewpoint - Tkachenka"
+      ]
+    },
+    "Tokmak": {
+      "airports": [
+        "Tokmak International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Tokmak Branch)",
+        "Tokmak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tokmak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tokmak",
+        "Tokmak National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Tokmak",
+        "Panoramic City Viewpoint - Tokmak"
+      ]
+    },
+    "Toporov": {
+      "airports": [
+        "Toporov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Toporov Branch)",
+        "Toporov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toporov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toporov",
+        "Toporov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Toporov",
+        "Panoramic City Viewpoint - Toporov"
+      ]
+    },
+    "Torez": {
+      "airports": [
+        "Torez International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Torez Branch)",
+        "Torez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torez",
+        "Torez National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Torez",
+        "Panoramic City Viewpoint - Torez"
+      ]
+    },
+    "Trypillia": {
+      "airports": [
+        "Trypillia International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Trypillia Branch)",
+        "Trypillia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trypillia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trypillia",
+        "Trypillia National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Trypillia",
+        "Panoramic City Viewpoint - Trypillia"
+      ]
+    },
+    "Tsvetkov": {
+      "airports": [
+        "Tsvetkov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Tsvetkov Branch)",
+        "Tsvetkov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsvetkov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsvetkov",
+        "Tsvetkov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Tsvetkov",
+        "Panoramic City Viewpoint - Tsvetkov"
+      ]
+    },
+    "Tsyurupinsk": {
+      "airports": [
+        "Tsyurupinsk International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Tsyurupinsk Branch)",
+        "Tsyurupinsk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tsyurupinsk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tsyurupinsk",
+        "Tsyurupinsk National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Tsyurupinsk",
+        "Panoramic City Viewpoint - Tsyurupinsk"
+      ]
+    },
+    "Turka": {
+      "airports": [
+        "Turka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Turka Branch)",
+        "Turka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Turka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Turka",
+        "Turka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Turka",
+        "Panoramic City Viewpoint - Turka"
+      ]
+    },
+    "Tyachiv": {
+      "airports": [
+        "Tyachiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Tyachiv Branch)",
+        "Tyachiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tyachiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tyachiv",
+        "Tyachiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Tyachiv",
+        "Panoramic City Viewpoint - Tyachiv"
+      ]
+    },
+    "Ugledar": {
+      "airports": [
+        "Ugledar International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ugledar Branch)",
+        "Ugledar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ugledar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ugledar",
+        "Ugledar National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ugledar",
+        "Panoramic City Viewpoint - Ugledar"
+      ]
+    },
+    "Ukrayinka": {
+      "airports": [
+        "Ukrayinka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Ukrayinka Branch)",
+        "Ukrayinka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ukrayinka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ukrayinka",
+        "Ukrayinka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Ukrayinka",
+        "Panoramic City Viewpoint - Ukrayinka"
+      ]
+    },
+    "Uzhhorod": {
+      "airports": [
+        "Uzhhorod International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Uzhhorod Branch)",
+        "Uzhhorod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uzhhorod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uzhhorod",
+        "Uzhhorod National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Uzhhorod",
+        "Panoramic City Viewpoint - Uzhhorod"
+      ]
+    },
+    "Vasylkiv": {
+      "airports": [
+        "Vasylkiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Vasylkiv Branch)",
+        "Vasylkiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vasylkiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vasylkiv",
+        "Vasylkiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Vasylkiv",
+        "Panoramic City Viewpoint - Vasylkiv"
+      ]
+    },
+    "Vinnytsya": {
+      "airports": [
+        "Vinnytsya International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Vinnytsya Branch)",
+        "Vinnytsya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinnytsya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinnytsya",
+        "Vinnytsya National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Vinnytsya",
+        "Panoramic City Viewpoint - Vinnytsya"
+      ]
+    },
+    "Volkov": {
+      "airports": [
+        "Volkov International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Volkov Branch)",
+        "Volkov Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Volkov"
+      ],
+      "touristSpots": [
+        "Historic Downtown Volkov",
+        "Volkov National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Volkov",
+        "Panoramic City Viewpoint - Volkov"
+      ]
+    },
+    "Volnovakha": {
+      "airports": [
+        "Volnovakha International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Volnovakha Branch)",
+        "Volnovakha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Volnovakha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Volnovakha",
+        "Volnovakha National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Volnovakha",
+        "Panoramic City Viewpoint - Volnovakha"
+      ]
+    },
+    "Voronovo": {
+      "airports": [
+        "Voronovo International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Voronovo Branch)",
+        "Voronovo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Voronovo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Voronovo",
+        "Voronovo National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Voronovo",
+        "Panoramic City Viewpoint - Voronovo"
+      ]
+    },
+    "Vorovskiy": {
+      "airports": [
+        "Vorovskiy International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Vorovskiy Branch)",
+        "Vorovskiy Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vorovskiy"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vorovskiy",
+        "Vorovskiy National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Vorovskiy",
+        "Panoramic City Viewpoint - Vorovskiy"
+      ]
+    },
+    "Voznesenka": {
+      "airports": [
+        "Voznesenka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Voznesenka Branch)",
+        "Voznesenka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Voznesenka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Voznesenka",
+        "Voznesenka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Voznesenka",
+        "Panoramic City Viewpoint - Voznesenka"
+      ]
+    },
+    "Vyshhorod": {
+      "airports": [
+        "Vyshhorod International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Vyshhorod Branch)",
+        "Vyshhorod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vyshhorod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vyshhorod",
+        "Vyshhorod National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Vyshhorod",
+        "Panoramic City Viewpoint - Vyshhorod"
+      ]
+    },
+    "Vyshneve": {
+      "airports": [
+        "Vyshneve International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Vyshneve Branch)",
+        "Vyshneve Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vyshneve"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vyshneve",
+        "Vyshneve National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Vyshneve",
+        "Panoramic City Viewpoint - Vyshneve"
+      ]
+    },
+    "Yalta": {
+      "airports": [
+        "Yalta International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Yalta Branch)",
+        "Yalta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yalta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yalta",
+        "Yalta National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Yalta",
+        "Panoramic City Viewpoint - Yalta"
+      ]
+    },
+    "Yasinovataya": {
+      "airports": [
+        "Yasinovataya International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Yasinovataya Branch)",
+        "Yasinovataya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yasinovataya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yasinovataya",
+        "Yasinovataya National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Yasinovataya",
+        "Panoramic City Viewpoint - Yasinovataya"
+      ]
+    },
+    "Yenakiyeve": {
+      "airports": [
+        "Yenakiyeve International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Yenakiyeve Branch)",
+        "Yenakiyeve Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yenakiyeve"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yenakiyeve",
+        "Yenakiyeve National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Yenakiyeve",
+        "Panoramic City Viewpoint - Yenakiyeve"
+      ]
+    },
+    "Zabolotiv": {
+      "airports": [
+        "Zabolotiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zabolotiv Branch)",
+        "Zabolotiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zabolotiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zabolotiv",
+        "Zabolotiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zabolotiv",
+        "Panoramic City Viewpoint - Zabolotiv"
+      ]
+    },
+    "Zaporizhia": {
+      "airports": [
+        "Zaporizhzhia International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zaporizhia Branch)",
+        "Zaporizhia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zaporizhia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zaporizhia",
+        "Zaporizhia National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zaporizhia",
+        "Panoramic City Viewpoint - Zaporizhia"
+      ]
+    },
+    "Zaporozhe": {
+      "airports": [
+        "Zaporozhe International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zaporozhe Branch)",
+        "Zaporozhe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zaporozhe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zaporozhe",
+        "Zaporozhe National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zaporozhe",
+        "Panoramic City Viewpoint - Zaporozhe"
+      ]
+    },
+    "Zastava": {
+      "airports": [
+        "Zastava International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zastava Branch)",
+        "Zastava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zastava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zastava",
+        "Zastava National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zastava",
+        "Panoramic City Viewpoint - Zastava"
+      ]
+    },
+    "Zavod": {
+      "airports": [
+        "Zavod International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zavod Branch)",
+        "Zavod Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zavod"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zavod",
+        "Zavod National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zavod",
+        "Panoramic City Viewpoint - Zavod"
+      ]
+    },
+    "Zdolbuniv": {
+      "airports": [
+        "Zdolbuniv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zdolbuniv Branch)",
+        "Zdolbuniv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zdolbuniv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zdolbuniv",
+        "Zdolbuniv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zdolbuniv",
+        "Panoramic City Viewpoint - Zdolbuniv"
+      ]
+    },
+    "Zhashkiv": {
+      "airports": [
+        "Zhashkiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zhashkiv Branch)",
+        "Zhashkiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhashkiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhashkiv",
+        "Zhashkiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zhashkiv",
+        "Panoramic City Viewpoint - Zhashkiv"
+      ]
+    },
+    "Zhdanovka": {
+      "airports": [
+        "Zhdanovka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zhdanovka Branch)",
+        "Zhdanovka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhdanovka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhdanovka",
+        "Zhdanovka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zhdanovka",
+        "Panoramic City Viewpoint - Zhdanovka"
+      ]
+    },
+    "Zhmerynka": {
+      "airports": [
+        "Zhmerynka International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zhmerynka Branch)",
+        "Zhmerynka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhmerynka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhmerynka",
+        "Zhmerynka National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zhmerynka",
+        "Panoramic City Viewpoint - Zhmerynka"
+      ]
+    },
+    "Zhytomyr": {
+      "airports": [
+        "Ozerne Air Base"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zhytomyr Branch)",
+        "Zhytomyr Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zhytomyr"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zhytomyr",
+        "Zhytomyr National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zhytomyr",
+        "Panoramic City Viewpoint - Zhytomyr"
+      ]
+    },
+    "Zlazne": {
+      "airports": [
+        "Zlazne International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zlazne Branch)",
+        "Zlazne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zlazne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zlazne",
+        "Zlazne National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zlazne",
+        "Panoramic City Viewpoint - Zlazne"
+      ]
+    },
+    "Zmiyiv": {
+      "airports": [
+        "Zmiyiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zmiyiv Branch)",
+        "Zmiyiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zmiyiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zmiyiv",
+        "Zmiyiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zmiyiv",
+        "Panoramic City Viewpoint - Zmiyiv"
+      ]
+    },
+    "Zolochiv": {
+      "airports": [
+        "Zolochiv International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zolochiv Branch)",
+        "Zolochiv Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zolochiv"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zolochiv",
+        "Zolochiv National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zolochiv",
+        "Panoramic City Viewpoint - Zolochiv"
+      ]
+    },
+    "Zolotonosha": {
+      "airports": [
+        "Zolotonosha International Airport"
+      ],
+      "borders": [
+        "Ukraine Outbound Terminal (Zolotonosha Branch)",
+        "Zolotonosha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zolotonosha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zolotonosha",
+        "Zolotonosha National Museum & Arts",
+        "Ukraine Cultural Heritage Center in Zolotonosha",
+        "Panoramic City Viewpoint - Zolotonosha"
+      ]
+    }
+  }
+}

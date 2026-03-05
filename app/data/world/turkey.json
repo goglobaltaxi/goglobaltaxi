@@ -1,0 +1,1309 @@
+{
+  "country": "Turkey",
+  "iso2": "TR",
+  "iso3": "TUR",
+  "cities": {
+    "Adana": {
+      "airports": [
+        "Adana Şakirpaşa Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Adana Branch)",
+        "Adana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adana",
+        "Adana National Museum & Arts",
+        "Turkey Cultural Heritage Center in Adana",
+        "Panoramic City Viewpoint - Adana"
+      ]
+    },
+    "Adıyaman": {
+      "airports": [
+        "Adıyaman Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Adıyaman Branch)",
+        "Adıyaman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adıyaman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adıyaman",
+        "Adıyaman National Museum & Arts",
+        "Turkey Cultural Heritage Center in Adıyaman",
+        "Panoramic City Viewpoint - Adıyaman"
+      ]
+    },
+    "Afyonkarahisar": {
+      "airports": [
+        "Afyon Air Base"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Afyonkarahisar Branch)",
+        "Afyonkarahisar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Afyonkarahisar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Afyonkarahisar",
+        "Afyonkarahisar National Museum & Arts",
+        "Turkey Cultural Heritage Center in Afyonkarahisar",
+        "Panoramic City Viewpoint - Afyonkarahisar"
+      ]
+    },
+    "Ağrı": {
+      "airports": [
+        "Ağrı Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Ağrı Branch)",
+        "Ağrı Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ağrı"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ağrı",
+        "Ağrı National Museum & Arts",
+        "Turkey Cultural Heritage Center in Ağrı",
+        "Panoramic City Viewpoint - Ağrı"
+      ]
+    },
+    "Amasya": {
+      "airports": [
+        "Amasya International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Amasya Branch)",
+        "Amasya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amasya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amasya",
+        "Amasya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Amasya",
+        "Panoramic City Viewpoint - Amasya"
+      ]
+    },
+    "Ankara": {
+      "airports": [
+        "Esenboğa International Airport",
+        "Etimesgut Air Base",
+        "Akıncı Air Base"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Ankara Branch)",
+        "Ankara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ankara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ankara",
+        "Ankara National Museum & Arts",
+        "Turkey Cultural Heritage Center in Ankara",
+        "Panoramic City Viewpoint - Ankara"
+      ]
+    },
+    "Antalya": {
+      "airports": [
+        "Antalya International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Antalya Branch)",
+        "Antalya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antalya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antalya",
+        "Antalya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Antalya",
+        "Panoramic City Viewpoint - Antalya"
+      ]
+    },
+    "Artvin": {
+      "airports": [
+        "Rize–Artvin Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Artvin Branch)",
+        "Artvin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Artvin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Artvin",
+        "Artvin National Museum & Arts",
+        "Turkey Cultural Heritage Center in Artvin",
+        "Panoramic City Viewpoint - Artvin"
+      ]
+    },
+    "Aydın": {
+      "airports": [
+        "Aydın International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Aydın Branch)",
+        "Aydın Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aydın"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aydın",
+        "Aydın National Museum & Arts",
+        "Turkey Cultural Heritage Center in Aydın",
+        "Panoramic City Viewpoint - Aydın"
+      ]
+    },
+    "Balıkesir": {
+      "airports": [
+        "Balıkesir Airport",
+        "Balıkesir Koca Seyit Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Balıkesir Branch)",
+        "Balıkesir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balıkesir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balıkesir",
+        "Balıkesir National Museum & Arts",
+        "Turkey Cultural Heritage Center in Balıkesir",
+        "Panoramic City Viewpoint - Balıkesir"
+      ]
+    },
+    "Bilecik": {
+      "airports": [
+        "Bilecik International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bilecik Branch)",
+        "Bilecik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bilecik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bilecik",
+        "Bilecik National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bilecik",
+        "Panoramic City Viewpoint - Bilecik"
+      ]
+    },
+    "Bingöl": {
+      "airports": [
+        "Bingöl International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bingöl Branch)",
+        "Bingöl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bingöl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bingöl",
+        "Bingöl National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bingöl",
+        "Panoramic City Viewpoint - Bingöl"
+      ]
+    },
+    "Bitlis": {
+      "airports": [
+        "Bitlis International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bitlis Branch)",
+        "Bitlis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bitlis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bitlis",
+        "Bitlis National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bitlis",
+        "Panoramic City Viewpoint - Bitlis"
+      ]
+    },
+    "Bolu": {
+      "airports": [
+        "Bolu International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bolu Branch)",
+        "Bolu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bolu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bolu",
+        "Bolu National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bolu",
+        "Panoramic City Viewpoint - Bolu"
+      ]
+    },
+    "Burdur": {
+      "airports": [
+        "Burdur International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Burdur Branch)",
+        "Burdur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burdur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burdur",
+        "Burdur National Museum & Arts",
+        "Turkey Cultural Heritage Center in Burdur",
+        "Panoramic City Viewpoint - Burdur"
+      ]
+    },
+    "Bursa": {
+      "airports": [
+        "Bursa Yenişehir Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bursa Branch)",
+        "Bursa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bursa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bursa",
+        "Bursa National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bursa",
+        "Panoramic City Viewpoint - Bursa"
+      ]
+    },
+    "Çanakkale": {
+      "airports": [
+        "Çanakkale Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Çanakkale Branch)",
+        "Çanakkale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Çanakkale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Çanakkale",
+        "Çanakkale National Museum & Arts",
+        "Turkey Cultural Heritage Center in Çanakkale",
+        "Panoramic City Viewpoint - Çanakkale"
+      ]
+    },
+    "Çankırı": {
+      "airports": [
+        "Çankırı International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Çankırı Branch)",
+        "Çankırı Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Çankırı"
+      ],
+      "touristSpots": [
+        "Historic Downtown Çankırı",
+        "Çankırı National Museum & Arts",
+        "Turkey Cultural Heritage Center in Çankırı",
+        "Panoramic City Viewpoint - Çankırı"
+      ]
+    },
+    "Çorum": {
+      "airports": [
+        "Çorum International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Çorum Branch)",
+        "Çorum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Çorum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Çorum",
+        "Çorum National Museum & Arts",
+        "Turkey Cultural Heritage Center in Çorum",
+        "Panoramic City Viewpoint - Çorum"
+      ]
+    },
+    "Denizli": {
+      "airports": [
+        "Çardak Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Denizli Branch)",
+        "Denizli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Denizli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Denizli",
+        "Denizli National Museum & Arts",
+        "Turkey Cultural Heritage Center in Denizli",
+        "Panoramic City Viewpoint - Denizli"
+      ]
+    },
+    "Diyarbakır": {
+      "airports": [
+        "Diyarbakır Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Diyarbakır Branch)",
+        "Diyarbakır Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diyarbakır"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diyarbakır",
+        "Diyarbakır National Museum & Arts",
+        "Turkey Cultural Heritage Center in Diyarbakır",
+        "Panoramic City Viewpoint - Diyarbakır"
+      ]
+    },
+    "Edirne": {
+      "airports": [
+        "Edirne International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Edirne Branch)",
+        "Edirne Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Edirne"
+      ],
+      "touristSpots": [
+        "Historic Downtown Edirne",
+        "Edirne National Museum & Arts",
+        "Turkey Cultural Heritage Center in Edirne",
+        "Panoramic City Viewpoint - Edirne"
+      ]
+    },
+    "Elâzığ": {
+      "airports": [
+        "Elâzığ International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Elâzığ Branch)",
+        "Elâzığ Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Elâzığ"
+      ],
+      "touristSpots": [
+        "Historic Downtown Elâzığ",
+        "Elâzığ National Museum & Arts",
+        "Turkey Cultural Heritage Center in Elâzığ",
+        "Panoramic City Viewpoint - Elâzığ"
+      ]
+    },
+    "Erzincan": {
+      "airports": [
+        "Erzincan Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Erzincan Branch)",
+        "Erzincan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erzincan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erzincan",
+        "Erzincan National Museum & Arts",
+        "Turkey Cultural Heritage Center in Erzincan",
+        "Panoramic City Viewpoint - Erzincan"
+      ]
+    },
+    "Erzurum": {
+      "airports": [
+        "Erzurum International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Erzurum Branch)",
+        "Erzurum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erzurum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erzurum",
+        "Erzurum National Museum & Arts",
+        "Turkey Cultural Heritage Center in Erzurum",
+        "Panoramic City Viewpoint - Erzurum"
+      ]
+    },
+    "Eskişehir": {
+      "airports": [
+        "Eskişehir Air Base",
+        "Hasan Polatkan Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Eskişehir Branch)",
+        "Eskişehir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eskişehir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eskişehir",
+        "Eskişehir National Museum & Arts",
+        "Turkey Cultural Heritage Center in Eskişehir",
+        "Panoramic City Viewpoint - Eskişehir"
+      ]
+    },
+    "Gaziantep": {
+      "airports": [
+        "Gaziantep Oğuzeli International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Gaziantep Branch)",
+        "Gaziantep Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaziantep"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaziantep",
+        "Gaziantep National Museum & Arts",
+        "Turkey Cultural Heritage Center in Gaziantep",
+        "Panoramic City Viewpoint - Gaziantep"
+      ]
+    },
+    "Giresun": {
+      "airports": [
+        "Ordu–Giresun Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Giresun Branch)",
+        "Giresun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Giresun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Giresun",
+        "Giresun National Museum & Arts",
+        "Turkey Cultural Heritage Center in Giresun",
+        "Panoramic City Viewpoint - Giresun"
+      ]
+    },
+    "Gümüşhane": {
+      "airports": [
+        "Gümüşhane International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Gümüşhane Branch)",
+        "Gümüşhane Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gümüşhane"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gümüşhane",
+        "Gümüşhane National Museum & Arts",
+        "Turkey Cultural Heritage Center in Gümüşhane",
+        "Panoramic City Viewpoint - Gümüşhane"
+      ]
+    },
+    "Hakkâri": {
+      "airports": [
+        "Hakkâri International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Hakkâri Branch)",
+        "Hakkâri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hakkâri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hakkâri",
+        "Hakkâri National Museum & Arts",
+        "Turkey Cultural Heritage Center in Hakkâri",
+        "Panoramic City Viewpoint - Hakkâri"
+      ]
+    },
+    "Hatay": {
+      "airports": [
+        "Hatay Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Hatay Branch)",
+        "Hatay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hatay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hatay",
+        "Hatay National Museum & Arts",
+        "Turkey Cultural Heritage Center in Hatay",
+        "Panoramic City Viewpoint - Hatay"
+      ]
+    },
+    "Isparta": {
+      "airports": [
+        "Süleyman Demirel International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Isparta Branch)",
+        "Isparta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isparta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isparta",
+        "Isparta National Museum & Arts",
+        "Turkey Cultural Heritage Center in Isparta",
+        "Panoramic City Viewpoint - Isparta"
+      ]
+    },
+    "Mersin": {
+      "airports": [
+        "Mersin International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Mersin Branch)",
+        "Mersin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mersin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mersin",
+        "Mersin National Museum & Arts",
+        "Turkey Cultural Heritage Center in Mersin",
+        "Panoramic City Viewpoint - Mersin"
+      ]
+    },
+    "İstanbul": {
+      "airports": [
+        "İstanbul Atatürk Airport",
+        "İstanbul Samandıra Army Air Base",
+        "İstanbul Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (İstanbul Branch)",
+        "İstanbul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from İstanbul"
+      ],
+      "touristSpots": [
+        "Historic Downtown İstanbul",
+        "İstanbul National Museum & Arts",
+        "Turkey Cultural Heritage Center in İstanbul",
+        "Panoramic City Viewpoint - İstanbul"
+      ]
+    },
+    "İzmir": {
+      "airports": [
+        "İzmir International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (İzmir Branch)",
+        "İzmir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from İzmir"
+      ],
+      "touristSpots": [
+        "Historic Downtown İzmir",
+        "İzmir National Museum & Arts",
+        "Turkey Cultural Heritage Center in İzmir",
+        "Panoramic City Viewpoint - İzmir"
+      ]
+    },
+    "Kars": {
+      "airports": [
+        "Kars Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kars Branch)",
+        "Kars Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kars"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kars",
+        "Kars National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kars",
+        "Panoramic City Viewpoint - Kars"
+      ]
+    },
+    "Kastamonu": {
+      "airports": [
+        "Kastamonu Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kastamonu Branch)",
+        "Kastamonu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kastamonu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kastamonu",
+        "Kastamonu National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kastamonu",
+        "Panoramic City Viewpoint - Kastamonu"
+      ]
+    },
+    "Kayseri": {
+      "airports": [
+        "Kayseri Erkilet International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kayseri Branch)",
+        "Kayseri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayseri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayseri",
+        "Kayseri National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kayseri",
+        "Panoramic City Viewpoint - Kayseri"
+      ]
+    },
+    "Kırklareli": {
+      "airports": [
+        "Kırklareli International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kırklareli Branch)",
+        "Kırklareli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kırklareli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kırklareli",
+        "Kırklareli National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kırklareli",
+        "Panoramic City Viewpoint - Kırklareli"
+      ]
+    },
+    "Kırşehir": {
+      "airports": [
+        "Kırşehir International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kırşehir Branch)",
+        "Kırşehir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kırşehir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kırşehir",
+        "Kırşehir National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kırşehir",
+        "Panoramic City Viewpoint - Kırşehir"
+      ]
+    },
+    "Kocaeli": {
+      "airports": [
+        "Kocaeli International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kocaeli Branch)",
+        "Kocaeli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kocaeli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kocaeli",
+        "Kocaeli National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kocaeli",
+        "Panoramic City Viewpoint - Kocaeli"
+      ]
+    },
+    "Konya": {
+      "airports": [
+        "Konya Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Konya Branch)",
+        "Konya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Konya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Konya",
+        "Konya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Konya",
+        "Panoramic City Viewpoint - Konya"
+      ]
+    },
+    "Kütahya": {
+      "airports": [
+        "Kütahya Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kütahya Branch)",
+        "Kütahya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kütahya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kütahya",
+        "Kütahya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kütahya",
+        "Panoramic City Viewpoint - Kütahya"
+      ]
+    },
+    "Malatya": {
+      "airports": [
+        "Malatya Erhaç Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Malatya Branch)",
+        "Malatya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malatya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malatya",
+        "Malatya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Malatya",
+        "Panoramic City Viewpoint - Malatya"
+      ]
+    },
+    "Manisa": {
+      "airports": [
+        "Manisa International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Manisa Branch)",
+        "Manisa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manisa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manisa",
+        "Manisa National Museum & Arts",
+        "Turkey Cultural Heritage Center in Manisa",
+        "Panoramic City Viewpoint - Manisa"
+      ]
+    },
+    "Kahramanmaraş": {
+      "airports": [
+        "Kahramanmaraş Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kahramanmaraş Branch)",
+        "Kahramanmaraş Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kahramanmaraş"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kahramanmaraş",
+        "Kahramanmaraş National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kahramanmaraş",
+        "Panoramic City Viewpoint - Kahramanmaraş"
+      ]
+    },
+    "Mardin": {
+      "airports": [
+        "Mardin Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Mardin Branch)",
+        "Mardin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mardin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mardin",
+        "Mardin National Museum & Arts",
+        "Turkey Cultural Heritage Center in Mardin",
+        "Panoramic City Viewpoint - Mardin"
+      ]
+    },
+    "Muğla": {
+      "airports": [
+        "Muğla International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Muğla Branch)",
+        "Muğla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muğla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muğla",
+        "Muğla National Museum & Arts",
+        "Turkey Cultural Heritage Center in Muğla",
+        "Panoramic City Viewpoint - Muğla"
+      ]
+    },
+    "Muş": {
+      "airports": [
+        "Muş Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Muş Branch)",
+        "Muş Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muş"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muş",
+        "Muş National Museum & Arts",
+        "Turkey Cultural Heritage Center in Muş",
+        "Panoramic City Viewpoint - Muş"
+      ]
+    },
+    "Nevşehir": {
+      "airports": [
+        "Nevşehir Kapadokya Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Nevşehir Branch)",
+        "Nevşehir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nevşehir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nevşehir",
+        "Nevşehir National Museum & Arts",
+        "Turkey Cultural Heritage Center in Nevşehir",
+        "Panoramic City Viewpoint - Nevşehir"
+      ]
+    },
+    "Niğde": {
+      "airports": [
+        "Niğde International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Niğde Branch)",
+        "Niğde Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Niğde"
+      ],
+      "touristSpots": [
+        "Historic Downtown Niğde",
+        "Niğde National Museum & Arts",
+        "Turkey Cultural Heritage Center in Niğde",
+        "Panoramic City Viewpoint - Niğde"
+      ]
+    },
+    "Ordu": {
+      "airports": [
+        "Ordu–Giresun Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Ordu Branch)",
+        "Ordu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ordu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ordu",
+        "Ordu National Museum & Arts",
+        "Turkey Cultural Heritage Center in Ordu",
+        "Panoramic City Viewpoint - Ordu"
+      ]
+    },
+    "Rize": {
+      "airports": [
+        "Rize–Artvin Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Rize Branch)",
+        "Rize Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rize"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rize",
+        "Rize National Museum & Arts",
+        "Turkey Cultural Heritage Center in Rize",
+        "Panoramic City Viewpoint - Rize"
+      ]
+    },
+    "Sakarya": {
+      "airports": [
+        "Sakarya International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Sakarya Branch)",
+        "Sakarya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sakarya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sakarya",
+        "Sakarya National Museum & Arts",
+        "Turkey Cultural Heritage Center in Sakarya",
+        "Panoramic City Viewpoint - Sakarya"
+      ]
+    },
+    "Samsun": {
+      "airports": [
+        "Samsun-Çarşamba Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Samsun Branch)",
+        "Samsun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samsun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samsun",
+        "Samsun National Museum & Arts",
+        "Turkey Cultural Heritage Center in Samsun",
+        "Panoramic City Viewpoint - Samsun"
+      ]
+    },
+    "Siirt": {
+      "airports": [
+        "Siirt Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Siirt Branch)",
+        "Siirt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siirt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siirt",
+        "Siirt National Museum & Arts",
+        "Turkey Cultural Heritage Center in Siirt",
+        "Panoramic City Viewpoint - Siirt"
+      ]
+    },
+    "Sinop": {
+      "airports": [
+        "Sinop Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Sinop Branch)",
+        "Sinop Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sinop"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sinop",
+        "Sinop National Museum & Arts",
+        "Turkey Cultural Heritage Center in Sinop",
+        "Panoramic City Viewpoint - Sinop"
+      ]
+    },
+    "Sivas": {
+      "airports": [
+        "Sivas International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Sivas Branch)",
+        "Sivas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sivas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sivas",
+        "Sivas National Museum & Arts",
+        "Turkey Cultural Heritage Center in Sivas",
+        "Panoramic City Viewpoint - Sivas"
+      ]
+    },
+    "Tekirdağ": {
+      "airports": [
+        "Tekirdağ Çorlu Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Tekirdağ Branch)",
+        "Tekirdağ Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tekirdağ"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tekirdağ",
+        "Tekirdağ National Museum & Arts",
+        "Turkey Cultural Heritage Center in Tekirdağ",
+        "Panoramic City Viewpoint - Tekirdağ"
+      ]
+    },
+    "Tokat": {
+      "airports": [
+        "Tokat Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Tokat Branch)",
+        "Tokat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tokat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tokat",
+        "Tokat National Museum & Arts",
+        "Turkey Cultural Heritage Center in Tokat",
+        "Panoramic City Viewpoint - Tokat"
+      ]
+    },
+    "Trabzon": {
+      "airports": [
+        "Trabzon International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Trabzon Branch)",
+        "Trabzon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trabzon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trabzon",
+        "Trabzon National Museum & Arts",
+        "Turkey Cultural Heritage Center in Trabzon",
+        "Panoramic City Viewpoint - Trabzon"
+      ]
+    },
+    "Tunceli": {
+      "airports": [
+        "Tunceli International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Tunceli Branch)",
+        "Tunceli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tunceli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tunceli",
+        "Tunceli National Museum & Arts",
+        "Turkey Cultural Heritage Center in Tunceli",
+        "Panoramic City Viewpoint - Tunceli"
+      ]
+    },
+    "Şanlıurfa": {
+      "airports": [
+        "Şanlıurfa GAP Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Şanlıurfa Branch)",
+        "Şanlıurfa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Şanlıurfa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Şanlıurfa",
+        "Şanlıurfa National Museum & Arts",
+        "Turkey Cultural Heritage Center in Şanlıurfa",
+        "Panoramic City Viewpoint - Şanlıurfa"
+      ]
+    },
+    "Uşak": {
+      "airports": [
+        "Uşak Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Uşak Branch)",
+        "Uşak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uşak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uşak",
+        "Uşak National Museum & Arts",
+        "Turkey Cultural Heritage Center in Uşak",
+        "Panoramic City Viewpoint - Uşak"
+      ]
+    },
+    "Van": {
+      "airports": [
+        "Van Ferit Melen Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Van Branch)",
+        "Van Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Van"
+      ],
+      "touristSpots": [
+        "Historic Downtown Van",
+        "Van National Museum & Arts",
+        "Turkey Cultural Heritage Center in Van",
+        "Panoramic City Viewpoint - Van"
+      ]
+    },
+    "Yozgat": {
+      "airports": [
+        "Yozgat International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Yozgat Branch)",
+        "Yozgat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yozgat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yozgat",
+        "Yozgat National Museum & Arts",
+        "Turkey Cultural Heritage Center in Yozgat",
+        "Panoramic City Viewpoint - Yozgat"
+      ]
+    },
+    "Zonguldak": {
+      "airports": [
+        "Zonguldak Çaycuma Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Zonguldak Branch)",
+        "Zonguldak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zonguldak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zonguldak",
+        "Zonguldak National Museum & Arts",
+        "Turkey Cultural Heritage Center in Zonguldak",
+        "Panoramic City Viewpoint - Zonguldak"
+      ]
+    },
+    "Aksaray": {
+      "airports": [
+        "Aksaray International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Aksaray Branch)",
+        "Aksaray Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aksaray"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aksaray",
+        "Aksaray National Museum & Arts",
+        "Turkey Cultural Heritage Center in Aksaray",
+        "Panoramic City Viewpoint - Aksaray"
+      ]
+    },
+    "Bayburt": {
+      "airports": [
+        "Bayburt International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bayburt Branch)",
+        "Bayburt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayburt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayburt",
+        "Bayburt National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bayburt",
+        "Panoramic City Viewpoint - Bayburt"
+      ]
+    },
+    "Karaman": {
+      "airports": [
+        "Karaman International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Karaman Branch)",
+        "Karaman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karaman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karaman",
+        "Karaman National Museum & Arts",
+        "Turkey Cultural Heritage Center in Karaman",
+        "Panoramic City Viewpoint - Karaman"
+      ]
+    },
+    "Kırıkkale": {
+      "airports": [
+        "Kırıkkale International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kırıkkale Branch)",
+        "Kırıkkale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kırıkkale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kırıkkale",
+        "Kırıkkale National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kırıkkale",
+        "Panoramic City Viewpoint - Kırıkkale"
+      ]
+    },
+    "Batman": {
+      "airports": [
+        "Batman Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Batman Branch)",
+        "Batman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batman",
+        "Batman National Museum & Arts",
+        "Turkey Cultural Heritage Center in Batman",
+        "Panoramic City Viewpoint - Batman"
+      ]
+    },
+    "Şırnak": {
+      "airports": [
+        "Şırnak Şerafettin Elçi Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Şırnak Branch)",
+        "Şırnak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Şırnak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Şırnak",
+        "Şırnak National Museum & Arts",
+        "Turkey Cultural Heritage Center in Şırnak",
+        "Panoramic City Viewpoint - Şırnak"
+      ]
+    },
+    "Bartın": {
+      "airports": [
+        "Bartın International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Bartın Branch)",
+        "Bartın Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bartın"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bartın",
+        "Bartın National Museum & Arts",
+        "Turkey Cultural Heritage Center in Bartın",
+        "Panoramic City Viewpoint - Bartın"
+      ]
+    },
+    "Ardahan": {
+      "airports": [
+        "Ardahan International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Ardahan Branch)",
+        "Ardahan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ardahan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ardahan",
+        "Ardahan National Museum & Arts",
+        "Turkey Cultural Heritage Center in Ardahan",
+        "Panoramic City Viewpoint - Ardahan"
+      ]
+    },
+    "Iğdır": {
+      "airports": [
+        "Iğdır Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Iğdır Branch)",
+        "Iğdır Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iğdır"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iğdır",
+        "Iğdır National Museum & Arts",
+        "Turkey Cultural Heritage Center in Iğdır",
+        "Panoramic City Viewpoint - Iğdır"
+      ]
+    },
+    "Yalova": {
+      "airports": [
+        "Yalova International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Yalova Branch)",
+        "Yalova Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yalova"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yalova",
+        "Yalova National Museum & Arts",
+        "Turkey Cultural Heritage Center in Yalova",
+        "Panoramic City Viewpoint - Yalova"
+      ]
+    },
+    "Karabük": {
+      "airports": [
+        "Karabük International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Karabük Branch)",
+        "Karabük Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karabük"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karabük",
+        "Karabük National Museum & Arts",
+        "Turkey Cultural Heritage Center in Karabük",
+        "Panoramic City Viewpoint - Karabük"
+      ]
+    },
+    "Kilis": {
+      "airports": [
+        "Kilis International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Kilis Branch)",
+        "Kilis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kilis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kilis",
+        "Kilis National Museum & Arts",
+        "Turkey Cultural Heritage Center in Kilis",
+        "Panoramic City Viewpoint - Kilis"
+      ]
+    },
+    "Osmaniye": {
+      "airports": [
+        "Osmaniye International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Osmaniye Branch)",
+        "Osmaniye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Osmaniye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Osmaniye",
+        "Osmaniye National Museum & Arts",
+        "Turkey Cultural Heritage Center in Osmaniye",
+        "Panoramic City Viewpoint - Osmaniye"
+      ]
+    },
+    "Düzce": {
+      "airports": [
+        "Düzce International Airport"
+      ],
+      "borders": [
+        "Turkey Outbound Terminal (Düzce Branch)",
+        "Düzce Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Düzce"
+      ],
+      "touristSpots": [
+        "Historic Downtown Düzce",
+        "Düzce National Museum & Arts",
+        "Turkey Cultural Heritage Center in Düzce",
+        "Panoramic City Viewpoint - Düzce"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1111 @@
+{
+  "country": "Ecuador",
+  "iso2": "EC",
+  "iso3": "ECU",
+  "cities": {
+    "Ambato": {
+      "airports": [
+        "Chachoán Regional Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Ambato Branch)",
+        "Ambato Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambato"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambato",
+        "Ambato National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Ambato",
+        "Panoramic City Viewpoint - Ambato"
+      ]
+    },
+    "Atacames": {
+      "airports": [
+        "Atacames International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Atacames Branch)",
+        "Atacames Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atacames"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atacames",
+        "Atacames National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Atacames",
+        "Panoramic City Viewpoint - Atacames"
+      ]
+    },
+    "Atuntaqui": {
+      "airports": [
+        "Atuntaqui International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Atuntaqui Branch)",
+        "Atuntaqui Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atuntaqui"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atuntaqui",
+        "Atuntaqui National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Atuntaqui",
+        "Panoramic City Viewpoint - Atuntaqui"
+      ]
+    },
+    "Bahia de Caraquez": {
+      "airports": [
+        "Bahia de Caraquez International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Bahia de Caraquez Branch)",
+        "Bahia de Caraquez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bahia de Caraquez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahia de Caraquez",
+        "Bahia de Caraquez National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Bahia de Caraquez",
+        "Panoramic City Viewpoint - Bahia de Caraquez"
+      ]
+    },
+    "Banos": {
+      "airports": [
+        "Banos International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Banos Branch)",
+        "Banos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banos",
+        "Banos National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Banos",
+        "Panoramic City Viewpoint - Banos"
+      ]
+    },
+    "Calderon": {
+      "airports": [
+        "Calderon International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Calderon Branch)",
+        "Calderon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Calderon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Calderon",
+        "Calderon National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Calderon",
+        "Panoramic City Viewpoint - Calderon"
+      ]
+    },
+    "Cayambe": {
+      "airports": [
+        "Cayambe International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Cayambe Branch)",
+        "Cayambe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cayambe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cayambe",
+        "Cayambe National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Cayambe",
+        "Panoramic City Viewpoint - Cayambe"
+      ]
+    },
+    "Cuenca": {
+      "airports": [
+        "Mariscal Lamar Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Cuenca Branch)",
+        "Cuenca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cuenca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cuenca",
+        "Cuenca National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Cuenca",
+        "Panoramic City Viewpoint - Cuenca"
+      ]
+    },
+    "Daule": {
+      "airports": [
+        "Daule International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Daule Branch)",
+        "Daule Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daule"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daule",
+        "Daule National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Daule",
+        "Panoramic City Viewpoint - Daule"
+      ]
+    },
+    "El Carmen": {
+      "airports": [
+        "El Carmen International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (El Carmen Branch)",
+        "El Carmen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Carmen"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Carmen",
+        "El Carmen National Museum & Arts",
+        "Ecuador Cultural Heritage Center in El Carmen",
+        "Panoramic City Viewpoint - El Carmen"
+      ]
+    },
+    "El Naranjal": {
+      "airports": [
+        "El Naranjal International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (El Naranjal Branch)",
+        "El Naranjal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Naranjal"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Naranjal",
+        "El Naranjal National Museum & Arts",
+        "Ecuador Cultural Heritage Center in El Naranjal",
+        "Panoramic City Viewpoint - El Naranjal"
+      ]
+    },
+    "Esmeraldas": {
+      "airports": [
+        "Esmeraldas International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Esmeraldas Branch)",
+        "Esmeraldas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esmeraldas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esmeraldas",
+        "Esmeraldas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Esmeraldas",
+        "Panoramic City Viewpoint - Esmeraldas"
+      ]
+    },
+    "Florida": {
+      "airports": [
+        "Florida International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Florida Branch)",
+        "Florida Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Florida"
+      ],
+      "touristSpots": [
+        "Historic Downtown Florida",
+        "Florida National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Florida",
+        "Panoramic City Viewpoint - Florida"
+      ]
+    },
+    "General Leonidas Plaza Gutierrez": {
+      "airports": [
+        "General Leonidas Plaza Gutierrez International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (General Leonidas Plaza Gutierrez Branch)",
+        "General Leonidas Plaza Gutierrez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from General Leonidas Plaza Gutierrez"
+      ],
+      "touristSpots": [
+        "Historic Downtown General Leonidas Plaza Gutierrez",
+        "General Leonidas Plaza Gutierrez National Museum & Arts",
+        "Ecuador Cultural Heritage Center in General Leonidas Plaza Gutierrez",
+        "Panoramic City Viewpoint - General Leonidas Plaza Gutierrez"
+      ]
+    },
+    "Guabo": {
+      "airports": [
+        "Guabo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Guabo Branch)",
+        "Guabo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guabo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guabo",
+        "Guabo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Guabo",
+        "Panoramic City Viewpoint - Guabo"
+      ]
+    },
+    "Gualaceo": {
+      "airports": [
+        "Gualaceo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Gualaceo Branch)",
+        "Gualaceo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gualaceo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gualaceo",
+        "Gualaceo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Gualaceo",
+        "Panoramic City Viewpoint - Gualaceo"
+      ]
+    },
+    "Guamote": {
+      "airports": [
+        "Guamote International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Guamote Branch)",
+        "Guamote Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guamote"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guamote",
+        "Guamote National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Guamote",
+        "Panoramic City Viewpoint - Guamote"
+      ]
+    },
+    "Guayaquil": {
+      "airports": [
+        "José Joaquín de Olmedo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Guayaquil Branch)",
+        "Guayaquil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayaquil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayaquil",
+        "Guayaquil National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Guayaquil",
+        "Panoramic City Viewpoint - Guayaquil"
+      ]
+    },
+    "Guayas": {
+      "airports": [
+        "Guayas International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Guayas Branch)",
+        "Guayas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayas",
+        "Guayas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Guayas",
+        "Panoramic City Viewpoint - Guayas"
+      ]
+    },
+    "Guayllabamba": {
+      "airports": [
+        "Guayllabamba International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Guayllabamba Branch)",
+        "Guayllabamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guayllabamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guayllabamba",
+        "Guayllabamba National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Guayllabamba",
+        "Panoramic City Viewpoint - Guayllabamba"
+      ]
+    },
+    "Hacienda Bolivia": {
+      "airports": [
+        "Hacienda Bolivia International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Hacienda Bolivia Branch)",
+        "Hacienda Bolivia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hacienda Bolivia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hacienda Bolivia",
+        "Hacienda Bolivia National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Hacienda Bolivia",
+        "Panoramic City Viewpoint - Hacienda Bolivia"
+      ]
+    },
+    "Hacienda Duran": {
+      "airports": [
+        "Hacienda Duran International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Hacienda Duran Branch)",
+        "Hacienda Duran Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hacienda Duran"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hacienda Duran",
+        "Hacienda Duran National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Hacienda Duran",
+        "Panoramic City Viewpoint - Hacienda Duran"
+      ]
+    },
+    "Hacienda Ibarra": {
+      "airports": [
+        "Hacienda Ibarra International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Hacienda Ibarra Branch)",
+        "Hacienda Ibarra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hacienda Ibarra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hacienda Ibarra",
+        "Hacienda Ibarra National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Hacienda Ibarra",
+        "Panoramic City Viewpoint - Hacienda Ibarra"
+      ]
+    },
+    "Hacienda Santa Catalina": {
+      "airports": [
+        "Hacienda Santa Catalina International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Hacienda Santa Catalina Branch)",
+        "Hacienda Santa Catalina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hacienda Santa Catalina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hacienda Santa Catalina",
+        "Hacienda Santa Catalina National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Hacienda Santa Catalina",
+        "Panoramic City Viewpoint - Hacienda Santa Catalina"
+      ]
+    },
+    "Huaquillas": {
+      "airports": [
+        "Huaquillas International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Huaquillas Branch)",
+        "Huaquillas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Huaquillas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Huaquillas",
+        "Huaquillas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Huaquillas",
+        "Panoramic City Viewpoint - Huaquillas"
+      ]
+    },
+    "Ibarra": {
+      "airports": [
+        "Jose Maria Velasco Ibarra Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Ibarra Branch)",
+        "Ibarra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ibarra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ibarra",
+        "Ibarra National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Ibarra",
+        "Panoramic City Viewpoint - Ibarra"
+      ]
+    },
+    "Jipijapa": {
+      "airports": [
+        "Jipijapa International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Jipijapa Branch)",
+        "Jipijapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jipijapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jipijapa",
+        "Jipijapa National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Jipijapa",
+        "Panoramic City Viewpoint - Jipijapa"
+      ]
+    },
+    "La Esperanza": {
+      "airports": [
+        "La Esperanza International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (La Esperanza Branch)",
+        "La Esperanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Esperanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Esperanza",
+        "La Esperanza National Museum & Arts",
+        "Ecuador Cultural Heritage Center in La Esperanza",
+        "Panoramic City Viewpoint - La Esperanza"
+      ]
+    },
+    "La Libertad": {
+      "airports": [
+        "La Libertad International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (La Libertad Branch)",
+        "La Libertad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Libertad"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Libertad",
+        "La Libertad National Museum & Arts",
+        "Ecuador Cultural Heritage Center in La Libertad",
+        "Panoramic City Viewpoint - La Libertad"
+      ]
+    },
+    "La Troncal": {
+      "airports": [
+        "La Troncal International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (La Troncal Branch)",
+        "La Troncal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from La Troncal"
+      ],
+      "touristSpots": [
+        "Historic Downtown La Troncal",
+        "La Troncal National Museum & Arts",
+        "Ecuador Cultural Heritage Center in La Troncal",
+        "Panoramic City Viewpoint - La Troncal"
+      ]
+    },
+    "Latacunga": {
+      "airports": [
+        "Cotopaxi International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Latacunga Branch)",
+        "Latacunga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Latacunga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Latacunga",
+        "Latacunga National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Latacunga",
+        "Panoramic City Viewpoint - Latacunga"
+      ]
+    },
+    "Loja": {
+      "airports": [
+        "Loja International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Loja Branch)",
+        "Loja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loja",
+        "Loja National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Loja",
+        "Panoramic City Viewpoint - Loja"
+      ]
+    },
+    "Loreto": {
+      "airports": [
+        "Loreto International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Loreto Branch)",
+        "Loreto Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Loreto"
+      ],
+      "touristSpots": [
+        "Historic Downtown Loreto",
+        "Loreto National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Loreto",
+        "Panoramic City Viewpoint - Loreto"
+      ]
+    },
+    "Macara": {
+      "airports": [
+        "Macara International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Macara Branch)",
+        "Macara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macara",
+        "Macara National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Macara",
+        "Panoramic City Viewpoint - Macara"
+      ]
+    },
+    "Macas": {
+      "airports": [
+        "Coronel E Carvajal Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Macas Branch)",
+        "Macas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macas",
+        "Macas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Macas",
+        "Panoramic City Viewpoint - Macas"
+      ]
+    },
+    "Machachi": {
+      "airports": [
+        "Machachi International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Machachi Branch)",
+        "Machachi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machachi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machachi",
+        "Machachi National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Machachi",
+        "Panoramic City Viewpoint - Machachi"
+      ]
+    },
+    "Machala": {
+      "airports": [
+        "Machala International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Machala Branch)",
+        "Machala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machala",
+        "Machala National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Machala",
+        "Panoramic City Viewpoint - Machala"
+      ]
+    },
+    "Manta": {
+      "airports": [
+        "Eloy Alfaro International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Manta Branch)",
+        "Manta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Manta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Manta",
+        "Manta National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Manta",
+        "Panoramic City Viewpoint - Manta"
+      ]
+    },
+    "Milagro": {
+      "airports": [
+        "Milagro International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Milagro Branch)",
+        "Milagro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Milagro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Milagro",
+        "Milagro National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Milagro",
+        "Panoramic City Viewpoint - Milagro"
+      ]
+    },
+    "Montecristi": {
+      "airports": [
+        "Montecristi International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Montecristi Branch)",
+        "Montecristi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Montecristi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Montecristi",
+        "Montecristi National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Montecristi",
+        "Panoramic City Viewpoint - Montecristi"
+      ]
+    },
+    "Nabon": {
+      "airports": [
+        "Nabon International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Nabon Branch)",
+        "Nabon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nabon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nabon",
+        "Nabon National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Nabon",
+        "Panoramic City Viewpoint - Nabon"
+      ]
+    },
+    "Olmedo": {
+      "airports": [
+        "José Joaquín de Olmedo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Olmedo Branch)",
+        "Olmedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olmedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olmedo",
+        "Olmedo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Olmedo",
+        "Panoramic City Viewpoint - Olmedo"
+      ]
+    },
+    "Otavalo": {
+      "airports": [
+        "Otavalo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Otavalo Branch)",
+        "Otavalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Otavalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Otavalo",
+        "Otavalo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Otavalo",
+        "Panoramic City Viewpoint - Otavalo"
+      ]
+    },
+    "Paccha": {
+      "airports": [
+        "Paccha International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Paccha Branch)",
+        "Paccha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paccha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paccha",
+        "Paccha National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Paccha",
+        "Panoramic City Viewpoint - Paccha"
+      ]
+    },
+    "Pasaje": {
+      "airports": [
+        "Pasaje International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Pasaje Branch)",
+        "Pasaje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasaje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasaje",
+        "Pasaje National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Pasaje",
+        "Panoramic City Viewpoint - Pasaje"
+      ]
+    },
+    "Pelileo": {
+      "airports": [
+        "Pelileo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Pelileo Branch)",
+        "Pelileo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pelileo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pelileo",
+        "Pelileo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Pelileo",
+        "Panoramic City Viewpoint - Pelileo"
+      ]
+    },
+    "Pichincha": {
+      "airports": [
+        "Pichincha International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Pichincha Branch)",
+        "Pichincha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pichincha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pichincha",
+        "Pichincha National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Pichincha",
+        "Panoramic City Viewpoint - Pichincha"
+      ]
+    },
+    "Playas": {
+      "airports": [
+        "Playas International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Playas Branch)",
+        "Playas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Playas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Playas",
+        "Playas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Playas",
+        "Panoramic City Viewpoint - Playas"
+      ]
+    },
+    "Portoviejo": {
+      "airports": [
+        "Reales Tamarindos Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Portoviejo Branch)",
+        "Portoviejo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Portoviejo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Portoviejo",
+        "Portoviejo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Portoviejo",
+        "Panoramic City Viewpoint - Portoviejo"
+      ]
+    },
+    "Puerto Francisco de Orellana": {
+      "airports": [
+        "Puerto Francisco de Orellana International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Puerto Francisco de Orellana Branch)",
+        "Puerto Francisco de Orellana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puerto Francisco de Orellana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puerto Francisco de Orellana",
+        "Puerto Francisco de Orellana National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Puerto Francisco de Orellana",
+        "Panoramic City Viewpoint - Puerto Francisco de Orellana"
+      ]
+    },
+    "Puyo": {
+      "airports": [
+        "Puyo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Puyo Branch)",
+        "Puyo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puyo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puyo",
+        "Puyo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Puyo",
+        "Panoramic City Viewpoint - Puyo"
+      ]
+    },
+    "Quevedo": {
+      "airports": [
+        "Quevedo International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Quevedo Branch)",
+        "Quevedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quevedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quevedo",
+        "Quevedo National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Quevedo",
+        "Panoramic City Viewpoint - Quevedo"
+      ]
+    },
+    "Quito": {
+      "airports": [
+        "Mariscal Sucre International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Quito Branch)",
+        "Quito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Quito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Quito",
+        "Quito National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Quito",
+        "Panoramic City Viewpoint - Quito"
+      ]
+    },
+    "Riobamba": {
+      "airports": [
+        "Riobamba International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Riobamba Branch)",
+        "Riobamba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Riobamba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Riobamba",
+        "Riobamba National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Riobamba",
+        "Panoramic City Viewpoint - Riobamba"
+      ]
+    },
+    "Salinas": {
+      "airports": [
+        "Salinas International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Salinas Branch)",
+        "Salinas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salinas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salinas",
+        "Salinas National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Salinas",
+        "Panoramic City Viewpoint - Salinas"
+      ]
+    },
+    "Samborondon": {
+      "airports": [
+        "Samborondon International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Samborondon Branch)",
+        "Samborondon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samborondon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samborondon",
+        "Samborondon National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Samborondon",
+        "Panoramic City Viewpoint - Samborondon"
+      ]
+    },
+    "San Miguel": {
+      "airports": [
+        "San Miguel International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (San Miguel Branch)",
+        "San Miguel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Miguel"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Miguel",
+        "San Miguel National Museum & Arts",
+        "Ecuador Cultural Heritage Center in San Miguel",
+        "Panoramic City Viewpoint - San Miguel"
+      ]
+    },
+    "San Rafael": {
+      "airports": [
+        "San Rafael International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (San Rafael Branch)",
+        "San Rafael Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Rafael"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Rafael",
+        "San Rafael National Museum & Arts",
+        "Ecuador Cultural Heritage Center in San Rafael",
+        "Panoramic City Viewpoint - San Rafael"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Santa Elena": {
+      "airports": [
+        "Santa Elena International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Santa Elena Branch)",
+        "Santa Elena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Elena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Elena",
+        "Santa Elena National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Santa Elena",
+        "Panoramic City Viewpoint - Santa Elena"
+      ]
+    },
+    "Santo Domingo de los Colorados": {
+      "airports": [
+        "Santo Domingo de los Colorados International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Santo Domingo de los Colorados Branch)",
+        "Santo Domingo de los Colorados Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santo Domingo de los Colorados"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santo Domingo de los Colorados",
+        "Santo Domingo de los Colorados National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Santo Domingo de los Colorados",
+        "Panoramic City Viewpoint - Santo Domingo de los Colorados"
+      ]
+    },
+    "Sucre": {
+      "airports": [
+        "Mariscal Sucre International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Sucre Branch)",
+        "Sucre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sucre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sucre",
+        "Sucre National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Sucre",
+        "Panoramic City Viewpoint - Sucre"
+      ]
+    },
+    "Tababela": {
+      "airports": [
+        "Tababela International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Tababela Branch)",
+        "Tababela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tababela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tababela",
+        "Tababela National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Tababela",
+        "Panoramic City Viewpoint - Tababela"
+      ]
+    },
+    "Tarapoa": {
+      "airports": [
+        "Tarapoa Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Tarapoa Branch)",
+        "Tarapoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tarapoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tarapoa",
+        "Tarapoa National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Tarapoa",
+        "Panoramic City Viewpoint - Tarapoa"
+      ]
+    },
+    "Tena": {
+      "airports": [
+        "Lieutenant Colonel Luis A. Mantilla International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Tena Branch)",
+        "Tena Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tena"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tena",
+        "Tena National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Tena",
+        "Panoramic City Viewpoint - Tena"
+      ]
+    },
+    "Vinces": {
+      "airports": [
+        "Vinces International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Vinces Branch)",
+        "Vinces Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vinces"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vinces",
+        "Vinces National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Vinces",
+        "Panoramic City Viewpoint - Vinces"
+      ]
+    },
+    "Zamora": {
+      "airports": [
+        "Zamora International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Zamora Branch)",
+        "Zamora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zamora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zamora",
+        "Zamora National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Zamora",
+        "Panoramic City Viewpoint - Zamora"
+      ]
+    },
+    "Zaruma": {
+      "airports": [
+        "Zaruma International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Zaruma Branch)",
+        "Zaruma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zaruma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zaruma",
+        "Zaruma National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Zaruma",
+        "Panoramic City Viewpoint - Zaruma"
+      ]
+    },
+    "Zumba": {
+      "airports": [
+        "Zumba International Airport"
+      ],
+      "borders": [
+        "Ecuador Outbound Terminal (Zumba Branch)",
+        "Zumba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zumba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zumba",
+        "Zumba National Museum & Arts",
+        "Ecuador Cultural Heritage Center in Zumba",
+        "Panoramic City Viewpoint - Zumba"
+      ]
+    }
+  }
+}

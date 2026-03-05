@@ -1,0 +1,153 @@
+{
+  "country": "Zambia",
+  "iso2": "ZM",
+  "iso3": "ZMB",
+  "cities": {
+    "Kalomo": {
+      "airports": [
+        "Kalomo International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Kalomo Branch)",
+        "Kalomo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kalomo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kalomo",
+        "Kalomo National Museum & Arts",
+        "Zambia Cultural Heritage Center in Kalomo",
+        "Panoramic City Viewpoint - Kalomo"
+      ]
+    },
+    "Kitwe": {
+      "airports": [
+        "Southdowns Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Kitwe Branch)",
+        "Kitwe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kitwe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kitwe",
+        "Kitwe National Museum & Arts",
+        "Zambia Cultural Heritage Center in Kitwe",
+        "Panoramic City Viewpoint - Kitwe"
+      ]
+    },
+    "Livingstone": {
+      "airports": [
+        "Harry Mwanga Nkumbula International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Livingstone Branch)",
+        "Livingstone Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Livingstone"
+      ],
+      "touristSpots": [
+        "Historic Downtown Livingstone",
+        "Livingstone National Museum & Arts",
+        "Zambia Cultural Heritage Center in Livingstone",
+        "Panoramic City Viewpoint - Livingstone"
+      ]
+    },
+    "Lusaka": {
+      "airports": [
+        "Lusaka City Airport",
+        "Kenneth Kaunda International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Lusaka Branch)",
+        "Lusaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lusaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lusaka",
+        "Lusaka National Museum & Arts",
+        "Zambia Cultural Heritage Center in Lusaka",
+        "Panoramic City Viewpoint - Lusaka"
+      ]
+    },
+    "Macha": {
+      "airports": [
+        "Macha International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Macha Branch)",
+        "Macha Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Macha"
+      ],
+      "touristSpots": [
+        "Historic Downtown Macha",
+        "Macha National Museum & Arts",
+        "Zambia Cultural Heritage Center in Macha",
+        "Panoramic City Viewpoint - Macha"
+      ]
+    },
+    "Mumbwa": {
+      "airports": [
+        "Mumbwa International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Mumbwa Branch)",
+        "Mumbwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mumbwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mumbwa",
+        "Mumbwa National Museum & Arts",
+        "Zambia Cultural Heritage Center in Mumbwa",
+        "Panoramic City Viewpoint - Mumbwa"
+      ]
+    },
+    "Ndola": {
+      "airports": [
+        "Peter Zuze Air Force Base",
+        "Simon Mwansa Kapwepwe International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Ndola Branch)",
+        "Ndola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ndola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ndola",
+        "Ndola National Museum & Arts",
+        "Zambia Cultural Heritage Center in Ndola",
+        "Panoramic City Viewpoint - Ndola"
+      ]
+    },
+    "Siavonga": {
+      "airports": [
+        "Siavonga International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Siavonga Branch)",
+        "Siavonga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Siavonga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Siavonga",
+        "Siavonga National Museum & Arts",
+        "Zambia Cultural Heritage Center in Siavonga",
+        "Panoramic City Viewpoint - Siavonga"
+      ]
+    },
+    "Solwezi": {
+      "airports": [
+        "Solwezi International Airport"
+      ],
+      "borders": [
+        "Zambia Outbound Terminal (Solwezi Branch)",
+        "Solwezi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Solwezi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Solwezi",
+        "Solwezi National Museum & Arts",
+        "Zambia Cultural Heritage Center in Solwezi",
+        "Panoramic City Viewpoint - Solwezi"
+      ]
+    }
+  }
+}

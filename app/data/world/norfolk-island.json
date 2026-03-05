@@ -1,0 +1,151 @@
+{
+  "country": "Norfolk Island",
+  "iso2": "NF",
+  "iso3": "NFK",
+  "cities": {
+    "Kingston": {
+      "airports": [
+        "Kingston International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Kingston Branch)",
+        "Kingston Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kingston"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kingston",
+        "Kingston National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Kingston",
+        "Panoramic City Viewpoint - Kingston"
+      ]
+    },
+    "Anson Bay": {
+      "airports": [
+        "Anson Bay International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Anson Bay Branch)",
+        "Anson Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anson Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anson Bay",
+        "Anson Bay National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Anson Bay",
+        "Panoramic City Viewpoint - Anson Bay"
+      ]
+    },
+    "Bumboras": {
+      "airports": [
+        "Bumboras International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Bumboras Branch)",
+        "Bumboras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bumboras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bumboras",
+        "Bumboras National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Bumboras",
+        "Panoramic City Viewpoint - Bumboras"
+      ]
+    },
+    "Burnt Pine": {
+      "airports": [
+        "Norfolk Island International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Burnt Pine Branch)",
+        "Burnt Pine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burnt Pine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burnt Pine",
+        "Burnt Pine National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Burnt Pine",
+        "Panoramic City Viewpoint - Burnt Pine"
+      ]
+    },
+    "Cascade": {
+      "airports": [
+        "Cascade International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Cascade Branch)",
+        "Cascade Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cascade"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cascade",
+        "Cascade National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Cascade",
+        "Panoramic City Viewpoint - Cascade"
+      ]
+    },
+    "Longridge": {
+      "airports": [
+        "Longridge International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Longridge Branch)",
+        "Longridge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Longridge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Longridge",
+        "Longridge National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Longridge",
+        "Panoramic City Viewpoint - Longridge"
+      ]
+    },
+    "Middlegate": {
+      "airports": [
+        "Middlegate International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Middlegate Branch)",
+        "Middlegate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Middlegate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Middlegate",
+        "Middlegate National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Middlegate",
+        "Panoramic City Viewpoint - Middlegate"
+      ]
+    },
+    "Rocky Point": {
+      "airports": [
+        "Rocky Point International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Rocky Point Branch)",
+        "Rocky Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rocky Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rocky Point",
+        "Rocky Point National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Rocky Point",
+        "Panoramic City Viewpoint - Rocky Point"
+      ]
+    },
+    "Steeles Point": {
+      "airports": [
+        "Steeles Point International Airport"
+      ],
+      "borders": [
+        "Norfolk Island Outbound Terminal (Steeles Point Branch)",
+        "Steeles Point Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Steeles Point"
+      ],
+      "touristSpots": [
+        "Historic Downtown Steeles Point",
+        "Steeles Point National Museum & Arts",
+        "Norfolk Island Cultural Heritage Center in Steeles Point",
+        "Panoramic City Viewpoint - Steeles Point"
+      ]
+    }
+  }
+}

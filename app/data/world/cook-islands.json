@@ -1,0 +1,103 @@
+{
+  "country": "Cook Islands",
+  "iso2": "CK",
+  "iso3": "COK",
+  "cities": {
+    "Amuri": {
+      "airports": [
+        "Amuri International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Amuri Branch)",
+        "Amuri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Amuri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Amuri",
+        "Amuri National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Amuri",
+        "Panoramic City Viewpoint - Amuri"
+      ]
+    },
+    "Arutanga": {
+      "airports": [
+        "Arutanga International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Arutanga Branch)",
+        "Arutanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arutanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arutanga",
+        "Arutanga National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Arutanga",
+        "Panoramic City Viewpoint - Arutanga"
+      ]
+    },
+    "Avarua": {
+      "airports": [
+        "Rarotonga International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Avarua Branch)",
+        "Avarua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avarua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avarua",
+        "Avarua National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Avarua",
+        "Panoramic City Viewpoint - Avarua"
+      ]
+    },
+    "Avatiu": {
+      "airports": [
+        "Avatiu International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Avatiu Branch)",
+        "Avatiu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Avatiu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Avatiu",
+        "Avatiu National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Avatiu",
+        "Panoramic City Viewpoint - Avatiu"
+      ]
+    },
+    "Omoka": {
+      "airports": [
+        "Omoka International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Omoka Branch)",
+        "Omoka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Omoka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Omoka",
+        "Omoka National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Omoka",
+        "Panoramic City Viewpoint - Omoka"
+      ]
+    },
+    "Oneroa": {
+      "airports": [
+        "Oneroa International Airport"
+      ],
+      "borders": [
+        "Cook Islands Outbound Terminal (Oneroa Branch)",
+        "Oneroa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oneroa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oneroa",
+        "Oneroa National Museum & Arts",
+        "Cook Islands Cultural Heritage Center in Oneroa",
+        "Panoramic City Viewpoint - Oneroa"
+      ]
+    }
+  }
+}

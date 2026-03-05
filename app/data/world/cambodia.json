@@ -1,0 +1,231 @@
+{
+  "country": "Cambodia",
+  "iso2": "KH",
+  "iso3": "KHM",
+  "cities": {
+    "Moung Roessei": {
+      "airports": [
+        "Moung Roessei International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Moung Roessei Branch)",
+        "Moung Roessei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moung Roessei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moung Roessei",
+        "Moung Roessei National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Moung Roessei",
+        "Panoramic City Viewpoint - Moung Roessei"
+      ]
+    },
+    "Phnom Penh": {
+      "airports": [
+        "Phnom Penh International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phnom Penh Branch)",
+        "Phnom Penh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phnom Penh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phnom Penh",
+        "Phnom Penh National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phnom Penh",
+        "Panoramic City Viewpoint - Phnom Penh"
+      ]
+    },
+    "Phumi Boeng (1)": {
+      "airports": [
+        "Phumi Boeng (1) International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Boeng (1) Branch)",
+        "Phumi Boeng (1) Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Boeng (1)"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Boeng (1)",
+        "Phumi Boeng (1) National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Boeng (1)",
+        "Panoramic City Viewpoint - Phumi Boeng (1)"
+      ]
+    },
+    "Phumi Chhuk": {
+      "airports": [
+        "Phumi Chhuk International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Chhuk Branch)",
+        "Phumi Chhuk Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Chhuk"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Chhuk",
+        "Phumi Chhuk National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Chhuk",
+        "Panoramic City Viewpoint - Phumi Chhuk"
+      ]
+    },
+    "Phumi Preah Haoh": {
+      "airports": [
+        "Phumi Preah Haoh International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Preah Haoh Branch)",
+        "Phumi Preah Haoh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Preah Haoh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Preah Haoh",
+        "Phumi Preah Haoh National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Preah Haoh",
+        "Panoramic City Viewpoint - Phumi Preah Haoh"
+      ]
+    },
+    "Phumi Prei": {
+      "airports": [
+        "Phumi Prei International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Prei Branch)",
+        "Phumi Prei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Prei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Prei",
+        "Phumi Prei National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Prei",
+        "Panoramic City Viewpoint - Phumi Prei"
+      ]
+    },
+    "Phumi Prek Mrinh": {
+      "airports": [
+        "Phumi Prek Mrinh International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Prek Mrinh Branch)",
+        "Phumi Prek Mrinh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Prek Mrinh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Prek Mrinh",
+        "Phumi Prek Mrinh National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Prek Mrinh",
+        "Panoramic City Viewpoint - Phumi Prek Mrinh"
+      ]
+    },
+    "Phumi Siem Reab": {
+      "airports": [
+        "Phumi Siem Reab International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Siem Reab Branch)",
+        "Phumi Siem Reab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Siem Reab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Siem Reab",
+        "Phumi Siem Reab National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Siem Reab",
+        "Panoramic City Viewpoint - Phumi Siem Reab"
+      ]
+    },
+    "Phumi Thmei": {
+      "airports": [
+        "Phumi Thmei International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Thmei Branch)",
+        "Phumi Thmei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Thmei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Thmei",
+        "Phumi Thmei National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Thmei",
+        "Panoramic City Viewpoint - Phumi Thmei"
+      ]
+    },
+    "Phumi Thnal": {
+      "airports": [
+        "Phumi Thnal International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Thnal Branch)",
+        "Phumi Thnal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Thnal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Thnal",
+        "Phumi Thnal National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Thnal",
+        "Panoramic City Viewpoint - Phumi Thnal"
+      ]
+    },
+    "Phumi Vott Phnum": {
+      "airports": [
+        "Phumi Vott Phnum International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Phumi Vott Phnum Branch)",
+        "Phumi Vott Phnum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phumi Vott Phnum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phumi Vott Phnum",
+        "Phumi Vott Phnum National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Phumi Vott Phnum",
+        "Panoramic City Viewpoint - Phumi Vott Phnum"
+      ]
+    },
+    "Sihanoukville": {
+      "airports": [
+        "Sihanoukville International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Sihanoukville Branch)",
+        "Sihanoukville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sihanoukville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sihanoukville",
+        "Sihanoukville National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Sihanoukville",
+        "Panoramic City Viewpoint - Sihanoukville"
+      ]
+    },
+    "Tuol Kok": {
+      "airports": [
+        "Tuol Kok International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Tuol Kok Branch)",
+        "Tuol Kok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuol Kok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuol Kok",
+        "Tuol Kok National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Tuol Kok",
+        "Panoramic City Viewpoint - Tuol Kok"
+      ]
+    },
+    "Vott Kampong Svay": {
+      "airports": [
+        "Vott Kampong Svay International Airport"
+      ],
+      "borders": [
+        "Cambodia Outbound Terminal (Vott Kampong Svay Branch)",
+        "Vott Kampong Svay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vott Kampong Svay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vott Kampong Svay",
+        "Vott Kampong Svay National Museum & Arts",
+        "Cambodia Cultural Heritage Center in Vott Kampong Svay",
+        "Panoramic City Viewpoint - Vott Kampong Svay"
+      ]
+    }
+  }
+}

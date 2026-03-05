@@ -1,0 +1,375 @@
+{
+  "country": "Lithuania",
+  "iso2": "LT",
+  "iso3": "LTU",
+  "cities": {
+    "Alytus": {
+      "airports": [
+        "Alytus International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Alytus Branch)",
+        "Alytus Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alytus"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alytus",
+        "Alytus National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Alytus",
+        "Panoramic City Viewpoint - Alytus"
+      ]
+    },
+    "Anciskiai": {
+      "airports": [
+        "Anciskiai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Anciskiai Branch)",
+        "Anciskiai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anciskiai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anciskiai",
+        "Anciskiai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Anciskiai",
+        "Panoramic City Viewpoint - Anciskiai"
+      ]
+    },
+    "Antakalnis": {
+      "airports": [
+        "Antakalnis International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Antakalnis Branch)",
+        "Antakalnis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Antakalnis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Antakalnis",
+        "Antakalnis National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Antakalnis",
+        "Panoramic City Viewpoint - Antakalnis"
+      ]
+    },
+    "Garliava": {
+      "airports": [
+        "Garliava International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Garliava Branch)",
+        "Garliava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Garliava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Garliava",
+        "Garliava National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Garliava",
+        "Panoramic City Viewpoint - Garliava"
+      ]
+    },
+    "Ignalina": {
+      "airports": [
+        "Ignalina International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Ignalina Branch)",
+        "Ignalina Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ignalina"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ignalina",
+        "Ignalina National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Ignalina",
+        "Panoramic City Viewpoint - Ignalina"
+      ]
+    },
+    "Jonava": {
+      "airports": [
+        "Jonava Air Base"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Jonava Branch)",
+        "Jonava Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jonava"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jonava",
+        "Jonava National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Jonava",
+        "Panoramic City Viewpoint - Jonava"
+      ]
+    },
+    "Jurbarkas": {
+      "airports": [
+        "Jurbarkas International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Jurbarkas Branch)",
+        "Jurbarkas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jurbarkas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jurbarkas",
+        "Jurbarkas National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Jurbarkas",
+        "Panoramic City Viewpoint - Jurbarkas"
+      ]
+    },
+    "Juskonys": {
+      "airports": [
+        "Juskonys International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Juskonys Branch)",
+        "Juskonys Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juskonys"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juskonys",
+        "Juskonys National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Juskonys",
+        "Panoramic City Viewpoint - Juskonys"
+      ]
+    },
+    "Kaunas": {
+      "airports": [
+        "Kaunas International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Kaunas Branch)",
+        "Kaunas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kaunas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kaunas",
+        "Kaunas National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Kaunas",
+        "Panoramic City Viewpoint - Kaunas"
+      ]
+    },
+    "Kretinga": {
+      "airports": [
+        "Kretinga International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Kretinga Branch)",
+        "Kretinga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kretinga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kretinga",
+        "Kretinga National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Kretinga",
+        "Panoramic City Viewpoint - Kretinga"
+      ]
+    },
+    "Mastaiciai": {
+      "airports": [
+        "Mastaiciai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Mastaiciai Branch)",
+        "Mastaiciai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mastaiciai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mastaiciai",
+        "Mastaiciai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Mastaiciai",
+        "Panoramic City Viewpoint - Mastaiciai"
+      ]
+    },
+    "Palanga": {
+      "airports": [
+        "Palanga International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Palanga Branch)",
+        "Palanga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palanga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palanga",
+        "Palanga National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Palanga",
+        "Panoramic City Viewpoint - Palanga"
+      ]
+    },
+    "Panevezys": {
+      "airports": [
+        "Panevezys International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Panevezys Branch)",
+        "Panevezys Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Panevezys"
+      ],
+      "touristSpots": [
+        "Historic Downtown Panevezys",
+        "Panevezys National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Panevezys",
+        "Panoramic City Viewpoint - Panevezys"
+      ]
+    },
+    "Sakiai": {
+      "airports": [
+        "Sakiai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Sakiai Branch)",
+        "Sakiai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sakiai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sakiai",
+        "Sakiai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Sakiai",
+        "Panoramic City Viewpoint - Sakiai"
+      ]
+    },
+    "Salcininkai": {
+      "airports": [
+        "Salcininkai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Salcininkai Branch)",
+        "Salcininkai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salcininkai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salcininkai",
+        "Salcininkai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Salcininkai",
+        "Panoramic City Viewpoint - Salcininkai"
+      ]
+    },
+    "Trakai": {
+      "airports": [
+        "Trakai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Trakai Branch)",
+        "Trakai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Trakai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Trakai",
+        "Trakai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Trakai",
+        "Panoramic City Viewpoint - Trakai"
+      ]
+    },
+    "Ukmerge": {
+      "airports": [
+        "Ukmerge International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Ukmerge Branch)",
+        "Ukmerge Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ukmerge"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ukmerge",
+        "Ukmerge National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Ukmerge",
+        "Panoramic City Viewpoint - Ukmerge"
+      ]
+    },
+    "Uzliedziai": {
+      "airports": [
+        "Uzliedziai International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Uzliedziai Branch)",
+        "Uzliedziai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uzliedziai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uzliedziai",
+        "Uzliedziai National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Uzliedziai",
+        "Panoramic City Viewpoint - Uzliedziai"
+      ]
+    },
+    "Venta": {
+      "airports": [
+        "Venta International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Venta Branch)",
+        "Venta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Venta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Venta",
+        "Venta National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Venta",
+        "Panoramic City Viewpoint - Venta"
+      ]
+    },
+    "Vievis": {
+      "airports": [
+        "Vievis International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Vievis Branch)",
+        "Vievis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vievis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vievis",
+        "Vievis National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Vievis",
+        "Panoramic City Viewpoint - Vievis"
+      ]
+    },
+    "Vilniaus Apskritis": {
+      "airports": [
+        "Vilniaus Apskritis International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Vilniaus Apskritis Branch)",
+        "Vilniaus Apskritis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vilniaus Apskritis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vilniaus Apskritis",
+        "Vilniaus Apskritis National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Vilniaus Apskritis",
+        "Panoramic City Viewpoint - Vilniaus Apskritis"
+      ]
+    },
+    "Vilnius": {
+      "airports": [
+        "Vilnius International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Vilnius Branch)",
+        "Vilnius Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vilnius"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vilnius",
+        "Vilnius National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Vilnius",
+        "Panoramic City Viewpoint - Vilnius"
+      ]
+    },
+    "Visaginas": {
+      "airports": [
+        "Visaginas International Airport"
+      ],
+      "borders": [
+        "Lithuania Outbound Terminal (Visaginas Branch)",
+        "Visaginas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Visaginas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Visaginas",
+        "Visaginas National Museum & Arts",
+        "Lithuania Cultural Heritage Center in Visaginas",
+        "Panoramic City Viewpoint - Visaginas"
+      ]
+    }
+  }
+}

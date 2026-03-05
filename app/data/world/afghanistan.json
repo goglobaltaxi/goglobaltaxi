@@ -1,0 +1,135 @@
+{
+  "country": "Afghanistan",
+  "iso2": "AF",
+  "iso3": "AFG",
+  "cities": {
+    "Herat": {
+      "airports": [
+        "Herat - Khwaja Abdullah Ansari International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Herat Branch)",
+        "Herat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Herat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Herat",
+        "Herat National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Herat",
+        "Panoramic City Viewpoint - Herat"
+      ]
+    },
+    "Kabul": {
+      "airports": [
+        "Kabul International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Kabul Branch)",
+        "Kabul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabul",
+        "Kabul National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Kabul",
+        "Panoramic City Viewpoint - Kabul"
+      ]
+    },
+    "Kandahar": {
+      "airports": [
+        "Ahmad Shah Baba International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Kandahar Branch)",
+        "Kandahar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kandahar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kandahar",
+        "Kandahar National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Kandahar",
+        "Panoramic City Viewpoint - Kandahar"
+      ]
+    },
+    "Molah": {
+      "airports": [
+        "Molah International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Molah Branch)",
+        "Molah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Molah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Molah",
+        "Molah National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Molah",
+        "Panoramic City Viewpoint - Molah"
+      ]
+    },
+    "Rana": {
+      "airports": [
+        "Rana International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Rana Branch)",
+        "Rana Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rana"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rana",
+        "Rana National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Rana",
+        "Panoramic City Viewpoint - Rana"
+      ]
+    },
+    "Shar": {
+      "airports": [
+        "Mazar-i-Sharif International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Shar Branch)",
+        "Shar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shar",
+        "Shar National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Shar",
+        "Panoramic City Viewpoint - Shar"
+      ]
+    },
+    "Sharif": {
+      "airports": [
+        "Mazar-i-Sharif International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Sharif Branch)",
+        "Sharif Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sharif"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sharif",
+        "Sharif National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Sharif",
+        "Panoramic City Viewpoint - Sharif"
+      ]
+    },
+    "Wazir Akbar Khan": {
+      "airports": [
+        "Wazir Akbar Khan International Airport"
+      ],
+      "borders": [
+        "Afghanistan Outbound Terminal (Wazir Akbar Khan Branch)",
+        "Wazir Akbar Khan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wazir Akbar Khan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wazir Akbar Khan",
+        "Wazir Akbar Khan National Museum & Arts",
+        "Afghanistan Cultural Heritage Center in Wazir Akbar Khan",
+        "Panoramic City Viewpoint - Wazir Akbar Khan"
+      ]
+    }
+  }
+}

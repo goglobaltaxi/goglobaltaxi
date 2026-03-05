@@ -1,0 +1,4391 @@
+{
+  "country": "Malaysia",
+  "iso2": "MY",
+  "iso3": "MYS",
+  "cities": {
+    "Alor Gajah": {
+      "airports": [
+        "Alor Gajah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Alor Gajah Branch)",
+        "Alor Gajah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alor Gajah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alor Gajah",
+        "Alor Gajah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Alor Gajah",
+        "Panoramic City Viewpoint - Alor Gajah"
+      ]
+    },
+    "Alor Star": {
+      "airports": [
+        "Alor Star International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Alor Star Branch)",
+        "Alor Star Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alor Star"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alor Star",
+        "Alor Star National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Alor Star",
+        "Panoramic City Viewpoint - Alor Star"
+      ]
+    },
+    "Ampang": {
+      "airports": [
+        "Ampang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ampang Branch)",
+        "Ampang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ampang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ampang",
+        "Ampang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ampang",
+        "Panoramic City Viewpoint - Ampang"
+      ]
+    },
+    "Ayer Itam": {
+      "airports": [
+        "Ayer Itam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ayer Itam Branch)",
+        "Ayer Itam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayer Itam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayer Itam",
+        "Ayer Itam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ayer Itam",
+        "Panoramic City Viewpoint - Ayer Itam"
+      ]
+    },
+    "Ayer Tawar": {
+      "airports": [
+        "Ayer Tawar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ayer Tawar Branch)",
+        "Ayer Tawar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayer Tawar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayer Tawar",
+        "Ayer Tawar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ayer Tawar",
+        "Panoramic City Viewpoint - Ayer Tawar"
+      ]
+    },
+    "Bachok": {
+      "airports": [
+        "Bachok International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bachok Branch)",
+        "Bachok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bachok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bachok",
+        "Bachok National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bachok",
+        "Panoramic City Viewpoint - Bachok"
+      ]
+    },
+    "Bagan Serai": {
+      "airports": [
+        "Bagan Serai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bagan Serai Branch)",
+        "Bagan Serai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagan Serai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagan Serai",
+        "Bagan Serai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bagan Serai",
+        "Panoramic City Viewpoint - Bagan Serai"
+      ]
+    },
+    "Bahau": {
+      "airports": [
+        "Bahau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bahau Branch)",
+        "Bahau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bahau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bahau",
+        "Bahau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bahau",
+        "Panoramic City Viewpoint - Bahau"
+      ]
+    },
+    "Balik Pulau": {
+      "airports": [
+        "Balik Pulau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Balik Pulau Branch)",
+        "Balik Pulau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balik Pulau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balik Pulau",
+        "Balik Pulau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Balik Pulau",
+        "Panoramic City Viewpoint - Balik Pulau"
+      ]
+    },
+    "Bandar": {
+      "airports": [
+        "Bandar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bandar Branch)",
+        "Bandar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar",
+        "Bandar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bandar",
+        "Panoramic City Viewpoint - Bandar"
+      ]
+    },
+    "Bandar Baru Bangi": {
+      "airports": [
+        "Bandar Baru Bangi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bandar Baru Bangi Branch)",
+        "Bandar Baru Bangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar Baru Bangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar Baru Bangi",
+        "Bandar Baru Bangi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bandar Baru Bangi",
+        "Panoramic City Viewpoint - Bandar Baru Bangi"
+      ]
+    },
+    "Bandar Tenggara": {
+      "airports": [
+        "Bandar Tenggara International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bandar Tenggara Branch)",
+        "Bandar Tenggara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar Tenggara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar Tenggara",
+        "Bandar Tenggara National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bandar Tenggara",
+        "Panoramic City Viewpoint - Bandar Tenggara"
+      ]
+    },
+    "Bandar Tun Razak": {
+      "airports": [
+        "Bandar Tun Razak International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bandar Tun Razak Branch)",
+        "Bandar Tun Razak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bandar Tun Razak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bandar Tun Razak",
+        "Bandar Tun Razak National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bandar Tun Razak",
+        "Panoramic City Viewpoint - Bandar Tun Razak"
+      ]
+    },
+    "Bangi": {
+      "airports": [
+        "Bangi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bangi Branch)",
+        "Bangi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangi",
+        "Bangi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bangi",
+        "Panoramic City Viewpoint - Bangi"
+      ]
+    },
+    "Banting": {
+      "airports": [
+        "Banting International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Banting Branch)",
+        "Banting Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banting"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banting",
+        "Banting National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Banting",
+        "Panoramic City Viewpoint - Banting"
+      ]
+    },
+    "Baru": {
+      "airports": [
+        "Baru International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Baru Branch)",
+        "Baru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Baru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Baru",
+        "Baru National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Baru",
+        "Panoramic City Viewpoint - Baru"
+      ]
+    },
+    "Batang Berjuntai": {
+      "airports": [
+        "Batang Berjuntai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batang Berjuntai Branch)",
+        "Batang Berjuntai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batang Berjuntai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batang Berjuntai",
+        "Batang Berjuntai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batang Berjuntai",
+        "Panoramic City Viewpoint - Batang Berjuntai"
+      ]
+    },
+    "Batang Kali": {
+      "airports": [
+        "Batang Kali International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batang Kali Branch)",
+        "Batang Kali Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batang Kali"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batang Kali",
+        "Batang Kali National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batang Kali",
+        "Panoramic City Viewpoint - Batang Kali"
+      ]
+    },
+    "Batu": {
+      "airports": [
+        "Batu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Branch)",
+        "Batu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu",
+        "Batu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu",
+        "Panoramic City Viewpoint - Batu"
+      ]
+    },
+    "Batu Arang": {
+      "airports": [
+        "Batu Arang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Arang Branch)",
+        "Batu Arang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Arang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Arang",
+        "Batu Arang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Arang",
+        "Panoramic City Viewpoint - Batu Arang"
+      ]
+    },
+    "Batu Berendam": {
+      "airports": [
+        "Batu Berendam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Berendam Branch)",
+        "Batu Berendam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Berendam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Berendam",
+        "Batu Berendam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Berendam",
+        "Panoramic City Viewpoint - Batu Berendam"
+      ]
+    },
+    "Batu Caves": {
+      "airports": [
+        "Batu Caves International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Caves Branch)",
+        "Batu Caves Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Caves"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Caves",
+        "Batu Caves National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Caves",
+        "Panoramic City Viewpoint - Batu Caves"
+      ]
+    },
+    "Batu Feringgi": {
+      "airports": [
+        "Batu Feringgi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Feringgi Branch)",
+        "Batu Feringgi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Feringgi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Feringgi",
+        "Batu Feringgi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Feringgi",
+        "Panoramic City Viewpoint - Batu Feringgi"
+      ]
+    },
+    "Batu Gajah": {
+      "airports": [
+        "Batu Gajah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Gajah Branch)",
+        "Batu Gajah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Gajah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Gajah",
+        "Batu Gajah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Gajah",
+        "Panoramic City Viewpoint - Batu Gajah"
+      ]
+    },
+    "Batu Pahat": {
+      "airports": [
+        "Batu Pahat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Batu Pahat Branch)",
+        "Batu Pahat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Batu Pahat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Batu Pahat",
+        "Batu Pahat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Batu Pahat",
+        "Panoramic City Viewpoint - Batu Pahat"
+      ]
+    },
+    "Bau": {
+      "airports": [
+        "Bau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bau Branch)",
+        "Bau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bau",
+        "Bau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bau",
+        "Panoramic City Viewpoint - Bau"
+      ]
+    },
+    "Bayan Lepas": {
+      "airports": [
+        "Bayan Lepas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bayan Lepas Branch)",
+        "Bayan Lepas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayan Lepas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayan Lepas",
+        "Bayan Lepas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bayan Lepas",
+        "Panoramic City Viewpoint - Bayan Lepas"
+      ]
+    },
+    "Beaufort": {
+      "airports": [
+        "Beaufort International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Beaufort Branch)",
+        "Beaufort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beaufort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beaufort",
+        "Beaufort National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Beaufort",
+        "Panoramic City Viewpoint - Beaufort"
+      ]
+    },
+    "Bedong": {
+      "airports": [
+        "Bedong International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bedong Branch)",
+        "Bedong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bedong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bedong",
+        "Bedong National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bedong",
+        "Panoramic City Viewpoint - Bedong"
+      ]
+    },
+    "Bentung": {
+      "airports": [
+        "Bentung International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bentung Branch)",
+        "Bentung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bentung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bentung",
+        "Bentung National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bentung",
+        "Panoramic City Viewpoint - Bentung"
+      ]
+    },
+    "Benut": {
+      "airports": [
+        "Benut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Benut Branch)",
+        "Benut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benut",
+        "Benut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Benut",
+        "Panoramic City Viewpoint - Benut"
+      ]
+    },
+    "Bidur": {
+      "airports": [
+        "Bidur International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bidur Branch)",
+        "Bidur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bidur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bidur",
+        "Bidur National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bidur",
+        "Panoramic City Viewpoint - Bidur"
+      ]
+    },
+    "Bintulu": {
+      "airports": [
+        "Bintulu Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bintulu Branch)",
+        "Bintulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bintulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bintulu",
+        "Bintulu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bintulu",
+        "Panoramic City Viewpoint - Bintulu"
+      ]
+    },
+    "Bongawan": {
+      "airports": [
+        "Bongawan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bongawan Branch)",
+        "Bongawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bongawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bongawan",
+        "Bongawan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bongawan",
+        "Panoramic City Viewpoint - Bongawan"
+      ]
+    },
+    "Broga": {
+      "airports": [
+        "Broga International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Broga Branch)",
+        "Broga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Broga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Broga",
+        "Broga National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Broga",
+        "Panoramic City Viewpoint - Broga"
+      ]
+    },
+    "Bukit Asahan": {
+      "airports": [
+        "Bukit Asahan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Asahan Branch)",
+        "Bukit Asahan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Asahan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Asahan",
+        "Bukit Asahan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Asahan",
+        "Panoramic City Viewpoint - Bukit Asahan"
+      ]
+    },
+    "Bukit Gambir": {
+      "airports": [
+        "Bukit Gambir International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Gambir Branch)",
+        "Bukit Gambir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Gambir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Gambir",
+        "Bukit Gambir National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Gambir",
+        "Panoramic City Viewpoint - Bukit Gambir"
+      ]
+    },
+    "Bukit Kayu Hitam": {
+      "airports": [
+        "Bukit Kayu Hitam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Kayu Hitam Branch)",
+        "Bukit Kayu Hitam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Kayu Hitam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Kayu Hitam",
+        "Bukit Kayu Hitam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Kayu Hitam",
+        "Panoramic City Viewpoint - Bukit Kayu Hitam"
+      ]
+    },
+    "Bukit Mertajam": {
+      "airports": [
+        "Bukit Mertajam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Mertajam Branch)",
+        "Bukit Mertajam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Mertajam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Mertajam",
+        "Bukit Mertajam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Mertajam",
+        "Panoramic City Viewpoint - Bukit Mertajam"
+      ]
+    },
+    "Bukit Pasir": {
+      "airports": [
+        "Bukit Pasir International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Pasir Branch)",
+        "Bukit Pasir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Pasir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Pasir",
+        "Bukit Pasir National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Pasir",
+        "Panoramic City Viewpoint - Bukit Pasir"
+      ]
+    },
+    "Bukit Rotan": {
+      "airports": [
+        "Bukit Rotan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Bukit Rotan Branch)",
+        "Bukit Rotan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bukit Rotan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bukit Rotan",
+        "Bukit Rotan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Bukit Rotan",
+        "Panoramic City Viewpoint - Bukit Rotan"
+      ]
+    },
+    "Butterworth": {
+      "airports": [
+        "RMAF Butterworth Air Base"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Butterworth Branch)",
+        "Butterworth Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Butterworth"
+      ],
+      "touristSpots": [
+        "Historic Downtown Butterworth",
+        "Butterworth National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Butterworth",
+        "Panoramic City Viewpoint - Butterworth"
+      ]
+    },
+    "Cameron Highlands": {
+      "airports": [
+        "Cameron Highlands International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Cameron Highlands Branch)",
+        "Cameron Highlands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cameron Highlands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cameron Highlands",
+        "Cameron Highlands National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Cameron Highlands",
+        "Panoramic City Viewpoint - Cameron Highlands"
+      ]
+    },
+    "Changloon": {
+      "airports": [
+        "Changloon International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Changloon Branch)",
+        "Changloon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Changloon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Changloon",
+        "Changloon National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Changloon",
+        "Panoramic City Viewpoint - Changloon"
+      ]
+    },
+    "Chemor": {
+      "airports": [
+        "Chemor International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Chemor Branch)",
+        "Chemor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chemor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chemor",
+        "Chemor National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Chemor",
+        "Panoramic City Viewpoint - Chemor"
+      ]
+    },
+    "Cheras": {
+      "airports": [
+        "Cheras International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Cheras Branch)",
+        "Cheras Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cheras"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cheras",
+        "Cheras National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Cheras",
+        "Panoramic City Viewpoint - Cheras"
+      ]
+    },
+    "Cukai": {
+      "airports": [
+        "Cukai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Cukai Branch)",
+        "Cukai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cukai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cukai",
+        "Cukai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Cukai",
+        "Panoramic City Viewpoint - Cukai"
+      ]
+    },
+    "Cyberjaya": {
+      "airports": [
+        "Cyberjaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Cyberjaya Branch)",
+        "Cyberjaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cyberjaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cyberjaya",
+        "Cyberjaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Cyberjaya",
+        "Panoramic City Viewpoint - Cyberjaya"
+      ]
+    },
+    "Damansara": {
+      "airports": [
+        "Damansara International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Damansara Branch)",
+        "Damansara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Damansara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Damansara",
+        "Damansara National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Damansara",
+        "Panoramic City Viewpoint - Damansara"
+      ]
+    },
+    "Dengkil": {
+      "airports": [
+        "Dengkil International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Dengkil Branch)",
+        "Dengkil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dengkil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dengkil",
+        "Dengkil National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Dengkil",
+        "Panoramic City Viewpoint - Dengkil"
+      ]
+    },
+    "Dungun": {
+      "airports": [
+        "Dungun International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Dungun Branch)",
+        "Dungun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dungun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dungun",
+        "Dungun National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Dungun",
+        "Panoramic City Viewpoint - Dungun"
+      ]
+    },
+    "Durian Tunggal": {
+      "airports": [
+        "Durian Tunggal International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Durian Tunggal Branch)",
+        "Durian Tunggal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Durian Tunggal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Durian Tunggal",
+        "Durian Tunggal National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Durian Tunggal",
+        "Panoramic City Viewpoint - Durian Tunggal"
+      ]
+    },
+    "Gebeng": {
+      "airports": [
+        "Gebeng International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gebeng Branch)",
+        "Gebeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gebeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gebeng",
+        "Gebeng National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gebeng",
+        "Panoramic City Viewpoint - Gebeng"
+      ]
+    },
+    "Gelang Patah": {
+      "airports": [
+        "Gelang Patah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gelang Patah Branch)",
+        "Gelang Patah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gelang Patah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gelang Patah",
+        "Gelang Patah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gelang Patah",
+        "Panoramic City Viewpoint - Gelang Patah"
+      ]
+    },
+    "Gemas": {
+      "airports": [
+        "Gemas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gemas Branch)",
+        "Gemas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gemas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gemas",
+        "Gemas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gemas",
+        "Panoramic City Viewpoint - Gemas"
+      ]
+    },
+    "Genting": {
+      "airports": [
+        "Genting International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Genting Branch)",
+        "Genting Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Genting"
+      ],
+      "touristSpots": [
+        "Historic Downtown Genting",
+        "Genting National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Genting",
+        "Panoramic City Viewpoint - Genting"
+      ]
+    },
+    "George Town": {
+      "airports": [
+        "George Town International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (George Town Branch)",
+        "George Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from George Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown George Town",
+        "George Town National Museum & Arts",
+        "Malaysia Cultural Heritage Center in George Town",
+        "Panoramic City Viewpoint - George Town"
+      ]
+    },
+    "Gerik": {
+      "airports": [
+        "Gerik International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gerik Branch)",
+        "Gerik Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gerik"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gerik",
+        "Gerik National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gerik",
+        "Panoramic City Viewpoint - Gerik"
+      ]
+    },
+    "Gopeng": {
+      "airports": [
+        "Gopeng International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gopeng Branch)",
+        "Gopeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gopeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gopeng",
+        "Gopeng National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gopeng",
+        "Panoramic City Viewpoint - Gopeng"
+      ]
+    },
+    "Gua Musang": {
+      "airports": [
+        "Gua Musang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gua Musang Branch)",
+        "Gua Musang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gua Musang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gua Musang",
+        "Gua Musang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gua Musang",
+        "Panoramic City Viewpoint - Gua Musang"
+      ]
+    },
+    "Gurun": {
+      "airports": [
+        "Gurun International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Gurun Branch)",
+        "Gurun Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gurun"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gurun",
+        "Gurun National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Gurun",
+        "Panoramic City Viewpoint - Gurun"
+      ]
+    },
+    "Hulu Langat": {
+      "airports": [
+        "Hulu Langat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Hulu Langat Branch)",
+        "Hulu Langat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hulu Langat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hulu Langat",
+        "Hulu Langat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Hulu Langat",
+        "Panoramic City Viewpoint - Hulu Langat"
+      ]
+    },
+    "Hutan Melintang": {
+      "airports": [
+        "Hutan Melintang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Hutan Melintang Branch)",
+        "Hutan Melintang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hutan Melintang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hutan Melintang",
+        "Hutan Melintang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Hutan Melintang",
+        "Panoramic City Viewpoint - Hutan Melintang"
+      ]
+    },
+    "Inanam": {
+      "airports": [
+        "Inanam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Inanam Branch)",
+        "Inanam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Inanam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Inanam",
+        "Inanam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Inanam",
+        "Panoramic City Viewpoint - Inanam"
+      ]
+    },
+    "Ipoh": {
+      "airports": [
+        "Sultan Azlan Shah Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ipoh Branch)",
+        "Ipoh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ipoh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ipoh",
+        "Ipoh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ipoh",
+        "Panoramic City Viewpoint - Ipoh"
+      ]
+    },
+    "Itam": {
+      "airports": [
+        "Itam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Itam Branch)",
+        "Itam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Itam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Itam",
+        "Itam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Itam",
+        "Panoramic City Viewpoint - Itam"
+      ]
+    },
+    "Jasin": {
+      "airports": [
+        "Jasin International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jasin Branch)",
+        "Jasin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jasin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jasin",
+        "Jasin National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jasin",
+        "Panoramic City Viewpoint - Jasin"
+      ]
+    },
+    "Jawi": {
+      "airports": [
+        "Jawi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jawi Branch)",
+        "Jawi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jawi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jawi",
+        "Jawi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jawi",
+        "Panoramic City Viewpoint - Jawi"
+      ]
+    },
+    "Jelutong": {
+      "airports": [
+        "Jelutong International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jelutong Branch)",
+        "Jelutong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jelutong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jelutong",
+        "Jelutong National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jelutong",
+        "Panoramic City Viewpoint - Jelutong"
+      ]
+    },
+    "Jenjarum": {
+      "airports": [
+        "Jenjarum International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jenjarum Branch)",
+        "Jenjarum Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jenjarum"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jenjarum",
+        "Jenjarum National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jenjarum",
+        "Panoramic City Viewpoint - Jenjarum"
+      ]
+    },
+    "Jeram": {
+      "airports": [
+        "Jeram International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jeram Branch)",
+        "Jeram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jeram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jeram",
+        "Jeram National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jeram",
+        "Panoramic City Viewpoint - Jeram"
+      ]
+    },
+    "Jerantut": {
+      "airports": [
+        "Jerantut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jerantut Branch)",
+        "Jerantut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jerantut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jerantut",
+        "Jerantut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jerantut",
+        "Panoramic City Viewpoint - Jerantut"
+      ]
+    },
+    "Jertih": {
+      "airports": [
+        "Jertih International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jertih Branch)",
+        "Jertih Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jertih"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jertih",
+        "Jertih National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jertih",
+        "Panoramic City Viewpoint - Jertih"
+      ]
+    },
+    "Jinjang": {
+      "airports": [
+        "Jinjang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jinjang Branch)",
+        "Jinjang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jinjang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jinjang",
+        "Jinjang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jinjang",
+        "Panoramic City Viewpoint - Jinjang"
+      ]
+    },
+    "Jitra": {
+      "airports": [
+        "Jitra International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Jitra Branch)",
+        "Jitra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jitra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jitra",
+        "Jitra National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Jitra",
+        "Panoramic City Viewpoint - Jitra"
+      ]
+    },
+    "Johor Bahru": {
+      "airports": [
+        "Senai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Johor Bahru Branch)",
+        "Johor Bahru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Johor Bahru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Johor Bahru",
+        "Johor Bahru National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Johor Bahru",
+        "Panoramic City Viewpoint - Johor Bahru"
+      ]
+    },
+    "Juasseh": {
+      "airports": [
+        "Juasseh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Juasseh Branch)",
+        "Juasseh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Juasseh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Juasseh",
+        "Juasseh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Juasseh",
+        "Panoramic City Viewpoint - Juasseh"
+      ]
+    },
+    "Kajang": {
+      "airports": [
+        "Kajang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kajang Branch)",
+        "Kajang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kajang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kajang",
+        "Kajang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kajang",
+        "Panoramic City Viewpoint - Kajang"
+      ]
+    },
+    "Kampar": {
+      "airports": [
+        "Kampar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampar Branch)",
+        "Kampar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampar",
+        "Kampar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampar",
+        "Panoramic City Viewpoint - Kampar"
+      ]
+    },
+    "Kampong Changkat": {
+      "airports": [
+        "Kampong Changkat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampong Changkat Branch)",
+        "Kampong Changkat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Changkat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Changkat",
+        "Kampong Changkat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampong Changkat",
+        "Panoramic City Viewpoint - Kampong Changkat"
+      ]
+    },
+    "Kampong Kahang Batu Twenty-eight": {
+      "airports": [
+        "Kampong Kahang Batu Twenty-eight International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampong Kahang Batu Twenty-eight Branch)",
+        "Kampong Kahang Batu Twenty-eight Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Kahang Batu Twenty-eight"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Kahang Batu Twenty-eight",
+        "Kampong Kahang Batu Twenty-eight National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampong Kahang Batu Twenty-eight",
+        "Panoramic City Viewpoint - Kampong Kahang Batu Twenty-eight"
+      ]
+    },
+    "Kampong Kemaman": {
+      "airports": [
+        "Kampong Kemaman International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampong Kemaman Branch)",
+        "Kampong Kemaman Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Kemaman"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Kemaman",
+        "Kampong Kemaman National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampong Kemaman",
+        "Panoramic City Viewpoint - Kampong Kemaman"
+      ]
+    },
+    "Kampong Pasir Segambut": {
+      "airports": [
+        "Kampong Pasir Segambut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampong Pasir Segambut Branch)",
+        "Kampong Pasir Segambut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampong Pasir Segambut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampong Pasir Segambut",
+        "Kampong Pasir Segambut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampong Pasir Segambut",
+        "Panoramic City Viewpoint - Kampong Pasir Segambut"
+      ]
+    },
+    "Kampung Ayer Keroh": {
+      "airports": [
+        "Kampung Ayer Keroh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Ayer Keroh Branch)",
+        "Kampung Ayer Keroh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Ayer Keroh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Ayer Keroh",
+        "Kampung Ayer Keroh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Ayer Keroh",
+        "Panoramic City Viewpoint - Kampung Ayer Keroh"
+      ]
+    },
+    "Kampung Baharu Nilai": {
+      "airports": [
+        "Kampung Baharu Nilai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Baharu Nilai Branch)",
+        "Kampung Baharu Nilai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Baharu Nilai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Baharu Nilai",
+        "Kampung Baharu Nilai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Baharu Nilai",
+        "Panoramic City Viewpoint - Kampung Baharu Nilai"
+      ]
+    },
+    "Kampung Batu Kikir": {
+      "airports": [
+        "Kampung Batu Kikir International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Batu Kikir Branch)",
+        "Kampung Batu Kikir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Batu Kikir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Batu Kikir",
+        "Kampung Batu Kikir National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Batu Kikir",
+        "Panoramic City Viewpoint - Kampung Batu Kikir"
+      ]
+    },
+    "Kampung Batu Uban": {
+      "airports": [
+        "Kampung Batu Uban International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Batu Uban Branch)",
+        "Kampung Batu Uban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Batu Uban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Batu Uban",
+        "Kampung Batu Uban National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Batu Uban",
+        "Panoramic City Viewpoint - Kampung Batu Uban"
+      ]
+    },
+    "Kampung Bota Kiri": {
+      "airports": [
+        "Kampung Bota Kiri International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Bota Kiri Branch)",
+        "Kampung Bota Kiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Bota Kiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Bota Kiri",
+        "Kampung Bota Kiri National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Bota Kiri",
+        "Panoramic City Viewpoint - Kampung Bota Kiri"
+      ]
+    },
+    "Kampung Likas": {
+      "airports": [
+        "Kampung Likas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Likas Branch)",
+        "Kampung Likas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Likas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Likas",
+        "Kampung Likas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Likas",
+        "Panoramic City Viewpoint - Kampung Likas"
+      ]
+    },
+    "Kampung Paya Simpang Empat Genting": {
+      "airports": [
+        "Kampung Paya Simpang Empat Genting International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Paya Simpang Empat Genting Branch)",
+        "Kampung Paya Simpang Empat Genting Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Paya Simpang Empat Genting"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Paya Simpang Empat Genting",
+        "Kampung Paya Simpang Empat Genting National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Paya Simpang Empat Genting",
+        "Panoramic City Viewpoint - Kampung Paya Simpang Empat Genting"
+      ]
+    },
+    "Kampung Pekan Kechil Beranang": {
+      "airports": [
+        "Kampung Pekan Kechil Beranang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Pekan Kechil Beranang Branch)",
+        "Kampung Pekan Kechil Beranang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Pekan Kechil Beranang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Pekan Kechil Beranang",
+        "Kampung Pekan Kechil Beranang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Pekan Kechil Beranang",
+        "Panoramic City Viewpoint - Kampung Pekan Kechil Beranang"
+      ]
+    },
+    "Kampung Tanjung Aru": {
+      "airports": [
+        "Kampung Tanjung Aru International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Tanjung Aru Branch)",
+        "Kampung Tanjung Aru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Tanjung Aru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Tanjung Aru",
+        "Kampung Tanjung Aru National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Tanjung Aru",
+        "Panoramic City Viewpoint - Kampung Tanjung Aru"
+      ]
+    },
+    "Kampung Tasek": {
+      "airports": [
+        "Kampung Tasek International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Tasek Branch)",
+        "Kampung Tasek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Tasek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Tasek",
+        "Kampung Tasek National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Tasek",
+        "Panoramic City Viewpoint - Kampung Tasek"
+      ]
+    },
+    "Kampung Teluk Baru": {
+      "airports": [
+        "Kampung Teluk Baru International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Teluk Baru Branch)",
+        "Kampung Teluk Baru Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Teluk Baru"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Teluk Baru",
+        "Kampung Teluk Baru National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Teluk Baru",
+        "Panoramic City Viewpoint - Kampung Teluk Baru"
+      ]
+    },
+    "Kampung Teriang": {
+      "airports": [
+        "Kampung Teriang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kampung Teriang Branch)",
+        "Kampung Teriang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kampung Teriang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kampung Teriang",
+        "Kampung Teriang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kampung Teriang",
+        "Panoramic City Viewpoint - Kampung Teriang"
+      ]
+    },
+    "Kamunting": {
+      "airports": [
+        "Kamunting International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kamunting Branch)",
+        "Kamunting Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kamunting"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kamunting",
+        "Kamunting National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kamunting",
+        "Panoramic City Viewpoint - Kamunting"
+      ]
+    },
+    "Kangar": {
+      "airports": [
+        "Kangar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kangar Branch)",
+        "Kangar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kangar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kangar",
+        "Kangar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kangar",
+        "Panoramic City Viewpoint - Kangar"
+      ]
+    },
+    "Kapar": {
+      "airports": [
+        "Kapar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kapar Branch)",
+        "Kapar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kapar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kapar",
+        "Kapar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kapar",
+        "Panoramic City Viewpoint - Kapar"
+      ]
+    },
+    "Karak": {
+      "airports": [
+        "Karak International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Karak Branch)",
+        "Karak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karak",
+        "Karak National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Karak",
+        "Panoramic City Viewpoint - Karak"
+      ]
+    },
+    "Keningau": {
+      "airports": [
+        "Keningau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Keningau Branch)",
+        "Keningau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keningau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keningau",
+        "Keningau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Keningau",
+        "Panoramic City Viewpoint - Keningau"
+      ]
+    },
+    "Kepala Batas": {
+      "airports": [
+        "Kepala Batas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kepala Batas Branch)",
+        "Kepala Batas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kepala Batas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kepala Batas",
+        "Kepala Batas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kepala Batas",
+        "Panoramic City Viewpoint - Kepala Batas"
+      ]
+    },
+    "Kepong": {
+      "airports": [
+        "Kepong International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kepong Branch)",
+        "Kepong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kepong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kepong",
+        "Kepong National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kepong",
+        "Panoramic City Viewpoint - Kepong"
+      ]
+    },
+    "Keramat Pulai": {
+      "airports": [
+        "Keramat Pulai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Keramat Pulai Branch)",
+        "Keramat Pulai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keramat Pulai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keramat Pulai",
+        "Keramat Pulai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Keramat Pulai",
+        "Panoramic City Viewpoint - Keramat Pulai"
+      ]
+    },
+    "Kerling": {
+      "airports": [
+        "Kerling International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kerling Branch)",
+        "Kerling Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kerling"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kerling",
+        "Kerling National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kerling",
+        "Panoramic City Viewpoint - Kerling"
+      ]
+    },
+    "Kertih": {
+      "airports": [
+        "Kertih International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kertih Branch)",
+        "Kertih Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kertih"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kertih",
+        "Kertih National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kertih",
+        "Panoramic City Viewpoint - Kertih"
+      ]
+    },
+    "Ketereh": {
+      "airports": [
+        "Ketereh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ketereh Branch)",
+        "Ketereh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ketereh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ketereh",
+        "Ketereh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ketereh",
+        "Panoramic City Viewpoint - Ketereh"
+      ]
+    },
+    "Klang": {
+      "airports": [
+        "Klang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Klang Branch)",
+        "Klang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Klang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Klang",
+        "Klang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Klang",
+        "Panoramic City Viewpoint - Klang"
+      ]
+    },
+    "Kluang": {
+      "airports": [
+        "Kluang Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kluang Branch)",
+        "Kluang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kluang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kluang",
+        "Kluang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kluang",
+        "Panoramic City Viewpoint - Kluang"
+      ]
+    },
+    "Kompleks Sukan Tenom": {
+      "airports": [
+        "Kompleks Sukan Tenom International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kompleks Sukan Tenom Branch)",
+        "Kompleks Sukan Tenom Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kompleks Sukan Tenom"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kompleks Sukan Tenom",
+        "Kompleks Sukan Tenom National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kompleks Sukan Tenom",
+        "Panoramic City Viewpoint - Kompleks Sukan Tenom"
+      ]
+    },
+    "Kota": {
+      "airports": [
+        "Kota Kinabalu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Branch)",
+        "Kota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota",
+        "Kota National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota",
+        "Panoramic City Viewpoint - Kota"
+      ]
+    },
+    "Kota Baharu": {
+      "airports": [
+        "Sultan Ismail Petra Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Baharu Branch)",
+        "Kota Baharu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota Baharu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota Baharu",
+        "Kota Baharu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota Baharu",
+        "Panoramic City Viewpoint - Kota Baharu"
+      ]
+    },
+    "Kota Belud": {
+      "airports": [
+        "Kota Belud International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Belud Branch)",
+        "Kota Belud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota Belud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota Belud",
+        "Kota Belud National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota Belud",
+        "Panoramic City Viewpoint - Kota Belud"
+      ]
+    },
+    "Kota Bharu": {
+      "airports": [
+        "Kota Bharu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Bharu Branch)",
+        "Kota Bharu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota Bharu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota Bharu",
+        "Kota Bharu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota Bharu",
+        "Panoramic City Viewpoint - Kota Bharu"
+      ]
+    },
+    "Kota Kinabalu": {
+      "airports": [
+        "Kota Kinabalu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Kinabalu Branch)",
+        "Kota Kinabalu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota Kinabalu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota Kinabalu",
+        "Kota Kinabalu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota Kinabalu",
+        "Panoramic City Viewpoint - Kota Kinabalu"
+      ]
+    },
+    "Kota Tinggi": {
+      "airports": [
+        "Kota Tinggi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kota Tinggi Branch)",
+        "Kota Tinggi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kota Tinggi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kota Tinggi",
+        "Kota Tinggi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kota Tinggi",
+        "Panoramic City Viewpoint - Kota Tinggi"
+      ]
+    },
+    "Kuah": {
+      "airports": [
+        "Kuah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuah Branch)",
+        "Kuah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuah",
+        "Kuah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuah",
+        "Panoramic City Viewpoint - Kuah"
+      ]
+    },
+    "Kuala": {
+      "airports": [
+        "Kuala Lumpur International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Branch)",
+        "Kuala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala",
+        "Kuala National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala",
+        "Panoramic City Viewpoint - Kuala"
+      ]
+    },
+    "Kuala Berang": {
+      "airports": [
+        "Kuala Berang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Berang Branch)",
+        "Kuala Berang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Berang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Berang",
+        "Kuala Berang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Berang",
+        "Panoramic City Viewpoint - Kuala Berang"
+      ]
+    },
+    "Kuala Kangsar": {
+      "airports": [
+        "Kuala Kangsar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Kangsar Branch)",
+        "Kuala Kangsar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Kangsar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Kangsar",
+        "Kuala Kangsar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Kangsar",
+        "Panoramic City Viewpoint - Kuala Kangsar"
+      ]
+    },
+    "Kuala Ketil": {
+      "airports": [
+        "Kuala Ketil International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Ketil Branch)",
+        "Kuala Ketil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Ketil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Ketil",
+        "Kuala Ketil National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Ketil",
+        "Panoramic City Viewpoint - Kuala Ketil"
+      ]
+    },
+    "Kuala Klawang": {
+      "airports": [
+        "Kuala Klawang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Klawang Branch)",
+        "Kuala Klawang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Klawang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Klawang",
+        "Kuala Klawang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Klawang",
+        "Panoramic City Viewpoint - Kuala Klawang"
+      ]
+    },
+    "Kuala Kubu Baharu": {
+      "airports": [
+        "Kuala Kubu Baharu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Kubu Baharu Branch)",
+        "Kuala Kubu Baharu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Kubu Baharu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Kubu Baharu",
+        "Kuala Kubu Baharu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Kubu Baharu",
+        "Panoramic City Viewpoint - Kuala Kubu Baharu"
+      ]
+    },
+    "Kuala Lipis": {
+      "airports": [
+        "Kuala Lipis International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Lipis Branch)",
+        "Kuala Lipis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Lipis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Lipis",
+        "Kuala Lipis National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Lipis",
+        "Panoramic City Viewpoint - Kuala Lipis"
+      ]
+    },
+    "Kuala Lumpur": {
+      "airports": [
+        "Kuala Lumpur International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Lumpur Branch)",
+        "Kuala Lumpur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Lumpur"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Lumpur",
+        "Kuala Lumpur National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Lumpur",
+        "Panoramic City Viewpoint - Kuala Lumpur"
+      ]
+    },
+    "Kuala Nerang": {
+      "airports": [
+        "Kuala Nerang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Nerang Branch)",
+        "Kuala Nerang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Nerang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Nerang",
+        "Kuala Nerang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Nerang",
+        "Panoramic City Viewpoint - Kuala Nerang"
+      ]
+    },
+    "Kuala Pahang": {
+      "airports": [
+        "Kuala Pahang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Pahang Branch)",
+        "Kuala Pahang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Pahang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Pahang",
+        "Kuala Pahang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Pahang",
+        "Panoramic City Viewpoint - Kuala Pahang"
+      ]
+    },
+    "Kuala Penyu": {
+      "airports": [
+        "Kuala Penyu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Penyu Branch)",
+        "Kuala Penyu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Penyu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Penyu",
+        "Kuala Penyu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Penyu",
+        "Panoramic City Viewpoint - Kuala Penyu"
+      ]
+    },
+    "Kuala Pilah": {
+      "airports": [
+        "Kuala Pilah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Pilah Branch)",
+        "Kuala Pilah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Pilah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Pilah",
+        "Kuala Pilah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Pilah",
+        "Panoramic City Viewpoint - Kuala Pilah"
+      ]
+    },
+    "Kuala Selangor": {
+      "airports": [
+        "Kuala Selangor International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Selangor Branch)",
+        "Kuala Selangor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Selangor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Selangor",
+        "Kuala Selangor National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Selangor",
+        "Panoramic City Viewpoint - Kuala Selangor"
+      ]
+    },
+    "Kuala Terengganu": {
+      "airports": [
+        "Sultan Mahmud Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuala Terengganu Branch)",
+        "Kuala Terengganu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuala Terengganu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuala Terengganu",
+        "Kuala Terengganu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuala Terengganu",
+        "Panoramic City Viewpoint - Kuala Terengganu"
+      ]
+    },
+    "Kuang": {
+      "airports": [
+        "Kuang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuang Branch)",
+        "Kuang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuang",
+        "Kuang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuang",
+        "Panoramic City Viewpoint - Kuang"
+      ]
+    },
+    "Kuantan": {
+      "airports": [
+        "Kuantan Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuantan Branch)",
+        "Kuantan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuantan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuantan",
+        "Kuantan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuantan",
+        "Panoramic City Viewpoint - Kuantan"
+      ]
+    },
+    "Kubang Kerian": {
+      "airports": [
+        "Kubang Kerian International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kubang Kerian Branch)",
+        "Kubang Kerian Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kubang Kerian"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kubang Kerian",
+        "Kubang Kerian National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kubang Kerian",
+        "Panoramic City Viewpoint - Kubang Kerian"
+      ]
+    },
+    "Kuching": {
+      "airports": [
+        "Kuching International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kuching Branch)",
+        "Kuching Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuching"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuching",
+        "Kuching National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kuching",
+        "Panoramic City Viewpoint - Kuching"
+      ]
+    },
+    "Kulai": {
+      "airports": [
+        "Kulai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kulai Branch)",
+        "Kulai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kulai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kulai",
+        "Kulai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kulai",
+        "Panoramic City Viewpoint - Kulai"
+      ]
+    },
+    "Kulim": {
+      "airports": [
+        "Kulim International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Kulim Branch)",
+        "Kulim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kulim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kulim",
+        "Kulim National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Kulim",
+        "Panoramic City Viewpoint - Kulim"
+      ]
+    },
+    "Labis": {
+      "airports": [
+        "Labis International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Labis Branch)",
+        "Labis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Labis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Labis",
+        "Labis National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Labis",
+        "Panoramic City Viewpoint - Labis"
+      ]
+    },
+    "Labu": {
+      "airports": [
+        "Labuan Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Labu Branch)",
+        "Labu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Labu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Labu",
+        "Labu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Labu",
+        "Panoramic City Viewpoint - Labu"
+      ]
+    },
+    "Lahad Datu": {
+      "airports": [
+        "Lahad Datu Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lahad Datu Branch)",
+        "Lahad Datu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahad Datu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahad Datu",
+        "Lahad Datu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lahad Datu",
+        "Panoramic City Viewpoint - Lahad Datu"
+      ]
+    },
+    "Lahat": {
+      "airports": [
+        "Lahat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lahat Branch)",
+        "Lahat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lahat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lahat",
+        "Lahat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lahat",
+        "Panoramic City Viewpoint - Lahat"
+      ]
+    },
+    "Langat": {
+      "airports": [
+        "Langat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Langat Branch)",
+        "Langat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Langat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Langat",
+        "Langat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Langat",
+        "Panoramic City Viewpoint - Langat"
+      ]
+    },
+    "Layang Layang": {
+      "airports": [
+        "Layang Layang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Layang Layang Branch)",
+        "Layang Layang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Layang Layang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Layang Layang",
+        "Layang Layang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Layang Layang",
+        "Panoramic City Viewpoint - Layang Layang"
+      ]
+    },
+    "Lenggeng": {
+      "airports": [
+        "Lenggeng International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lenggeng Branch)",
+        "Lenggeng Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lenggeng"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lenggeng",
+        "Lenggeng National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lenggeng",
+        "Panoramic City Viewpoint - Lenggeng"
+      ]
+    },
+    "Lintang": {
+      "airports": [
+        "Lintang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lintang Branch)",
+        "Lintang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lintang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lintang",
+        "Lintang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lintang",
+        "Panoramic City Viewpoint - Lintang"
+      ]
+    },
+    "Lukut": {
+      "airports": [
+        "Lukut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lukut Branch)",
+        "Lukut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lukut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lukut",
+        "Lukut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lukut",
+        "Panoramic City Viewpoint - Lukut"
+      ]
+    },
+    "Lumut": {
+      "airports": [
+        "Lumut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lumut Branch)",
+        "Lumut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lumut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lumut",
+        "Lumut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lumut",
+        "Panoramic City Viewpoint - Lumut"
+      ]
+    },
+    "Lunas": {
+      "airports": [
+        "Lunas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Lunas Branch)",
+        "Lunas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lunas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lunas",
+        "Lunas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Lunas",
+        "Panoramic City Viewpoint - Lunas"
+      ]
+    },
+    "Machang": {
+      "airports": [
+        "Machang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Machang Branch)",
+        "Machang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machang",
+        "Machang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Machang",
+        "Panoramic City Viewpoint - Machang"
+      ]
+    },
+    "Malacca": {
+      "airports": [
+        "Malacca International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Malacca Branch)",
+        "Malacca Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malacca"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malacca",
+        "Malacca National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Malacca",
+        "Panoramic City Viewpoint - Malacca"
+      ]
+    },
+    "Mantin": {
+      "airports": [
+        "Mantin International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Mantin Branch)",
+        "Mantin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mantin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mantin",
+        "Mantin National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Mantin",
+        "Panoramic City Viewpoint - Mantin"
+      ]
+    },
+    "Marang": {
+      "airports": [
+        "Marang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Marang Branch)",
+        "Marang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marang",
+        "Marang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Marang",
+        "Panoramic City Viewpoint - Marang"
+      ]
+    },
+    "Masai": {
+      "airports": [
+        "Masai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Masai Branch)",
+        "Masai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masai",
+        "Masai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Masai",
+        "Panoramic City Viewpoint - Masai"
+      ]
+    },
+    "Masjid Tanah": {
+      "airports": [
+        "Masjid Tanah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Masjid Tanah Branch)",
+        "Masjid Tanah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masjid Tanah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masjid Tanah",
+        "Masjid Tanah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Masjid Tanah",
+        "Panoramic City Viewpoint - Masjid Tanah"
+      ]
+    },
+    "Melaka Tengah": {
+      "airports": [
+        "Melaka Tengah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Melaka Tengah Branch)",
+        "Melaka Tengah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melaka Tengah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melaka Tengah",
+        "Melaka Tengah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Melaka Tengah",
+        "Panoramic City Viewpoint - Melaka Tengah"
+      ]
+    },
+    "Melor": {
+      "airports": [
+        "Melor International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Melor Branch)",
+        "Melor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Melor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Melor",
+        "Melor National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Melor",
+        "Panoramic City Viewpoint - Melor"
+      ]
+    },
+    "Membakut": {
+      "airports": [
+        "Membakut International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Membakut Branch)",
+        "Membakut Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Membakut"
+      ],
+      "touristSpots": [
+        "Historic Downtown Membakut",
+        "Membakut National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Membakut",
+        "Panoramic City Viewpoint - Membakut"
+      ]
+    },
+    "Menggatal": {
+      "airports": [
+        "Menggatal International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Menggatal Branch)",
+        "Menggatal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menggatal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menggatal",
+        "Menggatal National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Menggatal",
+        "Panoramic City Viewpoint - Menggatal"
+      ]
+    },
+    "Menglembu": {
+      "airports": [
+        "Menglembu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Menglembu Branch)",
+        "Menglembu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menglembu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menglembu",
+        "Menglembu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Menglembu",
+        "Panoramic City Viewpoint - Menglembu"
+      ]
+    },
+    "Mentekab": {
+      "airports": [
+        "Mentekab International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Mentekab Branch)",
+        "Mentekab Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mentekab"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mentekab",
+        "Mentekab National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Mentekab",
+        "Panoramic City Viewpoint - Mentekab"
+      ]
+    },
+    "Merbok": {
+      "airports": [
+        "Merbok International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Merbok Branch)",
+        "Merbok Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merbok"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merbok",
+        "Merbok National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Merbok",
+        "Panoramic City Viewpoint - Merbok"
+      ]
+    },
+    "Merlimau": {
+      "airports": [
+        "Merlimau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Merlimau Branch)",
+        "Merlimau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merlimau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merlimau",
+        "Merlimau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Merlimau",
+        "Panoramic City Viewpoint - Merlimau"
+      ]
+    },
+    "Miri": {
+      "airports": [
+        "Miri Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Miri Branch)",
+        "Miri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Miri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Miri",
+        "Miri National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Miri",
+        "Panoramic City Viewpoint - Miri"
+      ]
+    },
+    "Muadzam Shah": {
+      "airports": [
+        "Muadzam Shah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Muadzam Shah Branch)",
+        "Muadzam Shah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muadzam Shah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muadzam Shah",
+        "Muadzam Shah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Muadzam Shah",
+        "Panoramic City Viewpoint - Muadzam Shah"
+      ]
+    },
+    "Muar town": {
+      "airports": [
+        "Muar town International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Muar town Branch)",
+        "Muar town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muar town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muar town",
+        "Muar town National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Muar town",
+        "Panoramic City Viewpoint - Muar town"
+      ]
+    },
+    "Mukah": {
+      "airports": [
+        "Mukah Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Mukah Branch)",
+        "Mukah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mukah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mukah",
+        "Mukah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Mukah",
+        "Panoramic City Viewpoint - Mukah"
+      ]
+    },
+    "Nibong Tebal": {
+      "airports": [
+        "Nibong Tebal International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Nibong Tebal Branch)",
+        "Nibong Tebal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nibong Tebal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nibong Tebal",
+        "Nibong Tebal National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Nibong Tebal",
+        "Panoramic City Viewpoint - Nibong Tebal"
+      ]
+    },
+    "Padang Rengas": {
+      "airports": [
+        "Padang Rengas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Padang Rengas Branch)",
+        "Padang Rengas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Padang Rengas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Padang Rengas",
+        "Padang Rengas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Padang Rengas",
+        "Panoramic City Viewpoint - Padang Rengas"
+      ]
+    },
+    "Padang Serai": {
+      "airports": [
+        "Padang Serai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Padang Serai Branch)",
+        "Padang Serai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Padang Serai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Padang Serai",
+        "Padang Serai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Padang Serai",
+        "Panoramic City Viewpoint - Padang Serai"
+      ]
+    },
+    "Pandan": {
+      "airports": [
+        "Pandan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pandan Branch)",
+        "Pandan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pandan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pandan",
+        "Pandan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pandan",
+        "Panoramic City Viewpoint - Pandan"
+      ]
+    },
+    "Pantai": {
+      "airports": [
+        "Pantai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pantai Branch)",
+        "Pantai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pantai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pantai",
+        "Pantai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pantai",
+        "Panoramic City Viewpoint - Pantai"
+      ]
+    },
+    "Pantai Remis": {
+      "airports": [
+        "Pantai Remis International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pantai Remis Branch)",
+        "Pantai Remis Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pantai Remis"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pantai Remis",
+        "Pantai Remis National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pantai Remis",
+        "Panoramic City Viewpoint - Pantai Remis"
+      ]
+    },
+    "Papar": {
+      "airports": [
+        "Papar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Papar Branch)",
+        "Papar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Papar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Papar",
+        "Papar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Papar",
+        "Panoramic City Viewpoint - Papar"
+      ]
+    },
+    "Parit": {
+      "airports": [
+        "Parit International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Parit Branch)",
+        "Parit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parit",
+        "Parit National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Parit",
+        "Panoramic City Viewpoint - Parit"
+      ]
+    },
+    "Parit Buntar": {
+      "airports": [
+        "Parit Buntar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Parit Buntar Branch)",
+        "Parit Buntar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parit Buntar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parit Buntar",
+        "Parit Buntar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Parit Buntar",
+        "Panoramic City Viewpoint - Parit Buntar"
+      ]
+    },
+    "Parit Raja": {
+      "airports": [
+        "Parit Raja International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Parit Raja Branch)",
+        "Parit Raja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Parit Raja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Parit Raja",
+        "Parit Raja National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Parit Raja",
+        "Panoramic City Viewpoint - Parit Raja"
+      ]
+    },
+    "Pasir Gudang": {
+      "airports": [
+        "Pasir Gudang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pasir Gudang Branch)",
+        "Pasir Gudang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasir Gudang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasir Gudang",
+        "Pasir Gudang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pasir Gudang",
+        "Panoramic City Viewpoint - Pasir Gudang"
+      ]
+    },
+    "Pasir Mas": {
+      "airports": [
+        "Pasir Mas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pasir Mas Branch)",
+        "Pasir Mas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasir Mas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasir Mas",
+        "Pasir Mas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pasir Mas",
+        "Panoramic City Viewpoint - Pasir Mas"
+      ]
+    },
+    "Pasir Puteh": {
+      "airports": [
+        "Pasir Puteh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pasir Puteh Branch)",
+        "Pasir Puteh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pasir Puteh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pasir Puteh",
+        "Pasir Puteh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pasir Puteh",
+        "Panoramic City Viewpoint - Pasir Puteh"
+      ]
+    },
+    "Pedas": {
+      "airports": [
+        "Pedas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pedas Branch)",
+        "Pedas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pedas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pedas",
+        "Pedas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pedas",
+        "Panoramic City Viewpoint - Pedas"
+      ]
+    },
+    "Pekan": {
+      "airports": [
+        "Pekan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pekan Branch)",
+        "Pekan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pekan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pekan",
+        "Pekan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pekan",
+        "Panoramic City Viewpoint - Pekan"
+      ]
+    },
+    "Penaga": {
+      "airports": [
+        "Penaga International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Penaga Branch)",
+        "Penaga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penaga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penaga",
+        "Penaga National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Penaga",
+        "Panoramic City Viewpoint - Penaga"
+      ]
+    },
+    "Penampang": {
+      "airports": [
+        "Penampang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Penampang Branch)",
+        "Penampang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Penampang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Penampang",
+        "Penampang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Penampang",
+        "Panoramic City Viewpoint - Penampang"
+      ]
+    },
+    "Pendang": {
+      "airports": [
+        "Pendang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pendang Branch)",
+        "Pendang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pendang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pendang",
+        "Pendang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pendang",
+        "Panoramic City Viewpoint - Pendang"
+      ]
+    },
+    "Pengerang": {
+      "airports": [
+        "Pengerang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pengerang Branch)",
+        "Pengerang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pengerang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pengerang",
+        "Pengerang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pengerang",
+        "Panoramic City Viewpoint - Pengerang"
+      ]
+    },
+    "Pengkalan Chepa": {
+      "airports": [
+        "Pengkalan Chepa International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pengkalan Chepa Branch)",
+        "Pengkalan Chepa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pengkalan Chepa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pengkalan Chepa",
+        "Pengkalan Chepa National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pengkalan Chepa",
+        "Panoramic City Viewpoint - Pengkalan Chepa"
+      ]
+    },
+    "Pengkalan Kempas": {
+      "airports": [
+        "Pengkalan Kempas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pengkalan Kempas Branch)",
+        "Pengkalan Kempas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pengkalan Kempas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pengkalan Kempas",
+        "Pengkalan Kempas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pengkalan Kempas",
+        "Panoramic City Viewpoint - Pengkalan Kempas"
+      ]
+    },
+    "Perai": {
+      "airports": [
+        "Perai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Perai Branch)",
+        "Perai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Perai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Perai",
+        "Perai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Perai",
+        "Panoramic City Viewpoint - Perai"
+      ]
+    },
+    "Permatang Pauh": {
+      "airports": [
+        "Permatang Pauh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Permatang Pauh Branch)",
+        "Permatang Pauh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Permatang Pauh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Permatang Pauh",
+        "Permatang Pauh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Permatang Pauh",
+        "Panoramic City Viewpoint - Permatang Pauh"
+      ]
+    },
+    "Petaling Jaya": {
+      "airports": [
+        "Petaling Jaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Petaling Jaya Branch)",
+        "Petaling Jaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Petaling Jaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Petaling Jaya",
+        "Petaling Jaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Petaling Jaya",
+        "Panoramic City Viewpoint - Petaling Jaya"
+      ]
+    },
+    "Pontian Kechil": {
+      "airports": [
+        "Pontian Kechil International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pontian Kechil Branch)",
+        "Pontian Kechil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pontian Kechil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pontian Kechil",
+        "Pontian Kechil National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pontian Kechil",
+        "Panoramic City Viewpoint - Pontian Kechil"
+      ]
+    },
+    "Port Dickson": {
+      "airports": [
+        "Port Dickson International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Port Dickson Branch)",
+        "Port Dickson Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Dickson"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Dickson",
+        "Port Dickson National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Port Dickson",
+        "Panoramic City Viewpoint - Port Dickson"
+      ]
+    },
+    "Port Klang": {
+      "airports": [
+        "Port Klang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Port Klang Branch)",
+        "Port Klang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Port Klang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Port Klang",
+        "Port Klang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Port Klang",
+        "Panoramic City Viewpoint - Port Klang"
+      ]
+    },
+    "Puchong Batu Dua Belas": {
+      "airports": [
+        "Puchong Batu Dua Belas International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Puchong Batu Dua Belas Branch)",
+        "Puchong Batu Dua Belas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Puchong Batu Dua Belas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Puchong Batu Dua Belas",
+        "Puchong Batu Dua Belas National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Puchong Batu Dua Belas",
+        "Panoramic City Viewpoint - Puchong Batu Dua Belas"
+      ]
+    },
+    "Pudu": {
+      "airports": [
+        "Pudu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pudu Branch)",
+        "Pudu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pudu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pudu",
+        "Pudu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pudu",
+        "Panoramic City Viewpoint - Pudu"
+      ]
+    },
+    "Pudu Ulu": {
+      "airports": [
+        "Pudu Ulu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pudu Ulu Branch)",
+        "Pudu Ulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pudu Ulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pudu Ulu",
+        "Pudu Ulu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pudu Ulu",
+        "Panoramic City Viewpoint - Pudu Ulu"
+      ]
+    },
+    "Pulau Pinang": {
+      "airports": [
+        "Pulau Pinang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pulau Pinang Branch)",
+        "Pulau Pinang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pulau Pinang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pulau Pinang",
+        "Pulau Pinang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pulau Pinang",
+        "Panoramic City Viewpoint - Pulau Pinang"
+      ]
+    },
+    "Pusing": {
+      "airports": [
+        "Pusing International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Pusing Branch)",
+        "Pusing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pusing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pusing",
+        "Pusing National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Pusing",
+        "Panoramic City Viewpoint - Pusing"
+      ]
+    },
+    "Putrajaya": {
+      "airports": [
+        "Putrajaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Putrajaya Branch)",
+        "Putrajaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Putrajaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Putrajaya",
+        "Putrajaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Putrajaya",
+        "Panoramic City Viewpoint - Putrajaya"
+      ]
+    },
+    "Ranau": {
+      "airports": [
+        "Ranau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ranau Branch)",
+        "Ranau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ranau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ranau",
+        "Ranau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ranau",
+        "Panoramic City Viewpoint - Ranau"
+      ]
+    },
+    "Raub": {
+      "airports": [
+        "Raub International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Raub Branch)",
+        "Raub Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Raub"
+      ],
+      "touristSpots": [
+        "Historic Downtown Raub",
+        "Raub National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Raub",
+        "Panoramic City Viewpoint - Raub"
+      ]
+    },
+    "Rawang": {
+      "airports": [
+        "Rawang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Rawang Branch)",
+        "Rawang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rawang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rawang",
+        "Rawang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Rawang",
+        "Panoramic City Viewpoint - Rawang"
+      ]
+    },
+    "Rembau": {
+      "airports": [
+        "Rembau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Rembau Branch)",
+        "Rembau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rembau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rembau",
+        "Rembau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Rembau",
+        "Panoramic City Viewpoint - Rembau"
+      ]
+    },
+    "Rengam": {
+      "airports": [
+        "Rengam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Rengam Branch)",
+        "Rengam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rengam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rengam",
+        "Rengam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Rengam",
+        "Panoramic City Viewpoint - Rengam"
+      ]
+    },
+    "Rengit": {
+      "airports": [
+        "Rengit International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Rengit Branch)",
+        "Rengit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rengit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rengit",
+        "Rengit National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Rengit",
+        "Panoramic City Viewpoint - Rengit"
+      ]
+    },
+    "Sabak Bernam": {
+      "airports": [
+        "Sabak Bernam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sabak Bernam Branch)",
+        "Sabak Bernam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabak Bernam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabak Bernam",
+        "Sabak Bernam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sabak Bernam",
+        "Panoramic City Viewpoint - Sabak Bernam"
+      ]
+    },
+    "Sandakan": {
+      "airports": [
+        "Sandakan Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sandakan Branch)",
+        "Sandakan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandakan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandakan",
+        "Sandakan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sandakan",
+        "Panoramic City Viewpoint - Sandakan"
+      ]
+    },
+    "Sarikei": {
+      "airports": [
+        "Sarikei International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sarikei Branch)",
+        "Sarikei Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sarikei"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sarikei",
+        "Sarikei National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sarikei",
+        "Panoramic City Viewpoint - Sarikei"
+      ]
+    },
+    "Seberang Jaya": {
+      "airports": [
+        "Seberang Jaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Seberang Jaya Branch)",
+        "Seberang Jaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seberang Jaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seberang Jaya",
+        "Seberang Jaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Seberang Jaya",
+        "Panoramic City Viewpoint - Seberang Jaya"
+      ]
+    },
+    "Segamat": {
+      "airports": [
+        "Segamat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Segamat Branch)",
+        "Segamat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Segamat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Segamat",
+        "Segamat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Segamat",
+        "Panoramic City Viewpoint - Segamat"
+      ]
+    },
+    "Selama": {
+      "airports": [
+        "Selama International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Selama Branch)",
+        "Selama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Selama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Selama",
+        "Selama National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Selama",
+        "Panoramic City Viewpoint - Selama"
+      ]
+    },
+    "Semenyih": {
+      "airports": [
+        "Semenyih International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Semenyih Branch)",
+        "Semenyih Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semenyih"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semenyih",
+        "Semenyih National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Semenyih",
+        "Panoramic City Viewpoint - Semenyih"
+      ]
+    },
+    "Semerah": {
+      "airports": [
+        "Semerah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Semerah Branch)",
+        "Semerah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Semerah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Semerah",
+        "Semerah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Semerah",
+        "Panoramic City Viewpoint - Semerah"
+      ]
+    },
+    "Senggarang": {
+      "airports": [
+        "Senggarang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Senggarang Branch)",
+        "Senggarang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Senggarang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Senggarang",
+        "Senggarang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Senggarang",
+        "Panoramic City Viewpoint - Senggarang"
+      ]
+    },
+    "Sentul": {
+      "airports": [
+        "Sentul International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sentul Branch)",
+        "Sentul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sentul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sentul",
+        "Sentul National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sentul",
+        "Panoramic City Viewpoint - Sentul"
+      ]
+    },
+    "Sepang": {
+      "airports": [
+        "Kuala Lumpur International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sepang Branch)",
+        "Sepang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sepang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sepang",
+        "Sepang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sepang",
+        "Panoramic City Viewpoint - Sepang"
+      ]
+    },
+    "Serdang": {
+      "airports": [
+        "Serdang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Serdang Branch)",
+        "Serdang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serdang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serdang",
+        "Serdang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Serdang",
+        "Panoramic City Viewpoint - Serdang"
+      ]
+    },
+    "Seremban": {
+      "airports": [
+        "Seremban International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Seremban Branch)",
+        "Seremban Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seremban"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seremban",
+        "Seremban National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Seremban",
+        "Panoramic City Viewpoint - Seremban"
+      ]
+    },
+    "Serendah": {
+      "airports": [
+        "Serendah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Serendah Branch)",
+        "Serendah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Serendah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Serendah",
+        "Serendah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Serendah",
+        "Panoramic City Viewpoint - Serendah"
+      ]
+    },
+    "Seri Kembangan": {
+      "airports": [
+        "Seri Kembangan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Seri Kembangan Branch)",
+        "Seri Kembangan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seri Kembangan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seri Kembangan",
+        "Seri Kembangan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Seri Kembangan",
+        "Panoramic City Viewpoint - Seri Kembangan"
+      ]
+    },
+    "Seri Manjung": {
+      "airports": [
+        "Seri Manjung International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Seri Manjung Branch)",
+        "Seri Manjung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Seri Manjung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Seri Manjung",
+        "Seri Manjung National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Seri Manjung",
+        "Panoramic City Viewpoint - Seri Manjung"
+      ]
+    },
+    "Setapak": {
+      "airports": [
+        "Setapak International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Setapak Branch)",
+        "Setapak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Setapak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Setapak",
+        "Setapak National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Setapak",
+        "Panoramic City Viewpoint - Setapak"
+      ]
+    },
+    "Shah Alam": {
+      "airports": [
+        "Shah Alam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Shah Alam Branch)",
+        "Shah Alam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shah Alam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shah Alam",
+        "Shah Alam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Shah Alam",
+        "Panoramic City Viewpoint - Shah Alam"
+      ]
+    },
+    "Sibu": {
+      "airports": [
+        "Sibu Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sibu Branch)",
+        "Sibu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sibu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sibu",
+        "Sibu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sibu",
+        "Panoramic City Viewpoint - Sibu"
+      ]
+    },
+    "Simpang Empat": {
+      "airports": [
+        "Simpang Empat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Simpang Empat Branch)",
+        "Simpang Empat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simpang Empat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simpang Empat",
+        "Simpang Empat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Simpang Empat",
+        "Panoramic City Viewpoint - Simpang Empat"
+      ]
+    },
+    "Simpang Pertang": {
+      "airports": [
+        "Simpang Pertang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Simpang Pertang Branch)",
+        "Simpang Pertang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simpang Pertang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simpang Pertang",
+        "Simpang Pertang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Simpang Pertang",
+        "Panoramic City Viewpoint - Simpang Pertang"
+      ]
+    },
+    "Simpang Renggam": {
+      "airports": [
+        "Simpang Renggam International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Simpang Renggam Branch)",
+        "Simpang Renggam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simpang Renggam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simpang Renggam",
+        "Simpang Renggam National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Simpang Renggam",
+        "Panoramic City Viewpoint - Simpang Renggam"
+      ]
+    },
+    "Simpang Tiga": {
+      "airports": [
+        "Simpang Tiga International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Simpang Tiga Branch)",
+        "Simpang Tiga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simpang Tiga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simpang Tiga",
+        "Simpang Tiga National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Simpang Tiga",
+        "Panoramic City Viewpoint - Simpang Tiga"
+      ]
+    },
+    "Simunjan": {
+      "airports": [
+        "Simunjan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Simunjan Branch)",
+        "Simunjan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Simunjan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Simunjan",
+        "Simunjan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Simunjan",
+        "Panoramic City Viewpoint - Simunjan"
+      ]
+    },
+    "Sitiawan": {
+      "airports": [
+        "Sitiawan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sitiawan Branch)",
+        "Sitiawan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sitiawan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sitiawan",
+        "Sitiawan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sitiawan",
+        "Panoramic City Viewpoint - Sitiawan"
+      ]
+    },
+    "Slim River": {
+      "airports": [
+        "Slim River International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Slim River Branch)",
+        "Slim River Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Slim River"
+      ],
+      "touristSpots": [
+        "Historic Downtown Slim River",
+        "Slim River National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Slim River",
+        "Panoramic City Viewpoint - Slim River"
+      ]
+    },
+    "Sungai Bakap": {
+      "airports": [
+        "Sungai Bakap International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Bakap Branch)",
+        "Sungai Bakap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Bakap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Bakap",
+        "Sungai Bakap National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Bakap",
+        "Panoramic City Viewpoint - Sungai Bakap"
+      ]
+    },
+    "Sungai Besar": {
+      "airports": [
+        "Sungai Besar International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Besar Branch)",
+        "Sungai Besar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Besar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Besar",
+        "Sungai Besar National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Besar",
+        "Panoramic City Viewpoint - Sungai Besar"
+      ]
+    },
+    "Sungai Besi": {
+      "airports": [
+        "Sungai Besi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Besi Branch)",
+        "Sungai Besi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Besi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Besi",
+        "Sungai Besi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Besi",
+        "Panoramic City Viewpoint - Sungai Besi"
+      ]
+    },
+    "Sungai Buluh": {
+      "airports": [
+        "Sungai Buluh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Buluh Branch)",
+        "Sungai Buluh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Buluh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Buluh",
+        "Sungai Buluh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Buluh",
+        "Panoramic City Viewpoint - Sungai Buluh"
+      ]
+    },
+    "Sungai Pelek": {
+      "airports": [
+        "Sungai Pelek International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Pelek Branch)",
+        "Sungai Pelek Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Pelek"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Pelek",
+        "Sungai Pelek National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Pelek",
+        "Panoramic City Viewpoint - Sungai Pelek"
+      ]
+    },
+    "Sungai Petani": {
+      "airports": [
+        "Sungai Petani International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Petani Branch)",
+        "Sungai Petani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Petani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Petani",
+        "Sungai Petani National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Petani",
+        "Panoramic City Viewpoint - Sungai Petani"
+      ]
+    },
+    "Sungai Puyu": {
+      "airports": [
+        "Sungai Puyu International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Puyu Branch)",
+        "Sungai Puyu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Puyu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Puyu",
+        "Sungai Puyu National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Puyu",
+        "Panoramic City Viewpoint - Sungai Puyu"
+      ]
+    },
+    "Sungai Udang": {
+      "airports": [
+        "Sungai Udang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Sungai Udang Branch)",
+        "Sungai Udang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sungai Udang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sungai Udang",
+        "Sungai Udang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Sungai Udang",
+        "Panoramic City Viewpoint - Sungai Udang"
+      ]
+    },
+    "Taiping": {
+      "airports": [
+        "Taiping International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taiping Branch)",
+        "Taiping Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taiping"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taiping",
+        "Taiping National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taiping",
+        "Panoramic City Viewpoint - Taiping"
+      ]
+    },
+    "Taman Bukit Skudai": {
+      "airports": [
+        "Taman Bukit Skudai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Bukit Skudai Branch)",
+        "Taman Bukit Skudai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Bukit Skudai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Bukit Skudai",
+        "Taman Bukit Skudai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Bukit Skudai",
+        "Panoramic City Viewpoint - Taman Bukit Skudai"
+      ]
+    },
+    "Taman Desa": {
+      "airports": [
+        "Taman Desa International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Desa Branch)",
+        "Taman Desa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Desa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Desa",
+        "Taman Desa National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Desa",
+        "Panoramic City Viewpoint - Taman Desa"
+      ]
+    },
+    "Taman Kota Jaya": {
+      "airports": [
+        "Taman Kota Jaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Kota Jaya Branch)",
+        "Taman Kota Jaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Kota Jaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Kota Jaya",
+        "Taman Kota Jaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Kota Jaya",
+        "Panoramic City Viewpoint - Taman Kota Jaya"
+      ]
+    },
+    "Taman Megah Ria": {
+      "airports": [
+        "Taman Megah Ria International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Megah Ria Branch)",
+        "Taman Megah Ria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Megah Ria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Megah Ria",
+        "Taman Megah Ria National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Megah Ria",
+        "Panoramic City Viewpoint - Taman Megah Ria"
+      ]
+    },
+    "Taman Prai": {
+      "airports": [
+        "Taman Prai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Prai Branch)",
+        "Taman Prai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Prai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Prai",
+        "Taman Prai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Prai",
+        "Panoramic City Viewpoint - Taman Prai"
+      ]
+    },
+    "Taman Senai": {
+      "airports": [
+        "Taman Senai International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Senai Branch)",
+        "Taman Senai Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Senai"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Senai",
+        "Taman Senai National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Senai",
+        "Panoramic City Viewpoint - Taman Senai"
+      ]
+    },
+    "Taman Senawang Indah": {
+      "airports": [
+        "Taman Senawang Indah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Senawang Indah Branch)",
+        "Taman Senawang Indah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Senawang Indah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Senawang Indah",
+        "Taman Senawang Indah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Senawang Indah",
+        "Panoramic City Viewpoint - Taman Senawang Indah"
+      ]
+    },
+    "Taman Seremban Jaya": {
+      "airports": [
+        "Taman Seremban Jaya International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Seremban Jaya Branch)",
+        "Taman Seremban Jaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Seremban Jaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Seremban Jaya",
+        "Taman Seremban Jaya National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Seremban Jaya",
+        "Panoramic City Viewpoint - Taman Seremban Jaya"
+      ]
+    },
+    "Taman Sri Ampang": {
+      "airports": [
+        "Taman Sri Ampang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Taman Sri Ampang Branch)",
+        "Taman Sri Ampang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Taman Sri Ampang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Taman Sri Ampang",
+        "Taman Sri Ampang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Taman Sri Ampang",
+        "Panoramic City Viewpoint - Taman Sri Ampang"
+      ]
+    },
+    "Tambunan": {
+      "airports": [
+        "Tambunan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tambunan Branch)",
+        "Tambunan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tambunan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tambunan",
+        "Tambunan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tambunan",
+        "Panoramic City Viewpoint - Tambunan"
+      ]
+    },
+    "Tamparuli": {
+      "airports": [
+        "Tamparuli International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tamparuli Branch)",
+        "Tamparuli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tamparuli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tamparuli",
+        "Tamparuli National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tamparuli",
+        "Panoramic City Viewpoint - Tamparuli"
+      ]
+    },
+    "Tampin": {
+      "airports": [
+        "Tampin International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tampin Branch)",
+        "Tampin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tampin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tampin",
+        "Tampin National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tampin",
+        "Panoramic City Viewpoint - Tampin"
+      ]
+    },
+    "Tampoi": {
+      "airports": [
+        "Tampoi International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tampoi Branch)",
+        "Tampoi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tampoi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tampoi",
+        "Tampoi National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tampoi",
+        "Panoramic City Viewpoint - Tampoi"
+      ]
+    },
+    "Tanah Merah": {
+      "airports": [
+        "Tanah Merah International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanah Merah Branch)",
+        "Tanah Merah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanah Merah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanah Merah",
+        "Tanah Merah National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanah Merah",
+        "Panoramic City Viewpoint - Tanah Merah"
+      ]
+    },
+    "Tanah Merah New Village Site C": {
+      "airports": [
+        "Tanah Merah New Village Site C International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanah Merah New Village Site C Branch)",
+        "Tanah Merah New Village Site C Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanah Merah New Village Site C"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanah Merah New Village Site C",
+        "Tanah Merah New Village Site C National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanah Merah New Village Site C",
+        "Panoramic City Viewpoint - Tanah Merah New Village Site C"
+      ]
+    },
+    "Tangkak": {
+      "airports": [
+        "Tangkak International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tangkak Branch)",
+        "Tangkak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tangkak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tangkak",
+        "Tangkak National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tangkak",
+        "Panoramic City Viewpoint - Tangkak"
+      ]
+    },
+    "Tanjong": {
+      "airports": [
+        "Tanjong International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjong Branch)",
+        "Tanjong Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjong"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjong",
+        "Tanjong National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjong",
+        "Panoramic City Viewpoint - Tanjong"
+      ]
+    },
+    "Tanjong Karang": {
+      "airports": [
+        "Tanjong Karang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjong Karang Branch)",
+        "Tanjong Karang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjong Karang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjong Karang",
+        "Tanjong Karang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjong Karang",
+        "Panoramic City Viewpoint - Tanjong Karang"
+      ]
+    },
+    "Tanjong Malim": {
+      "airports": [
+        "Tanjong Malim International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjong Malim Branch)",
+        "Tanjong Malim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjong Malim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjong Malim",
+        "Tanjong Malim National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjong Malim",
+        "Panoramic City Viewpoint - Tanjong Malim"
+      ]
+    },
+    "Tanjung": {
+      "airports": [
+        "Tanjung International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjung Branch)",
+        "Tanjung Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjung"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjung",
+        "Tanjung National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjung",
+        "Panoramic City Viewpoint - Tanjung"
+      ]
+    },
+    "Tanjung Bunga": {
+      "airports": [
+        "Tanjung Bunga International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjung Bunga Branch)",
+        "Tanjung Bunga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjung Bunga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjung Bunga",
+        "Tanjung Bunga National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjung Bunga",
+        "Panoramic City Viewpoint - Tanjung Bunga"
+      ]
+    },
+    "Tanjung Sepat": {
+      "airports": [
+        "Tanjung Sepat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tanjung Sepat Branch)",
+        "Tanjung Sepat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanjung Sepat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanjung Sepat",
+        "Tanjung Sepat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tanjung Sepat",
+        "Panoramic City Viewpoint - Tanjung Sepat"
+      ]
+    },
+    "Tapah Road": {
+      "airports": [
+        "Tapah Road International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tapah Road Branch)",
+        "Tapah Road Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tapah Road"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tapah Road",
+        "Tapah Road National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tapah Road",
+        "Panoramic City Viewpoint - Tapah Road"
+      ]
+    },
+    "Tasek Glugor": {
+      "airports": [
+        "Tasek Glugor International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tasek Glugor Branch)",
+        "Tasek Glugor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tasek Glugor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tasek Glugor",
+        "Tasek Glugor National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tasek Glugor",
+        "Panoramic City Viewpoint - Tasek Glugor"
+      ]
+    },
+    "Tatau": {
+      "airports": [
+        "Tatau International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tatau Branch)",
+        "Tatau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tatau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tatau",
+        "Tatau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tatau",
+        "Panoramic City Viewpoint - Tatau"
+      ]
+    },
+    "Tawau": {
+      "airports": [
+        "Tawau Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tawau Branch)",
+        "Tawau Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tawau"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tawau",
+        "Tawau National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tawau",
+        "Panoramic City Viewpoint - Tawau"
+      ]
+    },
+    "Teluk Intan": {
+      "airports": [
+        "Teluk Intan International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Teluk Intan Branch)",
+        "Teluk Intan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teluk Intan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teluk Intan",
+        "Teluk Intan National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Teluk Intan",
+        "Panoramic City Viewpoint - Teluk Intan"
+      ]
+    },
+    "Teluk Panglima Garang": {
+      "airports": [
+        "Teluk Panglima Garang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Teluk Panglima Garang Branch)",
+        "Teluk Panglima Garang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teluk Panglima Garang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teluk Panglima Garang",
+        "Teluk Panglima Garang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Teluk Panglima Garang",
+        "Panoramic City Viewpoint - Teluk Panglima Garang"
+      ]
+    },
+    "Temerluh": {
+      "airports": [
+        "Temerluh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Temerluh Branch)",
+        "Temerluh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temerluh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temerluh",
+        "Temerluh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Temerluh",
+        "Panoramic City Viewpoint - Temerluh"
+      ]
+    },
+    "Temoh": {
+      "airports": [
+        "Temoh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Temoh Branch)",
+        "Temoh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temoh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temoh",
+        "Temoh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Temoh",
+        "Panoramic City Viewpoint - Temoh"
+      ]
+    },
+    "Teriang": {
+      "airports": [
+        "Teriang International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Teriang Branch)",
+        "Teriang Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teriang"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teriang",
+        "Teriang National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Teriang",
+        "Panoramic City Viewpoint - Teriang"
+      ]
+    },
+    "Teronoh": {
+      "airports": [
+        "Teronoh International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Teronoh Branch)",
+        "Teronoh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Teronoh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Teronoh",
+        "Teronoh National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Teronoh",
+        "Panoramic City Viewpoint - Teronoh"
+      ]
+    },
+    "Tumpat": {
+      "airports": [
+        "Tumpat International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Tumpat Branch)",
+        "Tumpat Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tumpat"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tumpat",
+        "Tumpat National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Tumpat",
+        "Panoramic City Viewpoint - Tumpat"
+      ]
+    },
+    "Ulu Tiram": {
+      "airports": [
+        "Ulu Tiram International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Ulu Tiram Branch)",
+        "Ulu Tiram Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulu Tiram"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulu Tiram",
+        "Ulu Tiram National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Ulu Tiram",
+        "Panoramic City Viewpoint - Ulu Tiram"
+      ]
+    },
+    "Victoria": {
+      "airports": [
+        "Victoria International Airport"
+      ],
+      "borders": [
+        "Malaysia Outbound Terminal (Victoria Branch)",
+        "Victoria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Victoria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Victoria",
+        "Victoria National Museum & Arts",
+        "Malaysia Cultural Heritage Center in Victoria",
+        "Panoramic City Viewpoint - Victoria"
+      ]
+    }
+  }
+}

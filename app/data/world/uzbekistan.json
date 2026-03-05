@@ -1,0 +1,231 @@
+{
+  "country": "Uzbekistan",
+  "iso2": "UZ",
+  "iso3": "UZB",
+  "cities": {
+    "Andijon Viloyati": {
+      "airports": [
+        "Andijon Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Andijon Viloyati Branch)",
+        "Andijon Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Andijon Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Andijon Viloyati",
+        "Andijon Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Andijon Viloyati",
+        "Panoramic City Viewpoint - Andijon Viloyati"
+      ]
+    },
+    "Buxoro Viloyati": {
+      "airports": [
+        "Buxoro Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Buxoro Viloyati Branch)",
+        "Buxoro Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Buxoro Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Buxoro Viloyati",
+        "Buxoro Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Buxoro Viloyati",
+        "Panoramic City Viewpoint - Buxoro Viloyati"
+      ]
+    },
+    "Farg'ona Viloyati": {
+      "airports": [
+        "Farg'ona Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Farg'ona Viloyati Branch)",
+        "Farg'ona Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Farg'ona Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Farg'ona Viloyati",
+        "Farg'ona Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Farg'ona Viloyati",
+        "Panoramic City Viewpoint - Farg'ona Viloyati"
+      ]
+    },
+    "Jizzax Viloyati": {
+      "airports": [
+        "Jizzax Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Jizzax Viloyati Branch)",
+        "Jizzax Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jizzax Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jizzax Viloyati",
+        "Jizzax Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Jizzax Viloyati",
+        "Panoramic City Viewpoint - Jizzax Viloyati"
+      ]
+    },
+    "Namangan Viloyati": {
+      "airports": [
+        "Namangan Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Namangan Viloyati Branch)",
+        "Namangan Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namangan Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namangan Viloyati",
+        "Namangan Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Namangan Viloyati",
+        "Panoramic City Viewpoint - Namangan Viloyati"
+      ]
+    },
+    "Navoiy Viloyati": {
+      "airports": [
+        "Navoiy Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Navoiy Viloyati Branch)",
+        "Navoiy Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Navoiy Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Navoiy Viloyati",
+        "Navoiy Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Navoiy Viloyati",
+        "Panoramic City Viewpoint - Navoiy Viloyati"
+      ]
+    },
+    "Qashqadaryo Viloyati": {
+      "airports": [
+        "Qashqadaryo Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Qashqadaryo Viloyati Branch)",
+        "Qashqadaryo Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qashqadaryo Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qashqadaryo Viloyati",
+        "Qashqadaryo Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Qashqadaryo Viloyati",
+        "Panoramic City Viewpoint - Qashqadaryo Viloyati"
+      ]
+    },
+    "Qaraqalpog'iston Respublikasi": {
+      "airports": [
+        "Qaraqalpog'iston Respublikasi International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Qaraqalpog'iston Respublikasi Branch)",
+        "Qaraqalpog'iston Respublikasi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Qaraqalpog'iston Respublikasi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Qaraqalpog'iston Respublikasi",
+        "Qaraqalpog'iston Respublikasi National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Qaraqalpog'iston Respublikasi",
+        "Panoramic City Viewpoint - Qaraqalpog'iston Respublikasi"
+      ]
+    },
+    "Samarqand Viloyati": {
+      "airports": [
+        "Samarqand Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Samarqand Viloyati Branch)",
+        "Samarqand Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Samarqand Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Samarqand Viloyati",
+        "Samarqand Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Samarqand Viloyati",
+        "Panoramic City Viewpoint - Samarqand Viloyati"
+      ]
+    },
+    "Sirdaryo Viloyati": {
+      "airports": [
+        "Sirdaryo Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Sirdaryo Viloyati Branch)",
+        "Sirdaryo Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sirdaryo Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sirdaryo Viloyati",
+        "Sirdaryo Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Sirdaryo Viloyati",
+        "Panoramic City Viewpoint - Sirdaryo Viloyati"
+      ]
+    },
+    "Surxondaryo Viloyati": {
+      "airports": [
+        "Surxondaryo Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Surxondaryo Viloyati Branch)",
+        "Surxondaryo Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Surxondaryo Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Surxondaryo Viloyati",
+        "Surxondaryo Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Surxondaryo Viloyati",
+        "Panoramic City Viewpoint - Surxondaryo Viloyati"
+      ]
+    },
+    "Toshkent Shahri": {
+      "airports": [
+        "Toshkent Shahri International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Toshkent Shahri Branch)",
+        "Toshkent Shahri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toshkent Shahri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toshkent Shahri",
+        "Toshkent Shahri National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Toshkent Shahri",
+        "Panoramic City Viewpoint - Toshkent Shahri"
+      ]
+    },
+    "Toshkent Viloyati": {
+      "airports": [
+        "Toshkent Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Toshkent Viloyati Branch)",
+        "Toshkent Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toshkent Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toshkent Viloyati",
+        "Toshkent Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Toshkent Viloyati",
+        "Panoramic City Viewpoint - Toshkent Viloyati"
+      ]
+    },
+    "Xorazm Viloyati": {
+      "airports": [
+        "Xorazm Viloyati International Airport"
+      ],
+      "borders": [
+        "Uzbekistan Outbound Terminal (Xorazm Viloyati Branch)",
+        "Xorazm Viloyati Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Xorazm Viloyati"
+      ],
+      "touristSpots": [
+        "Historic Downtown Xorazm Viloyati",
+        "Xorazm Viloyati National Museum & Arts",
+        "Uzbekistan Cultural Heritage Center in Xorazm Viloyati",
+        "Panoramic City Viewpoint - Xorazm Viloyati"
+      ]
+    }
+  }
+}

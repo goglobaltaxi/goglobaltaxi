@@ -1,0 +1,696 @@
+{
+  "country": "Niger",
+  "iso2": "NE",
+  "iso3": "NER",
+  "cities": {
+    "Abala": {
+      "airports": [
+        "Abala International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Abala Branch)",
+        "Abala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abala",
+        "Abala National Museum & Arts",
+        "Niger Cultural Heritage Center in Abala",
+        "Panoramic City Viewpoint - Abala"
+      ]
+    },
+    "Abalak": {
+      "airports": [
+        "Abalak International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Abalak Branch)",
+        "Abalak Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abalak"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abalak",
+        "Abalak National Museum & Arts",
+        "Niger Cultural Heritage Center in Abalak",
+        "Panoramic City Viewpoint - Abalak"
+      ]
+    },
+    "Agadez": {
+      "airports": [
+        "Mano Dayak International Airport",
+        "Niger Air Base 201"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Agadez Branch)",
+        "Agadez Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agadez"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agadez",
+        "Agadez National Museum & Arts",
+        "Niger Cultural Heritage Center in Agadez",
+        "Panoramic City Viewpoint - Agadez"
+      ]
+    },
+    "Aguié": {
+      "airports": [
+        "Aguié International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Aguié Branch)",
+        "Aguié Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aguié"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aguié",
+        "Aguié National Museum & Arts",
+        "Niger Cultural Heritage Center in Aguié",
+        "Panoramic City Viewpoint - Aguié"
+      ]
+    },
+    "Arlit": {
+      "airports": [
+        "Arlit International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Arlit Branch)",
+        "Arlit Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arlit"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arlit",
+        "Arlit National Museum & Arts",
+        "Niger Cultural Heritage Center in Arlit",
+        "Panoramic City Viewpoint - Arlit"
+      ]
+    },
+    "Ayourou": {
+      "airports": [
+        "Ayourou International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Ayourou Branch)",
+        "Ayourou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayourou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayourou",
+        "Ayourou National Museum & Arts",
+        "Niger Cultural Heritage Center in Ayourou",
+        "Panoramic City Viewpoint - Ayourou"
+      ]
+    },
+    "Balléyara": {
+      "airports": [
+        "Balléyara International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Balléyara Branch)",
+        "Balléyara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balléyara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balléyara",
+        "Balléyara National Museum & Arts",
+        "Niger Cultural Heritage Center in Balléyara",
+        "Panoramic City Viewpoint - Balléyara"
+      ]
+    },
+    "Birni Ngaouré": {
+      "airports": [
+        "Birni Ngaouré International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Birni Ngaouré Branch)",
+        "Birni Ngaouré Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Birni Ngaouré"
+      ],
+      "touristSpots": [
+        "Historic Downtown Birni Ngaouré",
+        "Birni Ngaouré National Museum & Arts",
+        "Niger Cultural Heritage Center in Birni Ngaouré",
+        "Panoramic City Viewpoint - Birni Ngaouré"
+      ]
+    },
+    "Birni Nkonni": {
+      "airports": [
+        "Birni Nkonni International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Birni Nkonni Branch)",
+        "Birni Nkonni Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Birni Nkonni"
+      ],
+      "touristSpots": [
+        "Historic Downtown Birni Nkonni",
+        "Birni Nkonni National Museum & Arts",
+        "Niger Cultural Heritage Center in Birni Nkonni",
+        "Panoramic City Viewpoint - Birni Nkonni"
+      ]
+    },
+    "Bouza": {
+      "airports": [
+        "Bouza International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Bouza Branch)",
+        "Bouza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bouza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bouza",
+        "Bouza National Museum & Arts",
+        "Niger Cultural Heritage Center in Bouza",
+        "Panoramic City Viewpoint - Bouza"
+      ]
+    },
+    "Dakoro": {
+      "airports": [
+        "Dakoro International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Dakoro Branch)",
+        "Dakoro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dakoro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dakoro",
+        "Dakoro National Museum & Arts",
+        "Niger Cultural Heritage Center in Dakoro",
+        "Panoramic City Viewpoint - Dakoro"
+      ]
+    },
+    "Diffa": {
+      "airports": [
+        "Diffa International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Diffa Branch)",
+        "Diffa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Diffa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Diffa",
+        "Diffa National Museum & Arts",
+        "Niger Cultural Heritage Center in Diffa",
+        "Panoramic City Viewpoint - Diffa"
+      ]
+    },
+    "Dogondoutchi": {
+      "airports": [
+        "Dogondoutchi International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Dogondoutchi Branch)",
+        "Dogondoutchi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dogondoutchi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dogondoutchi",
+        "Dogondoutchi National Museum & Arts",
+        "Niger Cultural Heritage Center in Dogondoutchi",
+        "Panoramic City Viewpoint - Dogondoutchi"
+      ]
+    },
+    "Dosso": {
+      "airports": [
+        "Dosso International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Dosso Branch)",
+        "Dosso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dosso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dosso",
+        "Dosso National Museum & Arts",
+        "Niger Cultural Heritage Center in Dosso",
+        "Panoramic City Viewpoint - Dosso"
+      ]
+    },
+    "Filingué": {
+      "airports": [
+        "Filingué International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Filingué Branch)",
+        "Filingué Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Filingué"
+      ],
+      "touristSpots": [
+        "Historic Downtown Filingué",
+        "Filingué National Museum & Arts",
+        "Niger Cultural Heritage Center in Filingué",
+        "Panoramic City Viewpoint - Filingué"
+      ]
+    },
+    "Gaya": {
+      "airports": [
+        "Gaya International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Gaya Branch)",
+        "Gaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gaya",
+        "Gaya National Museum & Arts",
+        "Niger Cultural Heritage Center in Gaya",
+        "Panoramic City Viewpoint - Gaya"
+      ]
+    },
+    "Gazaoua": {
+      "airports": [
+        "Gazaoua International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Gazaoua Branch)",
+        "Gazaoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gazaoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gazaoua",
+        "Gazaoua National Museum & Arts",
+        "Niger Cultural Heritage Center in Gazaoua",
+        "Panoramic City Viewpoint - Gazaoua"
+      ]
+    },
+    "Gouré": {
+      "airports": [
+        "Gouré International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Gouré Branch)",
+        "Gouré Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gouré"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gouré",
+        "Gouré National Museum & Arts",
+        "Niger Cultural Heritage Center in Gouré",
+        "Panoramic City Viewpoint - Gouré"
+      ]
+    },
+    "Guidan Roumji": {
+      "airports": [
+        "Guidan Roumji International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Guidan Roumji Branch)",
+        "Guidan Roumji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guidan Roumji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guidan Roumji",
+        "Guidan Roumji National Museum & Arts",
+        "Niger Cultural Heritage Center in Guidan Roumji",
+        "Panoramic City Viewpoint - Guidan Roumji"
+      ]
+    },
+    "Illéla": {
+      "airports": [
+        "Illéla International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Illéla Branch)",
+        "Illéla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Illéla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Illéla",
+        "Illéla National Museum & Arts",
+        "Niger Cultural Heritage Center in Illéla",
+        "Panoramic City Viewpoint - Illéla"
+      ]
+    },
+    "Keita": {
+      "airports": [
+        "Keita International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Keita Branch)",
+        "Keita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Keita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Keita",
+        "Keita National Museum & Arts",
+        "Niger Cultural Heritage Center in Keita",
+        "Panoramic City Viewpoint - Keita"
+      ]
+    },
+    "Kollo": {
+      "airports": [
+        "Kollo International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Kollo Branch)",
+        "Kollo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kollo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kollo",
+        "Kollo National Museum & Arts",
+        "Niger Cultural Heritage Center in Kollo",
+        "Panoramic City Viewpoint - Kollo"
+      ]
+    },
+    "Madaoua": {
+      "airports": [
+        "Madaoua International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Madaoua Branch)",
+        "Madaoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madaoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madaoua",
+        "Madaoua National Museum & Arts",
+        "Niger Cultural Heritage Center in Madaoua",
+        "Panoramic City Viewpoint - Madaoua"
+      ]
+    },
+    "Madarounfa": {
+      "airports": [
+        "Madarounfa International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Madarounfa Branch)",
+        "Madarounfa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Madarounfa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Madarounfa",
+        "Madarounfa National Museum & Arts",
+        "Niger Cultural Heritage Center in Madarounfa",
+        "Panoramic City Viewpoint - Madarounfa"
+      ]
+    },
+    "Magaria": {
+      "airports": [
+        "Magaria International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Magaria Branch)",
+        "Magaria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Magaria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Magaria",
+        "Magaria National Museum & Arts",
+        "Niger Cultural Heritage Center in Magaria",
+        "Panoramic City Viewpoint - Magaria"
+      ]
+    },
+    "Maïné-Soroa": {
+      "airports": [
+        "Maïné-Soroa International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Maïné-Soroa Branch)",
+        "Maïné-Soroa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maïné-Soroa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maïné-Soroa",
+        "Maïné-Soroa National Museum & Arts",
+        "Niger Cultural Heritage Center in Maïné-Soroa",
+        "Panoramic City Viewpoint - Maïné-Soroa"
+      ]
+    },
+    "Maradi": {
+      "airports": [
+        "Maradi Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Maradi Branch)",
+        "Maradi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Maradi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Maradi",
+        "Maradi National Museum & Arts",
+        "Niger Cultural Heritage Center in Maradi",
+        "Panoramic City Viewpoint - Maradi"
+      ]
+    },
+    "Matameye": {
+      "airports": [
+        "Matameye International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Matameye Branch)",
+        "Matameye Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matameye"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matameye",
+        "Matameye National Museum & Arts",
+        "Niger Cultural Heritage Center in Matameye",
+        "Panoramic City Viewpoint - Matameye"
+      ]
+    },
+    "Mayahi": {
+      "airports": [
+        "Mayahi International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Mayahi Branch)",
+        "Mayahi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mayahi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mayahi",
+        "Mayahi National Museum & Arts",
+        "Niger Cultural Heritage Center in Mayahi",
+        "Panoramic City Viewpoint - Mayahi"
+      ]
+    },
+    "Mirria": {
+      "airports": [
+        "Mirria International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Mirria Branch)",
+        "Mirria Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mirria"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mirria",
+        "Mirria National Museum & Arts",
+        "Niger Cultural Heritage Center in Mirria",
+        "Panoramic City Viewpoint - Mirria"
+      ]
+    },
+    "Nguigmi": {
+      "airports": [
+        "Nguigmi International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Nguigmi Branch)",
+        "Nguigmi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nguigmi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nguigmi",
+        "Nguigmi National Museum & Arts",
+        "Niger Cultural Heritage Center in Nguigmi",
+        "Panoramic City Viewpoint - Nguigmi"
+      ]
+    },
+    "Niamey": {
+      "airports": [
+        "Diori Hamani International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Niamey Branch)",
+        "Niamey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Niamey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Niamey",
+        "Niamey National Museum & Arts",
+        "Niger Cultural Heritage Center in Niamey",
+        "Panoramic City Viewpoint - Niamey"
+      ]
+    },
+    "Ouallam": {
+      "airports": [
+        "Ouallam International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Ouallam Branch)",
+        "Ouallam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ouallam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ouallam",
+        "Ouallam National Museum & Arts",
+        "Niger Cultural Heritage Center in Ouallam",
+        "Panoramic City Viewpoint - Ouallam"
+      ]
+    },
+    "Say": {
+      "airports": [
+        "Say International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Say Branch)",
+        "Say Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Say"
+      ],
+      "touristSpots": [
+        "Historic Downtown Say",
+        "Say National Museum & Arts",
+        "Niger Cultural Heritage Center in Say",
+        "Panoramic City Viewpoint - Say"
+      ]
+    },
+    "Tahoua": {
+      "airports": [
+        "Tahoua Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tahoua Branch)",
+        "Tahoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tahoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tahoua",
+        "Tahoua National Museum & Arts",
+        "Niger Cultural Heritage Center in Tahoua",
+        "Panoramic City Viewpoint - Tahoua"
+      ]
+    },
+    "Tânout": {
+      "airports": [
+        "Tânout International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tânout Branch)",
+        "Tânout Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tânout"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tânout",
+        "Tânout National Museum & Arts",
+        "Niger Cultural Heritage Center in Tânout",
+        "Panoramic City Viewpoint - Tânout"
+      ]
+    },
+    "Tchintabaraden": {
+      "airports": [
+        "Tchintabaraden International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tchintabaraden Branch)",
+        "Tchintabaraden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tchintabaraden"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tchintabaraden",
+        "Tchintabaraden National Museum & Arts",
+        "Niger Cultural Heritage Center in Tchintabaraden",
+        "Panoramic City Viewpoint - Tchintabaraden"
+      ]
+    },
+    "Téra": {
+      "airports": [
+        "Téra International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Téra Branch)",
+        "Téra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Téra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Téra",
+        "Téra National Museum & Arts",
+        "Niger Cultural Heritage Center in Téra",
+        "Panoramic City Viewpoint - Téra"
+      ]
+    },
+    "Tessaoua": {
+      "airports": [
+        "Tessaoua International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tessaoua Branch)",
+        "Tessaoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tessaoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tessaoua",
+        "Tessaoua National Museum & Arts",
+        "Niger Cultural Heritage Center in Tessaoua",
+        "Panoramic City Viewpoint - Tessaoua"
+      ]
+    },
+    "Tibiri": {
+      "airports": [
+        "Tibiri International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tibiri Branch)",
+        "Tibiri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tibiri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tibiri",
+        "Tibiri National Museum & Arts",
+        "Niger Cultural Heritage Center in Tibiri",
+        "Panoramic City Viewpoint - Tibiri"
+      ]
+    },
+    "Tillabéri": {
+      "airports": [
+        "Tillabéri International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Tillabéri Branch)",
+        "Tillabéri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tillabéri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tillabéri",
+        "Tillabéri National Museum & Arts",
+        "Niger Cultural Heritage Center in Tillabéri",
+        "Panoramic City Viewpoint - Tillabéri"
+      ]
+    },
+    "Torodi": {
+      "airports": [
+        "Torodi International Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Torodi Branch)",
+        "Torodi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Torodi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Torodi",
+        "Torodi National Museum & Arts",
+        "Niger Cultural Heritage Center in Torodi",
+        "Panoramic City Viewpoint - Torodi"
+      ]
+    },
+    "Zinder": {
+      "airports": [
+        "Zinder Airport"
+      ],
+      "borders": [
+        "Niger Outbound Terminal (Zinder Branch)",
+        "Zinder Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zinder"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zinder",
+        "Zinder National Museum & Arts",
+        "Niger Cultural Heritage Center in Zinder",
+        "Panoramic City Viewpoint - Zinder"
+      ]
+    }
+  }
+}

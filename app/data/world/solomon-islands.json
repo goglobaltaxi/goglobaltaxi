@@ -1,0 +1,167 @@
+{
+  "country": "Solomon Islands",
+  "iso2": "SB",
+  "iso3": "SLB",
+  "cities": {
+    "Central": {
+      "airports": [
+        "Central International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Central Branch)",
+        "Central Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Central"
+      ],
+      "touristSpots": [
+        "Historic Downtown Central",
+        "Central National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Central",
+        "Panoramic City Viewpoint - Central"
+      ]
+    },
+    "Choiseul": {
+      "airports": [
+        "Choiseul International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Choiseul Branch)",
+        "Choiseul Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Choiseul"
+      ],
+      "touristSpots": [
+        "Historic Downtown Choiseul",
+        "Choiseul National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Choiseul",
+        "Panoramic City Viewpoint - Choiseul"
+      ]
+    },
+    "Guadalcanal": {
+      "airports": [
+        "Guadalcanal International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Guadalcanal Branch)",
+        "Guadalcanal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guadalcanal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guadalcanal",
+        "Guadalcanal National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Guadalcanal",
+        "Panoramic City Viewpoint - Guadalcanal"
+      ]
+    },
+    "Honiara": {
+      "airports": [
+        "Honiara International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Honiara Branch)",
+        "Honiara Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Honiara"
+      ],
+      "touristSpots": [
+        "Historic Downtown Honiara",
+        "Honiara National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Honiara",
+        "Panoramic City Viewpoint - Honiara"
+      ]
+    },
+    "Isabel": {
+      "airports": [
+        "Isabel International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Isabel Branch)",
+        "Isabel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Isabel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Isabel",
+        "Isabel National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Isabel",
+        "Panoramic City Viewpoint - Isabel"
+      ]
+    },
+    "Makira": {
+      "airports": [
+        "Makira International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Makira Branch)",
+        "Makira Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Makira"
+      ],
+      "touristSpots": [
+        "Historic Downtown Makira",
+        "Makira National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Makira",
+        "Panoramic City Viewpoint - Makira"
+      ]
+    },
+    "Malaita": {
+      "airports": [
+        "Malaita International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Malaita Branch)",
+        "Malaita Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malaita"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malaita",
+        "Malaita National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Malaita",
+        "Panoramic City Viewpoint - Malaita"
+      ]
+    },
+    "Rennell and Bellona": {
+      "airports": [
+        "Rennell and Bellona International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Rennell and Bellona Branch)",
+        "Rennell and Bellona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rennell and Bellona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rennell and Bellona",
+        "Rennell and Bellona National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Rennell and Bellona",
+        "Panoramic City Viewpoint - Rennell and Bellona"
+      ]
+    },
+    "Temotu": {
+      "airports": [
+        "Temotu International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Temotu Branch)",
+        "Temotu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Temotu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Temotu",
+        "Temotu National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Temotu",
+        "Panoramic City Viewpoint - Temotu"
+      ]
+    },
+    "Western": {
+      "airports": [
+        "Western International Airport"
+      ],
+      "borders": [
+        "Solomon Islands Outbound Terminal (Western Branch)",
+        "Western Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Western"
+      ],
+      "touristSpots": [
+        "Historic Downtown Western",
+        "Western National Museum & Arts",
+        "Solomon Islands Cultural Heritage Center in Western",
+        "Panoramic City Viewpoint - Western"
+      ]
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "country": "Barbados",
+  "iso2": "BB",
+  "iso3": "BRB",
+  "cities": {
+    "Atlantic Shores": {
+      "airports": [
+        "Atlantic Shores International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Atlantic Shores Branch)",
+        "Atlantic Shores Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Atlantic Shores"
+      ],
+      "touristSpots": [
+        "Historic Downtown Atlantic Shores",
+        "Atlantic Shores National Museum & Arts",
+        "Barbados Cultural Heritage Center in Atlantic Shores",
+        "Panoramic City Viewpoint - Atlantic Shores"
+      ]
+    },
+    "Bagatelle": {
+      "airports": [
+        "Bagatelle International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Bagatelle Branch)",
+        "Bagatelle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bagatelle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bagatelle",
+        "Bagatelle National Museum & Arts",
+        "Barbados Cultural Heritage Center in Bagatelle",
+        "Panoramic City Viewpoint - Bagatelle"
+      ]
+    },
+    "Bloomsbury": {
+      "airports": [
+        "Bloomsbury International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Bloomsbury Branch)",
+        "Bloomsbury Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bloomsbury"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bloomsbury",
+        "Bloomsbury National Museum & Arts",
+        "Barbados Cultural Heritage Center in Bloomsbury",
+        "Panoramic City Viewpoint - Bloomsbury"
+      ]
+    },
+    "Bridgetown": {
+      "airports": [
+        "Grantley Adams International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Bridgetown Branch)",
+        "Bridgetown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bridgetown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bridgetown",
+        "Bridgetown National Museum & Arts",
+        "Barbados Cultural Heritage Center in Bridgetown",
+        "Panoramic City Viewpoint - Bridgetown"
+      ]
+    },
+    "Bruce Vale": {
+      "airports": [
+        "Bruce Vale International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Bruce Vale Branch)",
+        "Bruce Vale Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bruce Vale"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bruce Vale",
+        "Bruce Vale National Museum & Arts",
+        "Barbados Cultural Heritage Center in Bruce Vale",
+        "Panoramic City Viewpoint - Bruce Vale"
+      ]
+    },
+    "Cave Hill": {
+      "airports": [
+        "Cave Hill International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Cave Hill Branch)",
+        "Cave Hill Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cave Hill"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cave Hill",
+        "Cave Hill National Museum & Arts",
+        "Barbados Cultural Heritage Center in Cave Hill",
+        "Panoramic City Viewpoint - Cave Hill"
+      ]
+    },
+    "Clapham": {
+      "airports": [
+        "Clapham International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Clapham Branch)",
+        "Clapham Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Clapham"
+      ],
+      "touristSpots": [
+        "Historic Downtown Clapham",
+        "Clapham National Museum & Arts",
+        "Barbados Cultural Heritage Center in Clapham",
+        "Panoramic City Viewpoint - Clapham"
+      ]
+    },
+    "Hastings": {
+      "airports": [
+        "Hastings International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Hastings Branch)",
+        "Hastings Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hastings"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hastings",
+        "Hastings National Museum & Arts",
+        "Barbados Cultural Heritage Center in Hastings",
+        "Panoramic City Viewpoint - Hastings"
+      ]
+    },
+    "Holetown": {
+      "airports": [
+        "Holetown International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Holetown Branch)",
+        "Holetown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holetown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holetown",
+        "Holetown National Museum & Arts",
+        "Barbados Cultural Heritage Center in Holetown",
+        "Panoramic City Viewpoint - Holetown"
+      ]
+    },
+    "Husbands": {
+      "airports": [
+        "Husbands International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Husbands Branch)",
+        "Husbands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Husbands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Husbands",
+        "Husbands National Museum & Arts",
+        "Barbados Cultural Heritage Center in Husbands",
+        "Panoramic City Viewpoint - Husbands"
+      ]
+    },
+    "Jackmans": {
+      "airports": [
+        "Jackmans International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Jackmans Branch)",
+        "Jackmans Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jackmans"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jackmans",
+        "Jackmans National Museum & Arts",
+        "Barbados Cultural Heritage Center in Jackmans",
+        "Panoramic City Viewpoint - Jackmans"
+      ]
+    },
+    "Oistins": {
+      "airports": [
+        "Oistins International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Oistins Branch)",
+        "Oistins Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oistins"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oistins",
+        "Oistins National Museum & Arts",
+        "Barbados Cultural Heritage Center in Oistins",
+        "Panoramic City Viewpoint - Oistins"
+      ]
+    },
+    "Pine Housing Estate": {
+      "airports": [
+        "Pine Housing Estate International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Pine Housing Estate Branch)",
+        "Pine Housing Estate Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pine Housing Estate"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pine Housing Estate",
+        "Pine Housing Estate National Museum & Arts",
+        "Barbados Cultural Heritage Center in Pine Housing Estate",
+        "Panoramic City Viewpoint - Pine Housing Estate"
+      ]
+    },
+    "Porters": {
+      "airports": [
+        "Porters International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Porters Branch)",
+        "Porters Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Porters"
+      ],
+      "touristSpots": [
+        "Historic Downtown Porters",
+        "Porters National Museum & Arts",
+        "Barbados Cultural Heritage Center in Porters",
+        "Panoramic City Viewpoint - Porters"
+      ]
+    },
+    "Rendezvous": {
+      "airports": [
+        "Rendezvous International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Rendezvous Branch)",
+        "Rendezvous Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rendezvous"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rendezvous",
+        "Rendezvous National Museum & Arts",
+        "Barbados Cultural Heritage Center in Rendezvous",
+        "Panoramic City Viewpoint - Rendezvous"
+      ]
+    },
+    "Rockley": {
+      "airports": [
+        "Rockley International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Rockley Branch)",
+        "Rockley Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rockley"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rockley",
+        "Rockley National Museum & Arts",
+        "Barbados Cultural Heritage Center in Rockley",
+        "Panoramic City Viewpoint - Rockley"
+      ]
+    },
+    "The Garden": {
+      "airports": [
+        "The Garden International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (The Garden Branch)",
+        "The Garden Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from The Garden"
+      ],
+      "touristSpots": [
+        "Historic Downtown The Garden",
+        "The Garden National Museum & Arts",
+        "Barbados Cultural Heritage Center in The Garden",
+        "Panoramic City Viewpoint - The Garden"
+      ]
+    },
+    "Wanstead": {
+      "airports": [
+        "Wanstead International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Wanstead Branch)",
+        "Wanstead Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wanstead"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wanstead",
+        "Wanstead National Museum & Arts",
+        "Barbados Cultural Heritage Center in Wanstead",
+        "Panoramic City Viewpoint - Wanstead"
+      ]
+    },
+    "Warners": {
+      "airports": [
+        "Warners International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Warners Branch)",
+        "Warners Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Warners"
+      ],
+      "touristSpots": [
+        "Historic Downtown Warners",
+        "Warners National Museum & Arts",
+        "Barbados Cultural Heritage Center in Warners",
+        "Panoramic City Viewpoint - Warners"
+      ]
+    },
+    "Warrens": {
+      "airports": [
+        "Warrens International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Warrens Branch)",
+        "Warrens Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Warrens"
+      ],
+      "touristSpots": [
+        "Historic Downtown Warrens",
+        "Warrens National Museum & Arts",
+        "Barbados Cultural Heritage Center in Warrens",
+        "Panoramic City Viewpoint - Warrens"
+      ]
+    },
+    "White Hill": {
+      "airports": [
+        "White Hill International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (White Hill Branch)",
+        "White Hill Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from White Hill"
+      ],
+      "touristSpots": [
+        "Historic Downtown White Hill",
+        "White Hill National Museum & Arts",
+        "Barbados Cultural Heritage Center in White Hill",
+        "Panoramic City Viewpoint - White Hill"
+      ]
+    },
+    "Wildey": {
+      "airports": [
+        "Wildey International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Wildey Branch)",
+        "Wildey Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wildey"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wildey",
+        "Wildey National Museum & Arts",
+        "Barbados Cultural Heritage Center in Wildey",
+        "Panoramic City Viewpoint - Wildey"
+      ]
+    },
+    "Worthing": {
+      "airports": [
+        "Worthing International Airport"
+      ],
+      "borders": [
+        "Barbados Outbound Terminal (Worthing Branch)",
+        "Worthing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Worthing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Worthing",
+        "Worthing National Museum & Arts",
+        "Barbados Cultural Heritage Center in Worthing",
+        "Panoramic City Viewpoint - Worthing"
+      ]
+    }
+  }
+}

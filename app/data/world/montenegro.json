@@ -1,0 +1,167 @@
+{
+  "country": "Montenegro",
+  "iso2": "ME",
+  "iso3": "MNE",
+  "cities": {
+    "Budva": {
+      "airports": [
+        "Budva International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Budva Branch)",
+        "Budva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Budva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Budva",
+        "Budva National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Budva",
+        "Panoramic City Viewpoint - Budva"
+      ]
+    },
+    "Crna Gora": {
+      "airports": [
+        "Crna Gora International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Crna Gora Branch)",
+        "Crna Gora Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Crna Gora"
+      ],
+      "touristSpots": [
+        "Historic Downtown Crna Gora",
+        "Crna Gora National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Crna Gora",
+        "Panoramic City Viewpoint - Crna Gora"
+      ]
+    },
+    "Herceg Novi": {
+      "airports": [
+        "Herceg Novi International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Herceg Novi Branch)",
+        "Herceg Novi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Herceg Novi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Herceg Novi",
+        "Herceg Novi National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Herceg Novi",
+        "Panoramic City Viewpoint - Herceg Novi"
+      ]
+    },
+    "Igalo": {
+      "airports": [
+        "Igalo International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Igalo Branch)",
+        "Igalo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Igalo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Igalo",
+        "Igalo National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Igalo",
+        "Panoramic City Viewpoint - Igalo"
+      ]
+    },
+    "Kotor": {
+      "airports": [
+        "Kotor International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Kotor Branch)",
+        "Kotor Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kotor"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kotor",
+        "Kotor National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Kotor",
+        "Panoramic City Viewpoint - Kotor"
+      ]
+    },
+    "Niksic": {
+      "airports": [
+        "Niksic International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Niksic Branch)",
+        "Niksic Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Niksic"
+      ],
+      "touristSpots": [
+        "Historic Downtown Niksic",
+        "Niksic National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Niksic",
+        "Panoramic City Viewpoint - Niksic"
+      ]
+    },
+    "Pljevlja": {
+      "airports": [
+        "Pljevlja International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Pljevlja Branch)",
+        "Pljevlja Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pljevlja"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pljevlja",
+        "Pljevlja National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Pljevlja",
+        "Panoramic City Viewpoint - Pljevlja"
+      ]
+    },
+    "Podgorica": {
+      "airports": [
+        "Podgorica Airport / Podgorica Golubovci Airbase"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Podgorica Branch)",
+        "Podgorica Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Podgorica"
+      ],
+      "touristSpots": [
+        "Historic Downtown Podgorica",
+        "Podgorica National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Podgorica",
+        "Panoramic City Viewpoint - Podgorica"
+      ]
+    },
+    "Stari Bar": {
+      "airports": [
+        "Stari Bar International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Stari Bar Branch)",
+        "Stari Bar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Stari Bar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Stari Bar",
+        "Stari Bar National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Stari Bar",
+        "Panoramic City Viewpoint - Stari Bar"
+      ]
+    },
+    "Ulcinj": {
+      "airports": [
+        "Ulcinj International Airport"
+      ],
+      "borders": [
+        "Montenegro Outbound Terminal (Ulcinj Branch)",
+        "Ulcinj Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ulcinj"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ulcinj",
+        "Ulcinj National Museum & Arts",
+        "Montenegro Cultural Heritage Center in Ulcinj",
+        "Panoramic City Viewpoint - Ulcinj"
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "country": "Saint Kitts and Nevis",
+  "iso2": "KN",
+  "iso3": "KNA",
+  "cities": {
+    "Basseterre": {
+      "airports": [
+        "Robert L. Bradshaw International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Basseterre Branch)",
+        "Basseterre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Basseterre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Basseterre",
+        "Basseterre National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Basseterre",
+        "Panoramic City Viewpoint - Basseterre"
+      ]
+    },
+    "Cayon": {
+      "airports": [
+        "Cayon International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Cayon Branch)",
+        "Cayon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cayon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cayon",
+        "Cayon National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Cayon",
+        "Panoramic City Viewpoint - Cayon"
+      ]
+    },
+    "Charlestown": {
+      "airports": [
+        "Vance W. Amory International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Charlestown Branch)",
+        "Charlestown Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Charlestown"
+      ],
+      "touristSpots": [
+        "Historic Downtown Charlestown",
+        "Charlestown National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Charlestown",
+        "Panoramic City Viewpoint - Charlestown"
+      ]
+    },
+    "Dieppe Bay Town": {
+      "airports": [
+        "Dieppe Bay Town International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Dieppe Bay Town Branch)",
+        "Dieppe Bay Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dieppe Bay Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dieppe Bay Town",
+        "Dieppe Bay Town National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Dieppe Bay Town",
+        "Panoramic City Viewpoint - Dieppe Bay Town"
+      ]
+    },
+    "Gingerland": {
+      "airports": [
+        "Gingerland International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Gingerland Branch)",
+        "Gingerland Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gingerland"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gingerland",
+        "Gingerland National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Gingerland",
+        "Panoramic City Viewpoint - Gingerland"
+      ]
+    },
+    "Newcastle": {
+      "airports": [
+        "Newcastle International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Newcastle Branch)",
+        "Newcastle Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Newcastle"
+      ],
+      "touristSpots": [
+        "Historic Downtown Newcastle",
+        "Newcastle National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Newcastle",
+        "Panoramic City Viewpoint - Newcastle"
+      ]
+    },
+    "Old Road Town": {
+      "airports": [
+        "Old Road Town International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Old Road Town Branch)",
+        "Old Road Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Old Road Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Old Road Town",
+        "Old Road Town National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Old Road Town",
+        "Panoramic City Viewpoint - Old Road Town"
+      ]
+    },
+    "Sandy Point Town": {
+      "airports": [
+        "Sandy Point Town International Airport"
+      ],
+      "borders": [
+        "Saint Kitts and Nevis Outbound Terminal (Sandy Point Town Branch)",
+        "Sandy Point Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandy Point Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandy Point Town",
+        "Sandy Point Town National Museum & Arts",
+        "Saint Kitts and Nevis Cultural Heritage Center in Sandy Point Town",
+        "Panoramic City Viewpoint - Sandy Point Town"
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "country": "Nicaragua",
+  "iso2": "NI",
+  "iso3": "NIC",
+  "cities": {
+    "Bluefields": {
+      "airports": [
+        "Bluefields Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Bluefields Branch)",
+        "Bluefields Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bluefields"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bluefields",
+        "Bluefields National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Bluefields",
+        "Panoramic City Viewpoint - Bluefields"
+      ]
+    },
+    "Chinandega": {
+      "airports": [
+        "Chinandega International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Chinandega Branch)",
+        "Chinandega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chinandega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chinandega",
+        "Chinandega National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Chinandega",
+        "Panoramic City Viewpoint - Chinandega"
+      ]
+    },
+    "El Panama": {
+      "airports": [
+        "El Panama International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (El Panama Branch)",
+        "El Panama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from El Panama"
+      ],
+      "touristSpots": [
+        "Historic Downtown El Panama",
+        "El Panama National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in El Panama",
+        "Panoramic City Viewpoint - El Panama"
+      ]
+    },
+    "Esteli": {
+      "airports": [
+        "Esteli International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Esteli Branch)",
+        "Esteli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esteli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esteli",
+        "Esteli National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Esteli",
+        "Panoramic City Viewpoint - Esteli"
+      ]
+    },
+    "Granada": {
+      "airports": [
+        "Granada International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Granada Branch)",
+        "Granada Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Granada"
+      ],
+      "touristSpots": [
+        "Historic Downtown Granada",
+        "Granada National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Granada",
+        "Panoramic City Viewpoint - Granada"
+      ]
+    },
+    "Jinotega": {
+      "airports": [
+        "Jinotega International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Jinotega Branch)",
+        "Jinotega Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jinotega"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jinotega",
+        "Jinotega National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Jinotega",
+        "Panoramic City Viewpoint - Jinotega"
+      ]
+    },
+    "Los Arados": {
+      "airports": [
+        "Los Arados International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Los Arados Branch)",
+        "Los Arados Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Los Arados"
+      ],
+      "touristSpots": [
+        "Historic Downtown Los Arados",
+        "Los Arados National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Los Arados",
+        "Panoramic City Viewpoint - Los Arados"
+      ]
+    },
+    "Managua": {
+      "airports": [
+        "Augusto C. Sandino (Managua) International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Managua Branch)",
+        "Managua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Managua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Managua",
+        "Managua National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Managua",
+        "Panoramic City Viewpoint - Managua"
+      ]
+    },
+    "Masaya": {
+      "airports": [
+        "Masaya International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Masaya Branch)",
+        "Masaya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Masaya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Masaya",
+        "Masaya National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Masaya",
+        "Panoramic City Viewpoint - Masaya"
+      ]
+    },
+    "Matagalpa": {
+      "airports": [
+        "Matagalpa International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Matagalpa Branch)",
+        "Matagalpa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Matagalpa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Matagalpa",
+        "Matagalpa National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Matagalpa",
+        "Panoramic City Viewpoint - Matagalpa"
+      ]
+    },
+    "Ocotal": {
+      "airports": [
+        "Ocotal International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Ocotal Branch)",
+        "Ocotal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ocotal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ocotal",
+        "Ocotal National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Ocotal",
+        "Panoramic City Viewpoint - Ocotal"
+      ]
+    },
+    "Rivas": {
+      "airports": [
+        "Rivas International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (Rivas Branch)",
+        "Rivas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rivas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rivas",
+        "Rivas National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in Rivas",
+        "Panoramic City Viewpoint - Rivas"
+      ]
+    },
+    "San Juan del Sur": {
+      "airports": [
+        "San Juan del Sur International Airport"
+      ],
+      "borders": [
+        "Nicaragua Outbound Terminal (San Juan del Sur Branch)",
+        "San Juan del Sur Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Juan del Sur"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Juan del Sur",
+        "San Juan del Sur National Museum & Arts",
+        "Nicaragua Cultural Heritage Center in San Juan del Sur",
+        "Panoramic City Viewpoint - San Juan del Sur"
+      ]
+    }
+  }
+}

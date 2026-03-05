@@ -1,0 +1,231 @@
+{
+  "country": "Liechtenstein",
+  "iso2": "LI",
+  "iso3": "LIE",
+  "cities": {
+    "Balzers": {
+      "airports": [
+        "Balzers International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Balzers Branch)",
+        "Balzers Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balzers"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balzers",
+        "Balzers National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Balzers",
+        "Panoramic City Viewpoint - Balzers"
+      ]
+    },
+    "Bendern": {
+      "airports": [
+        "Bendern International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Bendern Branch)",
+        "Bendern Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bendern"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bendern",
+        "Bendern National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Bendern",
+        "Panoramic City Viewpoint - Bendern"
+      ]
+    },
+    "Eschen": {
+      "airports": [
+        "Eschen International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Eschen Branch)",
+        "Eschen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Eschen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Eschen",
+        "Eschen National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Eschen",
+        "Panoramic City Viewpoint - Eschen"
+      ]
+    },
+    "Gamprin": {
+      "airports": [
+        "Gamprin International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Gamprin Branch)",
+        "Gamprin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gamprin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gamprin",
+        "Gamprin National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Gamprin",
+        "Panoramic City Viewpoint - Gamprin"
+      ]
+    },
+    "Mauren": {
+      "airports": [
+        "Mauren International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Mauren Branch)",
+        "Mauren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mauren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mauren",
+        "Mauren National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Mauren",
+        "Panoramic City Viewpoint - Mauren"
+      ]
+    },
+    "Nendeln": {
+      "airports": [
+        "Nendeln International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Nendeln Branch)",
+        "Nendeln Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nendeln"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nendeln",
+        "Nendeln National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Nendeln",
+        "Panoramic City Viewpoint - Nendeln"
+      ]
+    },
+    "Planken": {
+      "airports": [
+        "Planken International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Planken Branch)",
+        "Planken Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Planken"
+      ],
+      "touristSpots": [
+        "Historic Downtown Planken",
+        "Planken National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Planken",
+        "Panoramic City Viewpoint - Planken"
+      ]
+    },
+    "Ruggell": {
+      "airports": [
+        "Ruggell International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Ruggell Branch)",
+        "Ruggell Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ruggell"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ruggell",
+        "Ruggell National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Ruggell",
+        "Panoramic City Viewpoint - Ruggell"
+      ]
+    },
+    "Schaan": {
+      "airports": [
+        "Schaan International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Schaan Branch)",
+        "Schaan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schaan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schaan",
+        "Schaan National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Schaan",
+        "Panoramic City Viewpoint - Schaan"
+      ]
+    },
+    "Schaanwald": {
+      "airports": [
+        "Schaanwald International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Schaanwald Branch)",
+        "Schaanwald Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schaanwald"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schaanwald",
+        "Schaanwald National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Schaanwald",
+        "Panoramic City Viewpoint - Schaanwald"
+      ]
+    },
+    "Schellenberg": {
+      "airports": [
+        "Schellenberg International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Schellenberg Branch)",
+        "Schellenberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schellenberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schellenberg",
+        "Schellenberg National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Schellenberg",
+        "Panoramic City Viewpoint - Schellenberg"
+      ]
+    },
+    "Triesen": {
+      "airports": [
+        "Triesen International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Triesen Branch)",
+        "Triesen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Triesen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Triesen",
+        "Triesen National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Triesen",
+        "Panoramic City Viewpoint - Triesen"
+      ]
+    },
+    "Triesenberg": {
+      "airports": [
+        "Triesenberg International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Triesenberg Branch)",
+        "Triesenberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Triesenberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Triesenberg",
+        "Triesenberg National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Triesenberg",
+        "Panoramic City Viewpoint - Triesenberg"
+      ]
+    },
+    "Vaduz": {
+      "airports": [
+        "Vaduz International Airport"
+      ],
+      "borders": [
+        "Liechtenstein Outbound Terminal (Vaduz Branch)",
+        "Vaduz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vaduz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vaduz",
+        "Vaduz National Museum & Arts",
+        "Liechtenstein Cultural Heritage Center in Vaduz",
+        "Panoramic City Viewpoint - Vaduz"
+      ]
+    }
+  }
+}

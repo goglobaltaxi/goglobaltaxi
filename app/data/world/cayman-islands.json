@@ -1,0 +1,119 @@
+{
+  "country": "Cayman Islands",
+  "iso2": "KY",
+  "iso3": "CYM",
+  "cities": {
+    "Bodden Town": {
+      "airports": [
+        "Bodden Town International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (Bodden Town Branch)",
+        "Bodden Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bodden Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bodden Town",
+        "Bodden Town National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in Bodden Town",
+        "Panoramic City Viewpoint - Bodden Town"
+      ]
+    },
+    "Coral Gables": {
+      "airports": [
+        "Coral Gables International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (Coral Gables Branch)",
+        "Coral Gables Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Coral Gables"
+      ],
+      "touristSpots": [
+        "Historic Downtown Coral Gables",
+        "Coral Gables National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in Coral Gables",
+        "Panoramic City Viewpoint - Coral Gables"
+      ]
+    },
+    "George Town": {
+      "airports": [
+        "Owen Roberts International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (George Town Branch)",
+        "George Town Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from George Town"
+      ],
+      "touristSpots": [
+        "Historic Downtown George Town",
+        "George Town National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in George Town",
+        "Panoramic City Viewpoint - George Town"
+      ]
+    },
+    "Newlands": {
+      "airports": [
+        "Newlands International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (Newlands Branch)",
+        "Newlands Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Newlands"
+      ],
+      "touristSpots": [
+        "Historic Downtown Newlands",
+        "Newlands National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in Newlands",
+        "Panoramic City Viewpoint - Newlands"
+      ]
+    },
+    "Savannah": {
+      "airports": [
+        "Savannah International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (Savannah Branch)",
+        "Savannah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Savannah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Savannah",
+        "Savannah National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in Savannah",
+        "Panoramic City Viewpoint - Savannah"
+      ]
+    },
+    "Spot Bay": {
+      "airports": [
+        "Spot Bay International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (Spot Bay Branch)",
+        "Spot Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Spot Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Spot Bay",
+        "Spot Bay National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in Spot Bay",
+        "Panoramic City Viewpoint - Spot Bay"
+      ]
+    },
+    "West Bay": {
+      "airports": [
+        "West Bay International Airport"
+      ],
+      "borders": [
+        "Cayman Islands Outbound Terminal (West Bay Branch)",
+        "West Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from West Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown West Bay",
+        "West Bay National Museum & Arts",
+        "Cayman Islands Cultural Heritage Center in West Bay",
+        "Panoramic City Viewpoint - West Bay"
+      ]
+    }
+  }
+}

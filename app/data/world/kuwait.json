@@ -1,0 +1,263 @@
+{
+  "country": "Kuwait",
+  "iso2": "KW",
+  "iso3": "KWT",
+  "cities": {
+    "Abraq Khaytan": {
+      "airports": [
+        "Abraq Khaytan International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Abraq Khaytan Branch)",
+        "Abraq Khaytan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abraq Khaytan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abraq Khaytan",
+        "Abraq Khaytan National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Abraq Khaytan",
+        "Panoramic City Viewpoint - Abraq Khaytan"
+      ]
+    },
+    "Ad Dasmah": {
+      "airports": [
+        "Ad Dasmah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Ad Dasmah Branch)",
+        "Ad Dasmah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ad Dasmah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ad Dasmah",
+        "Ad Dasmah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Ad Dasmah",
+        "Panoramic City Viewpoint - Ad Dasmah"
+      ]
+    },
+    "Ad Dawhah": {
+      "airports": [
+        "Ad Dawhah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Ad Dawhah Branch)",
+        "Ad Dawhah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ad Dawhah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ad Dawhah",
+        "Ad Dawhah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Ad Dawhah",
+        "Panoramic City Viewpoint - Ad Dawhah"
+      ]
+    },
+    "Al Ahmadi": {
+      "airports": [
+        "Al Ahmadi International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Al Ahmadi Branch)",
+        "Al Ahmadi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Ahmadi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Ahmadi",
+        "Al Ahmadi National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Al Ahmadi",
+        "Panoramic City Viewpoint - Al Ahmadi"
+      ]
+    },
+    "Al Farwaniyah": {
+      "airports": [
+        "Al Farwaniyah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Al Farwaniyah Branch)",
+        "Al Farwaniyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Farwaniyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Farwaniyah",
+        "Al Farwaniyah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Al Farwaniyah",
+        "Panoramic City Viewpoint - Al Farwaniyah"
+      ]
+    },
+    "Al Shamiya": {
+      "airports": [
+        "Al Shamiya International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Al Shamiya Branch)",
+        "Al Shamiya Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Al Shamiya"
+      ],
+      "touristSpots": [
+        "Historic Downtown Al Shamiya",
+        "Al Shamiya National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Al Shamiya",
+        "Panoramic City Viewpoint - Al Shamiya"
+      ]
+    },
+    "Ar Rawdah": {
+      "airports": [
+        "Ar Rawdah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Ar Rawdah Branch)",
+        "Ar Rawdah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ar Rawdah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ar Rawdah",
+        "Ar Rawdah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Ar Rawdah",
+        "Panoramic City Viewpoint - Ar Rawdah"
+      ]
+    },
+    "As Salimiyah": {
+      "airports": [
+        "As Salimiyah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (As Salimiyah Branch)",
+        "As Salimiyah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from As Salimiyah"
+      ],
+      "touristSpots": [
+        "Historic Downtown As Salimiyah",
+        "As Salimiyah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in As Salimiyah",
+        "Panoramic City Viewpoint - As Salimiyah"
+      ]
+    },
+    "Ash Shu`aybah": {
+      "airports": [
+        "Ash Shu`aybah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Ash Shu`aybah Branch)",
+        "Ash Shu`aybah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ash Shu`aybah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ash Shu`aybah",
+        "Ash Shu`aybah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Ash Shu`aybah",
+        "Panoramic City Viewpoint - Ash Shu`aybah"
+      ]
+    },
+    "Ash Shuwaykh": {
+      "airports": [
+        "Ash Shuwaykh International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Ash Shuwaykh Branch)",
+        "Ash Shuwaykh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ash Shuwaykh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ash Shuwaykh",
+        "Ash Shuwaykh National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Ash Shuwaykh",
+        "Panoramic City Viewpoint - Ash Shuwaykh"
+      ]
+    },
+    "Bayan": {
+      "airports": [
+        "Bayan International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Bayan Branch)",
+        "Bayan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bayan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bayan",
+        "Bayan National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Bayan",
+        "Panoramic City Viewpoint - Bayan"
+      ]
+    },
+    "Hawalli": {
+      "airports": [
+        "Hawalli International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Hawalli Branch)",
+        "Hawalli Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hawalli"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hawalli",
+        "Hawalli National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Hawalli",
+        "Panoramic City Viewpoint - Hawalli"
+      ]
+    },
+    "Janub as Surrah": {
+      "airports": [
+        "Janub as Surrah International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Janub as Surrah Branch)",
+        "Janub as Surrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Janub as Surrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Janub as Surrah",
+        "Janub as Surrah National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Janub as Surrah",
+        "Panoramic City Viewpoint - Janub as Surrah"
+      ]
+    },
+    "Kayfan": {
+      "airports": [
+        "Kayfan International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Kayfan Branch)",
+        "Kayfan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayfan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayfan",
+        "Kayfan National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Kayfan",
+        "Panoramic City Viewpoint - Kayfan"
+      ]
+    },
+    "Kuwait City": {
+      "airports": [
+        "Kuwait International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Kuwait City Branch)",
+        "Kuwait City Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuwait City"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuwait City",
+        "Kuwait City National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Kuwait City",
+        "Panoramic City Viewpoint - Kuwait City"
+      ]
+    },
+    "Salwa": {
+      "airports": [
+        "Salwa International Airport"
+      ],
+      "borders": [
+        "Kuwait Outbound Terminal (Salwa Branch)",
+        "Salwa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salwa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salwa",
+        "Salwa National Museum & Arts",
+        "Kuwait Cultural Heritage Center in Salwa",
+        "Panoramic City Viewpoint - Salwa"
+      ]
+    }
+  }
+}

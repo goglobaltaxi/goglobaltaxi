@@ -1,0 +1,87 @@
+{
+  "country": "Djibouti",
+  "iso2": "DJ",
+  "iso3": "DJI",
+  "cities": {
+    "Ali Sabih": {
+      "airports": [
+        "Ali Sabih International Airport"
+      ],
+      "borders": [
+        "Djibouti Outbound Terminal (Ali Sabih Branch)",
+        "Ali Sabih Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ali Sabih"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ali Sabih",
+        "Ali Sabih National Museum & Arts",
+        "Djibouti Cultural Heritage Center in Ali Sabih",
+        "Panoramic City Viewpoint - Ali Sabih"
+      ]
+    },
+    "Dikhil": {
+      "airports": [
+        "Dikhil International Airport"
+      ],
+      "borders": [
+        "Djibouti Outbound Terminal (Dikhil Branch)",
+        "Dikhil Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dikhil"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dikhil",
+        "Dikhil National Museum & Arts",
+        "Djibouti Cultural Heritage Center in Dikhil",
+        "Panoramic City Viewpoint - Dikhil"
+      ]
+    },
+    "Djibouti": {
+      "airports": [
+        "Djibouti-Ambouli Airport"
+      ],
+      "borders": [
+        "Djibouti Outbound Terminal (Djibouti Branch)",
+        "Djibouti Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Djibouti"
+      ],
+      "touristSpots": [
+        "Historic Downtown Djibouti",
+        "Djibouti National Museum & Arts",
+        "Djibouti Cultural Heritage Center in Djibouti",
+        "Panoramic City Viewpoint - Djibouti"
+      ]
+    },
+    "Obock": {
+      "airports": [
+        "Obock International Airport"
+      ],
+      "borders": [
+        "Djibouti Outbound Terminal (Obock Branch)",
+        "Obock Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Obock"
+      ],
+      "touristSpots": [
+        "Historic Downtown Obock",
+        "Obock National Museum & Arts",
+        "Djibouti Cultural Heritage Center in Obock",
+        "Panoramic City Viewpoint - Obock"
+      ]
+    },
+    "Tadjoura": {
+      "airports": [
+        "Tadjoura International Airport"
+      ],
+      "borders": [
+        "Djibouti Outbound Terminal (Tadjoura Branch)",
+        "Tadjoura Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tadjoura"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tadjoura",
+        "Tadjoura National Museum & Arts",
+        "Djibouti Cultural Heritage Center in Tadjoura",
+        "Panoramic City Viewpoint - Tadjoura"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1367 @@
+{
+  "country": "Ivory Coast",
+  "iso2": "CI",
+  "iso3": "CIV",
+  "cities": {
+    "Abidjan": {
+      "airports": [
+        "Félix-Houphouët-Boigny International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Abidjan Branch)",
+        "Abidjan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abidjan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abidjan",
+        "Abidjan National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Abidjan",
+        "Panoramic City Viewpoint - Abidjan"
+      ]
+    },
+    "Abobo": {
+      "airports": [
+        "Abobo International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Abobo Branch)",
+        "Abobo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abobo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abobo",
+        "Abobo National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Abobo",
+        "Panoramic City Viewpoint - Abobo"
+      ]
+    },
+    "Anyama": {
+      "airports": [
+        "Anyama International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Anyama Branch)",
+        "Anyama Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Anyama"
+      ],
+      "touristSpots": [
+        "Historic Downtown Anyama",
+        "Anyama National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Anyama",
+        "Panoramic City Viewpoint - Anyama"
+      ]
+    },
+    "Bingerville": {
+      "airports": [
+        "Bingerville International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bingerville Branch)",
+        "Bingerville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bingerville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bingerville",
+        "Bingerville National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bingerville",
+        "Panoramic City Viewpoint - Bingerville"
+      ]
+    },
+    "Gbôklé": {
+      "airports": [
+        "Gbôklé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Gbôklé Branch)",
+        "Gbôklé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gbôklé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gbôklé",
+        "Gbôklé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Gbôklé",
+        "Panoramic City Viewpoint - Gbôklé"
+      ]
+    },
+    "Nawa": {
+      "airports": [
+        "Nawa International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Nawa Branch)",
+        "Nawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nawa",
+        "Nawa National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Nawa",
+        "Panoramic City Viewpoint - Nawa"
+      ]
+    },
+    "San-Pédro": {
+      "airports": [
+        "San-Pédro International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (San-Pédro Branch)",
+        "San-Pédro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San-Pédro"
+      ],
+      "touristSpots": [
+        "Historic Downtown San-Pédro",
+        "San-Pédro National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in San-Pédro",
+        "Panoramic City Viewpoint - San-Pédro"
+      ]
+    },
+    "Sassandra": {
+      "airports": [
+        "Sassandra International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Sassandra Branch)",
+        "Sassandra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sassandra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sassandra",
+        "Sassandra National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Sassandra",
+        "Panoramic City Viewpoint - Sassandra"
+      ]
+    },
+    "Tabou": {
+      "airports": [
+        "Tabou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Tabou Branch)",
+        "Tabou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tabou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tabou",
+        "Tabou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Tabou",
+        "Panoramic City Viewpoint - Tabou"
+      ]
+    },
+    "Abengourou": {
+      "airports": [
+        "Abengourou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Abengourou Branch)",
+        "Abengourou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Abengourou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Abengourou",
+        "Abengourou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Abengourou",
+        "Panoramic City Viewpoint - Abengourou"
+      ]
+    },
+    "Aboisso": {
+      "airports": [
+        "Aboisso International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Aboisso Branch)",
+        "Aboisso Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Aboisso"
+      ],
+      "touristSpots": [
+        "Historic Downtown Aboisso",
+        "Aboisso National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Aboisso",
+        "Panoramic City Viewpoint - Aboisso"
+      ]
+    },
+    "Adiaké": {
+      "airports": [
+        "Adiaké International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Adiaké Branch)",
+        "Adiaké Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adiaké"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adiaké",
+        "Adiaké National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Adiaké",
+        "Panoramic City Viewpoint - Adiaké"
+      ]
+    },
+    "Agnibilékrou": {
+      "airports": [
+        "Agnibilékrou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Agnibilékrou Branch)",
+        "Agnibilékrou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agnibilékrou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agnibilékrou",
+        "Agnibilékrou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Agnibilékrou",
+        "Panoramic City Viewpoint - Agnibilékrou"
+      ]
+    },
+    "Ayamé": {
+      "airports": [
+        "Ayamé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Ayamé Branch)",
+        "Ayamé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ayamé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ayamé",
+        "Ayamé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Ayamé",
+        "Panoramic City Viewpoint - Ayamé"
+      ]
+    },
+    "Bonoua": {
+      "airports": [
+        "Bonoua International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bonoua Branch)",
+        "Bonoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bonoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bonoua",
+        "Bonoua National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bonoua",
+        "Panoramic City Viewpoint - Bonoua"
+      ]
+    },
+    "Grand-Bassam": {
+      "airports": [
+        "Grand-Bassam International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Grand-Bassam Branch)",
+        "Grand-Bassam Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grand-Bassam"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grand-Bassam",
+        "Grand-Bassam National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Grand-Bassam",
+        "Panoramic City Viewpoint - Grand-Bassam"
+      ]
+    },
+    "Indénié-Djuablin": {
+      "airports": [
+        "Indénié-Djuablin International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Indénié-Djuablin Branch)",
+        "Indénié-Djuablin Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Indénié-Djuablin"
+      ],
+      "touristSpots": [
+        "Historic Downtown Indénié-Djuablin",
+        "Indénié-Djuablin National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Indénié-Djuablin",
+        "Panoramic City Viewpoint - Indénié-Djuablin"
+      ]
+    },
+    "Sud-Comoé": {
+      "airports": [
+        "Sud-Comoé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Sud-Comoé Branch)",
+        "Sud-Comoé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sud-Comoé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sud-Comoé",
+        "Sud-Comoé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Sud-Comoé",
+        "Panoramic City Viewpoint - Sud-Comoé"
+      ]
+    },
+    "Folon": {
+      "airports": [
+        "Folon International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Folon Branch)",
+        "Folon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Folon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Folon",
+        "Folon National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Folon",
+        "Panoramic City Viewpoint - Folon"
+      ]
+    },
+    "Kabadougou": {
+      "airports": [
+        "Kabadougou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Kabadougou Branch)",
+        "Kabadougou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kabadougou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kabadougou",
+        "Kabadougou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Kabadougou",
+        "Panoramic City Viewpoint - Kabadougou"
+      ]
+    },
+    "Odienné": {
+      "airports": [
+        "Odienné International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Odienné Branch)",
+        "Odienné Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Odienné"
+      ],
+      "touristSpots": [
+        "Historic Downtown Odienné",
+        "Odienné National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Odienné",
+        "Panoramic City Viewpoint - Odienné"
+      ]
+    },
+    "Bangolo": {
+      "airports": [
+        "Bangolo International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bangolo Branch)",
+        "Bangolo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bangolo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bangolo",
+        "Bangolo National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bangolo",
+        "Panoramic City Viewpoint - Bangolo"
+      ]
+    },
+    "Biankouma": {
+      "airports": [
+        "Biankouma International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Biankouma Branch)",
+        "Biankouma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Biankouma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Biankouma",
+        "Biankouma National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Biankouma",
+        "Panoramic City Viewpoint - Biankouma"
+      ]
+    },
+    "Cavally": {
+      "airports": [
+        "Cavally International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Cavally Branch)",
+        "Cavally Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cavally"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cavally",
+        "Cavally National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Cavally",
+        "Panoramic City Viewpoint - Cavally"
+      ]
+    },
+    "Danané": {
+      "airports": [
+        "Danané International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Danané Branch)",
+        "Danané Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Danané"
+      ],
+      "touristSpots": [
+        "Historic Downtown Danané",
+        "Danané National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Danané",
+        "Panoramic City Viewpoint - Danané"
+      ]
+    },
+    "Duekoué": {
+      "airports": [
+        "Duekoué International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Duekoué Branch)",
+        "Duekoué Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Duekoué"
+      ],
+      "touristSpots": [
+        "Historic Downtown Duekoué",
+        "Duekoué National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Duekoué",
+        "Panoramic City Viewpoint - Duekoué"
+      ]
+    },
+    "Guémon": {
+      "airports": [
+        "Guémon International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Guémon Branch)",
+        "Guémon Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guémon"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guémon",
+        "Guémon National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Guémon",
+        "Panoramic City Viewpoint - Guémon"
+      ]
+    },
+    "Guiglo": {
+      "airports": [
+        "Guiglo International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Guiglo Branch)",
+        "Guiglo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guiglo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guiglo",
+        "Guiglo National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Guiglo",
+        "Panoramic City Viewpoint - Guiglo"
+      ]
+    },
+    "Man": {
+      "airports": [
+        "Man Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Man Branch)",
+        "Man Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Man"
+      ],
+      "touristSpots": [
+        "Historic Downtown Man",
+        "Man National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Man",
+        "Panoramic City Viewpoint - Man"
+      ]
+    },
+    "Tonkpi": {
+      "airports": [
+        "Tonkpi International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Tonkpi Branch)",
+        "Tonkpi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tonkpi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tonkpi",
+        "Tonkpi National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Tonkpi",
+        "Panoramic City Viewpoint - Tonkpi"
+      ]
+    },
+    "Toulépleu Gueré": {
+      "airports": [
+        "Toulépleu Gueré International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Toulépleu Gueré Branch)",
+        "Toulépleu Gueré Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toulépleu Gueré"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toulépleu Gueré",
+        "Toulépleu Gueré National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Toulépleu Gueré",
+        "Panoramic City Viewpoint - Toulépleu Gueré"
+      ]
+    },
+    "Divo": {
+      "airports": [
+        "Divo International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Divo Branch)",
+        "Divo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Divo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Divo",
+        "Divo National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Divo",
+        "Panoramic City Viewpoint - Divo"
+      ]
+    },
+    "Gagnoa": {
+      "airports": [
+        "Gagnoa International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Gagnoa Branch)",
+        "Gagnoa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gagnoa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gagnoa",
+        "Gagnoa National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Gagnoa",
+        "Panoramic City Viewpoint - Gagnoa"
+      ]
+    },
+    "Gôh": {
+      "airports": [
+        "Gôh International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Gôh Branch)",
+        "Gôh Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gôh"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gôh",
+        "Gôh National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Gôh",
+        "Panoramic City Viewpoint - Gôh"
+      ]
+    },
+    "Guibéroua": {
+      "airports": [
+        "Guibéroua International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Guibéroua Branch)",
+        "Guibéroua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Guibéroua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Guibéroua",
+        "Guibéroua National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Guibéroua",
+        "Panoramic City Viewpoint - Guibéroua"
+      ]
+    },
+    "Lakota": {
+      "airports": [
+        "Lakota International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Lakota Branch)",
+        "Lakota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lakota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lakota",
+        "Lakota National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Lakota",
+        "Panoramic City Viewpoint - Lakota"
+      ]
+    },
+    "Lôh-Djiboua": {
+      "airports": [
+        "Lôh-Djiboua International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Lôh-Djiboua Branch)",
+        "Lôh-Djiboua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lôh-Djiboua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lôh-Djiboua",
+        "Lôh-Djiboua National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Lôh-Djiboua",
+        "Panoramic City Viewpoint - Lôh-Djiboua"
+      ]
+    },
+    "Oumé": {
+      "airports": [
+        "Oumé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Oumé Branch)",
+        "Oumé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oumé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oumé",
+        "Oumé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Oumé",
+        "Panoramic City Viewpoint - Oumé"
+      ]
+    },
+    "Arrah": {
+      "airports": [
+        "Arrah International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Arrah Branch)",
+        "Arrah Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Arrah"
+      ],
+      "touristSpots": [
+        "Historic Downtown Arrah",
+        "Arrah National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Arrah",
+        "Panoramic City Viewpoint - Arrah"
+      ]
+    },
+    "Bélier": {
+      "airports": [
+        "Bélier International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bélier Branch)",
+        "Bélier Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bélier"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bélier",
+        "Bélier National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bélier",
+        "Panoramic City Viewpoint - Bélier"
+      ]
+    },
+    "Bocanda": {
+      "airports": [
+        "Bocanda International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bocanda Branch)",
+        "Bocanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bocanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bocanda",
+        "Bocanda National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bocanda",
+        "Panoramic City Viewpoint - Bocanda"
+      ]
+    },
+    "Bongouanou": {
+      "airports": [
+        "Bongouanou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bongouanou Branch)",
+        "Bongouanou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bongouanou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bongouanou",
+        "Bongouanou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bongouanou",
+        "Panoramic City Viewpoint - Bongouanou"
+      ]
+    },
+    "Daoukro": {
+      "airports": [
+        "Daoukro International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Daoukro Branch)",
+        "Daoukro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daoukro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daoukro",
+        "Daoukro National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Daoukro",
+        "Panoramic City Viewpoint - Daoukro"
+      ]
+    },
+    "Dimbokro": {
+      "airports": [
+        "Dimbokro International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Dimbokro Branch)",
+        "Dimbokro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dimbokro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dimbokro",
+        "Dimbokro National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Dimbokro",
+        "Panoramic City Viewpoint - Dimbokro"
+      ]
+    },
+    "Iffou": {
+      "airports": [
+        "Iffou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Iffou Branch)",
+        "Iffou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Iffou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Iffou",
+        "Iffou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Iffou",
+        "Panoramic City Viewpoint - Iffou"
+      ]
+    },
+    "Moronou": {
+      "airports": [
+        "Moronou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Moronou Branch)",
+        "Moronou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moronou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moronou",
+        "Moronou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Moronou",
+        "Panoramic City Viewpoint - Moronou"
+      ]
+    },
+    "N'Zi": {
+      "airports": [
+        "N'Zi International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (N'Zi Branch)",
+        "N'Zi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from N'Zi"
+      ],
+      "touristSpots": [
+        "Historic Downtown N'Zi",
+        "N'Zi National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in N'Zi",
+        "Panoramic City Viewpoint - N'Zi"
+      ]
+    },
+    "Toumodi": {
+      "airports": [
+        "Toumodi International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Toumodi Branch)",
+        "Toumodi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Toumodi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Toumodi",
+        "Toumodi National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Toumodi",
+        "Panoramic City Viewpoint - Toumodi"
+      ]
+    },
+    "Yamoussoukro": {
+      "airports": [
+        "Yamoussoukro International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Yamoussoukro Branch)",
+        "Yamoussoukro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Yamoussoukro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Yamoussoukro",
+        "Yamoussoukro National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Yamoussoukro",
+        "Panoramic City Viewpoint - Yamoussoukro"
+      ]
+    },
+    "Adzopé": {
+      "airports": [
+        "Adzopé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Adzopé Branch)",
+        "Adzopé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Adzopé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Adzopé",
+        "Adzopé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Adzopé",
+        "Panoramic City Viewpoint - Adzopé"
+      ]
+    },
+    "Affery": {
+      "airports": [
+        "Affery International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Affery Branch)",
+        "Affery Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Affery"
+      ],
+      "touristSpots": [
+        "Historic Downtown Affery",
+        "Affery National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Affery",
+        "Panoramic City Viewpoint - Affery"
+      ]
+    },
+    "Agboville": {
+      "airports": [
+        "Agboville International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Agboville Branch)",
+        "Agboville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agboville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agboville",
+        "Agboville National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Agboville",
+        "Panoramic City Viewpoint - Agboville"
+      ]
+    },
+    "Agnéby-Tiassa": {
+      "airports": [
+        "Agnéby-Tiassa International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Agnéby-Tiassa Branch)",
+        "Agnéby-Tiassa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Agnéby-Tiassa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Agnéby-Tiassa",
+        "Agnéby-Tiassa National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Agnéby-Tiassa",
+        "Panoramic City Viewpoint - Agnéby-Tiassa"
+      ]
+    },
+    "Akoupé": {
+      "airports": [
+        "Akoupé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Akoupé Branch)",
+        "Akoupé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Akoupé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Akoupé",
+        "Akoupé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Akoupé",
+        "Panoramic City Viewpoint - Akoupé"
+      ]
+    },
+    "Dabou": {
+      "airports": [
+        "Dabou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Dabou Branch)",
+        "Dabou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dabou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dabou",
+        "Dabou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Dabou",
+        "Panoramic City Viewpoint - Dabou"
+      ]
+    },
+    "Grand-Lahou": {
+      "airports": [
+        "Grand-Lahou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Grand-Lahou Branch)",
+        "Grand-Lahou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grand-Lahou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grand-Lahou",
+        "Grand-Lahou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Grand-Lahou",
+        "Panoramic City Viewpoint - Grand-Lahou"
+      ]
+    },
+    "Grands-Ponts": {
+      "airports": [
+        "Grands-Ponts International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Grands-Ponts Branch)",
+        "Grands-Ponts Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grands-Ponts"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grands-Ponts",
+        "Grands-Ponts National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Grands-Ponts",
+        "Panoramic City Viewpoint - Grands-Ponts"
+      ]
+    },
+    "Tiassalé": {
+      "airports": [
+        "Tiassalé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Tiassalé Branch)",
+        "Tiassalé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tiassalé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tiassalé",
+        "Tiassalé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Tiassalé",
+        "Panoramic City Viewpoint - Tiassalé"
+      ]
+    },
+    "Bouaflé": {
+      "airports": [
+        "Bouaflé International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bouaflé Branch)",
+        "Bouaflé Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bouaflé"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bouaflé",
+        "Bouaflé National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bouaflé",
+        "Panoramic City Viewpoint - Bouaflé"
+      ]
+    },
+    "Daloa": {
+      "airports": [
+        "Daloa Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Daloa Branch)",
+        "Daloa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Daloa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Daloa",
+        "Daloa National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Daloa",
+        "Panoramic City Viewpoint - Daloa"
+      ]
+    },
+    "Haut-Sassandra": {
+      "airports": [
+        "Haut-Sassandra International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Haut-Sassandra Branch)",
+        "Haut-Sassandra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Haut-Sassandra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Haut-Sassandra",
+        "Haut-Sassandra National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Haut-Sassandra",
+        "Panoramic City Viewpoint - Haut-Sassandra"
+      ]
+    },
+    "Issia": {
+      "airports": [
+        "Issia International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Issia Branch)",
+        "Issia Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Issia"
+      ],
+      "touristSpots": [
+        "Historic Downtown Issia",
+        "Issia National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Issia",
+        "Panoramic City Viewpoint - Issia"
+      ]
+    },
+    "Marahoué": {
+      "airports": [
+        "Marahoué International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Marahoué Branch)",
+        "Marahoué Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Marahoué"
+      ],
+      "touristSpots": [
+        "Historic Downtown Marahoué",
+        "Marahoué National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Marahoué",
+        "Panoramic City Viewpoint - Marahoué"
+      ]
+    },
+    "Vavoua": {
+      "airports": [
+        "Vavoua International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Vavoua Branch)",
+        "Vavoua Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Vavoua"
+      ],
+      "touristSpots": [
+        "Historic Downtown Vavoua",
+        "Vavoua National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Vavoua",
+        "Panoramic City Viewpoint - Vavoua"
+      ]
+    },
+    "Zuénoula": {
+      "airports": [
+        "Zuénoula International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Zuénoula Branch)",
+        "Zuénoula Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zuénoula"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zuénoula",
+        "Zuénoula National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Zuénoula",
+        "Panoramic City Viewpoint - Zuénoula"
+      ]
+    },
+    "Béoumi": {
+      "airports": [
+        "Béoumi International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Béoumi Branch)",
+        "Béoumi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Béoumi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Béoumi",
+        "Béoumi National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Béoumi",
+        "Panoramic City Viewpoint - Béoumi"
+      ]
+    },
+    "Botro": {
+      "airports": [
+        "Botro International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Botro Branch)",
+        "Botro Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Botro"
+      ],
+      "touristSpots": [
+        "Historic Downtown Botro",
+        "Botro National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Botro",
+        "Panoramic City Viewpoint - Botro"
+      ]
+    },
+    "Bouaké": {
+      "airports": [
+        "Bouaké Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bouaké Branch)",
+        "Bouaké Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bouaké"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bouaké",
+        "Bouaké National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bouaké",
+        "Panoramic City Viewpoint - Bouaké"
+      ]
+    },
+    "Dabakala": {
+      "airports": [
+        "Dabakala International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Dabakala Branch)",
+        "Dabakala Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dabakala"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dabakala",
+        "Dabakala National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Dabakala",
+        "Panoramic City Viewpoint - Dabakala"
+      ]
+    },
+    "Gbêkê": {
+      "airports": [
+        "Gbêkê International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Gbêkê Branch)",
+        "Gbêkê Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gbêkê"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gbêkê",
+        "Gbêkê National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Gbêkê",
+        "Panoramic City Viewpoint - Gbêkê"
+      ]
+    },
+    "Hambol": {
+      "airports": [
+        "Hambol International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Hambol Branch)",
+        "Hambol Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hambol"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hambol",
+        "Hambol National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Hambol",
+        "Panoramic City Viewpoint - Hambol"
+      ]
+    },
+    "Katiola": {
+      "airports": [
+        "Katiola International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Katiola Branch)",
+        "Katiola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Katiola"
+      ],
+      "touristSpots": [
+        "Historic Downtown Katiola",
+        "Katiola National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Katiola",
+        "Panoramic City Viewpoint - Katiola"
+      ]
+    },
+    "Sakassou": {
+      "airports": [
+        "Sakassou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Sakassou Branch)",
+        "Sakassou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sakassou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sakassou",
+        "Sakassou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Sakassou",
+        "Panoramic City Viewpoint - Sakassou"
+      ]
+    },
+    "Bafing": {
+      "airports": [
+        "Bafing International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bafing Branch)",
+        "Bafing Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bafing"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bafing",
+        "Bafing National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bafing",
+        "Panoramic City Viewpoint - Bafing"
+      ]
+    },
+    "Béré": {
+      "airports": [
+        "Béré International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Béré Branch)",
+        "Béré Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Béré"
+      ],
+      "touristSpots": [
+        "Historic Downtown Béré",
+        "Béré National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Béré",
+        "Panoramic City Viewpoint - Béré"
+      ]
+    },
+    "Mankono": {
+      "airports": [
+        "Mankono International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Mankono Branch)",
+        "Mankono Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mankono"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mankono",
+        "Mankono National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Mankono",
+        "Panoramic City Viewpoint - Mankono"
+      ]
+    },
+    "Séguéla": {
+      "airports": [
+        "Séguéla International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Séguéla Branch)",
+        "Séguéla Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Séguéla"
+      ],
+      "touristSpots": [
+        "Historic Downtown Séguéla",
+        "Séguéla National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Séguéla",
+        "Panoramic City Viewpoint - Séguéla"
+      ]
+    },
+    "Touba": {
+      "airports": [
+        "Touba International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Touba Branch)",
+        "Touba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Touba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Touba",
+        "Touba National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Touba",
+        "Panoramic City Viewpoint - Touba"
+      ]
+    },
+    "Worodougou": {
+      "airports": [
+        "Worodougou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Worodougou Branch)",
+        "Worodougou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Worodougou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Worodougou",
+        "Worodougou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Worodougou",
+        "Panoramic City Viewpoint - Worodougou"
+      ]
+    },
+    "Bondoukou": {
+      "airports": [
+        "Bondoukou International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bondoukou Branch)",
+        "Bondoukou Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bondoukou"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bondoukou",
+        "Bondoukou National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bondoukou",
+        "Panoramic City Viewpoint - Bondoukou"
+      ]
+    },
+    "Bouna": {
+      "airports": [
+        "Bouna International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bouna Branch)",
+        "Bouna Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bouna"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bouna",
+        "Bouna National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bouna",
+        "Panoramic City Viewpoint - Bouna"
+      ]
+    },
+    "Bounkani": {
+      "airports": [
+        "Bounkani International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Bounkani Branch)",
+        "Bounkani Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bounkani"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bounkani",
+        "Bounkani National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Bounkani",
+        "Panoramic City Viewpoint - Bounkani"
+      ]
+    },
+    "Gontougo": {
+      "airports": [
+        "Gontougo International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Gontougo Branch)",
+        "Gontougo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gontougo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gontougo",
+        "Gontougo National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Gontougo",
+        "Panoramic City Viewpoint - Gontougo"
+      ]
+    },
+    "Sinfra": {
+      "airports": [
+        "Sinfra International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Sinfra Branch)",
+        "Sinfra Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sinfra"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sinfra",
+        "Sinfra National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Sinfra",
+        "Panoramic City Viewpoint - Sinfra"
+      ]
+    },
+    "Tanda": {
+      "airports": [
+        "Tanda International Airport"
+      ],
+      "borders": [
+        "Ivory Coast Outbound Terminal (Tanda Branch)",
+        "Tanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanda",
+        "Tanda National Museum & Arts",
+        "Ivory Coast Cultural Heritage Center in Tanda",
+        "Panoramic City Viewpoint - Tanda"
+      ]
+    }
+  }
+}

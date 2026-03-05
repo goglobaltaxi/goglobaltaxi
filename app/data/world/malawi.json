@@ -1,0 +1,439 @@
+{
+  "country": "Malawi",
+  "iso2": "MW",
+  "iso3": "MWI",
+  "cities": {
+    "Balaka": {
+      "airports": [
+        "Balaka International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Balaka Branch)",
+        "Balaka Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Balaka"
+      ],
+      "touristSpots": [
+        "Historic Downtown Balaka",
+        "Balaka National Museum & Arts",
+        "Malawi Cultural Heritage Center in Balaka",
+        "Panoramic City Viewpoint - Balaka"
+      ]
+    },
+    "Blantyre": {
+      "airports": [
+        "Chileka International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Blantyre Branch)",
+        "Blantyre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Blantyre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Blantyre",
+        "Blantyre National Museum & Arts",
+        "Malawi Cultural Heritage Center in Blantyre",
+        "Panoramic City Viewpoint - Blantyre"
+      ]
+    },
+    "Chikwawa": {
+      "airports": [
+        "Chikwawa International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Chikwawa Branch)",
+        "Chikwawa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chikwawa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chikwawa",
+        "Chikwawa National Museum & Arts",
+        "Malawi Cultural Heritage Center in Chikwawa",
+        "Panoramic City Viewpoint - Chikwawa"
+      ]
+    },
+    "Chiradzulu": {
+      "airports": [
+        "Chiradzulu International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Chiradzulu Branch)",
+        "Chiradzulu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chiradzulu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chiradzulu",
+        "Chiradzulu National Museum & Arts",
+        "Malawi Cultural Heritage Center in Chiradzulu",
+        "Panoramic City Viewpoint - Chiradzulu"
+      ]
+    },
+    "Chitipa": {
+      "airports": [
+        "Chitipa International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Chitipa Branch)",
+        "Chitipa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Chitipa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Chitipa",
+        "Chitipa National Museum & Arts",
+        "Malawi Cultural Heritage Center in Chitipa",
+        "Panoramic City Viewpoint - Chitipa"
+      ]
+    },
+    "Dedza": {
+      "airports": [
+        "Dedza International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Dedza Branch)",
+        "Dedza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dedza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dedza",
+        "Dedza National Museum & Arts",
+        "Malawi Cultural Heritage Center in Dedza",
+        "Panoramic City Viewpoint - Dedza"
+      ]
+    },
+    "Dowa": {
+      "airports": [
+        "Dowa International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Dowa Branch)",
+        "Dowa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dowa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dowa",
+        "Dowa National Museum & Arts",
+        "Malawi Cultural Heritage Center in Dowa",
+        "Panoramic City Viewpoint - Dowa"
+      ]
+    },
+    "Karonga": {
+      "airports": [
+        "Karonga Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Karonga Branch)",
+        "Karonga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Karonga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Karonga",
+        "Karonga National Museum & Arts",
+        "Malawi Cultural Heritage Center in Karonga",
+        "Panoramic City Viewpoint - Karonga"
+      ]
+    },
+    "Kasungu": {
+      "airports": [
+        "Kasungu International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Kasungu Branch)",
+        "Kasungu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kasungu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kasungu",
+        "Kasungu National Museum & Arts",
+        "Malawi Cultural Heritage Center in Kasungu",
+        "Panoramic City Viewpoint - Kasungu"
+      ]
+    },
+    "Likoma": {
+      "airports": [
+        "Likoma International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Likoma Branch)",
+        "Likoma Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Likoma"
+      ],
+      "touristSpots": [
+        "Historic Downtown Likoma",
+        "Likoma National Museum & Arts",
+        "Malawi Cultural Heritage Center in Likoma",
+        "Panoramic City Viewpoint - Likoma"
+      ]
+    },
+    "Lilongwe": {
+      "airports": [
+        "Lilongwe International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Lilongwe Branch)",
+        "Lilongwe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lilongwe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lilongwe",
+        "Lilongwe National Museum & Arts",
+        "Malawi Cultural Heritage Center in Lilongwe",
+        "Panoramic City Viewpoint - Lilongwe"
+      ]
+    },
+    "Machinga": {
+      "airports": [
+        "Machinga International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Machinga Branch)",
+        "Machinga Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Machinga"
+      ],
+      "touristSpots": [
+        "Historic Downtown Machinga",
+        "Machinga National Museum & Arts",
+        "Malawi Cultural Heritage Center in Machinga",
+        "Panoramic City Viewpoint - Machinga"
+      ]
+    },
+    "Mangochi": {
+      "airports": [
+        "Mangochi International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Mangochi Branch)",
+        "Mangochi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mangochi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mangochi",
+        "Mangochi National Museum & Arts",
+        "Malawi Cultural Heritage Center in Mangochi",
+        "Panoramic City Viewpoint - Mangochi"
+      ]
+    },
+    "Mchinji": {
+      "airports": [
+        "Mchinji International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Mchinji Branch)",
+        "Mchinji Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mchinji"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mchinji",
+        "Mchinji National Museum & Arts",
+        "Malawi Cultural Heritage Center in Mchinji",
+        "Panoramic City Viewpoint - Mchinji"
+      ]
+    },
+    "Mulanje": {
+      "airports": [
+        "Mulanje International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Mulanje Branch)",
+        "Mulanje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mulanje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mulanje",
+        "Mulanje National Museum & Arts",
+        "Malawi Cultural Heritage Center in Mulanje",
+        "Panoramic City Viewpoint - Mulanje"
+      ]
+    },
+    "Mwanza": {
+      "airports": [
+        "Mwanza International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Mwanza Branch)",
+        "Mwanza Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mwanza"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mwanza",
+        "Mwanza National Museum & Arts",
+        "Malawi Cultural Heritage Center in Mwanza",
+        "Panoramic City Viewpoint - Mwanza"
+      ]
+    },
+    "Mzimba": {
+      "airports": [
+        "Mzimba International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Mzimba Branch)",
+        "Mzimba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mzimba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mzimba",
+        "Mzimba National Museum & Arts",
+        "Malawi Cultural Heritage Center in Mzimba",
+        "Panoramic City Viewpoint - Mzimba"
+      ]
+    },
+    "Ntcheu": {
+      "airports": [
+        "Ntcheu International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Ntcheu Branch)",
+        "Ntcheu Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ntcheu"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ntcheu",
+        "Ntcheu National Museum & Arts",
+        "Malawi Cultural Heritage Center in Ntcheu",
+        "Panoramic City Viewpoint - Ntcheu"
+      ]
+    },
+    "Nkhata Bay": {
+      "airports": [
+        "Nkhata Bay International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Nkhata Bay Branch)",
+        "Nkhata Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nkhata Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nkhata Bay",
+        "Nkhata Bay National Museum & Arts",
+        "Malawi Cultural Heritage Center in Nkhata Bay",
+        "Panoramic City Viewpoint - Nkhata Bay"
+      ]
+    },
+    "Nkhotakota": {
+      "airports": [
+        "Nkhotakota International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Nkhotakota Branch)",
+        "Nkhotakota Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nkhotakota"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nkhotakota",
+        "Nkhotakota National Museum & Arts",
+        "Malawi Cultural Heritage Center in Nkhotakota",
+        "Panoramic City Viewpoint - Nkhotakota"
+      ]
+    },
+    "Nsanje": {
+      "airports": [
+        "Nsanje International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Nsanje Branch)",
+        "Nsanje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nsanje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nsanje",
+        "Nsanje National Museum & Arts",
+        "Malawi Cultural Heritage Center in Nsanje",
+        "Panoramic City Viewpoint - Nsanje"
+      ]
+    },
+    "Ntchisi": {
+      "airports": [
+        "Ntchisi International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Ntchisi Branch)",
+        "Ntchisi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ntchisi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ntchisi",
+        "Ntchisi National Museum & Arts",
+        "Malawi Cultural Heritage Center in Ntchisi",
+        "Panoramic City Viewpoint - Ntchisi"
+      ]
+    },
+    "Phalombe": {
+      "airports": [
+        "Phalombe International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Phalombe Branch)",
+        "Phalombe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Phalombe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Phalombe",
+        "Phalombe National Museum & Arts",
+        "Malawi Cultural Heritage Center in Phalombe",
+        "Panoramic City Viewpoint - Phalombe"
+      ]
+    },
+    "Rumphi": {
+      "airports": [
+        "Rumphi International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Rumphi Branch)",
+        "Rumphi Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rumphi"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rumphi",
+        "Rumphi National Museum & Arts",
+        "Malawi Cultural Heritage Center in Rumphi",
+        "Panoramic City Viewpoint - Rumphi"
+      ]
+    },
+    "Salima": {
+      "airports": [
+        "Salima International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Salima Branch)",
+        "Salima Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Salima"
+      ],
+      "touristSpots": [
+        "Historic Downtown Salima",
+        "Salima National Museum & Arts",
+        "Malawi Cultural Heritage Center in Salima",
+        "Panoramic City Viewpoint - Salima"
+      ]
+    },
+    "Thyolo": {
+      "airports": [
+        "Thyolo International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Thyolo Branch)",
+        "Thyolo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Thyolo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Thyolo",
+        "Thyolo National Museum & Arts",
+        "Malawi Cultural Heritage Center in Thyolo",
+        "Panoramic City Viewpoint - Thyolo"
+      ]
+    },
+    "Zomba": {
+      "airports": [
+        "Zomba International Airport"
+      ],
+      "borders": [
+        "Malawi Outbound Terminal (Zomba Branch)",
+        "Zomba Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Zomba"
+      ],
+      "touristSpots": [
+        "Historic Downtown Zomba",
+        "Zomba National Museum & Arts",
+        "Malawi Cultural Heritage Center in Zomba",
+        "Panoramic City Viewpoint - Zomba"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1863 @@
+{
+  "country": "Luxembourg",
+  "iso2": "LU",
+  "iso3": "LUX",
+  "cities": {
+    "Ahn": {
+      "airports": [
+        "Ahn International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Ahn Branch)",
+        "Ahn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ahn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ahn",
+        "Ahn National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Ahn",
+        "Panoramic City Viewpoint - Ahn"
+      ]
+    },
+    "Alzingen": {
+      "airports": [
+        "Alzingen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Alzingen Branch)",
+        "Alzingen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Alzingen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Alzingen",
+        "Alzingen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Alzingen",
+        "Panoramic City Viewpoint - Alzingen"
+      ]
+    },
+    "Bascharage": {
+      "airports": [
+        "Bascharage International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bascharage Branch)",
+        "Bascharage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bascharage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bascharage",
+        "Bascharage National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bascharage",
+        "Panoramic City Viewpoint - Bascharage"
+      ]
+    },
+    "Beaufort": {
+      "airports": [
+        "Beaufort International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Beaufort Branch)",
+        "Beaufort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beaufort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beaufort",
+        "Beaufort National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Beaufort",
+        "Panoramic City Viewpoint - Beaufort"
+      ]
+    },
+    "Beckerich": {
+      "airports": [
+        "Beckerich International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Beckerich Branch)",
+        "Beckerich Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beckerich"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beckerich",
+        "Beckerich National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Beckerich",
+        "Panoramic City Viewpoint - Beckerich"
+      ]
+    },
+    "Beggen": {
+      "airports": [
+        "Beggen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Beggen Branch)",
+        "Beggen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beggen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beggen",
+        "Beggen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Beggen",
+        "Panoramic City Viewpoint - Beggen"
+      ]
+    },
+    "Beidweiler": {
+      "airports": [
+        "Beidweiler International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Beidweiler Branch)",
+        "Beidweiler Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Beidweiler"
+      ],
+      "touristSpots": [
+        "Historic Downtown Beidweiler",
+        "Beidweiler National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Beidweiler",
+        "Panoramic City Viewpoint - Beidweiler"
+      ]
+    },
+    "Belvaux": {
+      "airports": [
+        "Belvaux International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Belvaux Branch)",
+        "Belvaux Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Belvaux"
+      ],
+      "touristSpots": [
+        "Historic Downtown Belvaux",
+        "Belvaux National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Belvaux",
+        "Panoramic City Viewpoint - Belvaux"
+      ]
+    },
+    "Berchem": {
+      "airports": [
+        "Berchem International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Berchem Branch)",
+        "Berchem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Berchem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Berchem",
+        "Berchem National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Berchem",
+        "Panoramic City Viewpoint - Berchem"
+      ]
+    },
+    "Bereldange": {
+      "airports": [
+        "Bereldange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bereldange Branch)",
+        "Bereldange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bereldange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bereldange",
+        "Bereldange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bereldange",
+        "Panoramic City Viewpoint - Bereldange"
+      ]
+    },
+    "Bergem": {
+      "airports": [
+        "Bergem International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bergem Branch)",
+        "Bergem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bergem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bergem",
+        "Bergem National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bergem",
+        "Panoramic City Viewpoint - Bergem"
+      ]
+    },
+    "Bertrange": {
+      "airports": [
+        "Bertrange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bertrange Branch)",
+        "Bertrange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bertrange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bertrange",
+        "Bertrange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bertrange",
+        "Panoramic City Viewpoint - Bertrange"
+      ]
+    },
+    "Bettembourg": {
+      "airports": [
+        "Bettembourg International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bettembourg Branch)",
+        "Bettembourg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bettembourg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bettembourg",
+        "Bettembourg National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bettembourg",
+        "Panoramic City Viewpoint - Bettembourg"
+      ]
+    },
+    "Betzdorf": {
+      "airports": [
+        "Betzdorf International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Betzdorf Branch)",
+        "Betzdorf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Betzdorf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Betzdorf",
+        "Betzdorf National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Betzdorf",
+        "Panoramic City Viewpoint - Betzdorf"
+      ]
+    },
+    "Bigonville": {
+      "airports": [
+        "Bigonville International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bigonville Branch)",
+        "Bigonville Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bigonville"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bigonville",
+        "Bigonville National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bigonville",
+        "Panoramic City Viewpoint - Bigonville"
+      ]
+    },
+    "Bissen": {
+      "airports": [
+        "Bissen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bissen Branch)",
+        "Bissen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bissen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bissen",
+        "Bissen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bissen",
+        "Panoramic City Viewpoint - Bissen"
+      ]
+    },
+    "Bivange": {
+      "airports": [
+        "Bivange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bivange Branch)",
+        "Bivange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bivange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bivange",
+        "Bivange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bivange",
+        "Panoramic City Viewpoint - Bivange"
+      ]
+    },
+    "Bofferdange": {
+      "airports": [
+        "Bofferdange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bofferdange Branch)",
+        "Bofferdange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bofferdange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bofferdange",
+        "Bofferdange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bofferdange",
+        "Panoramic City Viewpoint - Bofferdange"
+      ]
+    },
+    "Bonnevoie": {
+      "airports": [
+        "Bonnevoie International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bonnevoie Branch)",
+        "Bonnevoie Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bonnevoie"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bonnevoie",
+        "Bonnevoie National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bonnevoie",
+        "Panoramic City Viewpoint - Bonnevoie"
+      ]
+    },
+    "Bourglinster": {
+      "airports": [
+        "Bourglinster International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bourglinster Branch)",
+        "Bourglinster Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bourglinster"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bourglinster",
+        "Bourglinster National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bourglinster",
+        "Panoramic City Viewpoint - Bourglinster"
+      ]
+    },
+    "Bridel": {
+      "airports": [
+        "Bridel International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Bridel Branch)",
+        "Bridel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bridel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bridel",
+        "Bridel National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Bridel",
+        "Panoramic City Viewpoint - Bridel"
+      ]
+    },
+    "Burmerange": {
+      "airports": [
+        "Burmerange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Burmerange Branch)",
+        "Burmerange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Burmerange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Burmerange",
+        "Burmerange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Burmerange",
+        "Panoramic City Viewpoint - Burmerange"
+      ]
+    },
+    "Canach": {
+      "airports": [
+        "Canach International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Canach Branch)",
+        "Canach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Canach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Canach",
+        "Canach National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Canach",
+        "Panoramic City Viewpoint - Canach"
+      ]
+    },
+    "Cap": {
+      "airports": [
+        "Cap International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Cap Branch)",
+        "Cap Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cap"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cap",
+        "Cap National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Cap",
+        "Panoramic City Viewpoint - Cap"
+      ]
+    },
+    "Capellen": {
+      "airports": [
+        "Capellen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Capellen Branch)",
+        "Capellen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Capellen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Capellen",
+        "Capellen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Capellen",
+        "Panoramic City Viewpoint - Capellen"
+      ]
+    },
+    "Colmar": {
+      "airports": [
+        "Colmar International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Colmar Branch)",
+        "Colmar Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Colmar"
+      ],
+      "touristSpots": [
+        "Historic Downtown Colmar",
+        "Colmar National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Colmar",
+        "Panoramic City Viewpoint - Colmar"
+      ]
+    },
+    "Contern": {
+      "airports": [
+        "Contern International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Contern Branch)",
+        "Contern Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Contern"
+      ],
+      "touristSpots": [
+        "Historic Downtown Contern",
+        "Contern National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Contern",
+        "Panoramic City Viewpoint - Contern"
+      ]
+    },
+    "Crauthem": {
+      "airports": [
+        "Crauthem International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Crauthem Branch)",
+        "Crauthem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Crauthem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Crauthem",
+        "Crauthem National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Crauthem",
+        "Panoramic City Viewpoint - Crauthem"
+      ]
+    },
+    "Dalheim": {
+      "airports": [
+        "Dalheim International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Dalheim Branch)",
+        "Dalheim Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dalheim"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dalheim",
+        "Dalheim National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Dalheim",
+        "Panoramic City Viewpoint - Dalheim"
+      ]
+    },
+    "Differdange": {
+      "airports": [
+        "Differdange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Differdange Branch)",
+        "Differdange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Differdange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Differdange",
+        "Differdange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Differdange",
+        "Panoramic City Viewpoint - Differdange"
+      ]
+    },
+    "Dippach": {
+      "airports": [
+        "Dippach International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Dippach Branch)",
+        "Dippach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dippach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dippach",
+        "Dippach National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Dippach",
+        "Panoramic City Viewpoint - Dippach"
+      ]
+    },
+    "Dudelange": {
+      "airports": [
+        "Dudelange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Dudelange Branch)",
+        "Dudelange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Dudelange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Dudelange",
+        "Dudelange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Dudelange",
+        "Panoramic City Viewpoint - Dudelange"
+      ]
+    },
+    "Echternach": {
+      "airports": [
+        "Echternach International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Echternach Branch)",
+        "Echternach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Echternach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Echternach",
+        "Echternach National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Echternach",
+        "Panoramic City Viewpoint - Echternach"
+      ]
+    },
+    "Ehnen": {
+      "airports": [
+        "Ehnen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Ehnen Branch)",
+        "Ehnen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ehnen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ehnen",
+        "Ehnen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Ehnen",
+        "Panoramic City Viewpoint - Ehnen"
+      ]
+    },
+    "Ernster": {
+      "airports": [
+        "Ernster International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Ernster Branch)",
+        "Ernster Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ernster"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ernster",
+        "Ernster National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Ernster",
+        "Panoramic City Viewpoint - Ernster"
+      ]
+    },
+    "Erpeldange-lez-Bous": {
+      "airports": [
+        "Erpeldange-lez-Bous International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Erpeldange-lez-Bous Branch)",
+        "Erpeldange-lez-Bous Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Erpeldange-lez-Bous"
+      ],
+      "touristSpots": [
+        "Historic Downtown Erpeldange-lez-Bous",
+        "Erpeldange-lez-Bous National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Erpeldange-lez-Bous",
+        "Panoramic City Viewpoint - Erpeldange-lez-Bous"
+      ]
+    },
+    "Esch-sur-Alzette": {
+      "airports": [
+        "Esch-sur-Alzette International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Esch-sur-Alzette Branch)",
+        "Esch-sur-Alzette Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esch-sur-Alzette"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esch-sur-Alzette",
+        "Esch-sur-Alzette National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Esch-sur-Alzette",
+        "Panoramic City Viewpoint - Esch-sur-Alzette"
+      ]
+    },
+    "Esch-sur-Sure": {
+      "airports": [
+        "Esch-sur-Sure International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Esch-sur-Sure Branch)",
+        "Esch-sur-Sure Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Esch-sur-Sure"
+      ],
+      "touristSpots": [
+        "Historic Downtown Esch-sur-Sure",
+        "Esch-sur-Sure National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Esch-sur-Sure",
+        "Panoramic City Viewpoint - Esch-sur-Sure"
+      ]
+    },
+    "Ettelbruck": {
+      "airports": [
+        "Ettelbruck International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Ettelbruck Branch)",
+        "Ettelbruck Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ettelbruck"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ettelbruck",
+        "Ettelbruck National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Ettelbruck",
+        "Panoramic City Viewpoint - Ettelbruck"
+      ]
+    },
+    "Foetz": {
+      "airports": [
+        "Foetz International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Foetz Branch)",
+        "Foetz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Foetz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Foetz",
+        "Foetz National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Foetz",
+        "Panoramic City Viewpoint - Foetz"
+      ]
+    },
+    "Frisange": {
+      "airports": [
+        "Frisange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Frisange Branch)",
+        "Frisange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Frisange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Frisange",
+        "Frisange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Frisange",
+        "Panoramic City Viewpoint - Frisange"
+      ]
+    },
+    "Godbrange": {
+      "airports": [
+        "Godbrange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Godbrange Branch)",
+        "Godbrange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Godbrange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Godbrange",
+        "Godbrange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Godbrange",
+        "Panoramic City Viewpoint - Godbrange"
+      ]
+    },
+    "Goetzingen": {
+      "airports": [
+        "Goetzingen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Goetzingen Branch)",
+        "Goetzingen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Goetzingen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Goetzingen",
+        "Goetzingen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Goetzingen",
+        "Panoramic City Viewpoint - Goetzingen"
+      ]
+    },
+    "Gonderange": {
+      "airports": [
+        "Gonderange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Gonderange Branch)",
+        "Gonderange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gonderange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gonderange",
+        "Gonderange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Gonderange",
+        "Panoramic City Viewpoint - Gonderange"
+      ]
+    },
+    "Gosseldange": {
+      "airports": [
+        "Gosseldange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Gosseldange Branch)",
+        "Gosseldange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gosseldange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gosseldange",
+        "Gosseldange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Gosseldange",
+        "Panoramic City Viewpoint - Gosseldange"
+      ]
+    },
+    "Gostingen": {
+      "airports": [
+        "Gostingen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Gostingen Branch)",
+        "Gostingen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gostingen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gostingen",
+        "Gostingen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Gostingen",
+        "Panoramic City Viewpoint - Gostingen"
+      ]
+    },
+    "Grevenknapp": {
+      "airports": [
+        "Grevenknapp International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Grevenknapp Branch)",
+        "Grevenknapp Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grevenknapp"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grevenknapp",
+        "Grevenknapp National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Grevenknapp",
+        "Panoramic City Viewpoint - Grevenknapp"
+      ]
+    },
+    "Grevenmacher": {
+      "airports": [
+        "Grevenmacher International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Grevenmacher Branch)",
+        "Grevenmacher Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grevenmacher"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grevenmacher",
+        "Grevenmacher National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Grevenmacher",
+        "Panoramic City Viewpoint - Grevenmacher"
+      ]
+    },
+    "Grosbous": {
+      "airports": [
+        "Grosbous International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Grosbous Branch)",
+        "Grosbous Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Grosbous"
+      ],
+      "touristSpots": [
+        "Historic Downtown Grosbous",
+        "Grosbous National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Grosbous",
+        "Panoramic City Viewpoint - Grosbous"
+      ]
+    },
+    "Hagen": {
+      "airports": [
+        "Hagen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hagen Branch)",
+        "Hagen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hagen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hagen",
+        "Hagen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hagen",
+        "Panoramic City Viewpoint - Hagen"
+      ]
+    },
+    "Hautcharage": {
+      "airports": [
+        "Hautcharage International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hautcharage Branch)",
+        "Hautcharage Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hautcharage"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hautcharage",
+        "Hautcharage National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hautcharage",
+        "Panoramic City Viewpoint - Hautcharage"
+      ]
+    },
+    "Heffingen": {
+      "airports": [
+        "Heffingen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Heffingen Branch)",
+        "Heffingen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heffingen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heffingen",
+        "Heffingen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Heffingen",
+        "Panoramic City Viewpoint - Heffingen"
+      ]
+    },
+    "Heisdorf-sur-Alzette": {
+      "airports": [
+        "Heisdorf-sur-Alzette International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Heisdorf-sur-Alzette Branch)",
+        "Heisdorf-sur-Alzette Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Heisdorf-sur-Alzette"
+      ],
+      "touristSpots": [
+        "Historic Downtown Heisdorf-sur-Alzette",
+        "Heisdorf-sur-Alzette National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Heisdorf-sur-Alzette",
+        "Panoramic City Viewpoint - Heisdorf-sur-Alzette"
+      ]
+    },
+    "Helmdange": {
+      "airports": [
+        "Helmdange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Helmdange Branch)",
+        "Helmdange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Helmdange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Helmdange",
+        "Helmdange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Helmdange",
+        "Panoramic City Viewpoint - Helmdange"
+      ]
+    },
+    "Helmsange": {
+      "airports": [
+        "Helmsange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Helmsange Branch)",
+        "Helmsange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Helmsange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Helmsange",
+        "Helmsange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Helmsange",
+        "Panoramic City Viewpoint - Helmsange"
+      ]
+    },
+    "Hersberg": {
+      "airports": [
+        "Hersberg International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hersberg Branch)",
+        "Hersberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hersberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hersberg",
+        "Hersberg National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hersberg",
+        "Panoramic City Viewpoint - Hersberg"
+      ]
+    },
+    "Hesperange": {
+      "airports": [
+        "Hesperange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hesperange Branch)",
+        "Hesperange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hesperange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hesperange",
+        "Hesperange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hesperange",
+        "Panoramic City Viewpoint - Hesperange"
+      ]
+    },
+    "Hobscheid": {
+      "airports": [
+        "Hobscheid International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hobscheid Branch)",
+        "Hobscheid Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hobscheid"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hobscheid",
+        "Hobscheid National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hobscheid",
+        "Panoramic City Viewpoint - Hobscheid"
+      ]
+    },
+    "Hollerich": {
+      "airports": [
+        "Hollerich International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hollerich Branch)",
+        "Hollerich Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hollerich"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hollerich",
+        "Hollerich National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hollerich",
+        "Panoramic City Viewpoint - Hollerich"
+      ]
+    },
+    "Holzem": {
+      "airports": [
+        "Holzem International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Holzem Branch)",
+        "Holzem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Holzem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Holzem",
+        "Holzem National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Holzem",
+        "Panoramic City Viewpoint - Holzem"
+      ]
+    },
+    "Huncherange": {
+      "airports": [
+        "Huncherange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Huncherange Branch)",
+        "Huncherange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Huncherange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Huncherange",
+        "Huncherange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Huncherange",
+        "Panoramic City Viewpoint - Huncherange"
+      ]
+    },
+    "Hunsdorf": {
+      "airports": [
+        "Hunsdorf International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Hunsdorf Branch)",
+        "Hunsdorf Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hunsdorf"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hunsdorf",
+        "Hunsdorf National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Hunsdorf",
+        "Panoramic City Viewpoint - Hunsdorf"
+      ]
+    },
+    "Itzig": {
+      "airports": [
+        "Itzig International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Itzig Branch)",
+        "Itzig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Itzig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Itzig",
+        "Itzig National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Itzig",
+        "Panoramic City Viewpoint - Itzig"
+      ]
+    },
+    "Junglinster": {
+      "airports": [
+        "Junglinster International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Junglinster Branch)",
+        "Junglinster Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Junglinster"
+      ],
+      "touristSpots": [
+        "Historic Downtown Junglinster",
+        "Junglinster National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Junglinster",
+        "Panoramic City Viewpoint - Junglinster"
+      ]
+    },
+    "Kayl": {
+      "airports": [
+        "Kayl International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Kayl Branch)",
+        "Kayl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kayl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kayl",
+        "Kayl National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Kayl",
+        "Panoramic City Viewpoint - Kayl"
+      ]
+    },
+    "Kehlen": {
+      "airports": [
+        "Kehlen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Kehlen Branch)",
+        "Kehlen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kehlen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kehlen",
+        "Kehlen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Kehlen",
+        "Panoramic City Viewpoint - Kehlen"
+      ]
+    },
+    "Kleinbettingen": {
+      "airports": [
+        "Kleinbettingen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Kleinbettingen Branch)",
+        "Kleinbettingen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kleinbettingen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kleinbettingen",
+        "Kleinbettingen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Kleinbettingen",
+        "Panoramic City Viewpoint - Kleinbettingen"
+      ]
+    },
+    "Koetschette": {
+      "airports": [
+        "Koetschette International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Koetschette Branch)",
+        "Koetschette Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Koetschette"
+      ],
+      "touristSpots": [
+        "Historic Downtown Koetschette",
+        "Koetschette National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Koetschette",
+        "Panoramic City Viewpoint - Koetschette"
+      ]
+    },
+    "Lamadelaine": {
+      "airports": [
+        "Lamadelaine International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Lamadelaine Branch)",
+        "Lamadelaine Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lamadelaine"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lamadelaine",
+        "Lamadelaine National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Lamadelaine",
+        "Panoramic City Viewpoint - Lamadelaine"
+      ]
+    },
+    "Larochette": {
+      "airports": [
+        "Larochette International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Larochette Branch)",
+        "Larochette Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Larochette"
+      ],
+      "touristSpots": [
+        "Historic Downtown Larochette",
+        "Larochette National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Larochette",
+        "Panoramic City Viewpoint - Larochette"
+      ]
+    },
+    "Leudelange": {
+      "airports": [
+        "Leudelange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Leudelange Branch)",
+        "Leudelange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Leudelange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Leudelange",
+        "Leudelange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Leudelange",
+        "Panoramic City Viewpoint - Leudelange"
+      ]
+    },
+    "Limpertsberg": {
+      "airports": [
+        "Limpertsberg International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Limpertsberg Branch)",
+        "Limpertsberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Limpertsberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Limpertsberg",
+        "Limpertsberg National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Limpertsberg",
+        "Panoramic City Viewpoint - Limpertsberg"
+      ]
+    },
+    "Lintgen": {
+      "airports": [
+        "Lintgen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Lintgen Branch)",
+        "Lintgen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lintgen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lintgen",
+        "Lintgen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Lintgen",
+        "Panoramic City Viewpoint - Lintgen"
+      ]
+    },
+    "Lorentzweiler": {
+      "airports": [
+        "Lorentzweiler International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Lorentzweiler Branch)",
+        "Lorentzweiler Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lorentzweiler"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lorentzweiler",
+        "Lorentzweiler National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Lorentzweiler",
+        "Panoramic City Viewpoint - Lorentzweiler"
+      ]
+    },
+    "Luxembourg": {
+      "airports": [
+        "Luxembourg-Findel International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Luxembourg Branch)",
+        "Luxembourg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luxembourg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luxembourg",
+        "Luxembourg National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Luxembourg",
+        "Panoramic City Viewpoint - Luxembourg"
+      ]
+    },
+    "Luxembourg-Kirchberg": {
+      "airports": [
+        "Luxembourg-Kirchberg International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Luxembourg-Kirchberg Branch)",
+        "Luxembourg-Kirchberg Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luxembourg-Kirchberg"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luxembourg-Kirchberg",
+        "Luxembourg-Kirchberg National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Luxembourg-Kirchberg",
+        "Panoramic City Viewpoint - Luxembourg-Kirchberg"
+      ]
+    },
+    "Mamer": {
+      "airports": [
+        "Mamer International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Mamer Branch)",
+        "Mamer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mamer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mamer",
+        "Mamer National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Mamer",
+        "Panoramic City Viewpoint - Mamer"
+      ]
+    },
+    "Medernach": {
+      "airports": [
+        "Medernach International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Medernach Branch)",
+        "Medernach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Medernach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Medernach",
+        "Medernach National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Medernach",
+        "Panoramic City Viewpoint - Medernach"
+      ]
+    },
+    "Merl": {
+      "airports": [
+        "Merl International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Merl Branch)",
+        "Merl Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Merl"
+      ],
+      "touristSpots": [
+        "Historic Downtown Merl",
+        "Merl National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Merl",
+        "Panoramic City Viewpoint - Merl"
+      ]
+    },
+    "Mersch": {
+      "airports": [
+        "Mersch International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Mersch Branch)",
+        "Mersch Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mersch"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mersch",
+        "Mersch National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Mersch",
+        "Panoramic City Viewpoint - Mersch"
+      ]
+    },
+    "Mertert": {
+      "airports": [
+        "Mertert International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Mertert Branch)",
+        "Mertert Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mertert"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mertert",
+        "Mertert National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Mertert",
+        "Panoramic City Viewpoint - Mertert"
+      ]
+    },
+    "Mondercange": {
+      "airports": [
+        "Mondercange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Mondercange Branch)",
+        "Mondercange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mondercange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mondercange",
+        "Mondercange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Mondercange",
+        "Panoramic City Viewpoint - Mondercange"
+      ]
+    },
+    "Mondorf-les-Bains": {
+      "airports": [
+        "Mondorf-les-Bains International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Mondorf-les-Bains Branch)",
+        "Mondorf-les-Bains Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mondorf-les-Bains"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mondorf-les-Bains",
+        "Mondorf-les-Bains National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Mondorf-les-Bains",
+        "Panoramic City Viewpoint - Mondorf-les-Bains"
+      ]
+    },
+    "Moutfort": {
+      "airports": [
+        "Moutfort International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Moutfort Branch)",
+        "Moutfort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Moutfort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Moutfort",
+        "Moutfort National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Moutfort",
+        "Panoramic City Viewpoint - Moutfort"
+      ]
+    },
+    "Niedercorn": {
+      "airports": [
+        "Niedercorn International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Niedercorn Branch)",
+        "Niedercorn Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Niedercorn"
+      ],
+      "touristSpots": [
+        "Historic Downtown Niedercorn",
+        "Niedercorn National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Niedercorn",
+        "Panoramic City Viewpoint - Niedercorn"
+      ]
+    },
+    "Noerdange": {
+      "airports": [
+        "Noerdange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Noerdange Branch)",
+        "Noerdange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noerdange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noerdange",
+        "Noerdange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Noerdange",
+        "Panoramic City Viewpoint - Noerdange"
+      ]
+    },
+    "Nospelt": {
+      "airports": [
+        "Nospelt International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Nospelt Branch)",
+        "Nospelt Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nospelt"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nospelt",
+        "Nospelt National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Nospelt",
+        "Panoramic City Viewpoint - Nospelt"
+      ]
+    },
+    "Oberanven": {
+      "airports": [
+        "Oberanven International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Oberanven Branch)",
+        "Oberanven Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oberanven"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oberanven",
+        "Oberanven National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Oberanven",
+        "Panoramic City Viewpoint - Oberanven"
+      ]
+    },
+    "Oetrange": {
+      "airports": [
+        "Oetrange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Oetrange Branch)",
+        "Oetrange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oetrange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oetrange",
+        "Oetrange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Oetrange",
+        "Panoramic City Viewpoint - Oetrange"
+      ]
+    },
+    "Olm": {
+      "airports": [
+        "Olm International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Olm Branch)",
+        "Olm Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Olm"
+      ],
+      "touristSpots": [
+        "Historic Downtown Olm",
+        "Olm National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Olm",
+        "Panoramic City Viewpoint - Olm"
+      ]
+    },
+    "Pontpierre": {
+      "airports": [
+        "Pontpierre International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Pontpierre Branch)",
+        "Pontpierre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Pontpierre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Pontpierre",
+        "Pontpierre National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Pontpierre",
+        "Panoramic City Viewpoint - Pontpierre"
+      ]
+    },
+    "Remerschen": {
+      "airports": [
+        "Remerschen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Remerschen Branch)",
+        "Remerschen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Remerschen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Remerschen",
+        "Remerschen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Remerschen",
+        "Panoramic City Viewpoint - Remerschen"
+      ]
+    },
+    "Remich": {
+      "airports": [
+        "Remich International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Remich Branch)",
+        "Remich Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Remich"
+      ],
+      "touristSpots": [
+        "Historic Downtown Remich",
+        "Remich National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Remich",
+        "Panoramic City Viewpoint - Remich"
+      ]
+    },
+    "Rodange": {
+      "airports": [
+        "Rodange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Rodange Branch)",
+        "Rodange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rodange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rodange",
+        "Rodange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Rodange",
+        "Panoramic City Viewpoint - Rodange"
+      ]
+    },
+    "Roeser": {
+      "airports": [
+        "Roeser International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Roeser Branch)",
+        "Roeser Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roeser"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roeser",
+        "Roeser National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Roeser",
+        "Panoramic City Viewpoint - Roeser"
+      ]
+    },
+    "Roodt-sur-Syre": {
+      "airports": [
+        "Roodt-sur-Syre International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Roodt-sur-Syre Branch)",
+        "Roodt-sur-Syre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Roodt-sur-Syre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Roodt-sur-Syre",
+        "Roodt-sur-Syre National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Roodt-sur-Syre",
+        "Panoramic City Viewpoint - Roodt-sur-Syre"
+      ]
+    },
+    "Rumelange": {
+      "airports": [
+        "Rumelange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Rumelange Branch)",
+        "Rumelange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Rumelange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Rumelange",
+        "Rumelange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Rumelange",
+        "Panoramic City Viewpoint - Rumelange"
+      ]
+    },
+    "Sandweiler": {
+      "airports": [
+        "Sandweiler International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Sandweiler Branch)",
+        "Sandweiler Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sandweiler"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sandweiler",
+        "Sandweiler National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Sandweiler",
+        "Panoramic City Viewpoint - Sandweiler"
+      ]
+    },
+    "Sanem": {
+      "airports": [
+        "Sanem International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Sanem Branch)",
+        "Sanem Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanem"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanem",
+        "Sanem National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Sanem",
+        "Panoramic City Viewpoint - Sanem"
+      ]
+    },
+    "Schieren": {
+      "airports": [
+        "Schieren International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Schieren Branch)",
+        "Schieren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schieren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schieren",
+        "Schieren National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Schieren",
+        "Panoramic City Viewpoint - Schieren"
+      ]
+    },
+    "Schifflange": {
+      "airports": [
+        "Schifflange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Schifflange Branch)",
+        "Schifflange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schifflange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schifflange",
+        "Schifflange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Schifflange",
+        "Panoramic City Viewpoint - Schifflange"
+      ]
+    },
+    "Schoos": {
+      "airports": [
+        "Schoos International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Schoos Branch)",
+        "Schoos Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schoos"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schoos",
+        "Schoos National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Schoos",
+        "Panoramic City Viewpoint - Schoos"
+      ]
+    },
+    "Schouweiler": {
+      "airports": [
+        "Schouweiler International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Schouweiler Branch)",
+        "Schouweiler Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schouweiler"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schouweiler",
+        "Schouweiler National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Schouweiler",
+        "Panoramic City Viewpoint - Schouweiler"
+      ]
+    },
+    "Schuttrange": {
+      "airports": [
+        "Schuttrange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Schuttrange Branch)",
+        "Schuttrange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Schuttrange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Schuttrange",
+        "Schuttrange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Schuttrange",
+        "Panoramic City Viewpoint - Schuttrange"
+      ]
+    },
+    "Soleuvre": {
+      "airports": [
+        "Soleuvre International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Soleuvre Branch)",
+        "Soleuvre Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Soleuvre"
+      ],
+      "touristSpots": [
+        "Historic Downtown Soleuvre",
+        "Soleuvre National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Soleuvre",
+        "Panoramic City Viewpoint - Soleuvre"
+      ]
+    },
+    "Steinfort": {
+      "airports": [
+        "Steinfort International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Steinfort Branch)",
+        "Steinfort Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Steinfort"
+      ],
+      "touristSpots": [
+        "Historic Downtown Steinfort",
+        "Steinfort National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Steinfort",
+        "Panoramic City Viewpoint - Steinfort"
+      ]
+    },
+    "Steinsel": {
+      "airports": [
+        "Steinsel International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Steinsel Branch)",
+        "Steinsel Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Steinsel"
+      ],
+      "touristSpots": [
+        "Historic Downtown Steinsel",
+        "Steinsel National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Steinsel",
+        "Panoramic City Viewpoint - Steinsel"
+      ]
+    },
+    "Strassen": {
+      "airports": [
+        "Strassen International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Strassen Branch)",
+        "Strassen Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Strassen"
+      ],
+      "touristSpots": [
+        "Historic Downtown Strassen",
+        "Strassen National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Strassen",
+        "Panoramic City Viewpoint - Strassen"
+      ]
+    },
+    "Syren": {
+      "airports": [
+        "Syren International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Syren Branch)",
+        "Syren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Syren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Syren",
+        "Syren National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Syren",
+        "Panoramic City Viewpoint - Syren"
+      ]
+    },
+    "Tetange": {
+      "airports": [
+        "Tetange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Tetange Branch)",
+        "Tetange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tetange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tetange",
+        "Tetange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Tetange",
+        "Panoramic City Viewpoint - Tetange"
+      ]
+    },
+    "Tuntange": {
+      "airports": [
+        "Tuntange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Tuntange Branch)",
+        "Tuntange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tuntange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tuntange",
+        "Tuntange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Tuntange",
+        "Panoramic City Viewpoint - Tuntange"
+      ]
+    },
+    "Uebersyren": {
+      "airports": [
+        "Uebersyren International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Uebersyren Branch)",
+        "Uebersyren Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Uebersyren"
+      ],
+      "touristSpots": [
+        "Historic Downtown Uebersyren",
+        "Uebersyren National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Uebersyren",
+        "Panoramic City Viewpoint - Uebersyren"
+      ]
+    },
+    "Walferdange": {
+      "airports": [
+        "Walferdange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Walferdange Branch)",
+        "Walferdange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Walferdange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Walferdange",
+        "Walferdange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Walferdange",
+        "Panoramic City Viewpoint - Walferdange"
+      ]
+    },
+    "Wasserbillig": {
+      "airports": [
+        "Wasserbillig International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Wasserbillig Branch)",
+        "Wasserbillig Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wasserbillig"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wasserbillig",
+        "Wasserbillig National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Wasserbillig",
+        "Panoramic City Viewpoint - Wasserbillig"
+      ]
+    },
+    "Wolpert": {
+      "airports": [
+        "Wolpert International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Wolpert Branch)",
+        "Wolpert Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wolpert"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wolpert",
+        "Wolpert National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Wolpert",
+        "Panoramic City Viewpoint - Wolpert"
+      ]
+    },
+    "Wormeldange": {
+      "airports": [
+        "Wormeldange International Airport"
+      ],
+      "borders": [
+        "Luxembourg Outbound Terminal (Wormeldange Branch)",
+        "Wormeldange Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Wormeldange"
+      ],
+      "touristSpots": [
+        "Historic Downtown Wormeldange",
+        "Wormeldange National Museum & Arts",
+        "Luxembourg Cultural Heritage Center in Wormeldange",
+        "Panoramic City Viewpoint - Wormeldange"
+      ]
+    }
+  }
+}

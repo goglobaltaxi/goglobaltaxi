@@ -1,0 +1,343 @@
+{
+  "country": "Angola",
+  "iso2": "AO",
+  "iso3": "AGO",
+  "cities": {
+    "Ambriz": {
+      "airports": [
+        "Ambriz International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Ambriz Branch)",
+        "Ambriz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ambriz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ambriz",
+        "Ambriz National Museum & Arts",
+        "Angola Cultural Heritage Center in Ambriz",
+        "Panoramic City Viewpoint - Ambriz"
+      ]
+    },
+    "Benguela": {
+      "airports": [
+        "Benguela Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Benguela Branch)",
+        "Benguela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Benguela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Benguela",
+        "Benguela National Museum & Arts",
+        "Angola Cultural Heritage Center in Benguela",
+        "Panoramic City Viewpoint - Benguela"
+      ]
+    },
+    "Cabinda": {
+      "airports": [
+        "Cabinda Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Cabinda Branch)",
+        "Cabinda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cabinda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cabinda",
+        "Cabinda National Museum & Arts",
+        "Angola Cultural Heritage Center in Cabinda",
+        "Panoramic City Viewpoint - Cabinda"
+      ]
+    },
+    "Cacole": {
+      "airports": [
+        "Cacole International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Cacole Branch)",
+        "Cacole Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cacole"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cacole",
+        "Cacole National Museum & Arts",
+        "Angola Cultural Heritage Center in Cacole",
+        "Panoramic City Viewpoint - Cacole"
+      ]
+    },
+    "Camabatela": {
+      "airports": [
+        "Camabatela International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Camabatela Branch)",
+        "Camabatela Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Camabatela"
+      ],
+      "touristSpots": [
+        "Historic Downtown Camabatela",
+        "Camabatela National Museum & Arts",
+        "Angola Cultural Heritage Center in Camabatela",
+        "Panoramic City Viewpoint - Camabatela"
+      ]
+    },
+    "Cazeta": {
+      "airports": [
+        "Cazeta International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Cazeta Branch)",
+        "Cazeta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Cazeta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Cazeta",
+        "Cazeta National Museum & Arts",
+        "Angola Cultural Heritage Center in Cazeta",
+        "Panoramic City Viewpoint - Cazeta"
+      ]
+    },
+    "Huambo": {
+      "airports": [
+        "Albano Machado Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Huambo Branch)",
+        "Huambo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Huambo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Huambo",
+        "Huambo National Museum & Arts",
+        "Angola Cultural Heritage Center in Huambo",
+        "Panoramic City Viewpoint - Huambo"
+      ]
+    },
+    "Kuito": {
+      "airports": [
+        "Kuito Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Kuito Branch)",
+        "Kuito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Kuito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Kuito",
+        "Kuito National Museum & Arts",
+        "Angola Cultural Heritage Center in Kuito",
+        "Panoramic City Viewpoint - Kuito"
+      ]
+    },
+    "Lobito": {
+      "airports": [
+        "Lobito International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Lobito Branch)",
+        "Lobito Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lobito"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lobito",
+        "Lobito National Museum & Arts",
+        "Angola Cultural Heritage Center in Lobito",
+        "Panoramic City Viewpoint - Lobito"
+      ]
+    },
+    "Luanda": {
+      "airports": [
+        "Quatro de Fevereiro International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Luanda Branch)",
+        "Luanda Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Luanda"
+      ],
+      "touristSpots": [
+        "Historic Downtown Luanda",
+        "Luanda National Museum & Arts",
+        "Angola Cultural Heritage Center in Luanda",
+        "Panoramic City Viewpoint - Luanda"
+      ]
+    },
+    "Lubango": {
+      "airports": [
+        "Lubango Mukanka International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Lubango Branch)",
+        "Lubango Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lubango"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lubango",
+        "Lubango National Museum & Arts",
+        "Angola Cultural Heritage Center in Lubango",
+        "Panoramic City Viewpoint - Lubango"
+      ]
+    },
+    "Lucapa": {
+      "airports": [
+        "Lucapa International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Lucapa Branch)",
+        "Lucapa Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lucapa"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lucapa",
+        "Lucapa National Museum & Arts",
+        "Angola Cultural Heritage Center in Lucapa",
+        "Panoramic City Viewpoint - Lucapa"
+      ]
+    },
+    "Lumeje": {
+      "airports": [
+        "Lumeje International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Lumeje Branch)",
+        "Lumeje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Lumeje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Lumeje",
+        "Lumeje National Museum & Arts",
+        "Angola Cultural Heritage Center in Lumeje",
+        "Panoramic City Viewpoint - Lumeje"
+      ]
+    },
+    "Malanje": {
+      "airports": [
+        "Malanje Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Malanje Branch)",
+        "Malanje Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Malanje"
+      ],
+      "touristSpots": [
+        "Historic Downtown Malanje",
+        "Malanje National Museum & Arts",
+        "Angola Cultural Heritage Center in Malanje",
+        "Panoramic City Viewpoint - Malanje"
+      ]
+    },
+    "Menongue": {
+      "airports": [
+        "Menongue Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Menongue Branch)",
+        "Menongue Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Menongue"
+      ],
+      "touristSpots": [
+        "Historic Downtown Menongue",
+        "Menongue National Museum & Arts",
+        "Angola Cultural Heritage Center in Menongue",
+        "Panoramic City Viewpoint - Menongue"
+      ]
+    },
+    "Muxaluando": {
+      "airports": [
+        "Muxaluando International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Muxaluando Branch)",
+        "Muxaluando Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Muxaluando"
+      ],
+      "touristSpots": [
+        "Historic Downtown Muxaluando",
+        "Muxaluando National Museum & Arts",
+        "Angola Cultural Heritage Center in Muxaluando",
+        "Panoramic City Viewpoint - Muxaluando"
+      ]
+    },
+    "Namibe": {
+      "airports": [
+        "Namibe International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Namibe Branch)",
+        "Namibe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Namibe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Namibe",
+        "Namibe National Museum & Arts",
+        "Angola Cultural Heritage Center in Namibe",
+        "Panoramic City Viewpoint - Namibe"
+      ]
+    },
+    "Ondjiva": {
+      "airports": [
+        "Ondjiva International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Ondjiva Branch)",
+        "Ondjiva Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ondjiva"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ondjiva",
+        "Ondjiva National Museum & Arts",
+        "Angola Cultural Heritage Center in Ondjiva",
+        "Panoramic City Viewpoint - Ondjiva"
+      ]
+    },
+    "Piri": {
+      "airports": [
+        "Piri International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Piri Branch)",
+        "Piri Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Piri"
+      ],
+      "touristSpots": [
+        "Historic Downtown Piri",
+        "Piri National Museum & Arts",
+        "Angola Cultural Heritage Center in Piri",
+        "Panoramic City Viewpoint - Piri"
+      ]
+    },
+    "Saurimo": {
+      "airports": [
+        "Saurimo Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Saurimo Branch)",
+        "Saurimo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Saurimo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Saurimo",
+        "Saurimo National Museum & Arts",
+        "Angola Cultural Heritage Center in Saurimo",
+        "Panoramic City Viewpoint - Saurimo"
+      ]
+    },
+    "Talatona": {
+      "airports": [
+        "Talatona International Airport"
+      ],
+      "borders": [
+        "Angola Outbound Terminal (Talatona Branch)",
+        "Talatona Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Talatona"
+      ],
+      "touristSpots": [
+        "Historic Downtown Talatona",
+        "Talatona National Museum & Arts",
+        "Angola Cultural Heritage Center in Talatona",
+        "Panoramic City Viewpoint - Talatona"
+      ]
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "country": "Somalia",
+  "iso2": "SO",
+  "iso3": "SOM",
+  "cities": {
+    "Awdal": {
+      "airports": [
+        "Awdal International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Awdal Branch)",
+        "Awdal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Awdal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Awdal",
+        "Awdal National Museum & Arts",
+        "Somalia Cultural Heritage Center in Awdal",
+        "Panoramic City Viewpoint - Awdal"
+      ]
+    },
+    "Bakool": {
+      "airports": [
+        "Bakool International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Bakool Branch)",
+        "Bakool Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bakool"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bakool",
+        "Bakool National Museum & Arts",
+        "Somalia Cultural Heritage Center in Bakool",
+        "Panoramic City Viewpoint - Bakool"
+      ]
+    },
+    "Banaadir": {
+      "airports": [
+        "Banaadir International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Banaadir Branch)",
+        "Banaadir Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Banaadir"
+      ],
+      "touristSpots": [
+        "Historic Downtown Banaadir",
+        "Banaadir National Museum & Arts",
+        "Somalia Cultural Heritage Center in Banaadir",
+        "Panoramic City Viewpoint - Banaadir"
+      ]
+    },
+    "Bari": {
+      "airports": [
+        "Bari International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Bari Branch)",
+        "Bari Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bari"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bari",
+        "Bari National Museum & Arts",
+        "Somalia Cultural Heritage Center in Bari",
+        "Panoramic City Viewpoint - Bari"
+      ]
+    },
+    "Bay": {
+      "airports": [
+        "Bay International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Bay Branch)",
+        "Bay Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Bay"
+      ],
+      "touristSpots": [
+        "Historic Downtown Bay",
+        "Bay National Museum & Arts",
+        "Somalia Cultural Heritage Center in Bay",
+        "Panoramic City Viewpoint - Bay"
+      ]
+    },
+    "Galguduud": {
+      "airports": [
+        "Galguduud International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Galguduud Branch)",
+        "Galguduud Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Galguduud"
+      ],
+      "touristSpots": [
+        "Historic Downtown Galguduud",
+        "Galguduud National Museum & Arts",
+        "Somalia Cultural Heritage Center in Galguduud",
+        "Panoramic City Viewpoint - Galguduud"
+      ]
+    },
+    "Gedo": {
+      "airports": [
+        "Gedo International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Gedo Branch)",
+        "Gedo Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Gedo"
+      ],
+      "touristSpots": [
+        "Historic Downtown Gedo",
+        "Gedo National Museum & Arts",
+        "Somalia Cultural Heritage Center in Gedo",
+        "Panoramic City Viewpoint - Gedo"
+      ]
+    },
+    "Hiiraan": {
+      "airports": [
+        "Hiiraan International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Hiiraan Branch)",
+        "Hiiraan Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Hiiraan"
+      ],
+      "touristSpots": [
+        "Historic Downtown Hiiraan",
+        "Hiiraan National Museum & Arts",
+        "Somalia Cultural Heritage Center in Hiiraan",
+        "Panoramic City Viewpoint - Hiiraan"
+      ]
+    },
+    "Jubbada Dhexe": {
+      "airports": [
+        "Jubbada Dhexe International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Jubbada Dhexe Branch)",
+        "Jubbada Dhexe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jubbada Dhexe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jubbada Dhexe",
+        "Jubbada Dhexe National Museum & Arts",
+        "Somalia Cultural Heritage Center in Jubbada Dhexe",
+        "Panoramic City Viewpoint - Jubbada Dhexe"
+      ]
+    },
+    "Jubbada Hoose": {
+      "airports": [
+        "Jubbada Hoose International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Jubbada Hoose Branch)",
+        "Jubbada Hoose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Jubbada Hoose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Jubbada Hoose",
+        "Jubbada Hoose National Museum & Arts",
+        "Somalia Cultural Heritage Center in Jubbada Hoose",
+        "Panoramic City Viewpoint - Jubbada Hoose"
+      ]
+    },
+    "Mudug": {
+      "airports": [
+        "Mudug International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Mudug Branch)",
+        "Mudug Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Mudug"
+      ],
+      "touristSpots": [
+        "Historic Downtown Mudug",
+        "Mudug National Museum & Arts",
+        "Somalia Cultural Heritage Center in Mudug",
+        "Panoramic City Viewpoint - Mudug"
+      ]
+    },
+    "Nugaal": {
+      "airports": [
+        "Nugaal International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Nugaal Branch)",
+        "Nugaal Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Nugaal"
+      ],
+      "touristSpots": [
+        "Historic Downtown Nugaal",
+        "Nugaal National Museum & Arts",
+        "Somalia Cultural Heritage Center in Nugaal",
+        "Panoramic City Viewpoint - Nugaal"
+      ]
+    },
+    "Sanaag": {
+      "airports": [
+        "Sanaag International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Sanaag Branch)",
+        "Sanaag Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sanaag"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sanaag",
+        "Sanaag National Museum & Arts",
+        "Somalia Cultural Heritage Center in Sanaag",
+        "Panoramic City Viewpoint - Sanaag"
+      ]
+    },
+    "Shabeellaha Dhexe": {
+      "airports": [
+        "Shabeellaha Dhexe International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Shabeellaha Dhexe Branch)",
+        "Shabeellaha Dhexe Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shabeellaha Dhexe"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shabeellaha Dhexe",
+        "Shabeellaha Dhexe National Museum & Arts",
+        "Somalia Cultural Heritage Center in Shabeellaha Dhexe",
+        "Panoramic City Viewpoint - Shabeellaha Dhexe"
+      ]
+    },
+    "Shabeellaha Hoose": {
+      "airports": [
+        "Shabeellaha Hoose International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Shabeellaha Hoose Branch)",
+        "Shabeellaha Hoose Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Shabeellaha Hoose"
+      ],
+      "touristSpots": [
+        "Historic Downtown Shabeellaha Hoose",
+        "Shabeellaha Hoose National Museum & Arts",
+        "Somalia Cultural Heritage Center in Shabeellaha Hoose",
+        "Panoramic City Viewpoint - Shabeellaha Hoose"
+      ]
+    },
+    "Sool": {
+      "airports": [
+        "Sool International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Sool Branch)",
+        "Sool Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sool"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sool",
+        "Sool National Museum & Arts",
+        "Somalia Cultural Heritage Center in Sool",
+        "Panoramic City Viewpoint - Sool"
+      ]
+    },
+    "Togdheer": {
+      "airports": [
+        "Togdheer International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Togdheer Branch)",
+        "Togdheer Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Togdheer"
+      ],
+      "touristSpots": [
+        "Historic Downtown Togdheer",
+        "Togdheer National Museum & Arts",
+        "Somalia Cultural Heritage Center in Togdheer",
+        "Panoramic City Viewpoint - Togdheer"
+      ]
+    },
+    "Woqooyi Galbeed": {
+      "airports": [
+        "Woqooyi Galbeed International Airport"
+      ],
+      "borders": [
+        "Somalia Outbound Terminal (Woqooyi Galbeed Branch)",
+        "Woqooyi Galbeed Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Woqooyi Galbeed"
+      ],
+      "touristSpots": [
+        "Historic Downtown Woqooyi Galbeed",
+        "Woqooyi Galbeed National Museum & Arts",
+        "Somalia Cultural Heritage Center in Woqooyi Galbeed",
+        "Panoramic City Viewpoint - Woqooyi Galbeed"
+      ]
+    }
+  }
+}

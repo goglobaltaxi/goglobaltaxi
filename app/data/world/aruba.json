@@ -1,0 +1,183 @@
+{
+  "country": "Aruba",
+  "iso2": "AW",
+  "iso3": "ABW",
+  "cities": {
+    "Noord": {
+      "airports": [
+        "Noord International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Noord Branch)",
+        "Noord Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Noord"
+      ],
+      "touristSpots": [
+        "Historic Downtown Noord",
+        "Noord National Museum & Arts",
+        "Aruba Cultural Heritage Center in Noord",
+        "Panoramic City Viewpoint - Noord"
+      ]
+    },
+    "Oranjestad": {
+      "airports": [
+        "Queen Beatrix International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Oranjestad Branch)",
+        "Oranjestad Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Oranjestad"
+      ],
+      "touristSpots": [
+        "Historic Downtown Oranjestad",
+        "Oranjestad National Museum & Arts",
+        "Aruba Cultural Heritage Center in Oranjestad",
+        "Panoramic City Viewpoint - Oranjestad"
+      ]
+    },
+    "Palm Beach": {
+      "airports": [
+        "Palm Beach International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Palm Beach Branch)",
+        "Palm Beach Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Palm Beach"
+      ],
+      "touristSpots": [
+        "Historic Downtown Palm Beach",
+        "Palm Beach National Museum & Arts",
+        "Aruba Cultural Heritage Center in Palm Beach",
+        "Panoramic City Viewpoint - Palm Beach"
+      ]
+    },
+    "Paradera": {
+      "airports": [
+        "Paradera International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Paradera Branch)",
+        "Paradera Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Paradera"
+      ],
+      "touristSpots": [
+        "Historic Downtown Paradera",
+        "Paradera National Museum & Arts",
+        "Aruba Cultural Heritage Center in Paradera",
+        "Panoramic City Viewpoint - Paradera"
+      ]
+    },
+    "Ponton": {
+      "airports": [
+        "Ponton International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Ponton Branch)",
+        "Ponton Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Ponton"
+      ],
+      "touristSpots": [
+        "Historic Downtown Ponton",
+        "Ponton National Museum & Arts",
+        "Aruba Cultural Heritage Center in Ponton",
+        "Panoramic City Viewpoint - Ponton"
+      ]
+    },
+    "Sabaneta": {
+      "airports": [
+        "Sabaneta International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Sabaneta Branch)",
+        "Sabaneta Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sabaneta"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sabaneta",
+        "Sabaneta National Museum & Arts",
+        "Aruba Cultural Heritage Center in Sabaneta",
+        "Panoramic City Viewpoint - Sabaneta"
+      ]
+    },
+    "San Barbola": {
+      "airports": [
+        "San Barbola International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (San Barbola Branch)",
+        "San Barbola Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from San Barbola"
+      ],
+      "touristSpots": [
+        "Historic Downtown San Barbola",
+        "San Barbola National Museum & Arts",
+        "Aruba Cultural Heritage Center in San Barbola",
+        "Panoramic City Viewpoint - San Barbola"
+      ]
+    },
+    "Santa Cruz": {
+      "airports": [
+        "Santa Cruz International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Santa Cruz Branch)",
+        "Santa Cruz Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Santa Cruz"
+      ],
+      "touristSpots": [
+        "Historic Downtown Santa Cruz",
+        "Santa Cruz National Museum & Arts",
+        "Aruba Cultural Heritage Center in Santa Cruz",
+        "Panoramic City Viewpoint - Santa Cruz"
+      ]
+    },
+    "Sero Blanco": {
+      "airports": [
+        "Sero Blanco International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Sero Blanco Branch)",
+        "Sero Blanco Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sero Blanco"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sero Blanco",
+        "Sero Blanco National Museum & Arts",
+        "Aruba Cultural Heritage Center in Sero Blanco",
+        "Panoramic City Viewpoint - Sero Blanco"
+      ]
+    },
+    "Sint Nicolaas": {
+      "airports": [
+        "Sint Nicolaas International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Sint Nicolaas Branch)",
+        "Sint Nicolaas Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Sint Nicolaas"
+      ],
+      "touristSpots": [
+        "Historic Downtown Sint Nicolaas",
+        "Sint Nicolaas National Museum & Arts",
+        "Aruba Cultural Heritage Center in Sint Nicolaas",
+        "Panoramic City Viewpoint - Sint Nicolaas"
+      ]
+    },
+    "Tanki Lender": {
+      "airports": [
+        "Tanki Lender International Airport"
+      ],
+      "borders": [
+        "Aruba Outbound Terminal (Tanki Lender Branch)",
+        "Tanki Lender Commercial Freight & Transit Border",
+        "VIP Fast-Track Pass from Tanki Lender"
+      ],
+      "touristSpots": [
+        "Historic Downtown Tanki Lender",
+        "Tanki Lender National Museum & Arts",
+        "Aruba Cultural Heritage Center in Tanki Lender",
+        "Panoramic City Viewpoint - Tanki Lender"
+      ]
+    }
+  }
+}
