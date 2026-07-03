@@ -417,6 +417,168 @@ export default function KuwaitToDammamRoutePage() {
                 </div>
             </section>
 
+            {/* COMPARATIVE ANALYSIS & PRICE CHARTS */}
+            <section className="page-section" style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #eeeeee' }}>
+                <div className="container" style={{ maxWidth: '1000px' }}>
+                    <h2 className="route-h2" style={{ textAlign: 'center' }}>Travel Cost & Option Comparison</h2>
+                    <p className="route-p" style={{ textAlign: 'center', maxWidth: '750px', margin: '0 auto 40px' }}>
+                        Is road transfer the right choice for you? See how our private taxi service compares to air travel and public buses in terms of cost, convenience, and time.
+                    </p>
+
+                    {/* Visual Cost Per Passenger Chart */}
+                    <h3 className="route-h3" style={{ fontSize: '1.4rem', borderBottom: '1px solid #eee', paddingBottom: '10px', marginBottom: '20px' }}>
+                        Visual Cost Per Passenger (Assuming full capacity)
+                    </h3>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', marginBottom: '40px' }}>
+                        <div>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px', fontSize: '14px', fontWeight: 600 }}>
+                                <span>Flight (Single Passenger - KWI to DMM)</span>
+                                <span>~65 KWD / Person</span>
+                            </div>
+                            <div style={{ height: '24px', backgroundColor: '#e5e7eb', borderRadius: '4px', overflow: 'hidden' }}>
+                                <div style={{ width: '100%', height: '100%', backgroundColor: '#ef4444' }}></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px', fontSize: '14px', fontWeight: 600 }}>
+                                <span>Executive Sedan (3 Passengers sharing 125 KWD taxi)</span>
+                                <span>~41.6 KWD / Person (Save 35%)</span>
+                            </div>
+                            <div style={{ height: '24px', backgroundColor: '#e5e7eb', borderRadius: '4px', overflow: 'hidden' }}>
+                                <div style={{ width: '64%', height: '100%', backgroundColor: 'var(--accent-gold)' }}></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px', fontSize: '14px', fontWeight: 600 }}>
+                                <span>Family SUV (6 Passengers sharing 145 KWD taxi)</span>
+                                <span>~24.1 KWD / Person (Save 63%)</span>
+                            </div>
+                            <div style={{ height: '24px', backgroundColor: '#e5e7eb', borderRadius: '4px', overflow: 'hidden' }}>
+                                <div style={{ width: '37%', height: '100%', backgroundColor: '#22c55e' }}></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px', fontSize: '14px', fontWeight: 600 }}>
+                                <span>Luxury Minivan (8 Passengers sharing 175 KWD taxi)</span>
+                                <span>~21.8 KWD / Person (Save 66%)</span>
+                            </div>
+                            <div style={{ height: '24px', backgroundColor: '#e5e7eb', borderRadius: '4px', overflow: 'hidden' }}>
+                                <div style={{ width: '33%', height: '100%', backgroundColor: '#22c55e' }}></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px', fontSize: '14px', fontWeight: 600 }}>
+                                <span>SAPTCO Public Bus (Single Passenger)</span>
+                                <span>~15 KWD / Person (Lowest price but 10h+ travel & no comfort)</span>
+                            </div>
+                            <div style={{ height: '24px', backgroundColor: '#e5e7eb', borderRadius: '4px', overflow: 'hidden' }}>
+                                <div style={{ width: '23%', height: '100%', backgroundColor: '#6b7280' }}></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Mode Comparison Table */}
+                    <div className="route-table-wrapper" style={{ marginTop: '20px' }}>
+                        <table className="route-table">
+                            <thead>
+                                <tr>
+                                    <th>Transport Mode</th>
+                                    <th>Estimated Cost</th>
+                                    <th>Total Time</th>
+                                    <th>Door-to-Door?</th>
+                                    <th>Luggage Policy</th>
+                                    <th>Border Convenience</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Private Taxi (Our Service)</strong></td>
+                                    <td><strong>95 - 175 KWD</strong> (flat vehicle rate)</td>
+                                    <td><strong>4.5 Hours</strong></td>
+                                    <td style={{ color: '#22c55e' }}><strong>Yes</strong></td>
+                                    <td>Unlimited (depends on vehicle size)</td>
+                                    <td style={{ color: '#22c55e' }}><strong>High</strong> (assisted by local driver)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Commercial Flight</strong></td>
+                                    <td>50 - 110 KWD per person</td>
+                                    <td>6 - 8 Hours (incl. airport wait times)</td>
+                                    <td style={{ color: '#ef4444' }}>No</td>
+                                    <td>Strict airline baggage limits</td>
+                                    <td>Medium (immigration check at airport)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Public Bus / SAPTCO</strong></td>
+                                    <td>15 - 20 KWD per person</td>
+                                    <td>8 - 12 Hours</td>
+                                    <td style={{ color: '#ef4444' }}>No</td>
+                                    <td>Limited weight options</td>
+                                    <td style={{ color: '#ef4444' }}>Low (long queues, must unload all bags)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    {/* Nearby Cities Rates */}
+                    <h3 className="route-h3" style={{ marginTop: '40px' }}>Rates to Other Nearby Eastern Province Destinations</h3>
+                    <p className="route-p">
+                        We also provide seamless, pre-booked private cross-border transfers from Kuwait City to other cities within the Eastern Province of Saudi Arabia.
+                    </p>
+                    <div className="route-table-wrapper">
+                        <table className="route-table">
+                            <thead>
+                                <tr>
+                                    <th>Destination City</th>
+                                    <th>Distance</th>
+                                    <th>Estimated Duration</th>
+                                    <th>Standard Sedan Rate</th>
+                                    <th>Family SUV Rate</th>
+                                    <th>Booking</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Al Khobar</strong></td>
+                                    <td>~430 km</td>
+                                    <td>~4.7 Hours</td>
+                                    <td>100 KWD</td>
+                                    <td>150 KWD</td>
+                                    <td><a href="https://wa.me/966569487569?text=Hi%2C%20I%27d%20like%20to%20book%20a%20taxi%20from%20Kuwait%20to%20Khobar" target="_blank" rel="noopener noreferrer" className="table-btn">Book Khobar</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Jubail</strong></td>
+                                    <td>~320 km</td>
+                                    <td>~3.5 Hours</td>
+                                    <td>85 KWD</td>
+                                    <td>130 KWD</td>
+                                    <td><a href="https://wa.me/966569487569?text=Hi%2C%20I%27d%20like%20to%20book%20a%20taxi%20from%20Kuwait%20to%20Jubail" target="_blank" rel="noopener noreferrer" className="table-btn">Book Jubail</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Al Ahsa (Hofuf)</strong></td>
+                                    <td>~520 km</td>
+                                    <td>~5.5 Hours</td>
+                                    <td>120 KWD</td>
+                                    <td>170 KWD</td>
+                                    <td><a href="https://wa.me/966569487569?text=Hi%2C%20I%27d%20like%20to%20book%20a%20taxi%20from%20Kuwait%20to%20Al%20Ahsa" target="_blank" rel="noopener noreferrer" className="table-btn">Book Al Ahsa</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Riyadh</strong></td>
+                                    <td>~650 km</td>
+                                    <td>~7.0 Hours</td>
+                                    <td>150 KWD</td>
+                                    <td>210 KWD</td>
+                                    <td><a href="https://wa.me/966569487569?text=Hi%2C%20I%27d%20like%20to%20book%20a%20taxi%20from%20Kuwait%20to%20Riyadh" target="_blank" rel="noopener noreferrer" className="table-btn">Book Riyadh</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
             {/* BORDER CROSSING GUIDE */}
             <section className="page-section" style={{ backgroundColor: '#ffffff' }}>
                 <div className="container" style={{ maxWidth: '1000px' }}>
