@@ -16,7 +16,8 @@ export default async function sitemap() {
         '/terms',
         '/destinations',
         '/partners',
-        '/affiliates'
+        '/affiliates',
+        '/routes/kuwait-to-dammam-taxi'
     ].map((route) => ({
         url: `${baseUrl}${route}/`,
         lastModified: new Date(),
